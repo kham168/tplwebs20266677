@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: $font-family;
+}
+
+section {
+  width: 100%;
+  padding: 1rem 3rem;
+}
+
+// navbar
+.v-toolbar__content,
+.v-toolbar__extension {
+  padding: 4px 3rem !important;
+}
+
+.v-application a {
+  cursor: pointer;
+  text-decoration: none;
+  color: $black-color;
+}
+
+// dropdown
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+  padding: 0 0.5rem;
+
+  .btn-drop {
+    padding: 1rem 0;
+    position: relative;
+    color: $black-color;
+
+    span {
+      font-size: 14px;
+      font-weight: 400;
+      font-style: normal;
+    }
+  }
+
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: $white-color;
+    width: 100%;
+    height: auto;
+    left: 0;
+    right: 0;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    z-index: 10001;
+    transition: all 0.5s ease-in-out;
+
+    .content {
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      padding: 0 2rem;
+      gap: 2rem;
+    }
+  }
+
+  &:hover .dropdown-content {
+    display: block;
+  }
+}
+
+// textbox
+.v-text-field input {
+  line-height: 1px !important;
+  font-size: 1rem !important;
+  font-weight: 500 !important;
+
+  &::placeholder {
+    font-size: 14px !important;
+  }
+}
+
+.v-label {
+  font-size: 14px !important;
+  line-height: 1;
+}
+.v-input input {
+  max-height: 20px;
+}
+
+//button
+.v-btn {
+  letter-spacing: normal !important;
+  font-size: 1rem;
+  font-weight: 400;
+}
+.theme--light.v-btn.v-btn--has-bg {
+  background-color: $primary-color !important;
+}
+.v-btn--is-elevated {
+  box-shadow: rgba(198, 200, 202, 0.2) 0px 8px 24px !important;
+}
+
+//message
+.v-messages__message {
+  line-height: 25px !important;
+}
+
+// tab slider
+.v-tabs-slider {
+  height: 100%;
+  width: 100%;
+  background-color: $primary-color;
+}
+.v-application .primary--text {
+  color: $primary-color !important;
+  caret-color: $primary-color !important;
+}
+.theme--light.v-tabs > .v-tabs-bar {
+  background-color: $white-color !important;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+}
+
+//icons
+.v-icon.v-icon {
+  font-size: 18px !important;
+}
+
+@media (max-width: 768px) {
+  section {
+    width: 100%;
+    padding: 0;
+  }
+}

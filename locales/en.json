@@ -1,0 +1,97 @@
+{
+  "Menubar":{
+    "nav-menu":{
+      "sign in":"SIGN IN",
+      "translate":"Translate",
+      "new-activity":"News and Activities",
+      "bussiness":"Bussiness"
+    },
+    "Packages":[
+     {"header":"Packages",
+      "subheader":[
+        {"text":"Refill packages",
+          "mymenu":[
+            {"menu":"Recommended Pro"},
+            {"menu":"SIM"},
+            {"menu":"Supplement Pro"},
+            {"menu":"Other Service"},
+            {"menu":"home package"}
+          ]
+        },
+        {"text":"Monthly packages",
+          "mymenu":[
+            {"menu":"Recommended"},
+            {"menu":"Main package"},
+            {"menu":"Supplement package"},
+            {"menu":"Other Service"},
+            {"menu":"Home package"}
+          ]
+        }
+      ]
+    },
+    {"header":"Products",
+      "subheader":[
+        {"text":"ແພັກເກັດເບີເຕີມເງິນ",
+          "mymenu":[
+            {"menu":"ໂປຣໂມຊັນແນະນຳ"},
+            {"menu":"ຊິມ"},
+            {"menu":"ໂປຣໂມຊັນເສີມ"},
+            {"menu":"ບໍລິການເສີມ"},
+            {"menu":"ໜ້າຫຼັກເບີເຕີມເງິນ"}
+          ]
+        },
+        {"text":"ແພັກເກັດເບີລາຍເດືອນ",
+          "mymenu":[
+            {"menu":"ແພັກເກັດແນະນຳ"},
+            {"menu":"ແພັກເກັດຫຼັກ"},
+            {"menu":"ແພັກເກັດເສີມ"},
+            {"menu":"ບໍລິການເສີມ"},
+            {"menu":"ໜ້າຫຼັກເບີເຕີມເງິນ"}
+          ]
+        }
+      ]
+    }
+    ]
+  },
+  "MainMenu":[
+    {"text":"Recharge","icon":"fas fa-phone-alt","to":"/refill"},
+    {"text":"New phone number","icon":"fas fa-sim-card","to":"/newNumber"},
+    {"text":"Packages","icon":"fas fa-gift","to":"/packages"},
+    {"text":"Internet","icon":"far fa-router","to":""},
+    {"text":"Pay the games","icon":"fas fa-gamepad-alt","to":""}
+  ],
+  "Packages":{
+    "Tab":[
+      {"text":"Prepaid number","to":""},
+      {"text":"Postpaid number","to":""}
+    ]
+  },
+  "Login":{
+   "title":"Welcome to TPLUS",
+   "phone":"Phone Number",
+   "password":"Password",
+   "button":"Login",
+   "forgetPass":"I forgot my password",
+   "registerhere":"Register here"
+  },
+  "Register":{
+   "title":"Register",
+   "username":"Username",
+   "passCon":"Confirm Password",
+   "button":"Register",
+   "back":"Back"
+  },
+  "Refill":{
+    "tab":[
+      {"text":"Top up online","to":"/refill/"},
+      {"text":"Top up with cash card","to":""}
+    ]
+    },
+  "Footer":{
+    "slogan":"TPLUS People like us",
+    "download":"Download apps"
+  },
+  "Validator":{
+    "require":"Please enter information"
+  }
+}
