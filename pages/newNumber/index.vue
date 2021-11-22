@@ -110,7 +110,7 @@ export default {
       .divider{
           width: 100%;
           height: 1px;
-          background-color:$gray-color;
+          background-color:$gray-light;
           margin: .5rem 0;
       }
   }

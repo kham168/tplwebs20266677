@@ -130,7 +130,7 @@ export default {
       button {
         width: 100%;
         padding: 1rem 2rem;
-        background-color: $white-color;
+        background-color: $white;
         border-radius: 0.3rem;
         box-shadow: rgba(128, 128, 128, 0.15) 0px 2px 8px;
         transition: 0.1s ease;

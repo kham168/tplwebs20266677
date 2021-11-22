@@ -37,7 +37,7 @@ export default {
 .card{
     width:160px;
     height: 160px;
-    background-color: $white-color;
+    background-color: $white;
     border-radius: .2rem;
     box-shadow: rgba(201, 202, 204, 0.2) 0px 8px 24px;
     text-align: center;
@@ -61,7 +61,7 @@ export default {
             padding: 1rem;
             background-color: $primary-color;
             border-radius: 50%;
-            color: $primary-light;
+            color: $white;
         }
     }
 
@@ -72,7 +72,7 @@ export default {
 
         h3{
             font-size: 14px;
-            color: $black-color;
+            color: $black;
         }
     }
 

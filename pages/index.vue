@@ -242,7 +242,7 @@ export default {
   background-size: cover;
   background-repeat: no-repeat;
   overflow: hidden;
-  background-color: $primary-light;
+  background-color: $primary-color;
   padding: 2rem 0;
 
   .menu-content {
@@ -263,7 +263,7 @@ export default {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  background-color: $white-color;
+  background-color: $white;
 
   .title {
     width: 100%;
@@ -283,7 +283,7 @@ export default {
   background-size: cover;
   background-position: top;
   background-repeat: no-repeat;
-  background-color: $white-color;
+  background-color: $white;
 
   .title {
     width: 100%;

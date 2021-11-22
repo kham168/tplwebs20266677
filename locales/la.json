@@ -59,12 +59,21 @@
       }
     ]
   },
+  "AboutMe":{
+   "title":"ກ່ຽວກັບຂ້ອຍ",
+   "mymenu":[
+     {"icon":"fas fa-gift","text":"ແພັກເກັດຂອງຂ້ອຍ","to":"mypackage"},
+     {"icon":"fas fa-user-cog","text":"ຕັ້ງຄ່າ"},
+     {"icon":"fas fa-info-circle","text":"ຊ່ວຍເຫຼືອ","to":"Help"}
+   ],
+   "logout":"ອອກຈາກລະບົບ"
+  },
   "MainMenu": [
-    { "text": "ເຕີມມູນຄ່າໂທ","icon":"fas fa-phone-alt","to":"/refill" },
-    { "text": "ເປີດໃຊ້ເບີໃໝ່" ,"icon":"fas fa-sim-card","to":"/newNumber"},
-    { "text": "ແພັກເກັດ" ,"icon":"fas fa-gift","to":"/packages"},
+    { "text": "ເຕີມມູນຄ່າໂທ","icon":"fas fa-phone-alt","to":"RefillNumber/refill" },
+    { "text": "ເປີດໃຊ້ເບີໃໝ່" ,"icon":"fas fa-sim-card","to":"newNumber"},
+    { "text": "ແພັກເກັດ" ,"icon":"fas fa-gift","to":"packages"},
     { "text": "ອິນເຕີເນັດ" ,"icon":"far fa-router","to":""},
-    { "text": "ເຕີມເກມ" ,"icon":"fas fa-gamepad-alt","to":""}
+    { "text": "ເຕີມເກມ" ,"icon":"fas fa-gamepad-alt","to":"Games"}
   ],
   "Packages":{
     "Tab":[
@@ -98,8 +107,8 @@
    },
    "Refill":{
    "tab":[
-     {"text":"ເຕີມເງິນອອນລາຍ","to":"/refill/"},
-     {"text":"ເຕີມເງິນດ້ວຍບັດສົດ","to":"/refill/refillByCard"}
+     {"text":"ເຕີມເງິນອອນລາຍ","to":"/RefillNumber/refill"},
+     {"text":"ເຕີມເງິນດ້ວຍບັດສົດ","to":"/RefillNumber/refill/refillByCard"}
    ]
    },
   "Footer": {
@@ -108,5 +117,12 @@
   },
   "Validator":{
     "require":"ກະລຸນາປ້ອນຂໍ້ມູນ"
+  },
+  "Notific":{
+    "success":"ສຳເລັດແລ້ວ",
+    "warning":"ກະລຸນາກວດສອບຄືນໃໝ່",
+    "error":"ບໍ່ສຳເລັດ",
+    "logged":"ທ່ານເຂົ້າສູ່ລະບົບສຳເລັດ",
+    "logout":"ທ່ານອອກຈາກລະບົບສຳເລັດ"
   }
 }

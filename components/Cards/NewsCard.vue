@@ -60,7 +60,7 @@ export default {
             text-overflow: ellipsis;
             h3{
                 font-size: 18px;
-                color: $black-color;
+                color: $black;
                 font-weight: 400;
             }
         }
@@ -75,7 +75,7 @@ export default {
 
             p{
                 font-size: 14px;
-                color: $black-color;
+                color: $black;
                 font-weight: 400;
                 line-height: 25px;
             }

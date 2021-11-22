@@ -18,7 +18,7 @@ section {
 .v-application a {
   cursor: pointer;
   text-decoration: none;
-  color: $black-color;
+  color: $black;
 }
 
 // dropdown
@@ -31,7 +31,7 @@ section {
   .btn-drop {
     padding: 1rem 0;
     position: relative;
-    color: $black-color;
+    color: $black;
 
     span {
       font-size: 14px;
@@ -43,7 +43,7 @@ section {
   .dropdown-content {
     display: none;
     position: absolute;
-    background-color: $white-color;
+    background-color: $white;
     width: 100%;
     height: auto;
     left: 0;
@@ -76,6 +76,7 @@ section {
     font-size: 14px !important;
   }
 }
+
 
 .v-label {
   font-size: 14px !important;
@@ -114,13 +115,18 @@ section {
   caret-color: $primary-color !important;
 }
 .theme--light.v-tabs > .v-tabs-bar {
-  background-color: $white-color !important;
+  background-color: $white !important;
   box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
 }
 
 //icons
 .v-icon.v-icon {
   font-size: 18px !important;
+}
+
+//active menu
+.v-list-item-group .v-list-item--active {
+  color: $primary-color !important;
 }
 
 @media (max-width: 768px) {

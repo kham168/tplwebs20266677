@@ -48,20 +48,22 @@
                 <div class="form-title">
                   <h2>{{ $t('Login.title') }}</h2>
                 </div>
+                 <h5 class="show-error">{{$store.getters['user/ShowMsgErrors']}}</h5>
                 <v-form ref="form" v-model="valid" lazy-validation>
                   <v-text-field
+                    v-model="loginData.phone"
+                    type="number"
                     outlined
                     placeholder="020 7xxxxxxx"
                     hint=""
-                    dense
                     :label="$t('Login.phone')"
                     required
                     :rules="[$validator.simpleValid($t('Validator.require'))]"
                   ></v-text-field>
                   <v-text-field
+                    v-model="loginData.password"
                     outlined
                     hint=""
-                    dense
                     :label="$t('Login.password')"
                     :append-icon="show ? 'fas fa-eye-slash' : 'fas fa-eye'"
                     :type="show ? 'password' : 'text'"
@@ -73,26 +75,24 @@
                     <v-btn
                       @click="submitForm"
                       :disabled="!valid"
+                      :loading="btnLoading"
                       width="100%"
+                      class="btn-login"
                       >{{ $t('Login.button') }}</v-btn
                     >
                   </div>
                   <div class="sub-menu">
-                    <nuxt-link to="#" class="forget-password"
-                      ><v-icon class="mx-1 fa-exclamation-circle"
-                        >fas fa-exclamation-circle</v-icon
-                      >{{ $t('Login.forgetPass') }}</nuxt-link
+                    <nuxt-link to="#" class="forget-password">
+                      {{ $t('Login.forgetPass') }}</nuxt-link
                     >
+                    <nuxt-link to="/LoginForm/register" class="register">{{
+                      $t('Login.registerhere')
+                    }}</nuxt-link>
                   </div>
                 </v-form>
               </div>
             </v-col>
           </v-row>
-        </div>
-        <div class="footer">
-          <nuxt-link to="/LoginForm/register" class="register">{{
-            $t('Login.registerhere')
-          }}</nuxt-link>
         </div>
       </div>
     </div>
@@ -100,7 +100,7 @@
 </template>
 
 <script>
-import { mapGetters, mapMutations } from 'vuex'
+import { mapGetters, mapMutations, mapActions } from 'vuex'
 export default {
   name: 'Login',
   layout: 'default',
@@ -109,6 +109,11 @@ export default {
       selectedItem: 'LA',
       show: true,
       valid: true,
+      btnLoading: false,
+      loginData: {
+        phone: 20,
+        password: '',
+      },
     }
   },
 
@@ -120,6 +125,14 @@ export default {
 
   methods: {
     ...mapMutations(['SET_LANG']),
+    ...mapActions({
+      CustomerLogin: 'user/LoginUser',
+    }),
+    ...mapActions({
+      success:'modal/setSuccess',
+       warning:'modal/setWarning',
+       error:'modal/setError'
+    }),
     switchLocales(value) {
       this.SET_LANG(value)
       this.$i18n.locale = value
@@ -127,6 +140,19 @@ export default {
     },
     submitForm() {
       this.$refs.form.validate()
+      this.SignIN()
+    },
+    SignIN() {
+      this.btnLoading = true
+      this.CustomerLogin(this.loginData)
+        .then(() => {
+          this.success(this.$t('Notific.logged'))
+          this.btnLoading = false
+        })
+        .catch(() => {
+          this.btnLoading = false
+          this.warning(this.$t('Notific.warning'))
+        })
     },
   },
 }
@@ -137,28 +163,35 @@ export default {
   width: 100%;
   height: 100vh;
   padding: 3rem 0;
-  background-image: linear-gradient(
-    to left bottom,
-    #ffff00,
-    #fff801,
-    #fff204,
-    #ffeb07,
-    #ffe50c,
-    #ffe519,
-    #fee623,
-    #fee62a,
-    #feec37,
-    #fef343,
-    #fff94e,
-    #ffff58
+  // background-image: linear-gradient(
+  //   to left bottom,
+  //   #ffff00,
+  //   #fff801,
+  //   #fff204,
+  //   #ffeb07,
+  //   #ffe50c,
+  //   #ffe519,
+  //   #fee623,
+  //   #fee62a,
+  //   #feec37,
+  //   #fef343,
+  //   #fff94e,
+  //   #ffff58
+  // );
+  background: linear-gradient(
+    105.58deg,
+    #fddd1c 0.43%,
+    #ffe549 54.36%,
+    #ffeb73 100%
   );
+
   display: flex;
   justify-content: center;
   align-items: center;
 
   .login-form {
     width: 80%;
-    background-color: $white-color;
+    background-color: $white;
     border-radius: 0.2rem;
     box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
     padding: 1rem 3rem;
@@ -171,14 +204,14 @@ export default {
 
       .image {
         .fa-home {
-          color: $black-color;
+          color: $black;
           font-size: 1.1rem;
         }
       }
 
       .translate {
         .fa-globe-africa {
-          color: $black-color;
+          color: $black;
           font-size: 1.1rem;
         }
       }
@@ -192,39 +225,62 @@ export default {
         object-fit: cover;
       }
 
+      .show-error{
+        font-size: 14px;
+        font-weight: 500;
+        text-align: center;
+        color: red;
+        margin: 1rem 0;
+      }
+
       .form {
         width: 100%;
-        padding: 0 1rem;
+        margin: auto;
 
         .form-title {
           width: 100%;
           text-align: center;
           padding: 1rem 0;
+          margin: 1rem 0;
 
           h2 {
-            color: $primary-color;
-            span {
-              color: $primary-color;
-            }
+            color: $black;
+            font-size: 24px;
+            font-weight: 500;
           }
         }
 
         .actions {
           width: 100%;
+          .btn-login {
+            border-radius: 0.2rem;
+            height: 2.5rem;
+          }
         }
         .sub-menu {
           width: 100%;
-          padding: 0.5rem 0;
+          padding: 1rem 0;
+          display: flex;
+          justify-content: space-between;
           .forget-password {
-            font-size: 0.8rem;
+            font-size: 14px;
+            font-weight: 500;
+            color: $black;
             transition: all 0.3s ease;
 
             &:hover {
               color: $primary-color;
             }
+          }
 
-            .fa-exclamation-circle {
-              color: $black-color;
+          .register {
+            font-size: 14px;
+            color: $primary-color;
+            font-weight: 500;
+            transition: all 0.3s ease;
+
+            &:hover {
+              letter-spacing: 0.5px;
             }
           }
         }
@@ -239,7 +295,7 @@ export default {
       text-align: right;
       .register {
         font-size: 0.8rem;
-        color: $black-color;
+        color: $black;
         transition: all 0.3s ease;
         &:hover {
           color: $primary-color;
@@ -256,6 +312,18 @@ export default {
 }
 
 // ***************************** Mobile device *****************************
+@media (max-width: 768px) {
+  .login-container {
+    width: 100%;
+    display: inline-block;
+    padding: 0;
+    height: fit-content;
+
+    .login-form {
+      width: 100%;
+    }
+  }
+}
 @media (max-width: 768px) {
   .login-container {
     width: 100%;

@@ -99,7 +99,6 @@
 <script>
 export default {
   name: 'Packagedetail',
-
   data() {
     return {
       
@@ -117,7 +116,7 @@ export default {
 <style lang="scss" scoped>
 .card-package-detail {
   width: 100%;
-  background-color: $white-color;
+  background-color: $white;
   border-radius: 0.3rem;
 
   .card-header {
@@ -172,9 +171,9 @@ export default {
           width: 3rem;
           height: 3rem;
           padding: 1rem;
-          background-color: $primary-light;
+          background-color: $primary-color;
           border-radius: 50%;
-          color: $primary-dark;
+          color: $black;
           display: flex;
           justify-content: center;
           align-items: center;

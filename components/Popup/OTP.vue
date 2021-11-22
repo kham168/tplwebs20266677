@@ -71,7 +71,7 @@ export default {
   width: 100%;
   padding: 1rem;
   border-radius: 0.3rem;
-  background-color: $white-color;
+  background-color: $white;
 
   .card-header {
     width: 100%;

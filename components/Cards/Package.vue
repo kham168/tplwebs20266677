@@ -17,7 +17,7 @@
           </p>
         </div> -->
         <div class="card-actions">
-          <v-btn @click="$store.commit('SET_PACKAGE_DETAIL')" color="success">
+          <v-btn @click="usePackage" color="success">
             ລາຍລະອຽດ
           </v-btn>
         </div>
@@ -27,6 +27,7 @@
 </template>
 
 <script>
+import {mapGetters} from 'vuex'
 export default {
   name: 'Package',
   props: ['listItem'],
@@ -36,7 +37,18 @@ export default {
 
   mounted() {},
 
-  methods: {},
+  methods: {
+    ...mapGetters({
+      auth: 'user/isAuth'
+    }),
+    usePackage(){
+      if(!this.auth()){
+         this.$router.push({name:'LoginForm-login'})
+      }else{
+         this.$store.commit('SET_PACKAGE_DETAIL')
+      }
+    }
+  },
 }
 </script>
 
@@ -44,7 +56,7 @@ export default {
 .package-card {
   width: 100%;
   height: 500px;
-  background-color: $white-color;
+  background-color: $white;
   border-radius: 0.3rem;
   box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
   overflow: hidden;

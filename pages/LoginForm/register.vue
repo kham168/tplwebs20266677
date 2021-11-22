@@ -172,7 +172,7 @@ export default {
   .card-register {
     width: 80%;
     padding: 1rem 2rem;
-    background-color: $white-color;
+    background-color: $white;
     border-radius: 0.2rem;
 
     .card-header {
@@ -183,7 +183,7 @@ export default {
 
       .fa-home,
       .fa-globe-africa {
-        color: $black-color;
+        color: $black;
       }
     }
     .card-content {
@@ -195,7 +195,7 @@ export default {
         text-align: center;
         h2 {
           font-size: 1.5rem;
-          color: $black-color;
+          color: $black;
           margin: 1rem 0;
         }
       }
@@ -205,7 +205,7 @@ export default {
       text-align: left;
       .back {
         font-size: 0.8rem;
-        color: $black-color;
+        color: $black;
         transition: all 0.3s ease;
         &:hover {
           color: $primary-color;

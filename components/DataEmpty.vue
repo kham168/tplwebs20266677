@@ -36,7 +36,7 @@ export default {
     justify-content: center;
     align-items: center;
     border-radius: .2rem;
-    border: 2px solid $primary-light;
+    border: 2px solid $primary-color;
     margin: 1rem 0;
 
     .image{

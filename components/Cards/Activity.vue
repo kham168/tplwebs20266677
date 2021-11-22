@@ -49,7 +49,7 @@ export default {
 .package-card {
   width: 100%;
   height: 500px;
-  background-color: $white-color;
+  background-color: $white;
   border-radius: 0.3rem;
   box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
   overflow: hidden;

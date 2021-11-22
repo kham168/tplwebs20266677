@@ -118,7 +118,7 @@ export default {
       color: $primary-color;
       padding: 1.3rem 2rem;
       border-radius: 50px;
-      background-color: $white-color;
+      background-color: $white;
       border: 1.5px solid $primary-color;
       margin: 0 1rem;
     }
@@ -127,7 +127,7 @@ export default {
       padding: 1.3rem 2rem;
       border-radius: 50px;
       background-color: $primary-color;
-      color: $black-color;
+      color: $black;
       margin: 0 1rem;
     }
 

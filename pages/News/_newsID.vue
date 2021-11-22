@@ -195,7 +195,7 @@ export default {
 .Activity,
 .Package{
     width: 100%;
-    background-color: $gray-color-light;
+    background-color: $gray-light;
 }
 
 .Activity .title{

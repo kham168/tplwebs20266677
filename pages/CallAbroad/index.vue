@@ -157,12 +157,12 @@ export default {
           width: 3rem;
           height: 3rem;
           border-radius: 50%;
-          background-color: $secondary-color;
+          background-color: $primary-color;
           display: flex;
           justify-content: center;
           align-items: center;
           i {
-            color: $primary-dark;
+            color: $primary-color;
             font-size: 1.3rem;
           }
         }
@@ -197,14 +197,14 @@ export default {
         width: 5rem;
         height: 5rem;
         border-radius: 50%;
-        background-color: $secondary-color;
+        background-color: $primary-color;
         display: flex;
         justify-content: center;
         align-items: center;
 
         i {
           font-size: 30px;
-          color: $primary-dark;
+          color: $primary-color;
         }
       }
     }
@@ -219,7 +219,7 @@ export default {
       padding: 2rem 0;
       .card-how-to {
         padding: 1rem 2rem;
-        background-color: $secondary-color;
+        background-color: $primary-color;
         border-radius: 30px;
       }
     }
@@ -241,7 +241,7 @@ export default {
             margin: 1rem 0;
             span{
                 padding: .3rem 1rem;
-                background-color: $secondary-color;
+                background-color: $primary-color;
                 border-radius: 30px;
             }
         }

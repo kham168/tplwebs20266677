@@ -232,7 +232,7 @@ export default {
 <style lang="scss" scoped>
 .search-page {
   width: 100%;
-  background-color: $gray-color-light;
+  background-color: $gray-light;
 
   .search-box {
     width: 80%;
@@ -255,7 +255,7 @@ export default {
       color: $primary-color;
       padding: 1rem 1rem;
       border-radius: 50px;
-      background-color: $gray-color-light;
+      background-color: $gray-light;
       border: 1.5px solid $primary-color;
       margin: 0 .3rem;
     }
@@ -264,7 +264,7 @@ export default {
       padding: 1rem 1.3rem;
       border-radius: 50px;
       background-color: $primary-color;
-      color: $black-color;
+      color: $black;
       margin: 0 .3rem;
     }
 
@@ -286,7 +286,7 @@ export default {
 }
 .news-section{
     width: 100%;
-    background-color: $white-color;
+    background-color: $white;
 
     .title{
         width: 100%;
@@ -296,7 +296,7 @@ export default {
 
 .package-section{
     width: 100%;
-    background-color: $gray-color-light;
+    background-color: $gray-light;
     .title{
         width: 100%;
         padding: 1rem 0;

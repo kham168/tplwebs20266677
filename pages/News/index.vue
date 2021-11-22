@@ -138,7 +138,7 @@ export default {
 
 .Activity{
     width: 100%;
-    background-color: $gray-color-light;
+    background-color: $gray-light;
 
     .title{
     width: 100%;

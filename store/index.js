@@ -1,23 +1,27 @@
-export const state = () => ({
-    locales: [
-      {
-        name: "LA",
-        value: "la"
-      },
-      {
-        name: "EN",
-        value: "en"
-      }
-    ],
-    locale: "la",
-    OptPopup:false,
-    package_detail:false,
-  });
-  export const getters = {
-    locales: state => state.locales,
-  };
-  export const mutations = {
-    // set language
+
+export const state =()=>({
+  locales: [
+          {
+            name: "LA",
+            value: "la"
+          },
+          {
+            name: "EN",
+            value: "en"
+          }
+        ],
+        locale: "la",
+        OptPopup:false,
+        package_detail:false,
+    
+});
+
+export const getters ={
+  locales: state => state.locales,
+}
+
+export const mutations ={
+//set language
     SET_LANG(state, locale) {
       state.locale = locale;
       this.$cookies.set('lang',locale);
@@ -29,6 +33,17 @@ export const state = () => ({
       state.package_detail = !state.package_detail;
       console.log(state.package_detail);
     }
-  };
-  export const actions = {
-  };
+}
+
+export const actions ={
+  async nuxtServerInit ({ commit, dispatch }, { req, app }) {
+    const token = this.$cookies.get('access_token')
+     if(token){
+      commit('user/AdminSigIn',token)
+    }else{
+      commit('user/AdminSigIn',null)
+    }
+  },
+}
+
+export const strict = false

@@ -34,7 +34,8 @@ export default {
     "~/plugins/vue-i18n",
     { src: '~/plugins/swiper', mode: 'client' },
     "~/plugins/validate",
-    "~/plugins/vue-otp-input"
+    "~/plugins/vue-otp-input",
+    "~/plugins/axios"
   ],
 
   // Auto import components: https://go.nuxtjs.dev/config-components
@@ -43,7 +44,7 @@ export default {
   // Modules for dev and build (recommended): https://go.nuxtjs.dev/config-modules
   buildModules: [
     // https://go.nuxtjs.dev/eslint
-    '@nuxtjs/eslint-module',
+    // '@nuxtjs/eslint-module',
     // https://go.nuxtjs.dev/vuetify
     '@nuxtjs/vuetify',
   ],
@@ -57,7 +58,10 @@ export default {
 
 
   // Axios module configuration: https://go.nuxtjs.dev/config-axios
-  axios: {},
+  axios: {
+    baseURL:process.env.VUE_APP_BASE_API_URL,
+  },
+
 
   // Vuetify module configuration: https://go.nuxtjs.dev/config-vuetify
   vuetify: {

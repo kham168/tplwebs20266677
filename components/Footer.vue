@@ -112,7 +112,7 @@ export default {
       .follow {
         background-color: $primary-color;
         margin-right: 0.5rem;
-        color: $black-color;
+        color: $black;
       }
     }
 
@@ -151,8 +151,8 @@ export default {
         .divider {
           width: 100%;
           display: inline-block;
-          border: 0.5px solid $primary-light;
-          background-color: $primary-light;
+          border: 0.5px solid $primary-color;
+          background-color: $primary-color;
         }
 
         .content {
@@ -171,11 +171,11 @@ export default {
           .policy {
             span {
               font-size: 0.8rem;
-              color: $black-color;
+              color: $black;
               margin: 0 1rem;
               
               &:hover{
-                color: $black-color;  
+                color: $black;  
               }
             }
           }

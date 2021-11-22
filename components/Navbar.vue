@@ -1,101 +1,194 @@
 <template>
   <div id="Nav-bar">
     <v-app-bar fixed app flat class="hidden-sm-and-down">
-       <router-link to="/">
-         <v-avatar size="40" color="yellow" tile>
-        <img src="../assets/images/logo.png" alt="logo" />
-      </v-avatar>
-       </router-link>
-       <Menubar :Menubar="$t('Menubar.Packages')"/>
-       <router-link to="/News">
-         <span class="nav-menu-bar">{{$t('Menubar.nav-menu.new-activity')}}</span>
-       </router-link>
-       <router-link to="#">
-         <span class="nav-menu-bar">{{$t('Menubar.nav-menu.bussiness')}}</span>
-       </router-link>
+      <!-- logo section -->
+      <router-link to="/">
+        <v-avatar size="40" color="yellow" tile>
+          <img src="../assets/images/logo.png" alt="logo" />
+        </v-avatar>
+      </router-link>
+      <!-- end -->
+
+      <!-- navbar menu -->
+      <Menubar :Menubar="$t('Menubar.Packages')" />
+      <!-- end -->
+
+      <!-- News-Activity -->
+      <router-link :to="{ name: 'News' }">
+        <span class="nav-menu-bar">{{
+          $t('Menubar.nav-menu.new-activity')
+        }}</span>
+      </router-link>
+      <!-- end -->
+
+      <!-- Bussiness -->
+      <router-link :to="{ name: 'Bussiness' }">
+        <span class="nav-menu-bar">{{ $t('Menubar.nav-menu.bussiness') }}</span>
+      </router-link>
+      <!-- end -->
+
       <v-spacer />
-      <v-btn @click="$router.push({name:'Search'})" icon>
+
+      <!-- Search -->
+      <v-btn @click="$router.push({ name: 'Search' })" icon>
         <v-icon size="20">far fa-search</v-icon>
       </v-btn>
-       <nuxt-link to="/LoginForm/login" class="btn-login">{{$t('Menubar.nav-menu.sign in')}}</nuxt-link>
-       <div class="text-center">
+      <!-- end -->
+
+      <!-- Login -->
+      <nuxt-link
+        v-if="$store.getters['user/LoggedIn'] == false"
+        to="/LoginForm/login"
+        class="btn-login"
+        >{{ $t('Menubar.nav-menu.sign in') }}</nuxt-link
+      >
+      <!-- end -->
+
+      <!-- Translate -->
+      <div class="text-center">
         <v-menu offset-y bottom transition="slide-y-transition">
-         <template v-slot:activator="{on,attrs}">
-           <v-icon class="fa-globe-africa">fas fa-globe-africa</v-icon>
-           <v-btn small text v-bind="attrs" v-on="on">
-             {{$store.state.locale}}
+          <template v-slot:activator="{ on, attrs }">
+            <v-icon class="fa-globe-africa">fas fa-globe-africa</v-icon>
+            <v-btn small text v-bind="attrs" v-on="on">
+              {{ $store.state.locale }}
               <v-icon class="mx-1 fa-chevron-down">far fa-chevron-down</v-icon>
-           </v-btn>
-         </template>
+            </v-btn>
+          </template>
           <v-list flat>
-            <v-subheader>{{$t('Menubar.nav-menu.translate')}}</v-subheader>
-                <v-list-item v-for="(locale , i) in locales" :key="i" link @click="switchLocales(locale.value)">
-                <v-list-item-title>{{locale.name}}</v-list-item-title>
+            <v-subheader>{{ $t('Menubar.nav-menu.translate') }}</v-subheader>
+            <v-list-item-group v-model="selectedItem">
+              <v-list-item
+                v-for="(locale, i) in locales"
+                :key="i"
+                link
+                @click="switchLocales(locale.value)"
+              >
+                <v-list-item-title>{{ locale.name }}</v-list-item-title>
               </v-list-item>
+            </v-list-item-group>
           </v-list>
         </v-menu>
-       </div>
-    </v-app-bar>
+      </div>
+      <!-- end -->
 
+      <!-- profile -->
+      <v-menu offset-y bottom v-if="$store.getters['user/LoggedIn']">
+        <template v-slot:activator="{ on, attrs }">
+          <v-avatar
+            size="35"
+            color="white"
+            v-on="on"
+            v-bind="attrs"
+            class="mx-1"
+          >
+            <img :src="require('@/assets/images/avatar.jpg')" alt="profile" />
+          </v-avatar>
+        </template>
+        <v-list shaped>
+          <v-subheader class="About-me">{{ $t('AboutMe.title') }}</v-subheader>
+          <v-list-item-group v-model="select">
+            <v-list-item
+              v-for="(item, i) in $t('AboutMe.mymenu')"
+              :key="i"
+              @click="$router.push({ name: item.to })"
+            >
+              <v-list-item-icon>
+                <v-icon>{{ item.icon }}</v-icon>
+              </v-list-item-icon>
+              <v-list-item-title>
+                {{ item.text }}
+              </v-list-item-title>
+            </v-list-item>
+            <v-list-item @click="Loggout">
+              <v-list-item-icon>
+                <v-icon>fal fa-sign-out-alt</v-icon>
+              </v-list-item-icon>
+              <v-list-item-title>
+                {{ $t('AboutMe.logout') }}
+              </v-list-item-title>
+            </v-list-item>
+          </v-list-item-group>
+        </v-list>
+      </v-menu>
+      <!-- end -->
+    </v-app-bar>
 
     <!-- ****** responsive ******* -->
 
-     <v-app-bar fixed app flat class="hidden-md-and-up">
-        <v-btn icon @click="model = !model">
-          <v-icon>far fa-bars</v-icon>
-        </v-btn>
-       <router-link to="/">
-         <v-avatar size="40" color="yellow" tile>
-        <img src="../assets/images/logo.png" alt="logo" />
-      </v-avatar>
-       </router-link>
+    <v-app-bar fixed app flat class="hidden-md-and-up">
+      <v-btn icon @click="model = !model">
+        <v-icon>far fa-bars</v-icon>
+      </v-btn>
+      <router-link to="/">
+        <v-avatar size="40" color="yellow" tile>
+          <img src="../assets/images/logo.png" alt="logo" />
+        </v-avatar>
+      </router-link>
       <v-spacer />
       <v-btn icon>
         <v-icon size="20">far fa-search</v-icon>
       </v-btn>
-       <nuxt-link to="/LoginForm/login" class="btn-login">{{$t('Menubar.nav-menu.sign in')}}</nuxt-link>
-       <div class="text-center">
+      <nuxt-link to="/LoginForm/login" class="btn-login">{{
+        $t('Menubar.nav-menu.sign in')
+      }}</nuxt-link>
+      <div class="text-center">
         <v-menu offset-y bottom transition="slide-y-transition">
-         <template v-slot:activator="{on,attrs}">
-           <v-icon class="fa-globe-africa">fas fa-globe-africa</v-icon>
-           <v-btn small text v-bind="attrs" v-on="on">
-             {{$store.state.locale}}
+          <template v-slot:activator="{ on, attrs }">
+            <v-icon class="fa-globe-africa">fas fa-globe-africa</v-icon>
+            <v-btn small text v-bind="attrs" v-on="on">
+              {{ $store.state.locale }}
               <v-icon class="mx-1 fa-chevron-down">far fa-chevron-down</v-icon>
-           </v-btn>
-         </template>
+            </v-btn>
+          </template>
           <v-list flat>
-            <v-subheader>{{$t('Menubar.nav-menu.translate')}}</v-subheader>
-                <v-list-item v-for="(locale , i) in locales" :key="i" link @click="switchLocales(locale.value)">
-                <v-list-item-title>{{locale.name}}</v-list-item-title>
-              </v-list-item>
+            <v-subheader>{{ $t('Menubar.nav-menu.translate') }}</v-subheader>
+            <v-list-item
+              v-for="(locale, i) in locales"
+              :key="i"
+              link
+              @click="switchLocales(locale.value)"
+            >
+              <v-list-item-title>{{ locale.name }}</v-list-item-title>
+            </v-list-item>
           </v-list>
         </v-menu>
-       </div>
+      </div>
     </v-app-bar>
-     <v-navigation-drawer v-model="model" app width="50%" class="hidden-md-and-up">
+    <v-navigation-drawer
+      v-model="model"
+      app
+      width="50%"
+      class="hidden-md-and-up"
+    >
       <v-list dense flat>
-       <v-list-group  :value="false" no-action sub-group  v-for="(item,i) in $t('Menubar.Packages')" :key="i">
+        <v-list-group
+          :value="false"
+          no-action
+          sub-group
+          v-for="(item, i) in $t('Menubar.Packages')"
+          :key="i"
+        >
           <template v-slot:activator>
             <v-list-item-content>
-              <v-list-item-title>{{item.header}}</v-list-item-title>
+              <v-list-item-title>{{ item.header }}</v-list-item-title>
             </v-list-item-content>
           </template>
-             <div class="list-item" v-for="(header,i) in item.subheader " :key="i">
-               <v-subheader class="mx-5">{{header.text}}</v-subheader>
-             <v-list-item v-for="(item,i) in header.mymenu" :key="i" link>
-               <v-list-item-title>
-                 {{item.menu}}
-               </v-list-item-title>
-             </v-list-item>
-             </div>
-       </v-list-group>
+          <div class="list-item" v-for="(header, i) in item.subheader" :key="i">
+            <v-subheader class="mx-5">{{ header.text }}</v-subheader>
+            <v-list-item v-for="(item, i) in header.mymenu" :key="i" link>
+              <v-list-item-title>
+                {{ item.menu }}
+              </v-list-item-title>
+            </v-list-item>
+          </div>
+        </v-list-group>
       </v-list>
     </v-navigation-drawer>
   </div>
 </template>
 
 <script>
-import { mapGetters, mapMutations } from 'vuex'
+import { mapGetters, mapMutations, mapActions } from 'vuex'
 import Menubar from '../components/Menubar.vue'
 
 export default {
@@ -105,11 +198,12 @@ export default {
   },
   data() {
     return {
-      selectedItem:'LA',
-      model:false,
+      selectedItem: 'LA',
+      model: false,
+      select: 1,
     }
   },
-   computed: {
+  computed: {
     ...mapGetters(['locales', 'locale']),
   },
 
@@ -117,10 +211,18 @@ export default {
 
   methods: {
     ...mapMutations(['SET_LANG']),
+    ...mapActions({
+      CustomerLoggout: 'user/destroyToken',
+       success:'modal/setSuccess',
+    }),
     switchLocales(value) {
       this.SET_LANG(value)
       this.$i18n.locale = value
-      window.location.reload();
+      window.location.reload()
+    },
+    Loggout() {
+      this.CustomerLoggout()
+      this.success(this.$t('Notific.logout'))
     },
   },
 }
@@ -135,15 +237,15 @@ element.style {
   background-color: $primary-color;
 }
 
-.fa-globe-africa{
-  color: $black-color;
+.fa-globe-africa {
+  color: $black;
 }
 
-.fa-chevron-down{
+.fa-chevron-down {
   font-size: 10px !important;
 }
 
-.nav-menu-bar{
+.nav-menu-bar {
   font-size: 14px;
   text-transform: none;
   letter-spacing: 0;
@@ -151,14 +253,13 @@ element.style {
   text-decoration: none;
 }
 .v-application a {
-    color: $black-color;
-    text-decoration: none;
-    margin: 0 1rem;
+  color: $black;
+  text-decoration: none;
+  margin: 0 1rem;
 }
 
-a.btn-login{
-  font-size: .9rem;
-  color: $black-color;
-  
+a.btn-login {
+  font-size: 0.9rem;
+  color: $black;
 }
 </style>

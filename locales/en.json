@@ -54,16 +54,25 @@
     ]
   },
   "MainMenu":[
-    {"text":"Recharge","icon":"fas fa-phone-alt","to":"/refill"},
-    {"text":"New phone number","icon":"fas fa-sim-card","to":"/newNumber"},
-    {"text":"Packages","icon":"fas fa-gift","to":"/packages"},
+    {"text":"Recharge","icon":"fas fa-phone-alt","to":"RefillNumber/refill"},
+    {"text":"New phone number","icon":"fas fa-sim-card","to":"newNumber"},
+    {"text":"Packages","icon":"fas fa-gift","to":"packages"},
     {"text":"Internet","icon":"far fa-router","to":""},
-    {"text":"Pay the games","icon":"fas fa-gamepad-alt","to":""}
+    {"text":"Pay the games","icon":"fas fa-gamepad-alt","to":"Games"}
   ],
+  "AboutMe":{
+    "title":"About me",
+    "mymenu":[
+      {"icon":"fas fa-gift","text":"My Package","to":"mypackage"},
+      {"icon":"fas fa-user-cog","text":"Setting"},
+      {"icon":"fas fa-info-circle","text":"Help","to":"Help"}
+    ],
+    "logout":"Logout"
+   },
   "Packages":{
     "Tab":[
-      {"text":"Prepaid number","to":""},
-      {"text":"Postpaid number","to":""}
+      {"text":"Prepaid number","to":"/packages"},
+      {"text":"Postpaid number","to":"packages/postpaid"}
     ]
   },
   "Login":{
@@ -83,8 +92,8 @@
   },
   "Refill":{
     "tab":[
-      {"text":"Top up online","to":"/refill/"},
-      {"text":"Top up with cash card","to":""}
+      {"text":"Top up online","to":"/RefillNumber/refill"},
+      {"text":"Top up with cash card","to":"/RefillNumber/refill/refillByCard"}
     ]
     },
   "Footer":{
