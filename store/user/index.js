@@ -55,7 +55,7 @@ export const actions = {
   LoginUser(context, data) {
     return new Promise((resolve, reject) => {
       this.$axios
-        .$post('/login', {
+        .$post('customer/login', {
           phone: data.phone,
           password: data.password,
         })

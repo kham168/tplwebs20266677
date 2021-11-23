@@ -1,7 +1,9 @@
 <template>
   <div id="Package-card">
-    <div class="package-card">
+   <router-link to="#">
+      <div class="package-card">
       <div class="image-poster">
+        <!-- w 1440px h 960 px -->
         <v-img
           :src="require(`@/assets/images/${listItem.src}.jpg`)"
           alt="package-poster"
@@ -9,20 +11,16 @@
       </div>
       <div class="card-content">
         <div class="title">
-          <h4>{{ listItem.title }}</h4>
+          <h4 class="text-title">{{ listItem.title }}</h4>
         </div>
         <!-- <div class="description">
           <p>
             {{listItem.description}}
           </p>
         </div> -->
-        <div class="card-actions">
-          <v-btn @click="ClickTo(1)">
-            ລາຍລະອຽດ
-          </v-btn>
-        </div>
       </div>
     </div>
+   </router-link>
   </div>
 </template>
 
@@ -48,7 +46,7 @@ export default {
 <style lang="scss" scoped>
 .package-card {
   width: 100%;
-  height: 500px;
+  height: 100%;
   background-color: $white;
   border-radius: 0.3rem;
   box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
@@ -56,22 +54,24 @@ export default {
 
   .image-poster {
     width: 100%;
-    height: 340px;
+    height: 100%;
     overflow: hidden;
     object-fit: contain;
   }
   .title {
     width: 100%;
-    height: 90px;
+    height: 70px;
     padding: 0.5rem 1rem;
     display: -webkit-box;
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
     h4 {
-      font-size: 16px;
+      font-size: 14px;
+      font-weight: 500;
       line-height: 28px;
+      color: $black;
     }
   }
 

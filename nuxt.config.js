@@ -32,10 +32,10 @@ export default {
   // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
   plugins: [
     "~/plugins/vue-i18n",
-    { src: '~/plugins/swiper', mode: 'client' },
     "~/plugins/validate",
     "~/plugins/vue-otp-input",
-    "~/plugins/axios"
+    "~/plugins/axios",
+    {src:"~/plugins/swiper",ssr: false }
   ],
 
   // Auto import components: https://go.nuxtjs.dev/config-components

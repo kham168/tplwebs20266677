@@ -18,13 +18,14 @@
               :label="$t('Login.phone')"
               outlined
               placeholder="7xxxxxxx"
+              type="number"
               dense
               required
               :rules="[$validator.simpleValid($t('Validator.require'))]"
             ></v-text-field>
           </v-col>
         </v-row>
-        <h2>ຈຳນວນທີ່ຕ້ອງການເຕີມ</h2>
+        <h4>{{$t('Refill.content.title')}}</h4>
         <div class="refill-amount">
           <v-row>
             <v-col
@@ -54,26 +55,27 @@
             </v-col>
             <v-col cols="12">
               <v-text-field
-                label="ປ້ອນຈຳນວນເງີນ"
+                :label="$t('Refill.content.amount')"
                 required
                 outlined
                 dense
+                type="number"
+                placeholder="0.0"
                 :rules="[$validator.simpleValid($t('Validator.require'))]"
                 v-if="text == active"
               ></v-text-field>
             </v-col>
             <v-checkbox
-              label="ຂ້ອຍຍອມຮັບ ຂໍ້ຕົກລົງ ແລະ ເງືອນໄຂບໍລິການ"
+              :label="$t('Refill.content.policy')"
               v-model="value"
-              value="value"
             ></v-checkbox>
-            <v-btn color="success">ເຕີມເງິນ</v-btn>
+             <v-btn>{{$t('Refill.content.button')}}</v-btn>
           </v-row>
         </div>
       </div>
     </div>
     <div class="refill-history">
-        <h2>ປະຫວັດການເຕີມເງິນ</h2>
+        <h3>{{$t('Refill.content.history')}}</h3>
       <div class="table-content"></div>
       <Empty />
     </div>
@@ -89,6 +91,7 @@ export default {
   },
   data() {
     return {
+      value:null,
       Selectitem: '020',
       items: ['020', '030'],
       amounts: [
@@ -100,7 +103,7 @@ export default {
         { text: '100,000' },
       ],
       active: '5000',
-      text: 'ລະບຸຈຳນວນ',
+      text: this.$t('Refill.content.enterAmount'),
     }
   },
 
@@ -122,7 +125,7 @@ export default {
   align-items: center;
 
   .refill-content {
-    width: 80%;
+    width: 60%;
 
     .refill-amount {
       width: 100%;
@@ -131,8 +134,8 @@ export default {
         width: 100%;
         padding: 1rem 2rem;
         background-color: $white;
+        border: 1px solid $primary-color;
         border-radius: 0.3rem;
-        box-shadow: rgba(128, 128, 128, 0.15) 0px 2px 8px;
         transition: 0.1s ease;
         &:hover {
           background-color: $primary-color;
@@ -145,6 +148,7 @@ export default {
         border-radius: 0.3rem;
         box-shadow: rgba(128, 128, 128, 0.15) 0px 2px 8px;
         transition: 0.1s ease;
+        color: $white;
       }
     }
   }

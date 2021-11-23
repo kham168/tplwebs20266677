@@ -20,7 +20,7 @@
         </v-row>
       </div>
       <div class="card-header">
-        <h2>ໝວດໝູ່{{ active }}ທັງໝົດ</h2>
+        <h3>{{ active }}</h3>
       </div>
       <div class="packages-container">
         <v-row>
@@ -28,23 +28,6 @@
             <Packages :listItem="item" />
           </v-col>
         </v-row>
-      </div>
-      <div class="Activities">
-        <div class="header">
-           <div class="title">
-             <h3>ກິດຈະກຳທີ່ໜ້າສົນໃຈ</h3>
-           </div>
-          <div class="show-all">
-            <v-btn color="success">ສະແດງທັງໝົດ</v-btn>
-          </div>
-        </div>
-        <div class="content">
-         <v-row>
-          <v-col v-for="(item,i) in Activity" :key="i" cols="12" xs="6" sm="6" md="3" xl="3" lg="3">
-            <Packages :listItem="item" />
-          </v-col>
-        </v-row>
-        </div>
       </div>
     </div>
   </div>
@@ -87,12 +70,6 @@ export default {
             'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
         },
       ],
-      Activity:[
-        {src:'Activity1',title:'🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�'},
-        {src:'Activity2',title:'🔥🔥🔥 ພ້ອມກັນແລ້ວຫຼືຍັງ 🔥🔥🔥ໃຜຈະເປັນອັນດັບ1 ຂອງປະເທດແລະກາຍເປນນັກກິລາທີມຊາດ'},
-        {src:'Activity3',title:'⚡ TPLUS Tiktok Challenge ⚡ແຈກບັດຕື່ມເງິນ50,000ກີບ 10ລາງວັນ✨'},
-        {src:'Activity1',title:'🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�'},
-      ]
     }
   },
 
@@ -147,17 +124,4 @@ export default {
   padding: 1rem 0;
 }
 
-.Activities{
-  width: 100%;
-  padding: 2rem 0;
-
-  .header{
-    width: 100%;
-    text-align: center;
-    display: flex;
-    justify-content: space-between;
-    padding: 2rem 0;
-     
-  }
-}
 </style>

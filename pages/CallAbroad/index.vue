@@ -3,10 +3,19 @@
     <section class="call-abroad-container">
       <div class="calls-abroad">
         <div class="title">
-          <h2>ບໍລິການໂທໄປຕ່າງປະເທດ</h2>
+          <h3>{{$t('CallAbroad.title')}}</h3>
         </div>
         <div class="content">
           <v-row>
+            <v-col cols="12">
+              <v-select
+                :items="National"
+                v-model="SelectNat"
+                :label="$t('CallAbroad.National')"
+                outlined
+                required
+              ></v-select>
+            </v-col>
             <v-col cols="12" xs="12" sm="12" md="6" xl="6" lg="6">
               <div class="image">
                 <v-img
@@ -23,7 +32,7 @@
                   </div>
                   <div class="message">
                     <h3>ກຳປູເຈຍ</h3>
-                    <span>ຊື່ປະເທດ</span>
+                    <span>{{$t('CallAbroad.dataNation.country')}}</span>
                   </div>
                 </div>
                 <div class="listItems">
@@ -32,16 +41,7 @@
                   </div>
                   <div class="message">
                     <h3>855</h3>
-                    <span>ລະຫັດປະເທດ</span>
-                  </div>
-                </div>
-                <div class="listItems">
-                  <div class="icon">
-                    <i class="fas fa-map-marked-alt"></i>
-                  </div>
-                  <div class="message">
-                    <h3>3</h3>
-                    <span>ເຂດເມືອງ</span>
+                    <span>{{$t('CallAbroad.dataNation.countryCode')}}</span>
                   </div>
                 </div>
                 <div class="listItems">
@@ -50,7 +50,7 @@
                   </div>
                   <div class="message">
                     <h3>3990 ກີບ</h3>
-                    <span>ຕໍ່ນາທີ</span>
+                    <span>{{$t('CallAbroad.dataNation.Callprice')}}</span>
                   </div>
                 </div>
                 <div class="listItems">
@@ -59,21 +59,25 @@
                   </div>
                   <div class="message">
                     <h3>500 ກີບ</h3>
-                    <span>ຕໍ່ນາທີ</span>
+                    <span>{{$t('CallAbroad.dataNation.Messageprice')}}</span>
                   </div>
                 </div>
               </div>
             </v-col>
           </v-row>
-
-          <div class="how-to-call-abroad">
-            <div class="title">
-              <div class="icon">
-                <i class="fas fa-phone-alt"></i>
-              </div>
-              <h2>ວິທີໂທທາງໄກງ່າຍໆ ຈາກເບີ TPlus ດ້ວຍຕົນເອງ</h2>
-            </div>
-            <div class="container">
+        </div>
+      </div>
+      <div class="how-to-call-abroad">
+        <div class="title">
+          <h2>{{$t('CallAbroad.howto')}}</h2>
+        </div>
+        <div class="image-call-abroad">
+          <v-img
+            :src="require(`@/assets/images/CallAbroad.svg`)"
+            alt="call-abroad"
+          ></v-img>
+        </div>
+        <!-- <div class="container">
               <div class="card-how-to">
                 <h4>ກົດເຄື່ອງໝາຍ +</h4>
               </div>
@@ -98,9 +102,7 @@
                     ກໍລະນີໂທໄປທີ່ປະເທດມຽນມາ ທີ່ເບີ 0912345678
                 </div>
                 <h4>ກົດເຄື່ອງໝາຍ <span>+</span>ຕາມດ້ວຍລະຫັດປະເທດ <span>95</span>ຕາມດ້ວຍເລກໝາຍປາຍທາງ <span>0912345678</span>ແລ້ວກົດໂທອອກ <span><i class="fas fa-phone-alt"></i></span></h4>
-            </div>
-          </div>
-        </div>
+            </div> -->
       </div>
     </section>
   </div>
@@ -111,7 +113,10 @@ export default {
   name: 'Callabroad',
   layout: 'public',
   data() {
-    return {}
+    return {
+      National: [],
+      SelectNat: null,
+    }
   },
 
   mounted() {},
@@ -124,6 +129,10 @@ export default {
 .calls-abroad {
   width: 100%;
   padding: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 
   .title {
     width: 100%;
@@ -132,7 +141,7 @@ export default {
   }
 
   .content {
-    width: 100%;
+    width: 70%;
     padding: 2rem 0;
 
     .image {
@@ -147,12 +156,13 @@ export default {
       flex-direction: row;
       align-items: center;
       flex-wrap: wrap;
-      gap: 3rem;
+      gap: 4rem;
       .listItems {
         display: flex;
         flex-direction: row;
         align-items: center;
-        gap: 0.5rem;
+        gap: 1rem;
+        margin-top: 1rem;
         .icon {
           width: 3rem;
           height: 3rem;
@@ -162,8 +172,9 @@ export default {
           justify-content: center;
           align-items: center;
           i {
-            color: $primary-color;
-            font-size: 1.3rem;
+            color: $white;
+            font-size: 18px;
+            font-weight: 600;
           }
         }
 
@@ -179,77 +190,67 @@ export default {
       }
     }
   }
-
-  .how-to-call-abroad {
-    width: 100%;
-    padding: 1rem 0;
-    margin: 2rem 0;
-
-    .title {
-      width: 100%;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      gap: 2rem;
-      .icon {
-        width: 5rem;
-        height: 5rem;
-        border-radius: 50%;
-        background-color: $primary-color;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-
-        i {
-          font-size: 30px;
-          color: $primary-color;
-        }
-      }
-    }
-    .container {
-      width: 100%;
-      display: flex;
-      flex-direction: row;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 2rem;
-      padding: 2rem 0;
-      .card-how-to {
-        padding: 1rem 2rem;
-        background-color: $primary-color;
-        border-radius: 30px;
-      }
-    }
-    .call-example{
-        width: 100%;
-        padding: 1rem 0;
-        text-align: left;
-
-        .example-title{
-            width: 100%;
-            padding: 1rem 0;
-        }
-
-        .subtitle{
-            width: 100%;
-        }
-
-        h4{
-            margin: 1rem 0;
-            span{
-                padding: .3rem 1rem;
-                background-color: $primary-color;
-                border-radius: 30px;
-            }
-        }
-    }
-  }
 }
 
-@media (max-width:768px) {
+.how-to-call-abroad {
+  width: 100%;
+  padding: 1rem 0;
+  margin: 30px 0;
 
+  .title {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .image-call-abroad {
+    width: 100%;
+    margin: 2rem 0;
+  }
+  // .container {
+  //   width: 100%;
+  //   display: flex;
+  //   flex-direction: row;
+  //   align-items: center;
+  //   justify-content: center;
+  //   flex-wrap: wrap;
+  //   gap: 2rem;
+  //   padding: 2rem 0;
+  //   .card-how-to {
+  //     padding: 1rem 2rem;
+  //     background-color: $primary-color;
+  //     border-radius: 30px;
+  //   }
+  // }
+  // .call-example{
+  //     width: 100%;
+  //     padding: 1rem 0;
+  //     text-align: left;
+
+  //     .example-title{
+  //         width: 100%;
+  //         padding: 1rem 0;
+  //     }
+
+  //     .subtitle{
+  //         width: 100%;
+  //     }
+
+  //     h4{
+  //         margin: 1rem 0;
+  //         span{
+  //             padding: .3rem 1rem;
+  //             background-color: $primary-color;
+  //             border-radius: 30px;
+  //         }
+  //     }
+  // }
+}
+
+@media (max-width: 768px) {
 }
 </style>

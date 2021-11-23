@@ -1,81 +1,78 @@
 <template>
-    <div id="card-menu">
-        <div class="card">
-            <router-link :to="items.to">
-              <div class="card-icon">
-                 <i :class="items.icon"></i>
-              </div>
-              <div class="card-text">
-                  <h3>{{items.text}}</h3>
-              </div>
-            </router-link>
+  <div id="card-menu">
+    <div class="card">
+      <router-link :to="items.to">
+        <div class="card-icon">
+          <i :class="items.icon"></i>
         </div>
+        <div class="card-text">
+          <h3>{{ items.text }}</h3>
+        </div>
+      </router-link>
     </div>
+  </div>
 </template>
 
 <script>
 export default {
-    name: 'Cardmenu',
-    props:['items'],
-    data() {
-        return {
-            
-        };
-    },
+  name: 'Cardmenu',
+  props: ['items'],
+  data() {
+    return {}
+  },
 
-    mounted() {
-        
-    },
+  mounted() {},
 
-    methods: {
-        
-    },
-};
+  methods: {},
+}
 </script>
 
 <style lang="scss" scoped>
-.card{
-    width:160px;
-    height: 160px;
-    background-color: $white;
-    border-radius: .2rem;
-    box-shadow: rgba(201, 202, 204, 0.2) 0px 8px 24px;
-    text-align: center;
-    transition: all .2s ease;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
+.card {
+  width: 140px;
+  height: 140px;
+  background-color: $white;
+  border-radius: 0.7rem;
+  box-shadow: rgba(201, 202, 204, 0.2) 0px 8px 24px;
+  text-align: center;
+  transition: all 0.2s ease;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
 
-    &:hover{
-        transform: translateY(-5px);
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  .card-icon {
+    width: 100%;
+    height: 50%;
+    padding: 1.5rem 0;
+
+    i {
+      width: 4rem;
+      height: 4rem;
+      padding: 1rem;
+      background-color: transparent;
+      background-image: url('@/assets/images/polygon.svg');
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: $white;
+      font-size: 18px;
+      font-weight: 600;
     }
+  }
 
-    .card-icon{
-        width: 100%;
-        height: 50%;
-        padding: 2rem 0;
+  .card-text {
+    width: 100%;
+    height: 50%;
+    padding: 1.5rem 0;
 
-        i{  
-            width: 3rem;
-            height: 3rem;
-            padding: 1rem;
-            background-color: $primary-color;
-            border-radius: 50%;
-            color: $white;
-        }
+    h3 {
+      font-size: 14px;
+      color: $black;
     }
-
-    .card-text{
-        width: 100%;
-        height: 50%;
-        padding: 1rem 0;
-
-        h3{
-            font-size: 14px;
-            color: $black;
-        }
-    }
-
-    
+  }
 }
 </style>

@@ -2,9 +2,10 @@
     <div id="Tab-menu">
        <v-tabs
            v-model="model"
+           centered
        >
         <v-tab v-for="(tab , i) in tabs" :key="i">
-           <NuxtLink :to="tab.to">
+           <NuxtLink :to="({name:tab.to})">
                {{tab.text}}
            </NuxtLink>
         </v-tab>
@@ -21,7 +22,7 @@ export default {
     props:['tabs'],
     data() {
         return {
-           model: 0,
+           model: this.$route.matched,
         };
     },
 
@@ -39,5 +40,11 @@ export default {
 .content{
     width: 100%;
     padding: 1rem;
+}
+
+.v-application a {
+    cursor: pointer;
+    text-decoration: none;
+    color: $black;
 }
 </style>

@@ -1,9 +1,14 @@
 {
+  "Home":{
+    "home":"ໜ້າຫຼັກ",
+    "contact":"ຕິດຕໍ່ພວກເຮົາ",
+    "about":"ກ່ຽວກັບພວກເຮົາ"
+  },
   "Menubar": {
     "nav-menu": {
       "sign in": "ເຂົ້າສູ່ລະບົບ",
       "translate": "ເລືອກພາສາ",
-      "new-activity": "ຂ່າວສານ ແລະ ກິດຈະກຳ",
+      "new-activity": "ຂ່າວສານ",
       "bussiness": "ສຳລັບອົງກອນ"
     },
     "Packages": [
@@ -13,21 +18,15 @@
           {
             "text": "ແພັກເກັດເບີເຕີມເງິນ",
             "mymenu": [
-              { "menu": "ໂປຣໂມຊັນແນະນຳ" },
-              { "menu": "ຊິມ" },
-              { "menu": "ໂປຣໂມຊັນເສີມ" },
-              { "menu": "ບໍລິການເສີມ" },
-              { "menu": "ໜ້າຫຼັກເບີເຕີມເງິນ" }
+              { "menu": "ໂປຣໂມຊັນແນະນຳ","to":"packages"},
+              { "menu": "ໂປຣໂມຊັນເສີມ" ,"to":"packages"}
             ]
           },
           {
             "text": "ແພັກເກັດເບີລາຍເດືອນ",
             "mymenu": [
-              { "menu": "ແພັກເກັດແນະນຳ" },
-              { "menu": "ແພັກເກັດຫຼັກ" },
-              { "menu": "ແພັກເກັດເສີມ" },
-              { "menu": "ບໍລິການເສີມ" },
-              { "menu": "ໜ້າຫຼັກເບີເຕີມເງິນ" }
+              { "menu": "ແພັກເກັດຫຼັກ" ,"to":"packages"},
+              { "menu": "ແພັກເກັດເສີມ" ,"to":"packages"}
             ]
           }
         ]
@@ -36,23 +35,51 @@
         "header": "ຜະລິດຕະພັນ",
         "subheader": [
           {
-            "text": "ແພັກເກັດເບີເຕີມເງິນ",
+            "text": "ອຸປະກອນ",
             "mymenu": [
-              { "menu": "ໂປຣໂມຊັນແນະນຳ" },
-              { "menu": "ຊິມ" },
-              { "menu": "ໂປຣໂມຊັນເສີມ" },
-              { "menu": "ບໍລິການເສີມ" },
-              { "menu": "ໜ້າຫຼັກເບີເຕີມເງິນ" }
+              { "menu": "ເບີງາມ" },
+              { "menu": "eSIM" }
             ]
           },
           {
-            "text": "ແພັກເກັດເບີລາຍເດືອນ",
+            "text": "TPlus Apps",
             "mymenu": [
-              { "menu": "ແພັກເກັດແນະນຳ" },
-              { "menu": "ແພັກເກັດຫຼັກ" },
-              { "menu": "ແພັກເກັດເສີມ" },
-              { "menu": "ບໍລິການເສີມ" },
-              { "menu": "ໜ້າຫຼັກເບີເຕີມເງິນ" }
+              { "menu": "EZ LOAD" },
+              { "menu": "MY TPLUS" }
+            ]
+          },
+          {
+            "text": "TPlus Network",
+            "mymenu": [
+              { "menu": "TPlus Network" }
+            ]
+          }
+        ]
+      },
+      {
+        "header": "ບໍລິການ",
+        "subheader": [
+          {
+            "text": "ບໍລິການ",
+            "mymenu": [
+              { "menu": "ເຕີມເງິນ","to":"refill"},
+              { "menu": "ເປີດເບີເຕີມເງິນໃໝ່" },
+              { "menu": "ເປີດເບີລາຍເດືອນໃໝ່" },
+              { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ","to":"CallAbroad"},
+              { "menu": "ເຕີມເກມ" },
+              { "menu": "ໂອນເງິນ" ,"to":"refill-transfer"}
+            ]
+          },
+          {
+            "text": "ບໍລິການເສີມ",
+            "mymenu": [
+              { "menu": "ບໍລິການສຽງເພງລໍສາຍ" },
+              { "menu": "ບໍລິການກວດຜົນຫວຍ" },
+              { "menu": "PAISAI" },
+              { "menu": "ດູດວງ" },
+              { "menu": "Advance Airtime" },
+              { "menu": "Music Box" },
+              { "menu": "Miss call alert" }
             ]
           }
         ]
@@ -69,16 +96,17 @@
    "logout":"ອອກຈາກລະບົບ"
   },
   "MainMenu": [
-    { "text": "ເຕີມມູນຄ່າໂທ","icon":"fas fa-phone-alt","to":"RefillNumber/refill" },
-    { "text": "ເປີດໃຊ້ເບີໃໝ່" ,"icon":"fas fa-sim-card","to":"newNumber"},
+    { "text": "ເຕີມມູນຄ່າໂທ","icon":"fas fa-phone-alt","to":"refill" },
+    { "text": "ເບີງາມ" ,"icon":"fas fa-sim-card","to":"newNumber"},
     { "text": "ແພັກເກັດ" ,"icon":"fas fa-gift","to":"packages"},
-    { "text": "ອິນເຕີເນັດ" ,"icon":"far fa-router","to":""},
-    { "text": "ເຕີມເກມ" ,"icon":"fas fa-gamepad-alt","to":"Games"}
+    { "text": "ເຕີມເກມ" ,"icon":"fas fa-gamepad-alt","to":"Games"},
+    { "text": "ໂປຣໂມຊັ້ນ" ,"icon":"far fa-calendar-star","to":""}
   ],
   "Packages":{
     "Tab":[
-      {"text":"ເບີເຕີມເງິນ","to":"/packages"},
-      {"text":"ເບີລາຍເດືອນ","to":"packages/postpaid"}
+      {"text":"ເບີເຕີມເງິນ","to":"packages"},
+      {"text":"ເບີລາຍເດືອນ","to":"packages-postpaid"},
+      {"text":"ແພັກເກັດເສີມ","to":"packages-postpaid"}
     ],
     "categories":[
       {"text":"ແພັກເກັດແນະນຳ"},
@@ -100,16 +128,30 @@
    },
    "Register":{
     "title":"ລົງທະບຽນ",
-    "username":"ຊື່ຜູ້ໃຊ້",
-    "passCon":"ຢືນຢັນລະຫັດຜ່ານ",
+    "name":"ຊື່",
+    "surname":"ນາມສະກຸນ",
+    "password":"ລະຫັດຜ່ານ",
     "button":"ລົງທະບຽນ",
     "back":"ກັບຄືນ"
    },
    "Refill":{
    "tab":[
-     {"text":"ເຕີມເງິນອອນລາຍ","to":"/RefillNumber/refill"},
-     {"text":"ເຕີມເງິນດ້ວຍບັດສົດ","to":"/RefillNumber/refill/refillByCard"}
-   ]
+     {"text":"ເຕີມເງິນອອນລາຍ","to":"refill"},
+     {"text":"ເຕີມເງິນດ້ວຍບັດສົດ","to":"refill-refillByCard"},
+     {"text":"ໂອນເງີນ","to":"refill-transfer"}
+   ],
+   "content":{
+     "title":"ຈຳນວນທີ່ຕ້ອງການເຕີມ",
+     "enterAmount":"ລະບຸຈຳນວນ",
+     "amount":"ປ້ອນຈຳນວນເງີນ",
+     "policy":"ຂ້ອຍຍອມຮັບ ຂໍ້ຕົກລົງ ແລະ ເງືອນໄຂບໍລິການ",
+     "button":"ເຕີມເງີນ",
+     "history":"ປະຫວັດການເຕີມເງິນ",
+     "codeNumber":"ລະຫັດບັດເຕີມເງີນ",
+     "transferAmount":"ຈຳນວນທີ່ຕ້ອງການໂອນ",
+     "phoneend":"ໝາຍເລກໂທລະສັບປາຍທາງ",
+     "transfer":"ໂອນເງີນ"
+   }
    },
   "Footer": {
     "slogan": "TPLUS ທີ 1 ໃນໃຈໄວລຸ້ນ",
@@ -124,5 +166,30 @@
     "error":"ບໍ່ສຳເລັດ",
     "logged":"ທ່ານເຂົ້າສູ່ລະບົບສຳເລັດ",
     "logout":"ທ່ານອອກຈາກລະບົບສຳເລັດ"
+  },
+  "More":{
+    "more":"ສະແດງທັງໝົດ"
+  },
+  "Main":{
+    "package":{
+      "title":"ແພັດເກັດທີ່ໜ້າສົນໃຈ"
+    },
+    "simcard":{
+      "title":"ຊິມກາດສຸດຄຸ້ມ"
+    },
+    "activity":{
+      "title":"ກິດຈະກຳທີ່ໜ້າສົນໃຈ"
+    }
+  },
+  "CallAbroad":{
+    "title":"ບໍລິການໂທໄປຕ່າງປະເທດ",
+    "National":"ເລືອກປະເທດ",
+     "dataNation":{
+       "country":"ຊື່ປະເທດ",
+       "countryCode":"ລະຫັດ",
+       "Callprice":"ລາຄາ/ນາທີ",
+       "Messageprice":"ລາຄາ/ສະບັບ"
+     },
+     "howto":"ວິທີໂທທາງໄກງ່າຍໆ ຈາກເບີ TPlus ດ້ວຍຕົນເອງ"
   }
 }

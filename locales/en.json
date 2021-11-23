@@ -1,52 +1,79 @@
 {
+  "Home":{
+    "home":"Home",
+    "contact":"Contact Us",
+    "about":"About Us"
+  },
   "Menubar":{
     "nav-menu":{
       "sign in":"SIGN IN",
       "translate":"Translate",
-      "new-activity":"News and Activities",
+      "new-activity":"News",
       "bussiness":"Bussiness"
     },
     "Packages":[
      {"header":"Packages",
       "subheader":[
-        {"text":"Refill packages",
+        {"text":"Prepaid Package",
           "mymenu":[
-            {"menu":"Recommended Pro"},
-            {"menu":"SIM"},
-            {"menu":"Supplement Pro"},
-            {"menu":"Other Service"},
-            {"menu":"home package"}
+            {"menu":"Recommended promotion","to":"packages"},
+            {"menu":"additional promotion","to":"packages"}
           ]
         },
-        {"text":"Monthly packages",
+        {"text":"Postpaid Package",
           "mymenu":[
-            {"menu":"Recommended"},
-            {"menu":"Main package"},
-            {"menu":"Supplement package"},
-            {"menu":"Other Service"},
-            {"menu":"Home package"}
+            {"menu":"Recommended packages","to":"packages"},
+            {"menu":"main package","to":"packages"},
+            {"menu":"add-on package","to":"packages"}
           ]
         }
       ]
     },
     {"header":"Products",
       "subheader":[
-        {"text":"ແພັກເກັດເບີເຕີມເງິນ",
+        {"text":"Hardware",
           "mymenu":[
-            {"menu":"ໂປຣໂມຊັນແນະນຳ"},
-            {"menu":"ຊິມ"},
-            {"menu":"ໂປຣໂມຊັນເສີມ"},
-            {"menu":"ບໍລິການເສີມ"},
-            {"menu":"ໜ້າຫຼັກເບີເຕີມເງິນ"}
+            {"menu":"Phone Number"},
+            {"menu":"eSIM"}
           ]
         },
-        {"text":"ແພັກເກັດເບີລາຍເດືອນ",
+        {"text":"TPlus Apps",
           "mymenu":[
-            {"menu":"ແພັກເກັດແນະນຳ"},
-            {"menu":"ແພັກເກັດຫຼັກ"},
-            {"menu":"ແພັກເກັດເສີມ"},
-            {"menu":"ບໍລິການເສີມ"},
-            {"menu":"ໜ້າຫຼັກເບີເຕີມເງິນ"}
+            {"menu":"EZ LOAD"},
+            {"menu":"My TPLUS"}
+          ]
+        },
+        {"text":"TPlus Network",
+          "mymenu":[
+            {"menu":"TPlus Network"}
+          ]
+        }
+      ]
+    },
+    {
+      "header": "Services",
+      "subheader": [
+        {
+          "text": "Services",
+          "mymenu": [
+            { "menu": "top up phone" ,"to":"refill"},
+            { "menu": "Prepaid Phone number" },
+            { "menu": "Postpaid Phone number" },
+            { "menu": "international call" },
+            { "menu": "Fill Game" },
+            { "menu": "Money transfer" ,"to":"refill-transfer"}
+          ]
+        },
+        {
+          "text": "Add-On Services",
+          "mymenu": [
+            { "menu": "Miss call music" },
+            { "menu": "Check lottery" },
+            { "menu": "PAISAI" },
+            { "menu": "Horoscope" },
+            { "menu": "Advance Airtime" },
+            { "menu": "Music Box" },
+            { "menu": "Miss call alert" }
           ]
         }
       ]
@@ -57,8 +84,8 @@
     {"text":"Recharge","icon":"fas fa-phone-alt","to":"RefillNumber/refill"},
     {"text":"New phone number","icon":"fas fa-sim-card","to":"newNumber"},
     {"text":"Packages","icon":"fas fa-gift","to":"packages"},
-    {"text":"Internet","icon":"far fa-router","to":""},
-    {"text":"Pay the games","icon":"fas fa-gamepad-alt","to":"Games"}
+    {"text":"Pay the games","icon":"fas fa-gamepad-alt","to":"Games"},
+    { "text": "Promotion" ,"icon":"far fa-calendar-star","to":""}
   ],
   "AboutMe":{
     "title":"About me",
@@ -71,8 +98,17 @@
    },
   "Packages":{
     "Tab":[
-      {"text":"Prepaid number","to":"/packages"},
-      {"text":"Postpaid number","to":"packages/postpaid"}
+      {"text":"Prepaid number","to":"packages"},
+      {"text":"Postpaid number","to":"packages-postpaid"}
+    ],
+    "categories":[
+      {"text":"Package recommended"},
+      {"text":"Unlimit"},
+      {"text":"Popular"},
+      {"text":"Net and Call"},
+      {"text":"Free Data"},
+      {"text":"For Game"},
+      {"text":"Serie"}
     ]
   },
   "Login":{
@@ -85,16 +121,29 @@
   },
   "Register":{
    "title":"Register",
-   "username":"Username",
-   "passCon":"Confirm Password",
+   "name":"Name",
+   "surname":"Surname",
+   "password":"Password",
    "button":"Register",
    "back":"Back"
   },
   "Refill":{
     "tab":[
-      {"text":"Top up online","to":"/RefillNumber/refill"},
-      {"text":"Top up with cash card","to":"/RefillNumber/refill/refillByCard"}
-    ]
+      {"text":"Top up online","to":"refill"},
+      {"text":"Top up with cash card","to":"refill-refillByCard"},
+      {"text":"Money Transfer","to":"refill-transfer"}
+    ],
+    "content":{
+      "title":"Fill Amount",
+      "enterAmount":"Enter Number",
+      "amount":"Enter amount",
+      "policy":"I accept the terms and conditions.",
+      "button":"Submit",
+      "history":"History of fill",
+      "transferAmount":"Enter Amount",
+     "phoneend":"Phone number end",
+     "transfer":"Transfer"
+    }
     },
   "Footer":{
     "slogan":"TPLUS People like us",
@@ -102,5 +151,37 @@
   },
   "Validator":{
     "require":"Please enter information"
+  },
+  "Notific":{
+    "success":"Completed",
+    "warning":"Please check again",
+    "error":"Not completed",
+    "logged":"You have successfully logged in",
+    "logout":"You have successfully logged out"
+  },
+  "More":{
+    "more":"Show all"
+  },
+  "Main":{
+    "package":{
+      "title":"Packages for you"
+    },
+    "simcard":{
+      "title":"SIM Card "
+    },
+    "activity":{
+      "title":"Activities for you"
+    }
+  },
+  "CallAbroad":{
+    "title":"Call to National service",
+    "National":"Select Conntry",
+     "dataNation":{
+       "country":"Country name",
+       "countryCode":"Country Code",
+       "Callprice":"price",
+       "Messageprice":"price"
+     },
+     "howto":"How to call to National country easy"
   }
 }

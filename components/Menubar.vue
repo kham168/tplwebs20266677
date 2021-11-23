@@ -10,12 +10,14 @@
           <v-col cols="10">
             <div class="content">
               <div class="menu" v-for="(header, i) in item.subheader" :key="i">
-                <v-list flat dense>
+                <v-list dense>
                   <v-list-item>
-                    <h4>{{ header.text }}</h4>
+                   <span class="text-title">
+                     {{ header.text }}
+                   </span>
                   </v-list-item>
-                  <v-list-item v-for="(item, i) in header.mymenu" :key="i" link>
-                    <v-list-item-title>
+                  <v-list-item v-for="(item, i) in header.mymenu" :key="i" link @click.prevent="$router.push({name:item.to})">
+                    <v-list-item-title class="text-menu">
                       {{ item.menu }}
                     </v-list-item-title>
                   </v-list-item>
@@ -55,8 +57,8 @@ export default {
 <style lang="scss" scoped>
 
 .v-list-item__title, .v-list--dense .v-list-item .v-list-item__subtitle {
-    font-size: 0.8125rem;
-    font-weight: 500;
+    font-size: 14px !important;
+    font-weight: normal !important;
     line-height: 1rem;
     transition: all .2s ease;
     
@@ -68,4 +70,11 @@ export default {
 .fa-chevron-down{
   font-size: 10px !important;
 }
+
+.text-title{
+  font-size: 16px;
+  font-weight: 500 !important;
+  color: $primary-color;
+}
+
 </style>

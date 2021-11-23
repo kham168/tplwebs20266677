@@ -92,7 +92,7 @@ export default {
 <style lang="scss" scoped>
 .footer-container {
   width: 100%;
-  background-image: url('~/assets/images/footer.svg');
+  background-image: url('~/assets/images/Bg-Footer.svg');
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;

@@ -1,5 +1,6 @@
 <template>
   <v-app>
+    <Nav/>
     <v-main>
       <Nuxt />
     </v-main>
@@ -7,9 +8,12 @@
 </template>
 
 <script>
+import Nav from '@/components/homeNav.vue'
 export default {
   name: 'Auth',
-
+  components:{
+    Nav,
+  },
   data() {
     return {}
   },

@@ -2,7 +2,7 @@
   <div id="Nav-bar">
     <v-app-bar fixed app flat class="hidden-sm-and-down">
       <!-- logo section -->
-      <router-link to="/">
+      <router-link to="/Home">
         <v-avatar size="40" color="yellow" tile>
           <img src="../assets/images/logo.png" alt="logo" />
         </v-avatar>
@@ -24,6 +24,11 @@
       <!-- Bussiness -->
       <router-link :to="{ name: 'Bussiness' }">
         <span class="nav-menu-bar">{{ $t('Menubar.nav-menu.bussiness') }}</span>
+      </router-link>
+      <!-- end -->
+       <!-- Bussiness -->
+      <router-link :to="{ name: '' }">
+        <span class="nav-menu-bar">{{ $t('Home.contact') }}</span>
       </router-link>
       <!-- end -->
 
@@ -234,7 +239,7 @@ element.style {
 }
 
 .theme--light.v-app-bar.v-toolbar.v-sheet {
-  background-color: $primary-color;
+  background-color: $white;
 }
 
 .fa-globe-africa {

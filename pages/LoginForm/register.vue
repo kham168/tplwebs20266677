@@ -41,7 +41,17 @@
                 <h2>{{$t('Register.title')}}</h2>
                 <v-form v-model="valid" ref="form" lazy-validation>
                   <v-text-field
-                    :label="$t('Register.username')"
+                    :label="$t('Register.name')"
+                    v-model="data.name"
+                    outlined
+                    dense
+                    required
+                    :rules="[$validator.simpleValid($t('Validator.require'))]"
+                    hint=""
+                  ></v-text-field>
+                   <v-text-field
+                    :label="$t('Register.surname')"
+                    v-model="data.surname"
                     outlined
                     dense
                     required
@@ -57,10 +67,11 @@
                     hint=""
                     placeholder="0207xxxxxxx"
                     type="number"
-                    v-model="phoneNumber"
+                    v-model="data.tel"
                   ></v-text-field>
                   <v-text-field
                     :label="$t('Login.password')"
+                    v-model="data.password"
                     outlined
                     dense
                     required
@@ -70,21 +81,8 @@
                     :type="show ? 'password' : 'text'"
                     @click:append="show = !show"
                   ></v-text-field>
-                  <v-text-field
-                    :label="$t('Register.passCon')"
-                    outlined
-                    dense
-                    required
-                    :rules="[$validator.simpleValid($t('Validator.require'))]"
-                    hint=""
-                    :append-icon="
-                      showconpass ? 'fas fa-eye-slash' : 'fas fa-eye'
-                    "
-                    :type="showconpass ? 'password' : 'text'"
-                    @click:append="showconpass = !showconpass"
-                  ></v-text-field>
                   <div class="actions">
-                    <v-btn width="100%" :disabled="!valid" @click="submitForm"
+                    <v-btn width="100%" :loading="btnLoading" :disabled="!valid" @click="submitForm"
                       >{{$t('Register.button')}}</v-btn
                     >
                   </div>
@@ -94,16 +92,16 @@
           </v-row>
         </div>
         <div class="card-footer">
-          <nuxt-link to="/LoginForm/login" class="back">{{$t('Register.back')}}</nuxt-link>
+          <nuxt-link :to="({name:'LoginForm-login'})" class="back">{{$t('Register.back')}}</nuxt-link>
         </div>
       </div>
     </div>
-    <OTP :phoneNumber="phoneNumber"/>
+    <OTP :tel="data.tel"/>
   </div>
 </template>
 
 <script>
-import { mapGetters, mapMutations } from 'vuex'
+import { mapGetters, mapMutations,mapActions } from 'vuex'
 import OTP from "@/components/Popup/OTP.vue"
 export default {
   name: 'Register',
@@ -115,10 +113,15 @@ export default {
     return {
       selectedItem: 'LA',
       show: true,
-      showconpass: true,
       valid: true,
+      btnLoading:false,
       // *******Variables****** *
-      phoneNumber:'',
+      data:{
+        name:'',
+        surname:'',
+        tel:null,
+        password:''
+      }
     }
   },
 
@@ -130,6 +133,11 @@ export default {
 
   methods: {
     ...mapMutations(['SET_LANG']),
+    ...mapActions({
+      success:'modal/setSuccess',
+      warning:'modal/setWarning',
+      error:'modal/setError'
+    }),
     switchLocales(value) {
       this.SET_LANG(value)
       this.$i18n.locale = value
@@ -138,8 +146,25 @@ export default {
 
     submitForm() {
       this.$refs.form.validate()
+      this.btnLoading=true;
       if(this.$refs.form.validate()===true){
-        this.$store.commit('SET_OTP_POPUP')
+        if(this.data){
+          this.$store.dispatch('register/userRegister',this.data).then((res)=>{
+            console.log(res);
+               if(res){
+                 this.success(this.$t('Notific.success'))
+                this.$store.commit('SET_OTP_POPUP')
+               }
+                this.btnLoading=false;
+          }).catch((error)=>{
+            this.btnLoading=false;
+            if(error.response.status == 400){
+               this.warning(this.$t('Notific.warning'))
+            }else{
+              this.error(this.$t('Notific.error'))
+            }
+          })
+        }
       }
     },
   },

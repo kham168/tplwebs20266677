@@ -1,6 +1,7 @@
 <template>
   <div id="Package-card">
-    <div class="package-card">
+    <router-link :to="({name:listItem.to ,params:{subID:1}})">
+       <div class="package-card">
       <div class="image-poster">
         <v-img
           :src="require(`@/assets/images/${listItem.src}.jpg`)"
@@ -9,20 +10,16 @@
       </div>
       <div class="card-content">
         <div class="title">
-          <h4>{{ listItem.title }}</h4>
+          <h4>{{ listItem.title}}</h4>
         </div>
         <!-- <div class="description">
           <p>
             {{listItem.description}}
           </p>
         </div> -->
-        <div class="card-actions">
-          <v-btn @click="usePackage" color="success">
-            ລາຍລະອຽດ
-          </v-btn>
-        </div>
       </div>
     </div>
+    </router-link>
   </div>
 </template>
 
@@ -55,7 +52,7 @@ export default {
 <style lang="scss" scoped>
 .package-card {
   width: 100%;
-  height: 500px;
+  height: 100%;
   background-color: $white;
   border-radius: 0.3rem;
   box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
@@ -63,7 +60,7 @@ export default {
 
   .image-poster {
     width: 100%;
-    height: 340px;
+    height: 100%;
     overflow: hidden;
     object-fit: contain;
   }
@@ -77,8 +74,10 @@ export default {
     overflow: hidden;
     text-overflow: ellipsis;
     h4 {
-      font-size: 16px;
+      font-size: 14px;
+      font-weight: 500;
       line-height: 28px;
+      color: $black;
     }
   }
 

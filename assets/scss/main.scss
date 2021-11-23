@@ -12,7 +12,7 @@ section {
 // navbar
 .v-toolbar__content,
 .v-toolbar__extension {
-  padding: 4px 3rem !important;
+  padding: 4px 2rem !important;
 }
 
 .v-application a {
@@ -35,7 +35,7 @@ section {
 
     span {
       font-size: 14px;
-      font-weight: 400;
+      font-weight: normal;
       font-style: normal;
     }
   }
@@ -48,7 +48,7 @@ section {
     height: auto;
     left: 0;
     right: 0;
-    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    box-shadow: rgba(212, 212, 212, 0.2) 0px 2px 8px 0px;
     z-index: 10001;
     transition: all 0.5s ease-in-out;
 
@@ -57,12 +57,24 @@ section {
       display: flex;
       flex-direction: row;
       padding: 0 2rem;
-      gap: 2rem;
+      gap: 2.5rem;
     }
   }
 
   &:hover .dropdown-content {
     display: block;
+  }
+}
+
+// show all
+
+.show-all{
+  font-size: 16px;
+  font-weight: 400;
+  color: $black;
+  transition: ease .3s;
+  &:hover{
+    color: $primary-color;
   }
 }
 
@@ -132,6 +144,6 @@ section {
 @media (max-width: 768px) {
   section {
     width: 100%;
-    padding: 0;
+    padding: 0 16px;
   }
 }

@@ -15,10 +15,11 @@
               </v-btn>
             </div>
             <div class="card-content">
-              <h4>ລະຫັດຈະຖືກສົ່ງໄປທາງ SMS ຜ່ານເບີໂທ {{phoneNumber}}</h4>
+              <h4>ລະຫັດຈະຖືກສົ່ງໄປທາງ SMS ຜ່ານເບີໂທ {{tel}}</h4>
               <div style="display: flex; flex-direction: row;">
                 <v-otp-input
                   ref="otpInput"
+                  v-model="data.otp"
                   input-classes="otp-input"
                   separator=" "
                   :num-inputs="6"
@@ -31,7 +32,7 @@
               </div>
             </div>
             <div class="card-actions">
-              <v-btn color="success">ຢືນຢັນ</v-btn>
+              <v-btn @click="SubmitOTP" :loading="btnLoading" color="success">ຢືນຢັນ</v-btn>
             </div>
           </div>
         </template>
@@ -41,18 +42,31 @@
 </template>
 
 <script>
+import {mapActions} from 'vuex'
 export default {
   name: 'Otp',
-  props:['phoneNumber'],
+  props:['tel'],
   data() {
     return {
       dialog: false,
+      btnLoading:false,
+      data:{
+        tel:this.tel,
+        otp:null
+      }
     }
   },
 
-  mounted() {},
+  mounted() {
+   
+  },
 
   methods: {
+     ...mapActions({
+      success:'modal/setSuccess',
+      warning:'modal/setWarning',
+      error:'modal/setError'
+    }),
      handleOnComplete(value) {
       console.log('OTP completed: ', value);
     },
@@ -62,6 +76,27 @@ export default {
     handleClearInput() {
       this.$refs.otpInput.clearInput();
     },
+
+    // submit
+    SubmitOTP(){
+      this.btnLoading=true;
+     if(this.data){
+        this.$store.dispatch('register/userOtp',this.data).then((res)=>{
+           if(res){
+             this.success(this.$t('Notific.success'));
+             this.$store.commit('SET_OTP_POPUP')
+             this.$router.push({name:'LoginForm-login'})
+           }
+           this.btnLoading=false;
+        }).catch((error)=>{
+          if(error.response.status == 400){
+            this.warning(this.$t('Notific.warning'))
+          }else{
+            this.error(this.$t('Notific.error'))
+          }
+        })
+     }
+    }
   },
 }
 </script>

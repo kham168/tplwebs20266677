@@ -1,68 +1,57 @@
 <template>
-  <div id="Carousel">
-    <div class="carousel">
-        <v-carousel
-        cycle
-        :continuous="true"
-        :show-arrows="false"
-        hide-delimiter-background
-        delimiter-icon="mdi-minus"
-        
-      >
-        <v-carousel-item
-          v-for="(item, i) in Listitem"
-          :key="i"
-          :src="require(`~/assets/images/${item.src}.jpg`)"
-        ></v-carousel-item>
-      </v-carousel>
-        <!-- <swiper class="swiper" :options="swiperOption">
-          <swiper-slide v-for="(item , i) in items" :key="i">
-           <router-link to="#">
-             <v-img :src="require(`~/assets/images/${item.src}.jpg`)" alt="carousel"></v-img>
-           </router-link>
-          </swiper-slide>
-          <div slot="pagination" class="swiper-pagination"></div>
-        </swiper> -->
-    </div>
+  <div id="Main-Carousel">
+   <swiper class="swiper" :options="swiperOption">
+    <swiper-slide v-for="item in Banner" :key="item.key">
+        <!-- <div class="banner">  --> 
+            <!-- w 1280 h 500 -->
+           <v-img :src="require(`~/assets/images/${item.src}.jpg`)" alt="Banner"></v-img>
+        <!-- </div> -->
+    </swiper-slide>
+    <div class="swiper-pagination" slot="pagination"></div>
+  </swiper>
   </div>
 </template>
-<script>
 
+<script>
+import { Swiper, SwiperSlide } from 'vue-awesome-swiper'
+import "swiper/css/swiper.css"
 export default {
-  name: 'Carousel',
-  props:['Listitem'],
+  name: 'Maincarousel',
+  components: {
+      Swiper,
+      SwiperSlide
+    },
+  props:['Banner'],
   data() {
     return {
-
-      //    swiperOption: {
-      //     spaceBetween: 10,
-      //     centeredSlides: true,
-      //     autoplay: {
-      //       delay: 500,
-      //       disableOnInteraction: false
-      //     },
-      //     pagination: {
-      //       el: '.swiper-pagination',
-      //       clickable: true
-      //     },
-      //     loop: true,
-      // },
-    }
+        swiperOption: {
+          spaceBetween: 30,
+          centeredSlides: true,
+          autoplay: {
+            delay: 5000,
+            disableOnInteraction: false
+          },
+          pagination: {
+            el: '.swiper-pagination',
+            clickable: true
+          }
+        }
+  }
   },
-
   mounted() {
-
+     
   },
-
+  computed: {
+      
+    },
   methods: {},
 }
 </script>
 
-<style lang="scss" scoped>
-.carousel{
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+<style  scoped>
+
+.banner{
+    width: 1280px;
+    height: 500px;
 }
 </style>
