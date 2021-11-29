@@ -27,7 +27,7 @@ export default {
   data() {
     return {
         swiperOption: {
-          spaceBetween: 30,
+          spaceBetween: 20,
           centeredSlides: true,
           autoplay: {
             delay: 5000,

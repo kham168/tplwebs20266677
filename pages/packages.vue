@@ -14,7 +14,7 @@
           <h4>{{$t('Main.activity.title')}}</h4>
         </div>
         <div class="show-all">
-          <router-link to="#">
+          <router-link :to="{name:'Activity'}">
             <span class="show-all"
               >{{ $t('More.more') }} <i class="far fa-angle-right"></i
             ></span>

@@ -4,9 +4,23 @@
   font-family: $font-family;
 }
 
+html{
+  scroll-behavior: smooth;
+}
+
 section {
   width: 100%;
-  padding: 1rem 3rem;
+  padding: 1rem 2rem;
+}
+
+// hover animate
+.transition{
+  -webkit-transition: 0.3s ease-in-out;
+    transition: 0.3s ease-in-out;
+     &:hover {
+      -webkit-transform: translateY(-2px);
+      transform: translateY(-2px);
+    }
 }
 
 // navbar
@@ -69,7 +83,7 @@ section {
 // show all
 
 .show-all{
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 400;
   color: $black;
   transition: ease .3s;
@@ -141,9 +155,48 @@ section {
   color: $primary-color !important;
 }
 
+// pagination
+.v-application .primary {
+  background-color: $primary-color !important;
+  border-color: $primary-color !important;
+}
+.v-pagination__item--active {
+  box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px !important;
+}
+.v-pagination__item {
+  box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px !important;
+}
+.v-pagination__navigation {
+  box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px !important;
+}
+
+.otp-input {
+  width: 30px !important;
+  height: 30px !important;
+  padding: 5px;
+  margin: 0 5px !important;
+  font-size: 10px !important;
+  border-radius: 4px;
+  border: 1px solid #FDDD1C;
+  text-align: center;
+}
 @media (max-width: 768px) {
   section {
     width: 100%;
     padding: 0 16px;
   }
+}
+
+@media (max-width:600px) {
+   // navbar
+.v-toolbar__content,
+.v-toolbar__extension {
+  padding: 4px 30px !important;
+}
+
+section{
+  width: 100%;
+  padding: 1rem 10px; 
+}
+
 }

@@ -4,7 +4,7 @@
       <div class="login-form">
         <div class="header">
           <div class="image">
-            <nuxt-link to="/">
+            <nuxt-link to="/Home">
               <v-icon>fas fa-home</v-icon>
             </nuxt-link>
           </div>
@@ -82,7 +82,7 @@
                     >
                   </div>
                   <div class="sub-menu">
-                    <nuxt-link to="#" class="forget-password">
+                    <nuxt-link :to="{name:'LoginForm-forgetpassword'}" class="forget-password">
                       {{ $t('Login.forgetPass') }}</nuxt-link
                     >
                     <nuxt-link to="/LoginForm/register" class="register">{{

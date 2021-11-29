@@ -13,11 +13,14 @@ export const state =()=>({
         locale: "la",
         OptPopup:false,
         package_detail:false,
+        Chatapp:false,
+        Chatbutton:false,
     
 });
 
 export const getters ={
   locales: state => state.locales,
+  locale : state => state.locale,
 }
 
 export const mutations ={
@@ -32,6 +35,10 @@ export const mutations ={
     SET_PACKAGE_DETAIL(state){
       state.package_detail = !state.package_detail;
       console.log(state.package_detail);
+    },
+    SET_CHATAPP(state){
+      state.Chatapp = !state.Chatapp
+      state.Chatbutton = !state.Chatbutton
     }
 }
 

@@ -15,13 +15,13 @@
        </router-link>
       <!-- end -->
       <!-- contact us -->
-       <router-link :to="({name:'Home'})">
+       <router-link :to="({name:'Help'})">
          {{$t('Home.contact')}}
        </router-link>
       <!-- end -->
 
        <!-- about us -->
-       <router-link :to="({name:'Home'})">
+       <router-link :to="({name:''})">
          {{$t('Home.about')}}
        </router-link>
       <!-- end -->

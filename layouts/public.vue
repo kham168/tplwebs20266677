@@ -4,6 +4,7 @@
       <div class="Public-Layout">
          <Notification/>
          <v-main>
+            <Chatroom/>
            <Nuxt />
          </v-main>
       </div>
@@ -15,12 +16,14 @@
 import Navbar from '@/components/Navbar.vue'
 import Notification from "../components/Notification/Modal.vue"
 import Footer from '@/components/Footer.vue'
+import Chatroom from "../components/Chat/Chatroom.vue"
 export default {
   name: 'Public',
   components: {
     Navbar,
     Footer,
-    Notification
+    Notification,
+    Chatroom
   },
   data() {
     return {}

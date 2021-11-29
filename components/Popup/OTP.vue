@@ -69,9 +69,11 @@ export default {
     }),
      handleOnComplete(value) {
       console.log('OTP completed: ', value);
+      this.data.otp = value;
+      this.data.tel = this.tel
     },
     handleOnChange(value) {
-      console.log('OTP changed: ', value);
+      console.log(value);
     },
     handleClearInput() {
       this.$refs.otpInput.clearInput();
@@ -79,6 +81,7 @@ export default {
 
     // submit
     SubmitOTP(){
+      console.log(this.data);
       this.btnLoading=true;
      if(this.data){
         this.$store.dispatch('register/userOtp',this.data).then((res)=>{
@@ -89,6 +92,7 @@ export default {
            }
            this.btnLoading=false;
         }).catch((error)=>{
+           this.btnLoading=false;
           if(error.response.status == 400){
             this.warning(this.$t('Notific.warning'))
           }else{

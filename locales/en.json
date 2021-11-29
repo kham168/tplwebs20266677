@@ -33,8 +33,8 @@
       "subheader":[
         {"text":"Hardware",
           "mymenu":[
-            {"menu":"Phone Number"},
-            {"menu":"eSIM"}
+            {"menu":"Phone Number","to":"newNumber-SIM"},
+            {"menu":"Excusive number" ,"to":"newNumber-SIM-excusive"}
           ]
         },
         {"text":"TPlus Apps",
@@ -45,7 +45,7 @@
         },
         {"text":"TPlus Network",
           "mymenu":[
-            {"menu":"TPlus Network"}
+            {"menu":"TPlus Network","to":"Tplus-mynetwork"}
           ]
         }
       ]
@@ -75,6 +75,12 @@
             { "menu": "Music Box" },
             { "menu": "Miss call alert" }
           ]
+        },
+        {
+          "text": "Find Jobs",
+          "mymenu": [
+            { "menu": "Work with us","to":"FindJobs"}
+          ]
         }
       ]
     }
@@ -82,10 +88,10 @@
   },
   "MainMenu":[
     {"text":"Recharge","icon":"fas fa-phone-alt","to":"RefillNumber/refill"},
-    {"text":"New phone number","icon":"fas fa-sim-card","to":"newNumber"},
+    {"text":"New phone number","icon":"fas fa-sim-card","to":"newNumber-SIM"},
     {"text":"Packages","icon":"fas fa-gift","to":"packages"},
     {"text":"Pay the games","icon":"fas fa-gamepad-alt","to":"Games"},
-    { "text": "Promotion" ,"icon":"far fa-calendar-star","to":""}
+    { "text": "Promotion" ,"icon":"far fa-calendar-star","to":"Activity"}
   ],
   "AboutMe":{
     "title":"About me",
@@ -117,7 +123,13 @@
    "password":"Password",
    "button":"Login",
    "forgetPass":"I forgot my password",
-   "registerhere":"Register here"
+   "registerhere":"Register here",
+   "require":"Enter your registered phone number.",
+   "note":"* Note: You will receive an OTP verification code via SMS.",
+   "cancel":"Cancel",
+   "submit":"Submit",
+   "reset":"Reset your New Password",
+   "otp":"OTP Code"
   },
   "Register":{
    "title":"Register",
@@ -147,10 +159,31 @@
     },
   "Footer":{
     "slogan":"TPLUS People like us",
-    "download":"Download apps"
+    "download":"Download apps",
+    "policy":"Privacy Policy",
+    "contact":"Contact Us",
+    "footerMenu":[
+      {"title":"Services",
+      "menu":[
+        {"text":"Refill Money","to":"refill"},
+        {"text":"Packages","to":"packages"},
+        {"text":"New Number","to":"newNumber-SIM"},
+        {"text":"Fill the Game","to":"Games"},
+        {"text":"Call Abroad service","to":"CallAbroad"}
+      ]},
+      {"title":"About Us",
+        "menu":[
+          {"text":"History","to":""},
+          {"text":"Product","to":"newNumber-SIM"},
+          {"text":"Work with us","to":"FindJobs"}
+        ]}
+      
+    ]
   },
   "Validator":{
-    "require":"Please enter information"
+    "require":"Please enter information",
+    "email":"Email must be valid",
+    "password":"Password must contain at least lowercase letter, one number, a special character and one uppercase letter"
   },
   "Notific":{
     "success":"Completed",
@@ -171,7 +204,8 @@
     },
     "activity":{
       "title":"Activities for you"
-    }
+    },
+    "promotion":"Promotion exculsive"
   },
   "CallAbroad":{
     "title":"Call to National service",
@@ -183,5 +217,72 @@
        "Messageprice":"price"
      },
      "howto":"How to call to National country easy"
+  },
+  "Subscribe":{
+    "back":"Back",
+    "content":{
+      "speed":"High speed",
+      "date":"Service life",
+      "price":"Package Price",
+      "register":"Register package",
+      "onlineRegister":"Register package online",
+      "note":"*Note: You will receive a confirmation SMS once the package is complete.",
+      "button":"Register"
+
+    }
+  },
+  "Search":{
+    "search":"Search...",
+    "news":"News from TPlus"
+  },
+  "News":{
+    "title":"News for you"
+  },
+  "SimCard":{
+    "title":"Search new number",
+    "enterNumber":"specify the desired numbers",
+    "type":"Type Of number",
+    "reset":"Reset",
+    "simAll":"All SIM Cards",
+    "typeNumber":[
+     {"text":"Prepaid","to":"newNumber-SIM"},
+      {"text":"Postpaid","to":"newNumber-SIM-excusive"}
+    ]
+  },
+  "Apply":{
+    "title":"Job application form",
+    "form":{
+      "name":"Name",
+      "surname":"Last name",
+      "phone":"Tel",
+      "email":"Email",
+      "position":"Position",
+      "file":"Upload files (Resume/CV)",
+      "cancel":"Cancel",
+      "apply":"Apply"
+    }
+  },
+  "Help":{
+    "title":"TPLUS  Welcome to help you",
+    "subtitle":"Contacts and Problems",
+    "contact":{
+      "callcenter":"Enter code number *123# and callout Can you Call Center for 24 hours a day",
+      "button":"Call now",
+      "social":"Can you contact to TPLUS to Social Media",
+      "chatTitle":"Inquire about TPLUS online",
+       "onlineChat":"can ask questions with chat by TPlus team for 24 hours a day",
+       "chatbutton":"Chat now",
+       "faq":"Find questions by yourself (FAQ)",
+       "locationTitle":"TPLUS Address (Head office)",
+       "location":"Saysettha Rd, Nongbone, Saysettha, Vientiane, Laos"
+    },
+    "contactForm":{
+      "title":"More Infomation contact",
+      "name":"Name",
+      "email":"Email",
+      "topping":"Title",
+      "description":"Description",
+      "button":"Submit"
+    }
   }
 }

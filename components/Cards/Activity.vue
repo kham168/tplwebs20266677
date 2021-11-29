@@ -1,7 +1,7 @@
 <template>
   <div id="Package-card">
-   <router-link to="#">
-      <div class="package-card">
+   <router-link :to="{name:listItem.to,params:{activity:1}}">
+      <div class="package-card transition">
       <div class="image-poster">
         <!-- w 1440px h 960 px -->
         <v-img
@@ -35,10 +35,7 @@ export default {
   mounted() {},
 
   methods: {
-      ClickTo(to){
-          console.log(to);
-       this.$router.push({name:'News-newsID',params:{newsID:to}})
-      }
+
   },
 }
 </script>

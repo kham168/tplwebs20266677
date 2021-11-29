@@ -37,8 +37,8 @@
           {
             "text": "ອຸປະກອນ",
             "mymenu": [
-              { "menu": "ເບີງາມ" },
-              { "menu": "eSIM" }
+              { "menu": "ເບີທຳມະດາ","to":"newNumber-SIM" },
+              { "menu": "ເບີງາມ" ,"to":"newNumber-SIM-excusive"}
             ]
           },
           {
@@ -51,7 +51,7 @@
           {
             "text": "TPlus Network",
             "mymenu": [
-              { "menu": "TPlus Network" }
+              { "menu": "TPlus Network" , "to":"Tplus-mynetwork"}
             ]
           }
         ]
@@ -63,8 +63,8 @@
             "text": "ບໍລິການ",
             "mymenu": [
               { "menu": "ເຕີມເງິນ","to":"refill"},
-              { "menu": "ເປີດເບີເຕີມເງິນໃໝ່" },
-              { "menu": "ເປີດເບີລາຍເດືອນໃໝ່" },
+              { "menu": "ເປີດເບີເຕີມເງິນໃໝ່","to":"newNumber-SIM" },
+              { "menu": "ເປີດເບີລາຍເດືອນໃໝ່" ,"to":"newNumber-SIM"},
               { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ","to":"CallAbroad"},
               { "menu": "ເຕີມເກມ" },
               { "menu": "ໂອນເງິນ" ,"to":"refill-transfer"}
@@ -80,6 +80,12 @@
               { "menu": "Advance Airtime" },
               { "menu": "Music Box" },
               { "menu": "Miss call alert" }
+            ]
+          },
+          {
+            "text": "ສະໝັກວຽກ",
+            "mymenu": [
+              { "menu": "ຮ່ວມວຽກກັບພວກເຮົາ","to":"FindJobs"}
             ]
           }
         ]
@@ -97,10 +103,10 @@
   },
   "MainMenu": [
     { "text": "ເຕີມມູນຄ່າໂທ","icon":"fas fa-phone-alt","to":"refill" },
-    { "text": "ເບີງາມ" ,"icon":"fas fa-sim-card","to":"newNumber"},
+    { "text": "ເບີງາມ" ,"icon":"fas fa-sim-card","to":"newNumber-SIM"},
     { "text": "ແພັກເກັດ" ,"icon":"fas fa-gift","to":"packages"},
     { "text": "ເຕີມເກມ" ,"icon":"fas fa-gamepad-alt","to":"Games"},
-    { "text": "ໂປຣໂມຊັ້ນ" ,"icon":"far fa-calendar-star","to":""}
+    { "text": "ໂປຣໂມຊັ້ນ" ,"icon":"far fa-calendar-star","to":"Activity"}
   ],
   "Packages":{
     "Tab":[
@@ -124,7 +130,13 @@
     "password":"ລະຫັດຜ່ານ",
     "button":"ເຂົ້າສູ່ລະບົບ",
     "forgetPass":"ຂ້ອຍລືມລະຫັດຜ່ານ",
-    "registerhere":"ລົງທະບຽນທີ່ນີ້"
+    "registerhere":"ລົງທະບຽນທີ່ນີ້",
+    "require":"ປ້ອນເບີໂທລະສັບຂອງທ່ານທີ່ໃຊ້ລົງທະບຽນ",
+    "note":"*ໝາຍເຫດ: ທ່ານຈະໄດ້ຮັບລະຫັດ OTP ຢືນຢັນຜ່ານທາງ SMS ",
+    "cancel":"ຍົກເລີກ",
+    "submit":"ສົ່ງ",
+    "reset":"ຣີເຊັດລະຫັດຜ່ານໃໝ່",
+    "otp":"ລະຫັດ OTP"
    },
    "Register":{
     "title":"ລົງທະບຽນ",
@@ -155,10 +167,31 @@
    },
   "Footer": {
     "slogan": "TPLUS ທີ 1 ໃນໃຈໄວລຸ້ນ",
-    "download": "ດາວໂຫຼດແອບ TPLUS"
+    "download": "ດາວໂຫຼດແອບ TPLUS",
+    "policy":"ນະໂຍບາຍຄວາມເປັນສ່ວນໂຕ",
+    "contact":"ຕິດຕໍ່ພວກເຮົາ",
+    "footerMenu":[
+      {"title":"ບໍລິການ",
+      "menu":[
+        {"text":"ເຕີມເງິນ","to":"refill"},
+        {"text":"ແພັກເກັດ","to":"packages"},
+        {"text":"ເປີດເບີໃໝ່","to":"newNumber-SIM"},
+        {"text":"ເຕີມເກມ","to":"Games"},
+        {"text":"ບໍລິການໂທໄປຕ່າງປະເທດ","to":"CallAbroad"}
+      ]},
+      {"title":"ກ່ຽວກັບພວກເຮົາ",
+        "menu":[
+          {"text":"ຄວາມເປັນມາ","to":""},
+          {"text":"ຜະລິດຕະພັນ","to":"newNumber-SIM"},
+          {"text":"ຮ່ວມງານກັບເຮົາ","to":"FindJobs"}
+        ]}
+      
+    ]
   },
   "Validator":{
-    "require":"ກະລຸນາປ້ອນຂໍ້ມູນ"
+    "require":"ກະລຸນາປ້ອນຂໍ້ມູນ",
+    "email":"ອີເມວຕ້ອງຖືກຕ້ອງ",
+    "password":"ລະຫັດຜ່ານຕ້ອງມີຕົວພິມນ້ອຍຢ່າງໜ້ອຍໜຶ່ງຕົວເລກ, ຕົວອັກສອນພິເສດ ແລະ ຕົວອັກສອນຕົວພິມໃຫຍ່ໜຶ່ງຕົວ"
   },
   "Notific":{
     "success":"ສຳເລັດແລ້ວ",
@@ -179,7 +212,8 @@
     },
     "activity":{
       "title":"ກິດຈະກຳທີ່ໜ້າສົນໃຈ"
-    }
+    },
+    "promotion":"ໂປຣໂມຊັ້ນທີ່ໜ້າສົນໃຈ"
   },
   "CallAbroad":{
     "title":"ບໍລິການໂທໄປຕ່າງປະເທດ",
@@ -191,5 +225,72 @@
        "Messageprice":"ລາຄາ/ສະບັບ"
      },
      "howto":"ວິທີໂທທາງໄກງ່າຍໆ ຈາກເບີ TPlus ດ້ວຍຕົນເອງ"
+  },
+  "Subscribe":{
+    "back":"ກັບຄືນ",
+    "content":{
+      "speed":"ຄວາມໄວສູງສຸດ",
+      "date":"ອາຍຸການໃຊ້ງານ",
+      "price":"ລາຄາແພັກເກັດ",
+      "register":"ວິທີສະໝັກແພັກເກັດ",
+      "onlineRegister":"ສະໝັກແພັກເກັດອອນລາຍ",
+      "note":"*ໝາຍເຫດ: ທ່ານຈະໄດ້ຮັບ SMS ຢືນຢັນເມື່ອສະໝັກແພັກເກັດສຳເລັດ",
+      "button":"ລົງທະບຽນ"
+
+    }
+  },
+  "Search":{
+    "search":"ຄົ້ນຫາ...",
+    "news":"ຂ່າວສານຈາກ TPLUS"
+  },
+  "News":{
+    "title":"ຂ່າວສານທີ່ໜ້າສົນໃຈ"
+  },
+  "SimCard":{
+    "title":"ຄົ້ນຫາເບີງາມ",
+    "enterNumber":"ລະບຸຕົວເລກທີ່ຕ້ອງການ",
+    "type":"ລັກສະນະເບີງາມ",
+    "reset":"ຣີເຊັດ",
+    "simAll":"ເບີງາມທັງໝົດ",
+    "typeNumber":[
+      {"text":"ເບີເຕີມເງິນ","to":"newNumber-SIM"},
+      {"text":"ເບີລາຍເດືອນ","to":"newNumber-SIM-excusive"}
+    ]
+  },
+  "Apply":{
+    "title":"ແບບຟອມສະໝັກວຽກ",
+    "form":{
+      "name":"ຊື່",
+      "surname":"ນາມສະກຸນ",
+      "phone":"ເບີໂທລະສັບ",
+      "email":"ອີເມວ",
+      "position":"ຕຳແໜ່ງ",
+      "file":"ອັບໂຫຼດໄຟ໌ (Resume/CV)",
+      "cancel":"ຍົກເລີກ",
+      "apply":"ສະໝັກ"
+    }
+  },
+  "Help":{
+    "title":"TPLUS  ຍິນດີຊ່ວຍທ່ານ",
+    "subtitle":"ຊ່ອງທາງການຕິດຕໍ່ ແລະ ສອບຖາມບັນຫາ",
+    "contact":{
+      "callcenter":"ຕິດຕໍ່ໂທ *123# ແລ້ວໂທອອກ ສາມາດຕິດຕໍ່ສອບຖາມ Call Center ໄດ້ຕະຫຼອດ 24 ຊົ່ວໂມງ",
+      "button":"ໂທເລີຍຕອນນີ້",
+      "social":"ສາມາດຕິດຕໍ່ສອບຖາມ ການໃຫ້ບໍລິການຂອງ TPLUS ຜ່ານທາງ Social Media",
+      "chatTitle":"ສອບຖາມບັນຫາກັບ TPLUS ແບບອອນລາຍ",
+       "onlineChat":"ສາມາດສອບຖາມບັນຫາດ້ວຍການແຊັດ ກັບທີມງານຂອງພວກເຮົາ ທີ່ພ້ອມໃຫ້ ຄວາມຊ່ວຍເຫຼືອແກ່ລູກຄ້າ ຕະຫຼອດ 24 ຊົ່ວໂມງ",
+       "chatbutton":"ແຊັດເລີຍຕອນນີ້",
+       "faq":"ຊ່ອງທາງການຄົ້ນຫາຄຳຕອບດ້ວຍຕົນເອງ (FAQ)",
+       "locationTitle":"ທີ່ຢູ່ TPLUS (ສຳນັກງານໃຫຍ່)",
+       "location":"ຖະໜົນໄຊເສດຖາ ບ້ານໜອງບອນ ເມືອງໄຊເສດຖາ ນະຄອນຫຼວງວຽງຈັນເບີໂທ 2074443222"
+    },
+    "contactForm":{
+      "title":"ສອບຖາມຂໍ້ມູນເພີ່ມເຕີມ",
+      "name":"ຊື່",
+      "email":"ອີເມວ",
+      "topping":"ຫົວຂໍ້",
+      "description":"ລາຍລະອຽດ",
+      "button":"ສົ່ງ"
+    }
   }
 }

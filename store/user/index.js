@@ -73,7 +73,7 @@ export const actions = {
             //   JSON.stringify(response.data.authUser.roleUser)
             // )
             // this.$axios.defaults.headers.common['Authorization'] = 'Bearer ' + token;
-            this.$router.push({ name: 'index' })
+            this.$router.push({ name: 'Home' })
             // setTimeout(() => {
             //   window.location.reload()
             // }, 3000)
@@ -123,7 +123,7 @@ export const actions = {
       this.$cookies.remove('refresh_token')
       context.commit('destroyToken')
       this.$router.push({
-        name: 'index',
+        name: 'Home',
       })
       setTimeout(() => {
         window.location.reload()

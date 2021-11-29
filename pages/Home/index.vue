@@ -19,7 +19,7 @@
     <section class="sectionItem package-section">
       <div class="title">
         <h3 class="text-title">{{$t('Main.package.title')}}</h3>
-       <router-link to="#">
+       <router-link :to="{name:'packages'}">
          <span class="show-all">{{$t('More.more')}} <i class="far fa-angle-right"></i></span>
        </router-link>
       </div>
@@ -53,7 +53,7 @@
     <section class="sectionItem activity-section">
       <div class="title">
         <h3 class="text-title">{{$t('Main.activity.title')}}</h3>
-        <router-link to="#">
+        <router-link :to="{name:'Activity'}">
          <span class="show-all">{{$t('More.more')}} <i class="far fa-angle-right"></i></span>
        </router-link>
       </div>
@@ -78,8 +78,8 @@
      <!-- Promotions -->
     <section class="sectionItem promotion">
       <div class="title">
-        <h3 class="text-title">{{$t('Main.activity.title')}}</h3>
-        <router-link to="#">
+        <h3 class="text-title">{{$t('Main.promotion')}}</h3>
+        <router-link :to="{name:'Activity'}">
          <span class="show-all">{{$t('More.more')}} <i class="far fa-angle-right"></i></span>
        </router-link>
       </div>
@@ -101,6 +101,10 @@
       </div>
     </section>
     <!--end-->
+
+    <section class="chat-button">
+     <Chatbutton/>
+    </section>
   </div>
 </template>
 
@@ -110,6 +114,7 @@ import CardMenu from '@/components/Cards/CardMenu.vue'
 import Packages from '@/components/Cards/Package.vue'
 import SIMCard from '@/components/Cards/SIMCard.vue'
 import Activity from '@/components/Cards/Activity.vue'
+import Chatbutton from "../../components/Chat/buttonChat.vue"
 export default {
   name: 'Home',
   components: {
@@ -117,7 +122,8 @@ export default {
     CardMenu,
     Packages,
     SIMCard,
-    Activity
+    Activity,
+    Chatbutton
   },
   layout: 'public',
   data() {
@@ -134,22 +140,22 @@ export default {
         {
           src: 'package1',
           title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          to:'packages-subID'
+          to:'subscribe-slug'
         },
         {
           src: 'package2',
           title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-            to:'packages-subID'
+            to:'subscribe-slug'
         },
         {
           src: 'package3',
           title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-            to:'packages-subID'
+            to:'subscribe-slug'
         },
         {
           src: 'package1',
           title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-            to:'packages-subID'
+            to:'subscribe-slug'
         },
       ],
       Activity: [

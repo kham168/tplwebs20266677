@@ -1,7 +1,7 @@
 <template>
   <div id="card-menu">
     <div class="card">
-      <router-link :to="items.to">
+      <router-link :to="{name:items.to}">
         <div class="card-icon">
           <i :class="items.icon"></i>
         </div>

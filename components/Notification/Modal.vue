@@ -48,7 +48,7 @@ export default {
 
   data() {
     return {
-      timeout: 6000,
+      timeout: 4000,
       modal: false,
     }
   },

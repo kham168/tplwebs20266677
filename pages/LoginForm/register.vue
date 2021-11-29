@@ -3,7 +3,7 @@
     <div class="register-container">
       <div class="card-register">
         <div class="card-header">
-          <nuxt-link to="/">
+          <nuxt-link to="/Home">
             <v-icon class="fa-home">fas fa-home</v-icon>
           </nuxt-link>
           <div class="translate">
@@ -75,7 +75,7 @@
                     outlined
                     dense
                     required
-                    :rules="[$validator.simpleValid($t('Validator.require'))]"
+                    :rules="[$validator.simpleValid($t('Validator.require')),$validator.passwordValid($t('Validator.password'))]"
                     hint=""
                     :append-icon="show ? 'fas fa-eye-slash' : 'fas fa-eye'"
                     :type="show ? 'password' : 'text'"
@@ -153,7 +153,7 @@ export default {
             console.log(res);
                if(res){
                  this.success(this.$t('Notific.success'))
-                this.$store.commit('SET_OTP_POPUP')
+                 this.$store.commit('SET_OTP_POPUP')
                }
                 this.btnLoading=false;
           }).catch((error)=>{
@@ -161,7 +161,7 @@ export default {
             if(error.response.status == 400){
                this.warning(this.$t('Notific.warning'))
             }else{
-              this.error(this.$t('Notific.error'))
+             this.error(this.$t('Notific.error'))
             }
           })
         }

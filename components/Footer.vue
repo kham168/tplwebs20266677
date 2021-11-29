@@ -2,70 +2,109 @@
   <div id="Footer">
     <div class="footer-container">
       <div class="footer-content">
-        <v-row>
-          <v-col cols="12" lg="3" xl="3" md="3" sm="12">
-            <v-avatar size="60" color="red" tile>
-              <img src="~/assets/images/logo.png" alt="logo-footer" />
-            </v-avatar>
-            <div class="slogan">
-              <h3>{{ $t('Footer.slogan') }}</h3>
-            </div>
-            <div class="follow-us">
-              <v-btn icon class="follow">
-                <v-icon size="15">fab fa-facebook-f</v-icon>
-              </v-btn>
-              <v-btn icon class="follow">
-                <v-icon size="15">fab fa-youtube</v-icon>
-              </v-btn>
-              <v-btn icon class="follow">
-                <v-icon size="15">fab fa-instagram</v-icon>
-              </v-btn>
-            </div>
-          </v-col>
-          <v-col cols="12" lg="6" xl="6" md="6" sm="12"> </v-col>
-          <v-col cols="12" lg="3" xl="3" md="3" sm="12">
-            <div class="download-app">
-              <h3>{{ $t('Footer.download') }}</h3>
+        <div class="container">
+          <v-row>
+            <v-col cols="12" lg="3" xl="3" md="3" sm="12">
+              <div class="info-content">
+                <v-avatar size="45" color="red" tile>
+                  <img :src="dataInfo.websiteLogo" alt="logo-footer" />
+                </v-avatar>
+                <div class="slogan">
+                  <h3>{{ $t('Footer.slogan') }}</h3>
+                </div>
+                <div class="follow-us">
+                  <v-btn icon class="follow">
+                    <v-icon size="15">fab fa-facebook-f</v-icon>
+                  </v-btn>
+                  <v-btn icon class="follow">
+                    <v-icon size="15">fab fa-youtube</v-icon>
+                  </v-btn>
+                  <v-btn icon class="follow">
+                    <v-icon size="15">fab fa-instagram</v-icon>
+                  </v-btn>
+                </div>
+              </div>
+            </v-col>
+            <v-col cols="12" lg="6" xl="6" md="6" sm="12">
+              <v-row>
+                <v-col v-for="(item,i) in $t('Footer.footerMenu')" :key="i" cols="12" sm="12" md="4" xl="4" lg="4">
+                  <div class="service menu-container">
+                <h3>{{item.title}}</h3>
+                <div class="menu-item">
+                  <router-link :to="{name:list.to}" v-for="(list,i) in item.menu" :key="i">
+                    <span>{{list.text}}</span>
+                  </router-link>
+                </div>
+              </div>
+                </v-col>
+                <v-col cols="12" sm="12" md="4" xl="4" lg="4">
+                    <div class="menu-container">
+                      <h3>{{$t('Footer.contact')}}</h3>
+                      <div class="menu-item">
+                        <router-link :to="{name:'Help'}">
+                         <span>{{$t('Footer.contact')}}</span>
+                        </router-link>
+                      </div>
+                       <div class="menu-item">
+                         <span>{{dataInfo.email}}</span>
+                      </div>
+                       <div class="menu-item">
+                         <span>{{dataInfo.facebook}}</span>
+                      </div>
+                      <div class="menu-item">
+                         <span>Tel {{dataInfo.phone}}</span>
+                      </div>
+                       <div class="menu-item" v-if="$store.state.locale =='la'">
+                         <span>{{dataInfo.address}}</span>
+                      </div>
+                       <div class="menu-item" v-else>
+                         <span>{{dataInfo.address}}</span>
+                      </div>
+                    </div>
+                </v-col>
+              </v-row>
+            </v-col>
+            <v-col cols="12" lg="3" xl="3" md="3" sm="12">
+              <div class="download-app">
+                <h3>{{ $t('Footer.download') }}</h3>
+                <div class="content">
+                  <a href="#" class="app-link">
+                    <v-img
+                      :src="require('@/assets/images/google.svg')"
+                      alt="appstore"
+                    ></v-img>
+                  </a>
+                  <a href="#" class="app-link">
+                    <v-img
+                      :src="require('@/assets/images/appstore.svg')"
+                      alt="appstore"
+                    ></v-img>
+                  </a>
+                  <a href="#" class="app-link">
+                    <v-img
+                      :src="require('@/assets/images/unnamed.svg')"
+                      alt="appstore"
+                    ></v-img>
+                  </a>
+                </div>
+              </div>
+            </v-col>
+          </v-row>
+          <div class="bottom-content">
+            <div class="f-container">
+              <div class="divider"></div>
               <div class="content">
-                <a href="#" class="app-link">
-                  <v-img
-                    :src="require('@/assets/images/google.svg')"
-                    alt="appstore"
-                  ></v-img>
-                </a>
-                <a href="#" class="app-link">
-                  <v-img
-                    :src="require('@/assets/images/appstore.svg')"
-                    alt="appstore"
-                  ></v-img>
-                </a>
-                <a href="#" class="app-link">
-                  <v-img
-                    :src="require('@/assets/images/unnamed.svg')"
-                    alt="appstore"
-                  ></v-img>
-                </a>
-              </div>
-            </div>
-          </v-col>
-        </v-row>
-        <div class="bottom-content">
-          <div class="f-container">
-            <div class="divider"></div>
-            <div class="content">
-              <div class="copy-right">
-                <h4>
-                  TPLUS <i class="fas fa-copyright"></i>
-                  {{ new Date().getFullYear() }}
-                </h4>
-              </div>
-              <div class="policy">
-                <router-link to="#">
-                  <span>ກ່ຽວກັບພວກເຮົາ</span>
-                </router-link>
-                <router-link to="#">
-                  <span>ນະໂຍບາຍຄວາມເປັນສ່ວນໂຕ</span>
-                </router-link>
+                <div class="copy-right">
+                  <h4>
+                    TPLUS LAOS <i class="fas fa-copyright"></i>
+                    {{ new Date().getFullYear() }}
+                  </h4>
+                </div>
+                <div class="policy">
+                  <router-link to="#">
+                    <span>{{$t('Footer.policy')}}</span>
+                  </router-link>
+                </div>
               </div>
             </div>
           </div>
@@ -80,12 +119,31 @@ export default {
   name: 'Footer',
 
   data() {
-    return {}
+    return {
+      dataInfo:{}
+    }
   },
-
+  created() {
+    this.fatchInfo();
+  },
+  
   mounted() {},
 
-  methods: {},
+  methods: {
+  async  fatchInfo(){
+       await this.$axios.get('siteInfo').then((res)=>{
+         if(res.status == 200){
+            if(this.$store.state.locale == 'la'){
+               this.dataInfo = res.data.data[0];
+            }else{
+               this.dataInfo = res.data.data[0].SiteInfoTrans[0];
+            }
+         }
+       }).catch((error)=>{
+         console.log('error',error);
+       })
+    }
+  },
 }
 </script>
 
@@ -94,27 +152,63 @@ export default {
   width: 100%;
   background-image: url('~/assets/images/Bg-Footer.svg');
   background-repeat: no-repeat;
-  background-position: center;
   background-size: cover;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
 
   .footer-content {
-    width: 100%;
+    width: 90%;
     padding: 2rem 3rem;
 
-    .slogan {
-      margin: 0.5rem 0;
-      font-size: 1rem;
-    }
+    .info-content {
+      text-align: center;
+      .slogan {
+        margin: 0.5rem 0;
+        font-size: 14px;
+        font-weight: 500;
+        color: $white;
+      }
 
-    .follow-us {
-      width: 100%;
+      .follow-us {
+        width: 100%;
 
-      .follow {
-        background-color: $primary-color;
-        margin-right: 0.5rem;
-        color: $black;
+        .follow {
+          background-color: $white;
+          margin-right: 0.5rem;
+          color: $primary-color;
+        }
       }
     }
+
+    .menu-container {
+      width: 100%;
+      margin-top: 50px;
+
+      h3 {
+        font-size: 16px;
+        color: $white;
+        font-weight: 500;
+      }
+
+      .menu-item {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        margin: 0.5rem 0;
+         span{
+           font-size: 14px;
+           font-weight: 500;
+           transition: 0.3s ease;
+           color: $black;
+
+           &:hover{
+             color: $white;
+           }
+         }
+      }
+    }
+
 
     .download-app {
       width: 100%;
@@ -123,6 +217,12 @@ export default {
       justify-content: center;
       align-items: center;
       flex-direction: column;
+
+      h3 {
+        font-size: 16px;
+        color: $white;
+        font-weight: 500;
+      }
 
       .content {
         display: flex;
@@ -157,27 +257,68 @@ export default {
 
         .content {
           display: flex;
-          justify-content: space-between;
+          justify-content: flex-end;
           align-items: center;
+          gap: 1rem;
 
           .copy-right {
             text-align: center;
             padding: 0.5rem 0;
 
-            h4,i {
-              font-size: 1rem;
+            h4,
+            i {
+              font-size: 14px;
+              font-weight: 500;
+              color: $black;
             }
           }
           .policy {
+            z-index: 10001;
             span {
-              font-size: 0.8rem;
+              font-size: 14px;
               color: $black;
               margin: 0 1rem;
-              
-              &:hover{
-                color: $black;  
+              cursor: pointer;
+              transition: .3s ease;
+
+              &:hover {
+                color: $white;
               }
             }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width:768px) {
+  .footer-container{
+    .footer-content{
+      width: 100%;
+      .info-content{
+        text-align: left;
+      }
+
+      .download-app{
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        margin: 0;
+        padding: 0;
+        
+        .content{
+          display: flex;
+          justify-content: flex-start;
+          align-items: flex-start;
+        }
+      }
+
+      .bottom-content{
+        .f-container{
+          width: 100%;
+          .content{
+            justify-content: center;
           }
         }
       }

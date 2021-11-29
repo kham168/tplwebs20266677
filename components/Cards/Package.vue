@@ -1,30 +1,30 @@
 <template>
   <div id="Package-card">
-    <router-link :to="({name:listItem.to ,params:{subID:1}})">
-       <div class="package-card">
-      <div class="image-poster">
-        <v-img
-          :src="require(`@/assets/images/${listItem.src}.jpg`)"
-          alt="package-poster"
-        ></v-img>
-      </div>
-      <div class="card-content">
-        <div class="title">
-          <h4>{{ listItem.title}}</h4>
+    <router-link :to="{ name: listItem.to, params: { slug: 1 } }">
+      <div class="package-card transition">
+        <div class="image-poster">
+          <v-img
+            :src="require(`@/assets/images/${listItem.src}.jpg`)"
+            alt="package-poster"
+          ></v-img>
         </div>
-        <!-- <div class="description">
+        <div class="card-content">
+          <div class="title">
+            <h4>{{ listItem.title }}</h4>
+          </div>
+          <!-- <div class="description">
           <p>
             {{listItem.description}}
           </p>
         </div> -->
+        </div>
       </div>
-    </div>
     </router-link>
   </div>
 </template>
 
 <script>
-import {mapGetters} from 'vuex'
+import { mapGetters } from 'vuex'
 export default {
   name: 'Package',
   props: ['listItem'],
@@ -36,15 +36,15 @@ export default {
 
   methods: {
     ...mapGetters({
-      auth: 'user/isAuth'
+      auth: 'user/isAuth',
     }),
-    usePackage(){
-      if(!this.auth()){
-         this.$router.push({name:'LoginForm-login'})
-      }else{
-         this.$store.commit('SET_PACKAGE_DETAIL')
+    usePackage() {
+      if (!this.auth()) {
+        this.$router.push({ name: 'LoginForm-login' })
+      } else {
+        this.$store.commit('SET_PACKAGE_DETAIL')
       }
-    }
+    },
   },
 }
 </script>
@@ -57,12 +57,14 @@ export default {
   border-radius: 0.3rem;
   box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
   overflow: hidden;
+   
 
   .image-poster {
     width: 100%;
     height: 100%;
     overflow: hidden;
     object-fit: contain;
+
   }
   .title {
     width: 100%;

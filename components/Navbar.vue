@@ -26,8 +26,8 @@
         <span class="nav-menu-bar">{{ $t('Menubar.nav-menu.bussiness') }}</span>
       </router-link>
       <!-- end -->
-       <!-- Bussiness -->
-      <router-link :to="{ name: '' }">
+      <!-- help -->
+      <router-link :to="{ name: 'Help' }">
         <span class="nav-menu-bar">{{ $t('Home.contact') }}</span>
       </router-link>
       <!-- end -->
@@ -133,9 +133,14 @@
       <v-btn icon>
         <v-icon size="20">far fa-search</v-icon>
       </v-btn>
-      <nuxt-link to="/LoginForm/login" class="btn-login">{{
+
+      <!-- Loggin -->
+      <!-- <nuxt-link to="/LoginForm/login" class="btn-login">{{
         $t('Menubar.nav-menu.sign in')
-      }}</nuxt-link>
+      }}</nuxt-link> -->
+      <!-- end -->
+
+      <!-- translate -->
       <div class="text-center">
         <v-menu offset-y bottom transition="slide-y-transition">
           <template v-slot:activator="{ on, attrs }">
@@ -158,6 +163,7 @@
           </v-list>
         </v-menu>
       </div>
+      <!-- end -->
     </v-app-bar>
     <v-navigation-drawer
       v-model="model"
@@ -188,6 +194,53 @@
           </div>
         </v-list-group>
       </v-list>
+      <v-divider></v-divider>
+      <v-list flat class="text-left">
+        <v-list-item>
+          <v-list-item-title>
+            <!-- News-Activity -->
+            <router-link :to="{ name: 'News' }">
+              <span class="nav-menu-bar">{{
+                $t('Menubar.nav-menu.new-activity')
+              }}</span>
+            </router-link>
+            <!-- end -->
+          </v-list-item-title>
+        </v-list-item>
+        <v-list-item>
+          <v-list-item-title>
+            <!-- Bussiness -->
+            <router-link :to="{ name: 'Bussiness' }">
+              <span class="nav-menu-bar">{{
+                $t('Menubar.nav-menu.bussiness')
+              }}</span>
+            </router-link>
+            <!-- end -->
+          </v-list-item-title>
+        </v-list-item>
+        <v-list-item>
+          <v-list-item-title>
+            <!-- help -->
+            <router-link :to="{ name: 'Help' }">
+              <span class="nav-menu-bar">{{ $t('Home.contact') }}</span>
+            </router-link>
+            <!-- end -->
+          </v-list-item-title>
+        </v-list-item>
+      </v-list>
+      <v-divider></v-divider>
+      <v-list flat>
+        <v-list-item>
+           <!-- Login -->
+      <nuxt-link
+        v-if="$store.getters['user/LoggedIn'] == false"
+        to="/LoginForm/login"
+        class="btn-login"
+        >{{ $t('Menubar.nav-menu.sign in') }}</nuxt-link
+      >
+      <!-- end -->
+        </v-list-item>
+      </v-list>
     </v-navigation-drawer>
   </div>
 </template>
@@ -203,7 +256,7 @@ export default {
   },
   data() {
     return {
-      selectedItem: 'LA',
+      selectedItem: 'la',
       model: false,
       select: 1,
     }
@@ -218,7 +271,7 @@ export default {
     ...mapMutations(['SET_LANG']),
     ...mapActions({
       CustomerLoggout: 'user/destroyToken',
-       success:'modal/setSuccess',
+      success: 'modal/setSuccess',
     }),
     switchLocales(value) {
       this.SET_LANG(value)

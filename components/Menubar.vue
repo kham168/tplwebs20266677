@@ -10,7 +10,7 @@
           <v-col cols="10">
             <div class="content">
               <div class="menu" v-for="(header, i) in item.subheader" :key="i">
-                <v-list dense>
+                <v-list dense flat>
                   <v-list-item>
                    <span class="text-title">
                      {{ header.text }}
