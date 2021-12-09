@@ -1,11 +1,13 @@
 <template>
   <div id="Package-card">
-   <router-link :to="{name:listItem.to,params:{activity:1}}">
+   <router-link :to="{name:'Activity-activity',params:{activity:listItem.slug}}">
       <div class="package-card transition">
       <div class="image-poster">
         <!-- w 1440px h 960 px -->
         <v-img
-          :src="require(`@/assets/images/${listItem.src}.jpg`)"
+          v-for="(img,i) in listItem.PostImages"
+          :key="i"
+          :src="img.image"
           alt="package-poster"
         ></v-img>
       </div>
@@ -32,7 +34,9 @@ export default {
     return {}
   },
 
-  mounted() {},
+  mounted() {
+   console.log(this.listItem);
+  },
 
   methods: {
 

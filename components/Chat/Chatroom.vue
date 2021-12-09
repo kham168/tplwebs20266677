@@ -9,11 +9,29 @@
           </v-btn>
         </div>
         <div class="room">
-          <div v-for="(chat,i) in chats" :key="i" :class="chat.username == 'doe' ? 'message current-user' : 'message'">
+          <div class="profile">
+            <v-avatar size="45" color="yellow">
+              <img
+                :src="require('../../assets/images/logo.png')"
+                alt="profile"
+              />
+            </v-avatar>
+            <span>TPLUS Bot</span>
+          </div>
+          <div
+            v-for="(chat, i) in chats"
+            :key="i"
+            :class="chat.username == 'doe' ? 'message current-user' : 'message'"
+          >
             <div class="message-inner">
               <div class="username">{{ chat.username }}</div>
               <div class="content">{{ chat.message }}</div>
             </div>
+          </div>
+          <div class="chat-questions">
+            <button v-for="(q, i) in questions" :key="i" @click.prevent="AddQuestion(q.text)" type="button">
+              {{ q.text }}
+            </button>
           </div>
         </div>
         <div class="footer">
@@ -44,19 +62,24 @@
 <script>
 export default {
   name: 'Chatroom',
-
   data() {
     return {
       files: [],
-      chats:[
-        {message:"ສະບາຍດີ",username:'doe'},
-        {message:"ເຈົ້າສະບາຍດີບໍ່",username:'doe'},
-         {message:"ໂດຍ ສະບາຍດີ",username:'Joe'},
-          {message:"ສະບາຍດີຄືເກົ່າເດີ້",username:'Joe'},
-           {message:"5555",username:'doe'},
-            {message:"ມື້ໜ້າໄປທ່ຽວນໍ",username:'doe'},
-            {message:"ໄດ້ໆ",username:'Joe'},
-      ]
+      chats: [
+        {
+          message: 'ສະບາຍດີ ຂ້ອຍຄື Bot the TPlus ຂ້ອຍສາມາດຕອບໄດ້ເມື່ອເຈົ້າຖາມ',
+          username: 'TPLUS',
+        },
+        { message: 'ໃຫ້ຂ້ອຍຊ່ວຍຫຍັງບໍ່', username: 'TPLUS' },
+      ],
+
+      questions: [
+        { text: 'ເຕີມເງິນແນວໃດ' },
+        { text: 'ປ່ຽນເປັນ eSIM ແນວໃດ' },
+        { text: 'ໂທຕ່າງປະເທດແນວໃດ' },
+        { text: 'ເນັດຊ້າ' },
+        { text: 'ແພັກເກັດ' },
+      ],
     }
   },
 
@@ -66,13 +89,20 @@ export default {
     clearFile() {
       this.files = []
     },
+
+    AddQuestion(text){
+      var obj ={};
+      obj.message = text;
+      obj.username = 'doe';
+      this.chats.push(obj)
+    }
   },
 }
 </script>
 
 <style lang="scss" scoped>
 .Chat-app {
-  width: 300px;
+  width: 320px;
   height: 520px;
   background: linear-gradient(
     105.58deg,
@@ -82,7 +112,8 @@ export default {
   );
   position: fixed;
   z-index: 10002;
-  right: 0;
+  right: 5px;
+  bottom: 0;
   border-radius: 0.3rem;
   box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
   .header {
@@ -106,7 +137,23 @@ export default {
     border-radius: 1rem 1rem 0 0;
     flex: 1 1 100%;
     padding: 10px;
-    overflow: scroll;
+    overflow: auto;
+    scroll-behavior: smooth;
+
+    .profile {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+
+      span {
+        font-size: 18px;
+        font-weight: 500px;
+        margin: 0.5rem;
+      }
+    }
 
     .message {
       display: flex;
@@ -120,37 +167,59 @@ export default {
           font-weight: 500;
           font-size: 12px;
           margin-bottom: 5px;
-          padding-left: 15px;
+          padding-left: 5px;
           padding-right: 15px;
         }
 
-        .content{
+        .content {
           display: inline-block;
           padding: 10px 20px;
-          background-color:#aaa69d;
+          background-color: #aaa69d;
           border-radius: 0 30px 30px 30px;
 
           color: $white;
           font-size: 14px;
           line-height: 1.2rem;
           text-align: left;
+          font-weight: 500;
         }
       }
 
-      &.current-user{
-          margin-top: 30px;
-					justify-content: flex-end;
-					text-align: right;
+      &.current-user {
+        margin-top: 30px;
+        justify-content: flex-end;
+        text-align: right;
 
-          .message-inner {
-						max-width: 75%;
-						.content {
-							color: $white;
-							font-weight: 500;
-							background-color: $primary-color;
-               border-radius: 30px 0 30px 30px;
-						}
-					}
+        .message-inner {
+          max-width: 75%;
+          .content {
+            color: $white;
+            font-weight: 500;
+            background-color: $primary-color;
+            border-radius: 30px 0 30px 30px;
+          }
+        }
+      }
+    }
+
+    .chat-questions {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+
+      button {
+        border-radius: 30px;
+        border: 1.3px solid $primary-color;
+        padding: 5px 1rem;
+        color: $primary-color;
+        font-size: 14px;
+        transition: 0.3s ease-in-out;
+        margin: 5px 10px;
+
+        &:hover {
+          background-color: $primary-color;
+          color: $white;
+        }
       }
     }
   }

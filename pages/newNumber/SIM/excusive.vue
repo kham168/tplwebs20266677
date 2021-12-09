@@ -11,13 +11,22 @@
           xl="4"
           lg="4"
         >
-          <SIM :TodoList="item" />
+          <SIM :TodoList="item" :type="type" />
         </v-col>
       </v-row>
 
-      <div class="pagination">
-          <v-pagination v-model="page" :length="pages" circle @input="Updatepage">
-      </v-pagination>
+      <Empty v-show="empty == true" />
+      <div class="progress" v-show="progress == true">
+        <v-progress-circular
+          :size="50"
+          :value="20"
+          color="yellow"
+          indeterminate
+        ></v-progress-circular>
+      </div>
+      <div class="pagination" v-show="listCount > 6">
+        <v-pagination v-model="page" :length="pages" circle @input="Updatepage">
+        </v-pagination>
       </div>
     </div>
   </div>
@@ -25,40 +34,31 @@
 
 <script>
 import SIM from '@/components/SIM/simcard.vue'
+import Empty from "../../../components/DataEmpty.vue"
 export default {
   name: 'TplusNuxtProjectIndex',
   components: {
     SIM,
+    Empty
   },
   data() {
     return {
+      empty: false,
+      progress: false,
       page: 1,
       listCount: 0,
-      pageSize: 6,
+      pageSize: 9,
       historyList: [],
-      TodoList: [
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີທຳມະດາ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີທຳມະດາ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີງາມ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີງາມ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີທຳມະດາ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີງາມ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີທຳມະດາ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີທຳມະດາ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີງາມ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີງາມ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີທຳມະດາ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີງາມ' },
-         { number: '020 76782728', price: '10,000 KIP', type: 'ເບີທຳມະດາ' },
-        { number: '020 76782728', price: '10,000 KIP', type: 'ເບີງາມ' },
-      ],
+      NiceNumbers: [],
+      type:'ເບີງາມ'
     }
   },
   created() {
-    this.initPage()
-    this.Updatepage(this.page)
+    this.fatchNiceNumbers()
   },
-  mounted() {},
+  mounted() {
+     
+  },
   computed: {
     pages() {
       if (this.pageSize == null || this.listCount == null) return 0
@@ -66,18 +66,39 @@ export default {
     },
   },
   methods: {
+    async fatchNiceNumbers() {
+      this.progress = true
+      await this.$axios
+        .get(`list-all/nice-phone_number/${this.pageSize}`)
+        .then((res) => {
+          if (res.status == 200) {
+            if (res.data.data) {
+              this.NiceNumbers = res.data.data.data
+              this.initPage()
+              this.Updatepage(this.page)
+            }else{
+              this.empty = true;
+            }
+          }
+          this.progress = false;
+        }).catch((error)=>{
+           this.progress = false;
+           this.empty = true;
+           console.log(error);
+        })
+    },
     initPage() {
-      this.listCount = this.TodoList.length
+      this.listCount = this.NiceNumbers.length
       if (this.listCount < this.pageSize) {
-        this.historyList = this.TodoList
+        this.historyList = this.NiceNumbers
       } else {
-        this.historyList = this.TodoList.slice(0, this.pageSize)
+        this.historyList = this.NiceNumbers.slice(0, this.pageSize)
       }
     },
     Updatepage(pageIndex) {
       let start = (pageIndex - 1) * this.pageSize
       let end = pageIndex * this.pageSize
-      this.historyList = this.TodoList.slice(start, end)
+      this.historyList = this.NiceNumbers.slice(start, end)
       this.page = pageIndex
     },
   },
@@ -85,9 +106,13 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-.pagination{
-    width: 100%;
-    padding: 1rem 0;
+.pagination {
+  width: 100%;
+  padding: 1rem 0;
 }
 
+.progress {
+  width: 100%;
+  margin: 2rem 0;
+}
 </style>

@@ -1,7 +1,7 @@
 <template>
   <div id="new-number">
     <div class="carousel">
-      <Carousel :Banner="ImageList" />
+      <Carousel />
     </div>
     <section class="Search">
       <div class="container">
@@ -24,8 +24,8 @@
                           ref="otpInput"
                           input-classes="otp-input"
                           separator=""
-                          :num-inputs="11"
-                          :should-auto-focus="false"
+                          :num-inputs="8"
+                          :should-auto-focus="true"
                           :is-input-num="true"
                           required
                           type="number"
@@ -35,10 +35,12 @@
                       </div>
                     </v-col>
                     <v-col cols="12" sm="12" md="4" xl="4" lg="4">
-                       <span class="my-3">{{ $t('SimCard.type') }}</span>
+                      <span class="my-3">{{ $t('SimCard.type') }}</span>
                       <div class="select">
                         <v-select
+                          :items="$t('SimCard.typeNumber')"
                           :label="$t('SimCard.type')"
+                          v-model="selectItem"
                           outlined
                           dense
                         ></v-select>
@@ -48,10 +50,10 @@
                 </div>
                 <div class="actions">
                   <div class="buttons">
-                    <v-btn class="mx-2" text color="success">
+                    <v-btn @click="reset" class="mx-2" text color="success">
                       {{ $t('SimCard.reset') }}
                     </v-btn>
-                    <v-btn color="success">
+                    <v-btn @click="SearchNumber" color="success">
                       <v-icon>fas fa-search</v-icon>
                     </v-btn>
                   </div>
@@ -67,8 +69,41 @@
         <div class="header">
           <div class="bar"></div>
           <div class="title">
-            <h2>{{$t('SimCard.simAll')}}</h2>
-            <Tab :tabs="$t('SimCard.typeNumber')" />
+            <h2>{{ $t('SimCard.simAll') }}</h2>
+            <Tab :tabs="$t('SimCard.typeNumber')" v-show="hidden == false" />
+          </div>
+        </div>
+        <div class="content">
+          <v-row>
+            <v-col
+              v-for="(item, i) in historyList"
+              :key="i"
+              cols="12"
+              sm="6"
+              md="4"
+              xl="4"
+              lg="4"
+            >
+              <SIM :TodoList="item" :type="selectItem" />
+            </v-col>
+          </v-row>
+          <Empty v-show="empty == true" />
+          <div class="progress" v-show="progress == true">
+            <v-progress-circular
+              :size="50"
+              :value="20"
+              color="yellow"
+              indeterminate
+            ></v-progress-circular>
+          </div>
+          <div class="pagination" v-show="listCount > 6">
+            <v-pagination
+              v-model="page"
+              :length="pages"
+              circle
+              @input="Updatepage"
+            >
+            </v-pagination>
           </div>
         </div>
       </div>
@@ -79,44 +114,116 @@
 <script>
 import Carousel from '../../components/mainCarousel.vue'
 import Tab from '../../components/Tab.vue'
+import Empty from '../../components/DataEmpty.vue'
+import SIM from '../../components/SIM/simcard.vue'
 export default {
   name: 'Newnumber',
   components: {
     Carousel,
     Tab,
+    Empty,
+    SIM,
   },
   layout: 'public',
   data() {
     return {
-      otp: '',
-      length: 7,
-      ImageList: [
-        {
-          src: 'News1',
-        },
-        {
-          src: 'News2',
-        },
-        {
-          src: 'News3',
-        },
-        {
-          src: 'News2',
-        },
-      ],
+      hidden: false,
+      numbers: null,
+      selectItem: null,
+      DataNumbers: [],
+      page: 1,
+      empty: false,
+      listCount: 0,
+      pageSize: 9,
+      progress: false,
+      historyList: [],
     }
   },
 
   mounted() {},
+  computed: {
+    pages() {
+      if (this.pageSize == null || this.listCount == null) return 0
+      return Math.ceil(this.listCount / this.pageSize)
+    },
+  },
   methods: {
     handleOnComplete(value) {
-      console.log('OTP completed: ', value)
+      this.numbers = value
     },
     handleOnChange(value) {
-      console.log('OTP changed: ', value)
+      this.numbers = value
     },
     handleClearInput() {
       this.$refs.otpInput.clearInput()
+    },
+    async SearchNumber() {
+      this.hidden = true
+      this.progress = true
+      if (this.selectItem == 'ເບີທຳມະດາ' || this.selectItem == 'General SIM') {
+        await this.$axios
+          .post('search-phone_number', {
+            searchPhoneNumber: this.numbers,
+          })
+          .then((res) => {
+            if (res.status == 200) {
+              if (res.data.data == '') {
+                this.empty = true
+              } else {
+                this.DataNumbers = res.data.data
+                this.initPage()
+                this.Updatepage(this.page)
+                this.empty = false
+              }
+            }
+            this.progress = false
+          })
+          .catch((error) => {
+            this.hidden = false
+            this.progress = false
+            console.log(error)
+          })
+      } else if (this.selectItem == 'ເບີງາມ' || this.selectItem == 'Nice SIM') {
+        await this.$axios
+          .post('search-nice-phone_number', {
+            searchPhoneNumber: this.numbers,
+          })
+          .then((res) => {
+            if (res.status == 200) {
+              if (res.data.data == '') {
+                this.empty = true
+              } else {
+                this.DataNumbers = res.data.data
+                this.initPage()
+                this.Updatepage(this.page)
+                this.empty = false
+              }
+            }
+            this.progress = false
+          })
+          .catch((error) => {
+            this.hidden = false
+            this.progress = false
+            console.log(error)
+          })
+      }
+    },
+    reset() {
+      window.location.reload()
+    },
+    initPage() {
+      this.listCount = this.DataNumbers.length
+      if (this.listCount < this.pageSize) {
+        this.historyList = this.DataNumbers
+      } else {
+        this.historyList = this.DataNumbers.slice(0, this.pageSize)
+      }
+    },
+    Updatepage(pageIndex) {
+      let start = (pageIndex - 1) * this.pageSize
+      let end = pageIndex * this.pageSize
+      this.historyList = this.DataNumbers.slice(start, end)
+      this.page = pageIndex
     },
   },
 }
@@ -157,14 +264,14 @@ export default {
     }
     .content {
       width: 100%;
-      padding: 0 1.5rem;
-
+      padding: 0 1rem;
       .input {
         margin: 1rem 0;
         display: flex;
         flex-direction: column;
 
-        .input-otp,.select {
+        .input-otp,
+        .select {
           padding: 0.5rem 0;
         }
       }
@@ -210,6 +317,16 @@ export default {
           font-weight: 500;
           color: $black;
         }
+      }
+    }
+
+    .content {
+      width: 100%;
+      padding: 0 5.5rem;
+      text-align: center;
+
+      .pagination {
+        padding: 1rem 0;
       }
     }
   }

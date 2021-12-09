@@ -2,6 +2,7 @@ export const state = () => ({
   token: null,
   userProfile: {},
   msgErrors: '',
+  url_page:null
 })
 
 export const getters = {
@@ -66,22 +67,7 @@ export const actions = {
             this.$cookies.set('access_token', response.accessToken)
             this.$cookies.set('refresh_token', response.refreshToken) // ເກັບ Token ໄວ້ໃນ Localstorage ເພື່ອຈະນຳໄປໃຊ້ຂໍຂໍ້ມູນ
             context.commit('AdminSigIn', response.accessToken)
-            // context.commit('setUserProfile', response.data.authUser.roleUser)
-
-            // localStorage.setItem(
-            //   'user_profile',
-            //   JSON.stringify(response.data.authUser.roleUser)
-            // )
-            // this.$axios.defaults.headers.common['Authorization'] = 'Bearer ' + token;
-            this.$router.push({ name: 'Home' })
-            // setTimeout(() => {
-            //   window.location.reload()
-            // }, 3000)
-          } else {
-            // context.commit('error_msg_login', response.data.msg);
-            // setTimeout(() => {
-            //    context.commit('error_msg_login', '');
-            // }, 3000);
+            this.$router.push({name:'Home'})
           }
         })
         .catch((error) => {

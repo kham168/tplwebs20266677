@@ -27,7 +27,11 @@ export default {
 
   methods: {
     OpenChat(){
-      this.$store.commit('SET_CHATAPP');
+      if(this.$store.getters['user/isAuth']){
+         this.$store.commit('SET_CHATAPP');
+      }else{
+        this.$router.push({name:'LoginForm-login'})
+      }
     }
   },
 }

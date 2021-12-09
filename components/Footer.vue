@@ -13,7 +13,12 @@
                   <h3>{{ $t('Footer.slogan') }}</h3>
                 </div>
                 <div class="follow-us">
-                  <v-btn icon class="follow">
+                  <v-btn
+                    icon
+                    class="follow"
+                    href="https://www.facebook.com/TPLUSLAO"
+                    target="_blank"
+                  >
                     <v-icon size="15">fab fa-facebook-f</v-icon>
                   </v-btn>
                   <v-btn icon class="follow">
@@ -27,40 +32,52 @@
             </v-col>
             <v-col cols="12" lg="6" xl="6" md="6" sm="12">
               <v-row>
-                <v-col v-for="(item,i) in $t('Footer.footerMenu')" :key="i" cols="12" sm="12" md="4" xl="4" lg="4">
+                <v-col
+                  v-for="(item, i) in $t('Footer.footerMenu')"
+                  :key="i"
+                  cols="12"
+                  sm="12"
+                  md="4"
+                  xl="4"
+                  lg="4"
+                >
                   <div class="service menu-container">
-                <h3>{{item.title}}</h3>
-                <div class="menu-item">
-                  <router-link :to="{name:list.to}" v-for="(list,i) in item.menu" :key="i">
-                    <span>{{list.text}}</span>
-                  </router-link>
-                </div>
-              </div>
+                    <h3>{{ item.title }}</h3>
+                    <div class="menu-item">
+                      <router-link
+                        :to="{ name: list.to }"
+                        v-for="(list, i) in item.menu"
+                        :key="i"
+                      >
+                        <span>{{ list.text }}</span>
+                      </router-link>
+                    </div>
+                  </div>
                 </v-col>
                 <v-col cols="12" sm="12" md="4" xl="4" lg="4">
-                    <div class="menu-container">
-                      <h3>{{$t('Footer.contact')}}</h3>
-                      <div class="menu-item">
-                        <router-link :to="{name:'Help'}">
-                         <span>{{$t('Footer.contact')}}</span>
-                        </router-link>
-                      </div>
-                       <div class="menu-item">
-                         <span>{{dataInfo.email}}</span>
-                      </div>
-                       <div class="menu-item">
-                         <span>{{dataInfo.facebook}}</span>
-                      </div>
-                      <div class="menu-item">
-                         <span>Tel {{dataInfo.phone}}</span>
-                      </div>
-                       <div class="menu-item" v-if="$store.state.locale =='la'">
-                         <span>{{dataInfo.address}}</span>
-                      </div>
-                       <div class="menu-item" v-else>
-                         <span>{{dataInfo.address}}</span>
-                      </div>
+                  <div class="menu-container">
+                    <h3>{{ $t('Footer.contact') }}</h3>
+                    <div class="menu-item">
+                      <router-link :to="{ name: 'Help' }">
+                        <span>{{ $t('Footer.contact') }}</span>
+                      </router-link>
                     </div>
+                    <div class="menu-item">
+                      <span>{{ dataInfo.email }}</span>
+                    </div>
+                    <div class="menu-item">
+                      <span>{{ dataInfo.facebook }}</span>
+                    </div>
+                    <div class="menu-item">
+                      <span>Tel {{ dataInfo.phone }}</span>
+                    </div>
+                    <div class="menu-item" v-if="$store.state.locale == 'la'">
+                      <span>{{ dataInfo.address }}</span>
+                    </div>
+                    <div class="menu-item" v-else>
+                      <span>{{ tranInfo.address }}</span>
+                    </div>
+                  </div>
                 </v-col>
               </v-row>
             </v-col>
@@ -102,7 +119,7 @@
                 </div>
                 <div class="policy">
                   <router-link to="#">
-                    <span>{{$t('Footer.policy')}}</span>
+                    <span>{{ $t('Footer.policy') }}</span>
                   </router-link>
                 </div>
               </div>
@@ -120,29 +137,38 @@ export default {
 
   data() {
     return {
-      dataInfo:{}
+      dataInfo: {},
+      tranInfo: {},
     }
   },
   created() {
-    this.fatchInfo();
+    this.fatchInfo()
   },
-  
+
   mounted() {},
 
   methods: {
-  async  fatchInfo(){
-       await this.$axios.get('siteInfo').then((res)=>{
-         if(res.status == 200){
-            if(this.$store.state.locale == 'la'){
-               this.dataInfo = res.data.data[0];
-            }else{
-               this.dataInfo = res.data.data[0].SiteInfoTrans[0];
-            }
-         }
-       }).catch((error)=>{
-         console.log('error',error);
-       })
-    }
+    async fatchInfo() {
+      await this.$axios
+        .get(`siteInfo`)
+        .then((res) => {
+          if (res.status == 200) {
+            const data = res.data.data.map((item,i) => item)
+            this.dataInfo = Object.assign({}, data[0])
+            this.$store.dispatch({
+              type: 'set_webLogo',
+              img: this.dataInfo.websiteLogo,
+            })
+            const datatran = data.map(
+              (item, i) => item.SiteInfoTrans[i]
+            )
+            this.tranInfo = datatran[0]
+          }
+        })
+        .catch((error) => {
+          console.log('error', error)
+        })
+    },
   },
 }
 </script>
@@ -196,19 +222,18 @@ export default {
         flex-direction: column;
         gap: 1rem;
         margin: 0.5rem 0;
-         span{
-           font-size: 14px;
-           font-weight: 500;
-           transition: 0.3s ease;
-           color: $black;
+        span {
+          font-size: 14px;
+          font-weight: 500;
+          transition: 0.3s ease;
+          color: $black;
 
-           &:hover{
-             color: $white;
-           }
-         }
+          &:hover {
+            color: $white;
+          }
+        }
       }
     }
-
 
     .download-app {
       width: 100%;
@@ -279,7 +304,7 @@ export default {
               color: $black;
               margin: 0 1rem;
               cursor: pointer;
-              transition: .3s ease;
+              transition: 0.3s ease;
 
               &:hover {
                 color: $white;
@@ -292,32 +317,32 @@ export default {
   }
 }
 
-@media (max-width:768px) {
-  .footer-container{
-    .footer-content{
+@media (max-width: 768px) {
+  .footer-container {
+    .footer-content {
       width: 100%;
-      .info-content{
+      .info-content {
         text-align: left;
       }
 
-      .download-app{
+      .download-app {
         display: flex;
         justify-content: flex-start;
         align-items: flex-start;
         margin: 0;
         padding: 0;
-        
-        .content{
+
+        .content {
           display: flex;
           justify-content: flex-start;
           align-items: flex-start;
         }
       }
 
-      .bottom-content{
-        .f-container{
+      .bottom-content {
+        .f-container {
           width: 100%;
-          .content{
+          .content {
             justify-content: center;
           }
         }

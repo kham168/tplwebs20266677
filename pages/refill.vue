@@ -17,6 +17,7 @@ import Tabs from '@/components/Tab.vue'
 
 export default {
   name: 'Index',
+  middleware:['auth'],
   components: {
     Carousel,
     Tabs,

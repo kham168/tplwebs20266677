@@ -1,10 +1,10 @@
 <template>
     <div id="Tab-menu">
        <v-tabs
-           v-model="model"
            centered
+           v-model="tab"
        >
-        <v-tab v-for="(tab , i) in tabs" :key="i">
+        <v-tab v-for="(tab , i) in tabs" :key="i" >
            <NuxtLink :to="({name:tab.to})">
                {{tab.text}}
            </NuxtLink>
@@ -22,12 +22,11 @@ export default {
     props:['tabs'],
     data() {
         return {
-           model: this.$route.matched,
+            tab:this.$route.name,
         };
     },
 
     mounted() {
-        console.log('model:'+this.model);
     },
 
     methods: {

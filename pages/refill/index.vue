@@ -74,11 +74,6 @@
         </div>
       </div>
     </div>
-    <div class="refill-history">
-        <h3>{{$t('Refill.content.history')}}</h3>
-      <div class="table-content"></div>
-      <Empty />
-    </div>
   </div>
 </template>
 
@@ -154,5 +149,12 @@ export default {
   }
 }
 
+@media (max-width:768px) {
+  .container{
+    .refill-content{
+      width: 100%;
+    }
+  }
+}
 
 </style>

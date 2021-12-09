@@ -38,7 +38,13 @@
                 <p>
                   {{ $t('Help.contact.social') }}
                 </p>
-                <v-btn fab small class="mx-1">
+                <v-btn
+                  fab
+                  small
+                  class="mx-1"
+                  href="https://www.facebook.com/TPLUSLAO"
+                  target="_blank"
+                >
                   <v-icon>fab fa-facebook-f</v-icon>
                 </v-btn>
                 <v-btn fab small class="mx-1">
@@ -85,7 +91,7 @@
         </v-col>
       </v-row>
     </section>
-    <div class="header">
+    <!-- <div class="header">
       <h3>{{ $t('Help.contact.faq') }}</h3>
     </div>
     <section class="FAQ">
@@ -108,7 +114,7 @@
           </v-list>
         </v-col>
       </v-row>
-    </section>
+    </section> -->
     <div class="header">
       <h3>{{ $t('Help.contactForm.title') }}</h3>
     </div>
@@ -126,7 +132,10 @@
             :label="$t('Help.contactForm.email')"
             outlined
             required
-            :rules="[$validator.simpleValid($t('Validator.require')),$validator.emailValid($t('Validator.email'))]"
+            :rules="[
+              $validator.simpleValid($t('Validator.require')),
+              $validator.emailValid($t('Validator.email')),
+            ]"
             v-model="DataContact.email"
           ></v-text-field>
           <v-text-field
@@ -145,16 +154,22 @@
           ></v-textarea>
         </v-form>
         <div class="action">
-          <v-btn @click.prevent="SendQuestion" :disabled="!valid" :loading="btnSending" color="success">{{ $t('Help.contactForm.button') }}</v-btn>
+          <v-btn
+            @click.prevent="SendQuestion"
+            :disabled="!valid"
+            :loading="btnSending"
+            color="success"
+            >{{ $t('Help.contactForm.button') }}</v-btn
+          >
         </div>
       </div>
     </section>
-    <section class="location">
+    <!-- <section class="location">
       <v-row justify="center">
         <v-col cols="12">
           <v-row>
             <v-col cols="12" sm="12" md="6" xl="6" lg="6">
-              <h2>{{ $t('Help.contact.locationTitle') }}</h2>
+              <h3>{{ $t('Help.contact.locationTitle') }}</h3>
               <p class="my-2">
                 {{ $t('Help.contact.location') }}
               </p>
@@ -171,7 +186,7 @@
           </v-row>
         </v-col>
       </v-row>
-    </section>
+    </section> -->
   </div>
 </template>
 
@@ -183,8 +198,8 @@ export default {
   data() {
     return {
       active: false,
-      valid:true,
-      btnSending:false,
+      valid: true,
+      btnSending: false,
       FAQ: [
         {
           title: 'ຄຳຖາມ',
@@ -207,48 +222,51 @@ export default {
             'ອັດຕາ​ການ​ເຕີບ​ໂຕທາງ​ເສດຖະກິດ​ຂອງ​ນະຄອນຫຼວງ​ວຽງ​ຈັນ​ໃນ​ປີ 2021 ຈະ​ຕ່ຳ​ກວ່າ​ຄາດ​ໝາຍ ຍ້ອນຜົນກະທົບຈາກການລະບາດຂອງໄວ​ຣັ​ສໂຄວິດ-19 ແລະການຂາດດຸນການຄ້າ ຕ່າງປະເທດເພີ່ມຂຶ້ນ. ຊົງລິດ​ໂພນ​ເງິນ ມີ​ລາຍ​ງານ​ເລື້ອງນີ້​ມາ​ສະ​ເໜີ​ທ່ານ​ຈາກ​ບາງກອກ',
         },
       ],
-      DataContact:{
-        name:"",
-        email:"",
-        title:"",
-        description:""
-      }
+      DataContact: {
+        name: '',
+        email: '',
+        title: '',
+        description: '',
+      },
     }
   },
 
   mounted() {},
 
   methods: {
-     ...mapActions({
-      success:'modal/setSuccess',
-       warning:'modal/setWarning',
-       error:'modal/setError'
+    ...mapActions({
+      success: 'modal/setSuccess',
+      warning: 'modal/setWarning',
+      error: 'modal/setError',
     }),
-   async SendQuestion(){
-     this.$refs.form.validate();
-     this.btnSending = true;
-      if(this.DataContact){
-        await this.$axios.post('contact',{
-          name:this.DataContact.name,
-          email:this.DataContact.email,
-          title:this.DataContact.title,
-          description:this.DataContact.description
-        }).then((res)=>{
-          if(res.status == 200){
-            this.success(this.$t('Notific.success'))
-            this.$refs.form.reset();
-          }
-          this.btnSending=false;
-        }).catch((error)=>{
-           this.btnSending=false;
-          if(error.response.status == 422){
-             this.warning(this.$t('Notific.warning'))
-          }else{
-             this.error(this.$t('Notific.error'))
-          }
-        })
+    async SendQuestion() {
+      this.$refs.form.validate()
+      this.btnSending = true
+      if (this.DataContact) {
+        await this.$axios
+          .post('contact', {
+            name: this.DataContact.name,
+            email: this.DataContact.email,
+            title: this.DataContact.title,
+            description: this.DataContact.description,
+          })
+          .then((res) => {
+            if (res.status == 200) {
+              this.success(this.$t('Notific.success'))
+              this.$refs.form.reset()
+            }
+            this.btnSending = false
+          })
+          .catch((error) => {
+            this.btnSending = false
+            if (error.response.status == 422) {
+              this.warning(this.$t('Notific.warning'))
+            } else {
+              this.error(this.$t('Notific.error'))
+            }
+          })
       }
-    }
+    },
   },
 }
 </script>
@@ -361,6 +379,25 @@ export default {
   .image {
     width: 30%;
     margin: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .form {
+    .container {
+      width: 100%;
+    }
+  }
+
+  .v-application .text-center {
+    text-align: center !important;
+    font-size: 18px;
+  }
+
+  .header {
+    h3 {
+      font-size: 18px;
+    }
   }
 }
 </style>

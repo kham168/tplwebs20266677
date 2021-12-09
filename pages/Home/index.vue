@@ -1,27 +1,31 @@
 <template>
   <div id="Home-page">
-
     <!-- Banner -->
-    <div class="sectionItem home-container">
-      <Banner :Banner="Listitem" />
+    <div class="sectionItem home-container" :style="{ order: topping.banner }">
+      <Banner />
     </div>
-   <!-- end -->
+    <!-- end -->
 
-   <!-- Main Menu -->
-    <section class="sectionItem menu-card">
+    <!-- Main Menu -->
+    <section class="sectionItem menu-card" :style="{ order: topping.mainmenu }">
       <div class="menu-content">
         <CardMenu :items="item" v-for="(item, i) in $t('MainMenu')" :key="i" />
       </div>
     </section>
     <!-- end -->
-    
+
     <!-- Package -->
-    <section class="sectionItem package-section">
+    <section
+      class="sectionItem package-section"
+      :style="{ order: topping.package }"
+    >
       <div class="title">
-        <h3 class="text-title">{{$t('Main.package.title')}}</h3>
-       <router-link :to="{name:'packages'}">
-         <span class="show-all">{{$t('More.more')}} <i class="far fa-angle-right"></i></span>
-       </router-link>
+        <h3 class="text-title">{{ $t('Main.package.title') }}</h3>
+        <router-link :to="{ name: 'packages' }">
+          <span class="show-all"
+            >{{ $t('More.more') }} <i class="far fa-angle-right"></i
+          ></span>
+        </router-link>
       </div>
       <div class="package-content">
         <v-row>
@@ -41,26 +45,31 @@
       </div>
     </section>
     <!-- end -->
-  <section class="sectionItem Sim-Card">
+    <!-- <section class="sectionItem Sim-Card">
       <div class="title">
         <h3 class="text-title">{{$t('Main.simcard.title')}}</h3>
       </div>
       <div class="package-content">
        <SIMCard :ImageList="ImageList"/>
       </div>
-    </section>
+    </section> -->
     <!-- Activity -->
-    <section class="sectionItem activity-section">
+    <section
+      class="sectionItem activity-section"
+      :style="{ order: topping.activity }"
+    >
       <div class="title">
-        <h3 class="text-title">{{$t('Main.activity.title')}}</h3>
-        <router-link :to="{name:'Activity'}">
-         <span class="show-all">{{$t('More.more')}} <i class="far fa-angle-right"></i></span>
-       </router-link>
+        <h3 class="text-title">{{ $t('Main.activity.title') }}</h3>
+        <router-link :to="{ name: 'Activity' }">
+          <span class="show-all"
+            >{{ $t('More.more') }} <i class="far fa-angle-right"></i
+          ></span>
+        </router-link>
       </div>
       <div class="activity-content">
         <v-row>
           <v-col
-            v-for="(item, i) in Activity"
+            v-for="(item, i) in DataActivity"
             :key="i"
             cols="12"
             xs="6"
@@ -69,24 +78,29 @@
             xl="3"
             lg="3"
           >
-            <Activity :listItem="item" />
+            <Activity :listItem="item[i]" />
           </v-col>
         </v-row>
       </div>
     </section>
     <!--end-->
-     <!-- Promotions -->
-    <section class="sectionItem promotion">
+    <!-- Promotions -->
+    <section
+      class="sectionItem promotion"
+      :style="{ order: topping.promotion }"
+    >
       <div class="title">
-        <h3 class="text-title">{{$t('Main.promotion')}}</h3>
-        <router-link :to="{name:'Activity'}">
-         <span class="show-all">{{$t('More.more')}} <i class="far fa-angle-right"></i></span>
-       </router-link>
+        <h3 class="text-title">{{ $t('Main.promotion') }}</h3>
+        <router-link :to="{ name: 'Activity' }">
+          <span class="show-all"
+            >{{ $t('More.more') }} <i class="far fa-angle-right"></i
+          ></span>
+        </router-link>
       </div>
       <div class="activity-content">
         <v-row>
           <v-col
-            v-for="(item, i) in Activity"
+            v-for="(item, i) in DataPromotions"
             :key="i"
             cols="12"
             xs="6"
@@ -102,8 +116,8 @@
     </section>
     <!--end-->
 
-    <section class="chat-button">
-     <Chatbutton/>
+    <section class="chat-button" style="order: 6">
+      <Chatbutton />
     </section>
   </div>
 </template>
@@ -112,98 +126,108 @@
 import Banner from '../../components/mainCarousel.vue'
 import CardMenu from '@/components/Cards/CardMenu.vue'
 import Packages from '@/components/Cards/Package.vue'
-import SIMCard from '@/components/Cards/SIMCard.vue'
+// import SIMCard from '@/components/Cards/SIMCard.vue'
 import Activity from '@/components/Cards/Activity.vue'
-import Chatbutton from "../../components/Chat/buttonChat.vue"
+import Chatbutton from '../../components/Chat/buttonChat.vue'
+import { mapActions } from 'vuex'
 export default {
   name: 'Home',
   components: {
     Banner,
     CardMenu,
     Packages,
-    SIMCard,
+    // SIMCard,
     Activity,
-    Chatbutton
+    Chatbutton,
   },
   layout: 'public',
   data() {
     return {
-      Listitem: [
-        {
-          src: 'banner',
-        },
-        {
-          src: 'banner2',
-        },
-      ],
       Packages: [
         {
           src: 'package1',
           title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          to:'subscribe-slug'
+          to: 'subscribe-slug',
         },
         {
           src: 'package2',
           title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-            to:'subscribe-slug'
+          to: 'subscribe-slug',
         },
         {
           src: 'package3',
           title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-            to:'subscribe-slug'
+          to: 'subscribe-slug',
         },
         {
           src: 'package1',
           title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-            to:'subscribe-slug'
+          to: 'subscribe-slug',
         },
       ],
-      Activity: [
-        {
-          src: 'News1',
-          title: '🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�',
-        },
-        {
-          src: 'News1',
-          title:
-            '🔥🔥🔥 ພ້ອມກັນແລ້ວຫຼືຍັງ 🔥🔥🔥ໃຜຈະເປັນອັນດັບ1 ຂອງປະເທດແລະກາຍເປນນັກກິລາທີມຊາດ',
-        },
-        {
-          src: 'News1',
-          title:
-            '⚡ TPLUS Tiktok Challenge ⚡ແຈກບັດຕື່ມເງິນ50,000ກີບ 10ລາງວັນ✨',
-        },
-        {
-          src: 'News1',
-          title: '🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�',
-        },
-      ],
-      ImageList: [
-        {
-          src: 'News1',
-        },
-        {
-          src: 'News2',
-        },
-        {
-          src: 'News3',
-        },
-        {
-          src: 'News2',
-        },
-      ],
+      topping: {
+        banner: 1,
+        mainmenu: 2,
+        package: 3,
+        activity: 4,
+        promotion: 5,
+      },
+      DataPackages: [],
+      DataActivity: [],
+      DataPromotions: [],
+      DataHome:[]
     }
   },
-
-  mounted() {},
-
-  methods: {},
+  created() {
+    this.fatchHomeData()
+  },
+  mounted() {
+   
+  },
+  methods: {
+    ...mapActions({
+      success: 'modal/setSuccess',
+      warning: 'modal/setWarning',
+      error: 'modal/setError',
+    }),
+    async fatchHomeData() {
+      await this.$axios
+        .get('home')
+        .then((res) => {
+          if (res.status == 200) {
+            var data = res.data.data
+            this.DataHome = data;
+            this.getActivity();
+            this.getPromotion();
+          }
+        })
+        .catch((error) => {
+          console.log(error)
+          this.error(this.$t('Notific.error') + '' + error.response.status)
+        })
+    },
+    getActivity(){
+      const acivity = this.DataHome.filter((item) => item.activities)
+       if(this.$store.getters.locale == 'en'){
+          this.DataActivity = acivity.map((item,i) => item.activities[i].PostTypesTrans)
+       }else{
+          this.DataActivity = acivity.map((item) => item.activities)
+       }
+     
+    },
+    getPromotion(){
+    const promotion = this.DataHome.filter((item) => item.promotions)
+    if(this.$store.getters.locale =='en'){
+      this.DataPromotions = promotion.map((item, i) => item.promotions[i].PostTypesTrans[i])
+    }else{
+       this.DataPromotions = promotion.map((item,i) => item.promotions.Posts[i])
+    }
+    }
+  },
 }
 </script>
 
 <style lang="scss" scoped>
-
-
 // ************* topping ************
 
 #Home-page {
@@ -270,7 +294,7 @@ export default {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding:0;
+    padding: 0;
   }
   .activity-content {
     width: 100%;
@@ -286,14 +310,14 @@ export default {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding:0;
+    padding: 0;
   }
   .activity-content {
     width: 100%;
     padding: 1rem 0;
   }
 }
-.Sim-Card{
+.Sim-Card {
   width: 100%;
   background-color: $gray-light;
   .title {
@@ -308,10 +332,9 @@ export default {
   }
 }
 
-.text-title{
+.text-title {
   font-size: 20px;
   font-weight: 500;
   color: $black;
 }
-
 </style>

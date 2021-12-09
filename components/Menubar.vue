@@ -2,7 +2,7 @@
   <div id="menu-bar">
     <div class="dropdown" v-for="(item, i) in Menubar" :key="i">
       <button class="btn-drop">
-        <span>{{ item.header }}</span>
+        <span class="nav-bar-menu">{{ item.header }}</span>
         <v-icon class="fa-chevron-down">far fa-chevron-down</v-icon>
       </button>
       <div class="dropdown-content">
@@ -29,7 +29,7 @@
             <v-list class="d-flex justify-center">
               <v-list-item>
                 <v-avatar size="45" color="red" tile class="ma-1">
-                  <img src="../assets/images/logo.png" alt="logo-menubar" />
+                  <img :src="$store.getters.Logo" alt="logo-menubar" />
                 </v-avatar>
               </v-list-item>
             </v-list>

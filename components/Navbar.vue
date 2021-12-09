@@ -4,7 +4,7 @@
       <!-- logo section -->
       <router-link to="/Home">
         <v-avatar size="40" color="yellow" tile>
-          <img src="../assets/images/logo.png" alt="logo" />
+          <img :src="$store.getters.Logo" alt="logo" />
         </v-avatar>
       </router-link>
       <!-- end -->
@@ -22,7 +22,7 @@
       <!-- end -->
 
       <!-- Bussiness -->
-      <router-link :to="{ name: 'Bussiness' }">
+      <router-link :to="{ name: 'Tplus-About-Us' }">
         <span class="nav-menu-bar">{{ $t('Menubar.nav-menu.bussiness') }}</span>
       </router-link>
       <!-- end -->
@@ -119,16 +119,10 @@
     </v-app-bar>
 
     <!-- ****** responsive ******* -->
-
     <v-app-bar fixed app flat class="hidden-md-and-up">
       <v-btn icon @click="model = !model">
         <v-icon>far fa-bars</v-icon>
       </v-btn>
-      <router-link to="/">
-        <v-avatar size="40" color="yellow" tile>
-          <img src="../assets/images/logo.png" alt="logo" />
-        </v-avatar>
-      </router-link>
       <v-spacer />
       <v-btn icon>
         <v-icon size="20">far fa-search</v-icon>
@@ -171,6 +165,13 @@
       width="50%"
       class="hidden-md-and-up"
     >
+     <v-list flat>
+        <nuxt-link to="/Home" class="mx-7">
+          <v-icon class="mr-3">fas fa-home</v-icon>
+          <span>Home</span>
+        </nuxt-link>
+     </v-list>
+     <v-divider></v-divider>
       <v-list dense flat>
         <v-list-group
           :value="false"
@@ -210,7 +211,7 @@
         <v-list-item>
           <v-list-item-title>
             <!-- Bussiness -->
-            <router-link :to="{ name: 'Bussiness' }">
+            <router-link :to="{ name: 'Tplus-About-Us' }">
               <span class="nav-menu-bar">{{
                 $t('Menubar.nav-menu.bussiness')
               }}</span>
@@ -231,14 +232,18 @@
       <v-divider></v-divider>
       <v-list flat>
         <v-list-item>
-           <!-- Login -->
-      <nuxt-link
-        v-if="$store.getters['user/LoggedIn'] == false"
-        to="/LoginForm/login"
-        class="btn-login"
-        >{{ $t('Menubar.nav-menu.sign in') }}</nuxt-link
-      >
-      <!-- end -->
+          <!-- Login -->
+          <nuxt-link
+            v-if="$store.getters['user/LoggedIn'] == false"
+            to="/LoginForm/login"
+            class="btn-login"
+            >{{ $t('Menubar.nav-menu.sign in') }}</nuxt-link
+          >
+          <!-- end -->
+          <v-btn color="success" @click="Loggout" text v-else>
+            <v-icon class="mr-3">fal fa-sign-out</v-icon>
+            {{ $t('AboutMe.logout') }}
+          </v-btn>
         </v-list-item>
       </v-list>
     </v-navigation-drawer>
@@ -307,7 +312,7 @@ element.style {
   font-size: 14px;
   text-transform: none;
   letter-spacing: 0;
-  font-weight: 400;
+  font-weight: 500;
   text-decoration: none;
 }
 .v-application a {
@@ -317,7 +322,8 @@ element.style {
 }
 
 a.btn-login {
-  font-size: 0.9rem;
+  font-size: 14px;
+  font-weight: 500;
   color: $black;
 }
 </style>

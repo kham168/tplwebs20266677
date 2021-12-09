@@ -9,7 +9,7 @@
       "sign in":"SIGN IN",
       "translate":"Translate",
       "new-activity":"News",
-      "bussiness":"Bussiness"
+      "bussiness":"About Us"
     },
     "Packages":[
      {"header":"Packages",
@@ -75,20 +75,14 @@
             { "menu": "Music Box" },
             { "menu": "Miss call alert" }
           ]
-        },
-        {
-          "text": "Find Jobs",
-          "mymenu": [
-            { "menu": "Work with us","to":"FindJobs"}
-          ]
         }
       ]
     }
     ]
   },
   "MainMenu":[
-    {"text":"Recharge","icon":"fas fa-phone-alt","to":"RefillNumber/refill"},
-    {"text":"New phone number","icon":"fas fa-sim-card","to":"newNumber-SIM"},
+    {"text":"Recharge","icon":"fas fa-phone-alt","to":"refill"},
+    {"text":"phone number","icon":"fas fa-sim-card","to":"newNumber-SIM"},
     {"text":"Packages","icon":"fas fa-gift","to":"packages"},
     {"text":"Pay the games","icon":"fas fa-gamepad-alt","to":"Games"},
     { "text": "Promotion" ,"icon":"far fa-calendar-star","to":"Activity"}
@@ -168,14 +162,13 @@
         {"text":"Refill Money","to":"refill"},
         {"text":"Packages","to":"packages"},
         {"text":"New Number","to":"newNumber-SIM"},
-        {"text":"Fill the Game","to":"Games"},
+        {"text":"Fill the Game","to":"https://www.codashop.com/lo-la/"},
         {"text":"Call Abroad service","to":"CallAbroad"}
       ]},
       {"title":"About Us",
         "menu":[
-          {"text":"History","to":""},
-          {"text":"Product","to":"newNumber-SIM"},
-          {"text":"Work with us","to":"FindJobs"}
+          {"text":"History","to":"Tplus-About-Us"},
+          {"text":"Product","to":"newNumber-SIM"}
         ]}
       
     ]
@@ -183,14 +176,17 @@
   "Validator":{
     "require":"Please enter information",
     "email":"Email must be valid",
-    "password":"Password must contain at least lowercase letter, one number, a special character and one uppercase letter"
+    "password":"Password must contain at least lowercase letter, one number, a special character and one uppercase letter",
+    "allowPolicy":"You must agree to continue"
   },
   "Notific":{
     "success":"Completed",
     "warning":"Please check again",
     "error":"Not completed",
     "logged":"You have successfully logged in",
-    "logout":"You have successfully logged out"
+    "logout":"You have successfully logged out",
+    "preorderSucc":"Booking completed",
+    "preorderErr":"Booking not completed"
   },
   "More":{
     "more":"Show all"
@@ -244,9 +240,17 @@
     "type":"Type Of number",
     "reset":"Reset",
     "simAll":"All SIM Cards",
+    "simCard":"Phone Number",
+    "buySIM":{
+      "title":"Enter information to booking a SIM card.",
+      "number":"Your Booking number",
+      "name":"Your name",
+      "submit":"Submit",
+       "cancel":"Cancel"
+   },
     "typeNumber":[
-     {"text":"Prepaid","to":"newNumber-SIM"},
-      {"text":"Postpaid","to":"newNumber-SIM-excusive"}
+     {"text":"General SIM","to":"newNumber-SIM"},
+      {"text":"Nice SIM","to":"newNumber-SIM-excusive"}
     ]
   },
   "Apply":{

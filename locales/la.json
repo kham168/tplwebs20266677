@@ -9,7 +9,7 @@
       "sign in": "ເຂົ້າສູ່ລະບົບ",
       "translate": "ເລືອກພາສາ",
       "new-activity": "ຂ່າວສານ",
-      "bussiness": "ສຳລັບອົງກອນ"
+      "bussiness": "ກ່ຽວກັບອົງກອນ"
     },
     "Packages": [
       {
@@ -81,12 +81,6 @@
               { "menu": "Music Box" },
               { "menu": "Miss call alert" }
             ]
-          },
-          {
-            "text": "ສະໝັກວຽກ",
-            "mymenu": [
-              { "menu": "ຮ່ວມວຽກກັບພວກເຮົາ","to":"FindJobs"}
-            ]
           }
         ]
       }
@@ -105,7 +99,7 @@
     { "text": "ເຕີມມູນຄ່າໂທ","icon":"fas fa-phone-alt","to":"refill" },
     { "text": "ເບີງາມ" ,"icon":"fas fa-sim-card","to":"newNumber-SIM"},
     { "text": "ແພັກເກັດ" ,"icon":"fas fa-gift","to":"packages"},
-    { "text": "ເຕີມເກມ" ,"icon":"fas fa-gamepad-alt","to":"Games"},
+    { "text": "ເຕີມເກມ" ,"icon":"fas fa-gamepad-alt","href":"https://www.codashop.com/lo-la/"},
     { "text": "ໂປຣໂມຊັ້ນ" ,"icon":"far fa-calendar-star","to":"Activity"}
   ],
   "Packages":{
@@ -181,9 +175,8 @@
       ]},
       {"title":"ກ່ຽວກັບພວກເຮົາ",
         "menu":[
-          {"text":"ຄວາມເປັນມາ","to":""},
-          {"text":"ຜະລິດຕະພັນ","to":"newNumber-SIM"},
-          {"text":"ຮ່ວມງານກັບເຮົາ","to":"FindJobs"}
+          {"text":"ຄວາມເປັນມາ","to":"Tplus-About-Us"},
+          {"text":"ຜະລິດຕະພັນ","to":"newNumber-SIM"}
         ]}
       
     ]
@@ -191,14 +184,17 @@
   "Validator":{
     "require":"ກະລຸນາປ້ອນຂໍ້ມູນ",
     "email":"ອີເມວຕ້ອງຖືກຕ້ອງ",
-    "password":"ລະຫັດຜ່ານຕ້ອງມີຕົວພິມນ້ອຍຢ່າງໜ້ອຍໜຶ່ງຕົວເລກ, ຕົວອັກສອນພິເສດ ແລະ ຕົວອັກສອນຕົວພິມໃຫຍ່ໜຶ່ງຕົວ"
+    "password":"ລະຫັດຜ່ານຕ້ອງມີຕົວພິມນ້ອຍຢ່າງໜ້ອຍໜຶ່ງຕົວເລກ, ຕົວອັກສອນພິເສດ ແລະ ຕົວອັກສອນຕົວພິມໃຫຍ່ໜຶ່ງຕົວ",
+    "allowPolicy":"ທ່ານຕ້ອງຍອມຮັບຂໍ້ຕົກລົງຈື່ງສາມາດດຳເນີນການຕໍ່"
   },
   "Notific":{
     "success":"ສຳເລັດແລ້ວ",
     "warning":"ກະລຸນາກວດສອບຄືນໃໝ່",
     "error":"ບໍ່ສຳເລັດ",
     "logged":"ທ່ານເຂົ້າສູ່ລະບົບສຳເລັດ",
-    "logout":"ທ່ານອອກຈາກລະບົບສຳເລັດ"
+    "logout":"ທ່ານອອກຈາກລະບົບສຳເລັດ",
+    "preorderSucc":"ສັ່ງຈອງສຳແລ້ວ",
+    "preorderErr":"ສັ່ງຈອງບໍ່ສຳເລັດ"
   },
   "More":{
     "more":"ສະແດງທັງໝົດ"
@@ -252,9 +248,17 @@
     "type":"ລັກສະນະເບີງາມ",
     "reset":"ຣີເຊັດ",
     "simAll":"ເບີງາມທັງໝົດ",
+    "simCard":"ເບີໂທລະສັບ",
+    "buySIM":{
+       "title":"ປ້ອນຂໍ້ມູນຂອງທ່ານເພື່ອສັ່ງຈອງ SIM Card",
+       "number":"ເບີທີ່ທ່ານສັ່ງຈອງ",
+       "name":"ຊື່ຂອງທ່ານ",
+       "submit":"ສັ່ງຈອງ",
+       "cancel":"ຍົກເລີກ"
+    },
     "typeNumber":[
-      {"text":"ເບີເຕີມເງິນ","to":"newNumber-SIM"},
-      {"text":"ເບີລາຍເດືອນ","to":"newNumber-SIM-excusive"}
+      {"text":"ເບີທຳມະດາ","to":"newNumber-SIM"},
+      {"text":"ເບີງາມ","to":"newNumber-SIM-excusive"}
     ]
   },
   "Apply":{

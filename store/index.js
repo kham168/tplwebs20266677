@@ -15,12 +15,15 @@ export const state =()=>({
         package_detail:false,
         Chatapp:false,
         Chatbutton:false,
+        websignLogo:null,
     
 });
 
 export const getters ={
   locales: state => state.locales,
   locale : state => state.locale,
+  Logo: state => state.websignLogo,
+  activities : state => state.activity,
 }
 
 export const mutations ={
@@ -39,6 +42,9 @@ export const mutations ={
     SET_CHATAPP(state){
       state.Chatapp = !state.Chatapp
       state.Chatbutton = !state.Chatbutton
+    },
+    SET_LOGO(state,img){
+      state.websignLogo = img.img;
     }
 }
 
@@ -51,6 +57,12 @@ export const actions ={
       commit('user/AdminSigIn',null)
     }
   },
+  set_webLogo({commit},img){
+    if(img){
+      commit('SET_LOGO',img)
+    }
+  },
+  
 }
 
 export const strict = false

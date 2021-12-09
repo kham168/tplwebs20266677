@@ -13,6 +13,7 @@
               dense
               required
               :rules="[$validator.simpleValid($t('Validator.require'))]"
+              v-model="apply.Name"
             ></v-text-field>
             <v-text-field
               :label="$t('Apply.form.surname')"
@@ -20,6 +21,7 @@
               dense
               required
               :rules="[$validator.simpleValid($t('Validator.require'))]"
+              v-model="apply.Surname"
             ></v-text-field>
             <v-text-field
               :label="$t('Apply.form.phone')"
@@ -27,13 +29,16 @@
               dense
               required
               :rules="[$validator.simpleValid($t('Validator.require'))]"
+              v-model="apply.Tel"
+              type="number"
             ></v-text-field>
             <v-text-field
              :label="$t('Apply.form.email')"
               outlined
               dense
               required
-              :rules="[$validator.simpleValid($t('Validator.require'))]"
+              :rules="[$validator.simpleValid($t('Validator.require')),$validator.emailValid($t('Validator.email'))]"
+              v-model="apply.Email"
             ></v-text-field>
             <v-text-field
               :label="$t('Apply.form.position')"
@@ -55,11 +60,12 @@
               required
               v-model="apply.files"
               :rules="[$validator.simpleValid($t('Validator.require'))]"
+              accept="image/png, image/jpeg, pdf"
             ></v-file-input>
           </v-form>
           <div class="action">
               <v-btn @click="reset" color="success" text class="mx-2">{{$t('Apply.form.cancel')}}</v-btn>
-              <v-btn type="submit" @click="Submit" :disabled="!valid" color="success">{{$t('Apply.form.apply')}}</v-btn>
+              <v-btn :loading="btnSending" @click="Submit" :disabled="!valid" color="success">{{$t('Apply.form.apply')}}</v-btn>
           </div>
         </div>
       </div>
@@ -68,19 +74,22 @@
 </template>
 
 <script>
+import {mapActions} from 'vuex'
 export default {
   name: 'TplusNuxtProjectApply',
-  //middleware:['auth'],
+  middleware:['auth'],
   layout: 'public',
   data() {
     return {
         valid:true,
+        btnSending:false,
         apply:{
+            PostId:1,
+            PositionId:1,
             Name:null,
             Surname:null,
             Tel:null,
             Email:null,
-            Position:this.$route.params.apply,
             files:[],
         }
     }
@@ -89,11 +98,52 @@ export default {
   mounted() {},
 
   methods: {
+      ...mapActions({
+      success:'modal/setSuccess',
+       warning:'modal/setWarning',
+       error:'modal/setError'
+    }),
       Submit(){
+        console.log(this.apply.files.map(function(element){
+            return element
+        }));
           this.$refs.form.validate();
+          this.ApplyJob();
       },
       reset(){
        this.$refs.form.reset();
+      },
+
+    async  ApplyJob(){
+       this.btnSending = true;
+        await this.$axios.post('jobRecuit',{
+          postId:this.apply.PostId,
+          positionId:this.apply.PositionId,
+          name:this.apply.Name,
+          surName:this.apply.Surname,
+          email:this.apply.Email,
+          phone:this.apply.Tel,
+          avatar: this.apply.files.map(function(element){
+            return element
+          })
+        }).then((res)=>{
+          console.log(res);
+          if(res.status == 200){
+            this.success(this.$t('Notific.success'));
+            this.reset();
+            setTimeout(() => {
+              window.location.reload();
+            }, 3000);
+          }
+          this.btnSending = false;
+        }).catch((error)=>{
+          this.btnSending = false;
+          if(error.response.status == 422){
+            this.warning(this.$t('Notific.warning'));
+          }else{
+            this.error(this.$t('Notific.error'));
+          }
+        })
       }
   },
 }

@@ -1,7 +1,15 @@
 <template>
   <div id="card-menu">
     <div class="card">
-      <router-link :to="{name:items.to}">
+      <a :href="items.href" v-if="items.href" target="_blank">
+         <div class="card-icon">
+          <i :class="items.icon"></i>
+        </div>
+        <div class="card-text">
+          <h3>{{ items.text }}</h3>
+        </div>
+      </a>
+      <router-link :to="{name:items.to}" v-else>
         <div class="card-icon">
           <i :class="items.icon"></i>
         </div>
@@ -23,7 +31,11 @@ export default {
 
   mounted() {},
 
-  methods: {},
+  methods: {
+    NextTo(router){
+      console.log(router);
+    }
+  },
 }
 </script>
 
@@ -71,6 +83,7 @@ export default {
 
     h3 {
       font-size: 14px;
+      font-weight: 500;
       color: $black;
     }
   }

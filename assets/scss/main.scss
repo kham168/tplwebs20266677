@@ -46,10 +46,11 @@ section {
     padding: 1rem 0;
     position: relative;
     color: $black;
+    margin: 0 5px;
 
     span {
       font-size: 14px;
-      font-weight: normal;
+      font-weight: 500;
       font-style: normal;
     }
   }
@@ -153,6 +154,10 @@ section {
 //active menu
 .v-list-item-group .v-list-item--active {
   color: $primary-color !important;
+}
+
+.v-list-item .v-list-item__title, .v-list-item .v-list-item__subtitle {
+  line-height: 2;
 }
 
 // pagination

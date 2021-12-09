@@ -101,9 +101,15 @@ export default {
     }
   },
 
-  mounted() {},
+  mounted() {
+    console.log(this.$store.getters.activities);
+  },
 
-  methods: {},
+  methods: {
+   async fatchDataActivity(){
+        
+    }
+  },
 }
 </script>
 

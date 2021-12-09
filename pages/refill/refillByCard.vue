@@ -4,25 +4,17 @@
       <div class="form">
         <v-form ref="form" lazy-validation v-model="valid">
           <v-row>
-            <v-col cols="12" xs="12" sm="12" md="3" xl="3" lg="3">
-              <v-select
-                :items="items"
-                v-model="Selectitem"
-                outlined
-                dense
-                required
-                :rules="[$validator.simpleValid($t('Validator.require'))]"
-              ></v-select>
-            </v-col>
-            <v-col cols="12" xs="12" sm="12" md="9" xl="9" lg="9">
+            <v-col cols="12" xs="12" sm="12" md="12" xl="12" lg="12">
               <v-text-field
                 :label="$t('Login.phone')"
                 required
                 outlined
                 dense
                 :rules="[$validator.simpleValid($t('Validator.require'))]"
-                placeholder="0207xxxxxxx"
+                placeholder="207xxxxxxx"
                 type="number"
+                v-model="data.telaphone"
+                counter="10"
               ></v-text-field>
             </v-col>
           </v-row>
@@ -33,14 +25,22 @@
             dense
             :rules="[$validator.simpleValid($t('Validator.require'))]"
             type="number"
+            v-model="data.code"
+            counter="15"
           ></v-text-field>
           <v-checkbox
             :label="$t('Refill.content.policy')"
-            v-model="value"
+            v-model="allowPolicy"
+            :rules="[v => !!v || $t('Validator.allowPolicy')]"
           ></v-checkbox>
-          <v-btn @click="SubmitForm" :disabled="!valid" width="100%" color="success">{{
-            $t('Refill.content.button')
-          }}</v-btn>
+          <v-btn
+            @click="SubmitForm"
+            :loading="btnSending"
+            :disabled="!valid"
+            width="100%"
+            color="success"
+            >{{ $t('Refill.content.button') }}</v-btn
+          >
         </v-form>
       </div>
     </div>
@@ -48,23 +48,55 @@
 </template>
 
 <script>
+import {mapActions} from 'vuex'
 export default {
   name: 'child',
   data() {
     return {
-      value: null,
-      Selectitem: '020',
-      items: ['020', '030'],
-      valid:false,
+      btnSending: false,
+      valid: false,
+      allowPolicy:false,
+      data: {
+        telaphone: null,
+        code: null,
+      },
     }
   },
 
   mounted() {},
 
   methods: {
-  SubmitForm(){
-    this.$refs.form.validate();
-  }
+    ...mapActions({
+      success: 'modal/setSuccess',
+      warning: 'modal/setWarning',
+      error: 'modal/setError',
+    }),
+    SubmitForm() {
+      this.$refs.form.validate()
+      this.refillByCard();
+    },
+    async refillByCard() {
+      this.btnSending = true
+      await this.$axios
+        .post('packages-refill-card', {
+          telephone: this.data.telaphone,
+          code: this.data.code,
+        })
+        .then((res) => {
+          if (res.status == 200) {
+            this.success(this.$t('Notific.success'));
+            this.$refs.form.reset();
+          }
+          this.btnSending = false;
+        }).catch((error)=>{
+           this.btnSending = false;
+           if(error.response.status == 422){
+             this.warning(this.$t('Notific.warning'));
+           }else{
+             this.error(this.$t('Notific.error'));
+           }
+        })
+    },
   },
 }
 </script>
@@ -78,6 +110,14 @@ export default {
 
   .form {
     width: 60%;
+  }
+}
+
+@media (max-width:768px) {
+  .container{
+    .form{
+      width: 100%;
+    }
   }
 }
 </style>
