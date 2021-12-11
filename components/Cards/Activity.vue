@@ -1,46 +1,45 @@
 <template>
   <div id="Package-card">
-   <router-link :to="{name:'Activity-activity',params:{activity:listItem.slug}}">
+    <router-link
+      :to="{ name: 'Activity-activity', params: { activity: listItem.slug } }"
+    >
       <div class="package-card transition">
-      <div class="image-poster">
-        <!-- w 1440px h 960 px -->
-        <v-img
-          v-for="(img,i) in listItem.PostImages"
-          :key="i"
-          :src="img.image"
-          alt="package-poster"
-        ></v-img>
-      </div>
-      <div class="card-content">
-        <div class="title">
-          <h4 class="text-title">{{ listItem.title }}</h4>
+        <div class="image-poster">
+          <!-- w 1440px h 960 px -->
+          <v-img
+            v-for="(img, i) in listItem.image"
+            :key="i"
+            :src="img"
+            alt="package-poster"
+          ></v-img>
         </div>
-        <!-- <div class="description">
+        <div class="card-content">
+          <div class="title">
+            <h4 class="text-title">{{ listItem.title }}</h4>
+          </div>
+          <!-- <div class="description">
           <p>
             {{listItem.description}}
           </p>
         </div> -->
+        </div>
       </div>
-    </div>
-   </router-link>
+    </router-link>
   </div>
 </template>
 
 <script>
 export default {
-  name: 'Package',
+  name: 'Activity',
   props: ['listItem'],
   data() {
     return {}
   },
 
   mounted() {
-   console.log(this.listItem);
   },
 
-  methods: {
-
-  },
+  methods: {},
 }
 </script>
 

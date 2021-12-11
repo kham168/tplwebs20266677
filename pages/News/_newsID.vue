@@ -3,57 +3,45 @@
     <section class="news-container">
       <v-row>
         <v-col cols="12" xs="12" sm="12" md="8" xl="8" lg="8">
-          <div class="banner">
-            <v-img
-              :src="require('@/assets/images/News3.jpg')"
-              :alt="$route.params"
-            ></v-img>
+          <div class="container" v-if="empty">
+            <div class="banner">
+              <v-img
+                v-for="(img, i) in images"
+                :key="i"
+                :src="img.image"
+                :alt="$route.params.newsID"
+              ></v-img>
+            </div>
+            <div class="title">
+              <h3>
+                {{ aNews.title }}
+              </h3>
+            </div>
+            <div class="date-post">
+              <span
+                >{{ $t('News.Postdate') }}:
+                {{ $moment(aNews.createdAt).format('DD/MM/YYYY') }}</span
+              >
+              <v-btn small rounded color="success">
+                share
+                <v-icon x-small class="ml-2">fas fa-share</v-icon>
+              </v-btn>
+            </div>
+            <div class="description">
+              <p>
+                {{ aNews.description }}
+              </p>
+            </div>
           </div>
-          <div class="title">
-            <h3>
-              ພ້ອມກັນແລ້ວ ຫຼືຍັງ 🔥🔥🔥ໃຜຈະເປັນອັນດັບ 1
-              ຂອງປະເທດແລະກາຍເປັນນັກກິລາທີມຊາດ LNC2021�
-            </h3>
-          </div>
-          <div class="date-post">
-            <span>ໂພສດເມື່ອ: 12/12/2021</span>
-            <v-btn small rounded color="success">
-              share
-              <v-icon x-small class="ml-2">fas fa-share</v-icon>
-            </v-btn>
-          </div>
-          <div class="description">
-            <p>
-              ມາແລ້ວ ການແຂ່ງຂັນທີ ທຸກຄົນລໍຄອຍLNC2021 ສະຫະພັນກ ິ ລາອ ີ
-              ສະປອດແຫ່ງຊາດລາວ ຮ່ວມກັບ ບໍລິ ສັດ TPLUS, ພ້ອມດ້ວຍຄູ່ຮ່ວມງານ
-              ຈັດການແຂ່ງຂັນອ ີ ສະປອດຊ ິ ງແຊ້ມປະເທດລາວ 2021 , Lao E-Sports
-              National Championship 2021 ໃນຮູບແບບ Online. ເພື ອຄ ົ ນຫາ
-              ສຸດຍອດນັກກ ິ ລາ ອັນດັບ 1 ຂອງແຕ່ ລະ ປະເພດ ໃນການຄັດເລ ື ອກນັກກ ິ ລາດ
-              ີ ເດນ ເພື ອການກະກຽມ ເປນຕົວແທນປະເທດລາວ ແລະ ທ ີ ມຊາດລາວ
-              ເຂາຮ່ວມການແຂ່ງຂັນ, Pre SEA game 2020, ການແຂ່ງຂັນ ອ ີ ສະປອະພາກພື ນຊ
-              ິ ງແຊ້ມອາຊ ີ ຕາເວນອອກສຽງ ໃຕ້ຫ ືຼE Sports SEA Cup 2020, ການແຂ່ງຂັນ
-              ອື ນໆໃນມໆ ນ, ີ ພ້ອມທັງ ຊ ິ ງຂອງລາງວັນລວມມູນຄ່າຫຼາຍກວ່າ 60.000.000
-              ກ ີ ບ, ເຊິ ງປະກອບດ້ວຍປະເພດການແຂ່ງຂັນ 9 ປະເພດໄດ້ແກ່, Mobile
-              Legends, AOV, PUGB mobile, League of legends, League of legends
-              Wild Rift, VARLORANT , E Football, Free Fire ແລະ Tekken7. ຫຼາຍກວ່າ
-              400 ທ ີ ມ ຈາກທ ົ ວປະເທດຫຼາຍກວ່າ 1700 ຄົນໃນເຂາຮ່ວມ
-            </p>
-            <p>
-              ເຊິ ງການຈັດການແຂ່ງຂັນ ທັງໝົດຈະເປນໃນຮູບແບບ online ຄ ື ແຂ່ງຢູເຮ ື
-              ອນໂດຍບໄດ້ພົບກັນ ຕ ັ ງແຕ່ເລີ ມຕ ົ ນ ຈົນ ຈົບລາຍການແຂ່ງຂັນ, ລວມທັງທ ີ
-              ມງານ ແລະ ກຳມະການ ກປ ະຕ ິ ບັດມາດຕະການ ຕາມຄຳແນະນຳຂອງ ຄະນະ ສະເພາະ ກ ິ
-              ດ ຄ ື ກະກຽມ ແລະ ຢູແຄ້ມຍາວຕ ັ ງແຕ່ກ່ອນ Lockdown ແລະ ສື ສານກັນທາງ
-              Video conference...
-            </p>
-          </div>
+          <Loading v-else />
         </v-col>
         <v-col cols="12" xs="12" sm="12" md="4" xl="4" lg="4">
           <div class="content">
-            <div class="card-News">
-               <NewsCard v-for="(item ,i) in News" :key="i" :ListItem="item"/>
+            <div class="card-News" v-for="(item,i) in News[0]" :key="i">
+              <NewsCard :ListItem="item"/>
             </div>
           </div>
-         </v-col>
+        </v-col>
       </v-row>
     </section>
     <section class="Activity">
@@ -83,11 +71,14 @@
 <script>
 import Activity from '@/components/Cards/Activity.vue'
 import NewsCard from '@/components/Cards/NewsCard.vue'
+import Loading from '../../components/Loading.vue'
+import { mapActions } from 'vuex'
 export default {
   name: 'Newsid',
   components: {
     Activity,
     NewsCard,
+    Loading,
   },
   layout: 'public',
   data() {
@@ -138,109 +129,120 @@ export default {
             'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
         },
       ],
-      News: [
-        {
-          src: 'News1',
-          title:
-            ' ມືນີ້ເຮົາມີນັດກັນ 18:00 ໂມງ 📌ກັບການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBGMOBILE ',
-          description:
-            ' ການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBG MOBILE ເຊີ່ງສາມາດໄປເບີ່ງ Liveໄດ້ທີ TPLUS Fanpage ຢ່າລືມເຂົ້າມາເບິ່ງກັນຫຼາຍໆເພາະການແຂ່ງຂັນດີໆ ແລະ  ກິດຈະກຳດີໆຕອນ Live ລໍຖ້າທ່ານຢູ່ ສຳລັບລາຍການແຂ່ງຂັນທີ່ເຫຼືອແມ່ນຈະປະກາດຕື່ມໃນໄວໆນີ�',
-        },
-        {
-          src: 'News3',
-          title:
-            ' ມືນີ້ເຮົາມີນັດກັນ 18:00 ໂມງ 📌ກັບການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBGMOBILE ',
-          description:
-            ' ການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBG MOBILE ເຊີ່ງສາມາດໄປເບີ່ງ Liveໄດ້ທີ TPLUS Fanpage ຢ່າລືມເຂົ້າມາເບິ່ງກັນຫຼາຍໆເພາະການແຂ່ງຂັນດີໆ ແລະ  ກິດຈະກຳດີໆຕອນ Live ລໍຖ້າທ່ານຢູ່ ສຳລັບລາຍການແຂ່ງຂັນທີ່ເຫຼືອແມ່ນຈະປະກາດຕື່ມໃນໄວໆນີ�',
-        },
-        {
-          src: 'News3',
-          title:
-            ' ມືນີ້ເຮົາມີນັດກັນ 18:00 ໂມງ 📌ກັບການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBGMOBILE ',
-          description:
-            ' ການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBG MOBILE ເຊີ່ງສາມາດໄປເບີ່ງ Liveໄດ້ທີ TPLUS Fanpage ຢ່າລືມເຂົ້າມາເບິ່ງກັນຫຼາຍໆເພາະການແຂ່ງຂັນດີໆ ແລະ  ກິດຈະກຳດີໆຕອນ Live ລໍຖ້າທ່ານຢູ່ ສຳລັບລາຍການແຂ່ງຂັນທີ່ເຫຼືອແມ່ນຈະປະກາດຕື່ມໃນໄວໆນີ�',
-        },
-        {
-          src: 'News1',
-          title:
-            ' ມືນີ້ເຮົາມີນັດກັນ 18:00 ໂມງ 📌ກັບການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBGMOBILE ',
-          description:
-            ' ການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBG MOBILE ເຊີ່ງສາມາດໄປເບີ່ງ Liveໄດ້ທີ TPLUS Fanpage ຢ່າລືມເຂົ້າມາເບິ່ງກັນຫຼາຍໆເພາະການແຂ່ງຂັນດີໆ ແລະ  ກິດຈະກຳດີໆຕອນ Live ລໍຖ້າທ່ານຢູ່ ສຳລັບລາຍການແຂ່ງຂັນທີ່ເຫຼືອແມ່ນຈະປະກາດຕື່ມໃນໄວໆນີ�',
-        },
-        {
-          src: 'News1',
-          title:
-            '⚡ TPLUS Tiktok Challenge ⚡ແຈກບັດຕື່ມເງິນ50,000ກີບ 10ລາງວັນ✨',
-        },
-        {
-          src: 'News1',
-          title: '🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�',
-        },
-      ],
+      News: [],
+      aNews: {},
+      images: null,
+      empty: false,
     }
+  },
+  created() {
+    this.getNews()
+    this.fatchNews();
   },
 
   mounted() {},
 
-  methods: {},
+  methods: {
+    ...mapActions({
+      warning: 'modal/setWarning',
+      error: 'modal/setError',
+    }),
+    async getNews() {
+      await this.$axios
+        .get(`posts/slug/${this.$route.params.newsID}`)
+        .then((res) => {
+          if (res.status == 200) {
+            const data = res.data.data
+            if (this.$store.getters.locale == 'en') {
+              this.aNews = data.PostTrans[0]
+              this.images = data.PostImageTrans
+            } else {
+              this.aNews = data
+              this.images = data.PostImages
+            }
+          }
+          this.empty = true
+        })
+        .catch((error) => {
+          this.error(this.$t('Notific.warning') + ' ' + error.response.status)
+        })
+    },
+     async fatchNews() {
+      await this.$axios.get('home').then((res) => {
+        if (res.status == 200) {
+          if(res.data.data){
+            const data = res.data.data.find((item,i)=>item.news) 
+            this.News = data.news.map((item,i)=>item.Posts)
+          }else{
+            this.empty = true;
+          }
+        }
+         this.Loading = true;
+      }).catch((error)=>{
+         if(error.response.status == 401){
+           this.empty =true;
+         }
+      })
+    },
+  },
 }
 </script>
 
 <style lang="scss" scoped>
-.news-container{
-.banner {
-  width: 100%;
-  overflow: hidden;
-  object-fit: cover;
-  border-radius: 0.3rem;
-}
-
-.title {
-  width: 100%;
-  padding: 0.5rem;
-  h3 {
-    font-size: 16px;
-    font-weight: 500;
-    color: $black;
-  }
-}
-
-.date-post {
-  width: 100%;
-  padding: 0 0.5rem;
-
-  span {
-    font-size: 12px;
-    font-weight: 500;
-    margin-right: 1rem;
-    color: $gray-dark;
-  }
-}
-.description {
-  width: 100%;
-  padding: 2rem 0.5rem;
-  p {
-    font-size: 14px;
-    font-weight: 500;
-    line-height: 2;
-    color: $gray-dark;
-  }
-}
-
-.content{
-  width: 100%;
-  background-color: $gray-light;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding:1rem;
-  gap: 2rem;
-
-  .card-News{
+.news-container {
+  .banner {
     width: 100%;
+    overflow: hidden;
+    object-fit: cover;
+    border-radius: 0.3rem;
   }
-}
+
+  .title {
+    width: 100%;
+    padding: 0.5rem;
+    h3 {
+      font-size: 16px;
+      font-weight: 500;
+      color: $black;
+    }
+  }
+
+  .date-post {
+    width: 100%;
+    padding: 0 0.5rem;
+
+    span {
+      font-size: 12px;
+      font-weight: 500;
+      margin-right: 1rem;
+      color: $gray-dark;
+    }
+  }
+  .description {
+    width: 100%;
+    padding: 2rem 0.5rem;
+    p {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 2;
+      color: $gray-dark;
+    }
+  }
+
+  .content {
+    width: 100%;
+    background-color: $gray-light;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    gap: 2rem;
+
+    .card-News {
+      width: 100%;
+    }
+  }
 }
 
 .Activity,

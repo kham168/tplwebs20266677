@@ -1,67 +1,86 @@
 <template>
   <div id="Activity-Item">
     <div class="carousel">
-      <Carousel :Banner="ImageList" />
+      <Carousel />
     </div>
-    <section class="activity">
+    <section class="activity" v-if="empty">
       <div class="container">
         <div class="image">
           <v-img
-            :src="require(`@/assets/images/News3.jpg`)"
+            v-for="(img,i) in image"
+            :key="i"
+            :src="img.image"
             alt="package-poster"
           ></v-img>
         </div>
         <div class="title">
-          <h3>🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�</h3>
+          <h3>{{Data.title}}</h3>
         </div>
         <div class="description">
           <div class="subtitle">
-            <h3>ລາຍລະອຽດ</h3>
+            <h3>{{$t('Activity.description')}}</h3>
           </div>
           <p>
-            📲 ລູກຄ້າທີພລັດ(ເບີຫລັກ7) ຕິດຕັ້ງແອັບ M money
-            ລົງໃສ່ມືຖືສຳເລັດຮັບດາຕ້າຟີຮທັນທີ 3GB/2ມື້ 🎉 ຕື່ມເງິນເບີຫລັກ 7
-            ຮັບສ່ວນຫຼຸດທັນທີ 5% 🎉 📲 M money ກະເປົາເງິນເທິງມືຖື ໂອນງ່າຍ
-            ຈ່າຍສະດວກ 📲 ຈັບໂທລະສັບຂື້ນມາສະແກນ QR Code ດ້ານລຸ້ມເລີຍ
-            ☎️ສອບຖາມຂໍ້ມູນເພີ່ມຕື່ມໂທ 1101
+            {{Data.description}}
           </p>
+          <span>{{$t('Activity.endDate')}}: {{$moment(endDate).format('DD/MM/YYYY')}}</span>
         </div>
       </div>
     </section>
+    <Loading v-else/>
   </div>
 </template>
 
 <script>
 import Carousel from '../../components/mainCarousel.vue'
-
+import Loading from "../../components/Loading.vue"
+import {mapActions} from 'vuex'
 export default {
   name: 'Activity',
   components: {
     Carousel,
+    Loading
   },
   layout: 'public',
   data() {
     return {
-      ImageList: [
-        {
-          src: 'News1',
-        },
-        {
-          src: 'News2',
-        },
-        {
-          src: 'News3',
-        },
-        {
-          src: 'News2',
-        },
-      ],
+      Data:{},
+      empty:false,
+      image:null,
+      endDate:null,
     }
   },
-
+   created() {
+     this.fatchData();
+   },
+   
   mounted() {},
 
-  methods: {},
+  methods: {
+     ...mapActions({
+      success:'modal/setSuccess',
+       warning:'modal/setWarning',
+       error:'modal/setError'
+    }),
+  async  fatchData() {
+      await this.$axios.get(`posts/slug/${this.$route.params.activity}`).then((res)=>{
+        if(res.status == 200){
+             const data = res.data.data
+             this.endDate = data.endDate
+             if(this.$store.getters.locale == 'en'){
+               this.Data = data.PostTrans[0]
+               this.image = data.PostImageTrans
+             }else{
+               this.Data = data
+               this.image = data.PostImages
+             }
+        }
+         this.empty = true;
+      }).catch((error)=>{
+        this.warning(this.$t('Notific.warning')+""+error.response.status)
+      })
+    },
+  },
 }
 </script>
 
@@ -92,30 +111,38 @@ export default {
       }
     }
     .description {
-        width: 100%;
-        padding: 0 1rem;
-        .subtitle{
-            padding: 1rem 0;
-            font-size: 16px;
-            color: $black;
-        }
-          p{
-          font-size: 14px;
-          font-weight: 500;
-          line-height: 2;
-          color: $gray-dark;
+      width: 100%;
+      padding: 0 1rem;
+      .subtitle {
+        padding: 1rem 0;
+        font-size: 16px;
+        color: $black;
       }
+      p {
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 2;
+        color: $gray-dark;
       }
+    }
   }
 }
 
-@media (max-width:768px) {
-    .activity{
-        width: 100%;
-        margin: 1rem 0;
-        .container{
-            width: 100%;
-        }
+.text-center{
+  width: 100%;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .activity {
+    width: 100%;
+    margin: 1rem 0;
+    .container {
+      width: 100%;
     }
+  }
 }
 </style>

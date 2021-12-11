@@ -1,19 +1,21 @@
 <template>
   <div id="News-card">
-        <router-link :to="{name:'News-newsID',params:{newsID:1}}">
+        <router-link :to="{name:'News-newsID',params:{newsID:news.slug}}">
           <div class="News-card">
           <div class="news-image">
             <v-img
-              :src="require(`@/assets/images/${ListItem.src}.jpg`)"
+              v-for="(img,i) in images"
+              :key="i"
+              :src="img.image"
               alt="news"
             ></v-img>
           </div>
           <div class="news-content">
             <div class="title">
-              <h3>{{ ListItem.title }}</h3>
+              <h3>{{ news.title }}</h3>
             </div>
             <div class="date-post">
-              <span>ໂພສດເມື່ອ 12/12/2021</span>
+              <span>{{$t('News.Postdate')}}: {{$moment(news.startDate).format('DD/MM/YYYY')}}</span>
             </div>
           </div>
         </div>
@@ -26,12 +28,23 @@ export default {
   name: 'Newscard',
   props: ['ListItem'],
   data() {
-    return {}
+    return {
+      images:null,
+      news:{}
+    }
   },
+  mounted() {
+    if(this.$store.getters.locale =='en'){
+      this.news = this.ListItem.PostTrans[0]
+      this.images = this.ListItem.PostImageTrans
+    }else{
+     this.news = this.ListItem
+     this.images = this.ListItem.PostImages
+    }
+  },
+  methods: {
 
-  mounted() {},
-
-  methods: {},
+  },
 }
 </script>
 

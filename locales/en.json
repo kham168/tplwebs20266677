@@ -84,7 +84,7 @@
     {"text":"Recharge","icon":"fas fa-phone-alt","to":"refill"},
     {"text":"phone number","icon":"fas fa-sim-card","to":"newNumber-SIM"},
     {"text":"Packages","icon":"fas fa-gift","to":"packages"},
-    {"text":"Pay the games","icon":"fas fa-gamepad-alt","to":"Games"},
+    {"text":"Pay the games","icon":"fas fa-gamepad-alt","href":"https://www.codashop.com/lo-la/"},
     { "text": "Promotion" ,"icon":"far fa-calendar-star","to":"Activity"}
   ],
   "AboutMe":{
@@ -232,7 +232,8 @@
     "news":"News from TPlus"
   },
   "News":{
-    "title":"News for you"
+    "title":"News for you",
+    "Postdate":"Post date"
   },
   "SimCard":{
     "title":"Search new number",
@@ -288,5 +289,9 @@
       "description":"Description",
       "button":"Submit"
     }
+  },
+  "Activity":{
+    "description":"Descriptions",
+    "endDate":"End Date"
   }
 }

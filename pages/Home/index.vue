@@ -78,7 +78,7 @@
             xl="3"
             lg="3"
           >
-            <Activity :listItem="item[i]" />
+            <Activity :listItem="item" />
           </v-col>
         </v-row>
       </div>
@@ -109,13 +109,12 @@
             xl="3"
             lg="3"
           >
-            <Activity :listItem="item" />
+            <Activity :listItem="item"/>
           </v-col>
         </v-row>
       </div>
     </section>
     <!--end-->
-
     <section class="chat-button" style="order: 6">
       <Chatbutton />
     </section>
@@ -126,9 +125,8 @@
 import Banner from '../../components/mainCarousel.vue'
 import CardMenu from '@/components/Cards/CardMenu.vue'
 import Packages from '@/components/Cards/Package.vue'
-// import SIMCard from '@/components/Cards/SIMCard.vue'
-import Activity from '@/components/Cards/Activity.vue'
 import Chatbutton from '../../components/Chat/buttonChat.vue'
+import Activity from '../../components/Cards/Activity.vue'
 import { mapActions } from 'vuex'
 export default {
   name: 'Home',
@@ -136,9 +134,8 @@ export default {
     Banner,
     CardMenu,
     Packages,
-    // SIMCard,
-    Activity,
     Chatbutton,
+    Activity,
   },
   layout: 'public',
   data() {
@@ -175,15 +172,14 @@ export default {
       DataPackages: [],
       DataActivity: [],
       DataPromotions: [],
-      DataHome:[]
+      DataHome: [],
     }
   },
   created() {
     this.fatchHomeData()
   },
-  mounted() {
-   
-  },
+  mounted() {},
+  computed: {},
   methods: {
     ...mapActions({
       success: 'modal/setSuccess',
@@ -196,9 +192,9 @@ export default {
         .then((res) => {
           if (res.status == 200) {
             var data = res.data.data
-            this.DataHome = data;
-            this.getActivity();
+            this.DataHome = data
             this.getPromotion();
+            this.getActivity();
           }
         })
         .catch((error) => {
@@ -206,23 +202,57 @@ export default {
           this.error(this.$t('Notific.error') + '' + error.response.status)
         })
     },
-    getActivity(){
-      const acivity = this.DataHome.filter((item) => item.activities)
-       if(this.$store.getters.locale == 'en'){
-          this.DataActivity = acivity.map((item,i) => item.activities[i].PostTypesTrans)
-       }else{
-          this.DataActivity = acivity.map((item) => item.activities)
-       }
-     
+    getActivity() {
+      const acivity = this.DataHome.find((item) => item.activities)
+      var obj = []
+      if (this.$store.getters.locale == 'en') {
+        const arr = acivity.activities.find((item, i) => item.Posts).Posts
+        for (const i in arr) {
+          obj[i] = {
+            title: arr[i].PostTrans.find((item) => item.title).title,
+            slug: arr[i].PostTrans.find((item) => item.slug).slug,
+            image: arr[i].PostImageTrans.map((item) => item.image),
+          }
+        }
+      } else {
+        const arr = acivity.activities.Posts
+        for (const i in arr) {
+          obj[i] = {
+            title: arr[i].title,
+            image: arr[i].PostImages.map((item) => item.image),
+            slug: arr[i].slug,
+          }
+        }
+      }
+      this.DataActivity = obj
     },
-    getPromotion(){
-    const promotion = this.DataHome.filter((item) => item.promotions)
-    if(this.$store.getters.locale =='en'){
-      this.DataPromotions = promotion.map((item, i) => item.promotions[i].PostTypesTrans[i])
-    }else{
-       this.DataPromotions = promotion.map((item,i) => item.promotions.Posts[i])
-    }
-    }
+    getPromotion() {
+      const promotion = this.DataHome.find((item) => item.promotions)
+            var obj = []
+            if (this.$store.getters.locale == 'en') {
+              const arr = promotion.promotions.find(
+                (item, i) => item.Posts
+              ).Posts
+              for (const i in arr) {
+                obj[i] = {
+                  title: arr[i].PostTrans.find((item) => item.title).title,
+                  slug: arr[i].PostTrans.find((item) => item.slug).slug,
+                  image: arr[i].PostImageTrans.map((item) => item.image),
+                }
+              }
+            } else {
+              const arr = promotion.promotions.Posts
+              for (const i in arr) {
+                obj[i] = {
+                  title: arr[i].title,
+                  image: arr[i].PostImages.map((item) => item.image),
+                  slug: arr[i].slug,
+                }
+              }
+            }
+
+            this.DataPromotions = obj
+    },
   },
 }
 </script>

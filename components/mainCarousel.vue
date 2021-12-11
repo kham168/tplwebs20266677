@@ -2,7 +2,7 @@
   <div id="Main-Carousel">
     <swiper class="swiper" :options="swiperOption">
       <swiper-slide v-for="(item,i) in Banners" :key="i">
-        <a :href="item.link" target="_blank">
+        <a :href="item.link" target="blank">
           <div class="banner">
             <!-- w 1280 h 350 -->
             <v-img v-for="(img , i) in item.BanImages" :key="i" :src="img.image" :alt="item.banName" :lazy-src="require('@/assets/images/banner-lazy.png')"></v-img>

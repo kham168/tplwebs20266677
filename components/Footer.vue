@@ -154,15 +154,14 @@ export default {
         .then((res) => {
           if (res.status == 200) {
             const data = res.data.data.map((item,i) => item)
-            this.dataInfo = Object.assign({}, data[0])
+            this.dataInfo = data.find(item => item)
             this.$store.dispatch({
               type: 'set_webLogo',
               img: this.dataInfo.websiteLogo,
             })
-            const datatran = data.map(
-              (item, i) => item.SiteInfoTrans[i]
-            )
-            this.tranInfo = datatran[0]
+            if(this.$store.getters.locale == 'en'){
+              this.tranInfo = data.find(item => item.SiteInfoTrans).SiteInfoTrans[0]
+            }
           }
         })
         .catch((error) => {

@@ -1,7 +1,7 @@
 <template>
   <div id="card-menu">
     <div class="card">
-      <a :href="items.href" v-if="items.href" target="_blank">
+      <a :href="items.href" v-if="items.href" target="blank">
          <div class="card-icon">
           <i :class="items.icon"></i>
         </div>
