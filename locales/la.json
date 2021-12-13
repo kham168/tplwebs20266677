@@ -18,15 +18,13 @@
           {
             "text": "ແພັກເກັດເບີເຕີມເງິນ",
             "mymenu": [
-              { "menu": "ໂປຣໂມຊັນແນະນຳ","to":"packages"},
-              { "menu": "ໂປຣໂມຊັນເສີມ" ,"to":"packages"}
+              { "menu": "ແພັກເກັດແນະນຳ","to":"Packages"}
             ]
           },
           {
             "text": "ແພັກເກັດເບີລາຍເດືອນ",
             "mymenu": [
-              { "menu": "ແພັກເກັດຫຼັກ" ,"to":"packages"},
-              { "menu": "ແພັກເກັດເສີມ" ,"to":"packages"}
+              { "menu": "ແພັກເກັດແນະນຳ" ,"to":"Packages"}
             ]
           }
         ]
@@ -47,12 +45,6 @@
               { "menu": "EZ LOAD" },
               { "menu": "MY TPLUS" }
             ]
-          },
-          {
-            "text": "TPlus Network",
-            "mymenu": [
-              { "menu": "TPlus Network" , "to":"Tplus-mynetwork"}
-            ]
           }
         ]
       },
@@ -64,22 +56,14 @@
             "mymenu": [
               { "menu": "ເຕີມເງິນ","to":"refill"},
               { "menu": "ເປີດເບີເຕີມເງິນໃໝ່","to":"newNumber-SIM" },
-              { "menu": "ເປີດເບີລາຍເດືອນໃໝ່" ,"to":"newNumber-SIM"},
-              { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ","to":"CallAbroad"},
-              { "menu": "ເຕີມເກມ" },
-              { "menu": "ໂອນເງິນ" ,"to":"refill-transfer"}
+              { "menu": "ເປີດເບີລາຍເດືອນໃໝ່" ,"to":"newNumber-SIM"}
             ]
           },
           {
             "text": "ບໍລິການເສີມ",
             "mymenu": [
-              { "menu": "ບໍລິການສຽງເພງລໍສາຍ" },
-              { "menu": "ບໍລິການກວດຜົນຫວຍ" },
-              { "menu": "PAISAI" },
-              { "menu": "ດູດວງ" },
-              { "menu": "Advance Airtime" },
-              { "menu": "Music Box" },
-              { "menu": "Miss call alert" }
+              { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ","to":"CallAbroad"},
+              { "menu": "ໂອນເງິນ" ,"to":"refill-transfer"}
             ]
           }
         ]
@@ -98,7 +82,7 @@
   "MainMenu": [
     { "text": "ເຕີມມູນຄ່າໂທ","icon":"fas fa-phone-alt","to":"refill" },
     { "text": "ເບີງາມ" ,"icon":"fas fa-sim-card","to":"newNumber-SIM"},
-    { "text": "ແພັກເກັດ" ,"icon":"fas fa-gift","to":"packages"},
+    { "text": "ແພັກເກັດ" ,"icon":"fas fa-gift","to":"Packages"},
     { "text": "ເຕີມເກມ" ,"icon":"fas fa-gamepad-alt","href":"https://www.codashop.com/lo-la/"},
     { "text": "ໂປຣໂມຊັ້ນ" ,"icon":"far fa-calendar-star","to":"Activity"}
   ],
@@ -168,9 +152,8 @@
       {"title":"ບໍລິການ",
       "menu":[
         {"text":"ເຕີມເງິນ","to":"refill"},
-        {"text":"ແພັກເກັດ","to":"packages"},
+        {"text":"ແພັກເກັດ","to":"Packages"},
         {"text":"ເປີດເບີໃໝ່","to":"newNumber-SIM"},
-        {"text":"ເຕີມເກມ","to":"Games"},
         {"text":"ບໍລິການໂທໄປຕ່າງປະເທດ","to":"CallAbroad"}
       ]},
       {"title":"ກ່ຽວກັບພວກເຮົາ",

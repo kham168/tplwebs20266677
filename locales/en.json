@@ -16,15 +16,12 @@
       "subheader":[
         {"text":"Prepaid Package",
           "mymenu":[
-            {"menu":"Recommended promotion","to":"packages"},
-            {"menu":"additional promotion","to":"packages"}
+            {"menu":"Recommended packages","to":"Packages"}
           ]
         },
         {"text":"Postpaid Package",
           "mymenu":[
-            {"menu":"Recommended packages","to":"packages"},
-            {"menu":"main package","to":"packages"},
-            {"menu":"add-on package","to":"packages"}
+            {"menu":"Recommended packages","to":"Packages"}
           ]
         }
       ]
@@ -42,11 +39,6 @@
             {"menu":"EZ LOAD"},
             {"menu":"My TPLUS"}
           ]
-        },
-        {"text":"TPlus Network",
-          "mymenu":[
-            {"menu":"TPlus Network","to":"Tplus-mynetwork"}
-          ]
         }
       ]
     },
@@ -58,22 +50,14 @@
           "mymenu": [
             { "menu": "top up phone" ,"to":"refill"},
             { "menu": "Prepaid Phone number" },
-            { "menu": "Postpaid Phone number" },
-            { "menu": "international call" },
-            { "menu": "Fill Game" },
-            { "menu": "Money transfer" ,"to":"refill-transfer"}
+            { "menu": "Postpaid Phone number" }
           ]
         },
         {
-          "text": "Add-On Services",
+          "text": "Services",
           "mymenu": [
-            { "menu": "Miss call music" },
-            { "menu": "Check lottery" },
-            { "menu": "PAISAI" },
-            { "menu": "Horoscope" },
-            { "menu": "Advance Airtime" },
-            { "menu": "Music Box" },
-            { "menu": "Miss call alert" }
+            { "menu": "international call" },
+            { "menu": "Money transfer" ,"to":"refill-transfer"}
           ]
         }
       ]
@@ -83,7 +67,7 @@
   "MainMenu":[
     {"text":"Recharge","icon":"fas fa-phone-alt","to":"refill"},
     {"text":"phone number","icon":"fas fa-sim-card","to":"newNumber-SIM"},
-    {"text":"Packages","icon":"fas fa-gift","to":"packages"},
+    {"text":"Packages","icon":"fas fa-gift","to":"Packages"},
     {"text":"Pay the games","icon":"fas fa-gamepad-alt","href":"https://www.codashop.com/lo-la/"},
     { "text": "Promotion" ,"icon":"far fa-calendar-star","to":"Activity"}
   ],
@@ -160,9 +144,8 @@
       {"title":"Services",
       "menu":[
         {"text":"Refill Money","to":"refill"},
-        {"text":"Packages","to":"packages"},
+        {"text":"Packages","to":"Packages"},
         {"text":"New Number","to":"newNumber-SIM"},
-        {"text":"Fill the Game","to":"https://www.codashop.com/lo-la/"},
         {"text":"Call Abroad service","to":"CallAbroad"}
       ]},
       {"title":"About Us",

@@ -4,7 +4,7 @@
       <div class="card">
         <div class="container">
           <div class="header">
-            <nuxt-link to="/Home">
+            <nuxt-link to="/">
               <v-icon>fas fa-home</v-icon>
             </nuxt-link>
             <div class="translate">

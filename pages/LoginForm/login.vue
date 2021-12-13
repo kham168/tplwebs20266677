@@ -4,7 +4,7 @@
       <div class="login-form">
         <div class="header">
           <div class="image">
-            <nuxt-link to="/Home">
+            <nuxt-link to="/">
               <v-icon>fas fa-home</v-icon>
             </nuxt-link>
           </div>

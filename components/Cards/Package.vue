@@ -1,10 +1,10 @@
 <template>
   <div id="Package-card">
-    <router-link :to="{ name: listItem.to, params: { slug: 1 } }">
+    <router-link :to="{ name: 'Packages-slug', params: { slug: listItem.slug } }">
       <div class="package-card transition">
         <div class="image-poster">
           <v-img
-            :src="require(`@/assets/images/${listItem.src}.jpg`)"
+            :src="listItem.image"
             alt="package-poster"
           ></v-img>
         </div>

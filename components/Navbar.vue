@@ -2,7 +2,7 @@
   <div id="Nav-bar">
     <v-app-bar fixed app flat class="hidden-sm-and-down">
       <!-- logo section -->
-      <router-link to="/Home">
+      <router-link to="/">
         <v-avatar size="40" color="yellow" tile>
           <img :src="$store.getters.Logo" alt="logo" />
         </v-avatar>
@@ -166,7 +166,7 @@
       class="hidden-md-and-up"
     >
      <v-list flat>
-        <nuxt-link to="/Home" class="mx-7">
+        <nuxt-link to="/" class="mx-7">
           <v-icon class="mr-3">fas fa-home</v-icon>
           <span>Home</span>
         </nuxt-link>

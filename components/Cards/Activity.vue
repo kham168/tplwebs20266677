@@ -7,9 +7,7 @@
         <div class="image-poster">
           <!-- w 1440px h 960 px -->
           <v-img
-            v-for="(img, i) in listItem.image"
-            :key="i"
-            :src="img"
+            :src="listItem.image"
             alt="package-poster"
           ></v-img>
         </div>

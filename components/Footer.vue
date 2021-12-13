@@ -17,7 +17,7 @@
                     icon
                     class="follow"
                     href="https://www.facebook.com/TPLUSLAO"
-                    target="_blank"
+                    target="blank"
                   >
                     <v-icon size="15">fab fa-facebook-f</v-icon>
                   </v-btn>
@@ -49,7 +49,7 @@
                         v-for="(list, i) in item.menu"
                         :key="i"
                       >
-                        <span>{{ list.text }}</span>
+                        <span class="link">{{ list.text }}</span>
                       </router-link>
                     </div>
                   </div>
@@ -59,23 +59,23 @@
                     <h3>{{ $t('Footer.contact') }}</h3>
                     <div class="menu-item">
                       <router-link :to="{ name: 'Help' }">
-                        <span>{{ $t('Footer.contact') }}</span>
+                        <span class="link">{{ $t('Footer.contact') }}</span>
                       </router-link>
                     </div>
                     <div class="menu-item">
-                      <span>{{ dataInfo.email }}</span>
+                      <span class="item">{{ dataInfo.email }}</span>
                     </div>
                     <div class="menu-item">
-                      <span>{{ dataInfo.facebook }}</span>
+                      <span class="item">{{ dataInfo.facebook }}</span>
                     </div>
                     <div class="menu-item">
-                      <span>Tel {{ dataInfo.phone }}</span>
+                      <span class="item">Tel {{ dataInfo.phone }}</span>
                     </div>
                     <div class="menu-item" v-if="$store.state.locale == 'la'">
-                      <span>{{ dataInfo.address }}</span>
+                      <span class="item">{{ dataInfo.address }}</span>
                     </div>
                     <div class="menu-item" v-else>
-                      <span>{{ tranInfo.address }}</span>
+                      <span class="item">{{ tranInfo.address }}</span>
                     </div>
                   </div>
                 </v-col>
@@ -221,7 +221,7 @@ export default {
         flex-direction: column;
         gap: 1rem;
         margin: 0.5rem 0;
-        span {
+        span.link {
           font-size: 14px;
           font-weight: 500;
           transition: 0.3s ease;
@@ -230,6 +230,12 @@ export default {
           &:hover {
             color: $white;
           }
+        }
+        .item{
+          font-size: 14px;
+          font-weight: 500;
+          transition: 0.3s ease;
+          color: $black;
         }
       }
     }

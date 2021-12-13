@@ -4,9 +4,6 @@
       <div class="card-content">
         <div class="header">
           <div class="bar"></div>
-          <router-link to="#">
-            <span> <i class="fal fa-long-arrow-left"></i>{{$t('Subscribe.back')}}</span>
-          </router-link>
         </div>
         <div class="content">
           <v-row>

@@ -3,7 +3,7 @@
     <div class="register-container">
       <div class="card-register">
         <div class="card-header">
-          <nuxt-link to="/Home">
+          <nuxt-link to="/">
             <v-icon class="fa-home">fas fa-home</v-icon>
           </nuxt-link>
           <div class="translate">
