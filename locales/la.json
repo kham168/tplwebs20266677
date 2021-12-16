@@ -31,8 +31,8 @@
           {
             "text": "ອຸປະກອນ",
             "mymenu": [
-              { "menu": "ເບີທຳມະດາ", "to": "newNumber-SIM" },
-              { "menu": "ເບີງາມ", "to": "newNumber-SIM-excusive" }
+              { "menu": "ເບີທຳມະດາ", "to": "newNumber/SIM" },
+              { "menu": "ເບີງາມ", "to": "newNumber/SIM" }
             ]
           },
           {
@@ -58,16 +58,16 @@
           {
             "text": "ບໍລິການ",
             "mymenu": [
-              { "menu": "ເຕີມເງິນ", "to": "refill-refillByCard" },
-              { "menu": "ເປີດເບີເຕີມເງິນໃໝ່", "to": "newNumber-SIM" },
-              { "menu": "ເປີດເບີລາຍເດືອນໃໝ່", "to": "newNumber-SIM" }
+              { "menu": "ເຕີມເງິນ", "to": "refill/refillByCard" },
+              { "menu": "ເປີດເບີເຕີມເງິນໃໝ່", "to": "newNumber/SIM" },
+              { "menu": "ໂອນເງິນ", "to": "refill/transfer" }
             ]
           },
           {
             "text": "ບໍລິການເສີມ",
             "mymenu": [
               { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ", "to": "CallAbroad" },
-              { "menu": "ໂອນເງິນ", "to": "refill-transfer" }
+              {"menu":"ເຕີມເກມ","to":"https://www.codashop.com/lo-la/", "target":"_blank"}
             ]
           }
         ]

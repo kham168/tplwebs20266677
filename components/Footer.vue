@@ -69,7 +69,9 @@
                       <span class="item">{{ dataInfo.facebook }}</span>
                     </div>
                     <div class="menu-item">
-                      <span class="item">Tel {{ dataInfo.phone }}</span>
+                     <a :href="`tel://+${dataInfo.phone}`">
+                        <span class="link">Call Center{{ dataInfo.phone }}</span>
+                     </a>
                     </div>
                     <div class="menu-item" v-if="$store.state.locale == 'la'">
                       <span class="item">{{ dataInfo.address }}</span>

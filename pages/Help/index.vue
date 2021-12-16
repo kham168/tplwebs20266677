@@ -17,7 +17,7 @@
                   {{ $t('Help.contact.callcenter') }}
                 </p>
 
-                <v-btn color="success">{{ $t('Help.contact.button') }}</v-btn>
+                <v-btn href="tel://+123" color="success">{{ $t('Help.contact.button') }}</v-btn>
               </v-col>
               <v-col cols="6">
                 <div class="image">
