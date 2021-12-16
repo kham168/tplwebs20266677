@@ -12,15 +12,23 @@
               <div class="menu" v-for="(header, i) in item.subheader" :key="i">
                 <v-list dense flat>
                   <v-list-item>
-                   <span class="text-title">
-                     {{ header.text }}
-                   </span>
+                    <span class="text-title">
+                      {{ header.text }}
+                    </span>
                   </v-list-item>
-                  <v-list-item v-for="(item, i) in header.mymenu" :key="i" link @click.prevent="$router.push({name:item.to})">
-                    <v-list-item-title class="text-menu">
+                  <a
+                    v-for="(item, i) in header.mymenu"
+                    :key="i"
+                    link
+                    :href="item.to"
+                    :target="item.target"
+                  >
+                   <v-list-item>
+                      <v-list-item-title class="text-menu">
                       {{ item.menu }}
                     </v-list-item-title>
-                  </v-list-item>
+                   </v-list-item>
+                  </a>
                 </v-list>
               </div>
             </div>
@@ -55,26 +63,25 @@ export default {
 </script>
 
 <style lang="scss" scoped>
+.v-list-item__title,
+.v-list--dense .v-list-item .v-list-item__subtitle {
+  font-size: 14px !important;
+  font-weight: normal !important;
+  line-height: 1rem;
+  transition: all 0.2s ease;
 
-.v-list-item__title, .v-list--dense .v-list-item .v-list-item__subtitle {
-    font-size: 14px !important;
-    font-weight: normal !important;
-    line-height: 1rem;
-    transition: all .2s ease;
-    
-    &:hover{
-        color: $primary-color;
-    }
+  &:hover {
+    color: $primary-color;
+  }
 }
 
-.fa-chevron-down{
+.fa-chevron-down {
   font-size: 10px !important;
 }
 
-.text-title{
+.text-title {
   font-size: 16px;
   font-weight: 500 !important;
   color: $primary-color;
 }
-
 </style>

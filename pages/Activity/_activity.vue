@@ -7,78 +7,98 @@
       <div class="container">
         <div class="image">
           <v-img
-            v-for="(img,i) in image"
+            v-for="(img, i) in image"
             :key="i"
             :src="img.image"
             alt="package-poster"
           ></v-img>
         </div>
         <div class="title">
-          <h3>{{Data.title}}</h3>
+          <h3>{{ Data.title }}</h3>
         </div>
+         <div class="share-to-social text-right">
+           <v-btn
+          @click="$store.commit('SET_SHARE')"
+          small
+          rounded
+          color="success"
+        >
+          share
+          <v-icon x-small class="ml-2">fas fa-share</v-icon>
+        </v-btn>
+         </div>
         <div class="description">
           <div class="subtitle">
-            <h3>{{$t('Activity.description')}}</h3>
+            <h3>{{ $t('Activity.description') }}</h3>
           </div>
           <p>
-            {{Data.description}}
+            {{ Data.description }}
           </p>
-          <span>{{$t('Activity.endDate')}}: {{$moment(endDate).format('DD/MM/YYYY')}}</span>
+          <span
+            >{{ $t('Activity.endDate') }}:
+            {{ $moment(endDate).format('DD/MM/YYYY') }}</span
+          >
         </div>
       </div>
     </section>
-    <Loading v-else/>
+    <Loading v-else />
+    <SocialShare :title="Data.title"/>
   </div>
 </template>
 
 <script>
 import Carousel from '../../components/mainCarousel.vue'
-import Loading from "../../components/Loading.vue"
-import {mapActions} from 'vuex'
+import Loading from '../../components/Loading.vue'
+import SocialShare from '../../components/Popup/Social-sharing.vue'
+import { mapActions } from 'vuex'
 export default {
   name: 'Activity',
   components: {
     Carousel,
-    Loading
+    Loading,
+    SocialShare,
   },
   layout: 'public',
   data() {
     return {
-      Data:{},
-      empty:false,
-      image:null,
-      endDate:null,
+      Data: {},
+      empty: false,
+      image: null,
+      endDate: null,
     }
   },
-   created() {
-     this.fatchData();
-   },
-   
+  created() {
+    this.fatchData()
+  },
+
   mounted() {},
 
   methods: {
-     ...mapActions({
-      success:'modal/setSuccess',
-       warning:'modal/setWarning',
-       error:'modal/setError'
+    ...mapActions({
+      success: 'modal/setSuccess',
+      warning: 'modal/setWarning',
+      error: 'modal/setError',
     }),
-  async  fatchData() {
-      await this.$axios.get(`posts/slug/${this.$route.params.activity}`).then((res)=>{
-        if(res.status == 200){
-             const data = res.data.data
-             this.endDate = data.endDate
-             if(this.$store.getters.locale == 'en'){
-               this.Data = data.PostTrans[0]
-               this.image = data.PostImageTrans
-             }else{
-               this.Data = data
-               this.image = data.PostImages
-             }
-        }
-         this.empty = true;
-      }).catch((error)=>{
-        this.warning(this.$t('Notific.warning')+""+error.response.status)
-      })
+    async fatchData() {
+      await this.$axios
+        .get(`posts/slug/${this.$route.params.activity}`)
+        .then((res) => {
+          if (res.status == 200) {
+            const data = res.data.data
+            this.endDate = data.endDate
+            if (this.$store.getters.locale == 'en') {
+              this.Data = data.PostTrans[0]
+              this.image = data.PostImageTrans
+            } else {
+              this.Data = data
+              this.image = data.PostImages
+            }
+          }
+          this.empty = true
+        })
+        .catch((error) => {
+          this.warning(this.$t('Notific.warning') + '' + error.response.status)
+        })
     },
   },
 }
@@ -128,7 +148,7 @@ export default {
   }
 }
 
-.text-center{
+.text-center {
   width: 100%;
   height: 300px;
   display: flex;

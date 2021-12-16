@@ -1,40 +1,64 @@
 <template>
   <div id="Packages-page">
     <div class="home-container">
-      <Carousel/>
+      <Carousel />
     </div>
     <section class="package-container">
       <div class="prepaid-container">
-          <h3>ໜວດໝູ່ແພັກເກັດ</h3>
-      <div class="categories">
-        <v-row>
-          <v-col cols="12">
-            <div class="chip-container">
-              <v-chip-group mandatory active-class="text-center" center-active>
-                <v-chip
-                  :class="{ isActive: item.text == active, Chips }"
-                  @click="isActive(item.text)"
-                  link
-                  v-for="(item, i) in $t('Packages.categories')"
-                  :key="i"
-                  >{{ item.text }}</v-chip
+        <h3>ໜວດໝູ່ແພັກເກັດ</h3>
+        <div class="categories">
+          <v-row>
+            <v-col cols="12">
+              <div class="chip-container">
+                <v-chip-group
+                  mandatory
+                  active-class="text-center"
+                  center-active
                 >
-              </v-chip-group>
-            </div>
-          </v-col>
-        </v-row>
+                  <v-chip
+                    :class="{ isActive: item.text == active, Chips }"
+                    @click="isActive(item.text)"
+                    link
+                    v-for="(item, i) in $t('Packages.categories')"
+                    :key="i"
+                    >{{ item.text }}</v-chip
+                  >
+                </v-chip-group>
+              </div>
+            </v-col>
+          </v-row>
+        </div>
+        <div class="card-header">
+          <h3>{{ active }}</h3>
+        </div>
+        <Loading v-if="loading" />
+        <div class="packages-container" v-else>
+          <v-row>
+            <v-col
+              v-for="(item, i) in historyList"
+              :key="i"
+              cols="12"
+              xs="6"
+              sm="6"
+              md="3"
+              xl="3"
+              lg="3"
+            >
+              <myPackages :listItem="item" />
+            </v-col>
+          </v-row>
+          <div class="pagination" v-show="listCount > pageSize">
+            <v-pagination
+              v-model="page"
+              :length="pages"
+              circle
+              @input="Updatepage"
+            >
+            </v-pagination>
+          </div>
+        </div>
+        <Empty v-show="noData" />
       </div>
-      <div class="card-header">
-        <h3>{{ active }}</h3>
-      </div>
-      <div class="packages-container">
-        <v-row>
-          <v-col v-for="(item,i) in listItem" :key="i" cols="12" xs="6" sm="6" md="3" xl="3" lg="3">
-            <myPackages :listItem="item"/>
-          </v-col>
-        </v-row>
-      </div>
-    </div>
     </section>
     <!-- <section class="Activities">
       <div class="header">
@@ -73,102 +97,152 @@
 import Carousel from '../../components/mainCarousel.vue'
 import Activity from '../../components/Cards/Activity.vue'
 import myPackages from '../../components/Cards/Package.vue'
+import Loading from '../../components/Loading.vue'
+import Empty from '../../components/DataEmpty.vue'
 export default {
   name: 'Packages',
   components: {
     Carousel,
     Activity,
-    myPackages
+    myPackages,
+    Loading,
+    Empty,
   },
   layout: 'public',
   data() {
     return {
       active: 'ແພັກເກັດແນະນຳ',
       Chips: 'Chips',
-      listItem: [
-        {
-          src: 'package1',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-         {
-          src: 'package2',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-         {
-          src: 'package3',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-         {
-          src: 'package1',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-          {
-          src: 'package1',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-          {
-          src: 'package1',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-          {
-          src: 'package1',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-          {
-          src: 'package1',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-      ],
-      Activity: [
-        {
-          src: 'News1',
-          title: '🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�',
-        },
-        {
-          src: 'News1',
-          title:
-            '🔥🔥🔥 ພ້ອມກັນແລ້ວຫຼືຍັງ 🔥🔥🔥ໃຜຈະເປັນອັນດັບ1 ຂອງປະເທດແລະກາຍເປນນັກກິລາທີມຊາດ',
-        },
-        {
-          src: 'News1',
-          title:
-            '⚡ TPLUS Tiktok Challenge ⚡ແຈກບັດຕື່ມເງິນ50,000ກີບ 10ລາງວັນ✨',
-        },
-        {
-          src: 'News1',
-          title: '🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�',
-        },
-      ],
+      loading: true,
+      noData: false,
+      page: 1,
+      listCount: 0,
+      pageSize: 8,
+      historyList: [],
+      DataPackages: [],
+      Activity: [],
     }
+  },
+  created() {
+    this.fetchDataPackage()
   },
 
   mounted() {},
-
+  computed: {
+     pages() {
+      if (this.pageSize == null || this.listCount == null) return 0
+      return Math.ceil(this.listCount / this.pageSize)
+    },
+  },
   methods: {
     isActive(text) {
       this.active = text
+    },
+    fetchDataPackage() {
+      if (this.$store.getters['user/isAuth']) {
+        this.getPackagesAfterLoggined('packages-list')
+      } else {
+        this.getPackagesBeforeLoggin('packages')
+      }
+    },
+    async getPackagesBeforeLoggin(api) {
+      await this.$axios
+        .get(api)
+        .then((res) => {
+          if (res.status == 200) {
+            const data = res.data.data
+            console.log(data);
+            var obj = []
+            if (this.$store.getters.locale == 'en') {
+              for (const i in data) {
+                obj[i] = {
+                  title: data[i].en_name,
+                  slug: data[i].id,
+                  image: data[i].image,
+                }
+              }
+            } else {
+              for (const i in data) {
+                obj[i] = {
+                  title: data[i].la_name,
+                  slug: data[i].id,
+                  image: data[i].image,
+                }
+              }
+            }
+            this.DataPackages = obj
+            this.initPage();
+            this.Updatepage(this.page);
+          }
+          this.loading = false
+        })
+        .catch((error) => {
+          this.loading = false
+          if (error.response.status == 401) {
+            this.noData = true
+          }
+        })
+    },
+    async getPackagesAfterLoggined(api) {
+      await this.$axios
+        .get(api)
+        .then((res) => {
+          if (res.status == 200) {
+            const data = res.data.data.newPackages
+            var obj = []
+            if (this.$store.getters.locale == 'en') {
+              for (const i in data) {
+                obj[i] = {
+                  title: data[i].en_name,
+                  slug: data[i].id,
+                  image: data[i].image,
+                }
+              }
+            } else {
+              for (const i in data) {
+                obj[i] = {
+                  title: data[i].la_name,
+                  slug: data[i].id,
+                  image: data[i].image,
+                }
+              }
+            }
+            this.DataPackages = obj
+            this.initPage();
+            this.Updatepage(this.page);
+          }
+          this.loading = false
+        })
+        .catch((error) => {
+          this.loading = false
+          if (error.response.status == 401) {
+            this.noData = true
+          }
+        })
+    },
+     initPage() {
+      this.listCount = this.DataPackages.length
+      if (this.listCount < this.pageSize) {
+        this.historyList = this.DataPackages
+      } else {
+        this.historyList = this.DataPackages.slice(0, this.pageSize)
+      }
+    },
+    Updatepage(pageIndex) {
+      let start = (pageIndex - 1) * this.pageSize
+      let end = pageIndex * this.pageSize
+      this.historyList = this.DataPackages.slice(start, end)
+      this.page = pageIndex
     },
   },
 }
 </script>
 
 <style lang="scss" scoped>
+.pagination {
+  width: 100%;
+  padding: 1rem 0;
+}
 .categories {
   width: 100%;
   padding: 1rem 0;

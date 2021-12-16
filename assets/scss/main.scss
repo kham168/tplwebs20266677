@@ -8,6 +8,20 @@ html{
   scroll-behavior: smooth;
 }
 
+// scrolll
+::-webkit-scrollbar{
+  width: 10px;
+}
+::-webkit-scrollbar-track{
+  border-radius: 10px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+::-webkit-scrollbar-thumb{
+  border-radius: 10px;
+  background-color: $primary-color;
+}
+
+
 section {
   width: 100%;
   padding: 1rem 2rem;

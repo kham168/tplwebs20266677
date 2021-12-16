@@ -16,6 +16,7 @@ export const state =()=>({
         Chatapp:false,
         Chatbutton:false,
         websignLogo:null,
+        socialShare:false,
     
 });
 
@@ -37,11 +38,13 @@ export const mutations ={
     },
     SET_PACKAGE_DETAIL(state){
       state.package_detail = !state.package_detail;
-      console.log(state.package_detail);
     },
     SET_CHATAPP(state){
       state.Chatapp = !state.Chatapp
       state.Chatbutton = !state.Chatbutton
+    },
+    SET_SHARE(state){
+      state.socialShare = !state.socialShare
     },
     SET_LOGO(state,img){
       state.websignLogo = img.img;

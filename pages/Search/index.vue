@@ -2,93 +2,63 @@
   <div id="Search-page">
     <section class="search-page">
       <div class="search-box">
-        <v-autocomplete
-          outlined
-          dense
-          :label="$t('Search.search')"
-          append-icon="fas fa-search"
-          single-line
-          hide-selected
-          hide-details
-          hide-no-data
-          auto-select-first
-          deletable-chips
-          :search-input.sync="search"
-          :loading="loading"
-          v-model="select"
-          :items="TodoList"
-        >
-        </v-autocomplete>
+        <div class="search">
+          <v-text-field
+            :label="$t('Search.search')"
+            rounded
+            single-line
+            hide-details
+            v-model="searchText"
+          ></v-text-field>
+          <v-btn @click.prevent="SearchData" x-large icon>
+            <v-icon color="yellow">fas fa-search</v-icon>
+          </v-btn>
+        </div>
+      </div>
+      <Loading v-if="loading" />
+      <div class="search-view" v-show="noData">
+        <div class="image">
+          <v-img
+            :src="require('@/assets/images/search.svg')"
+            alt="search"
+          ></v-img>
+        </div>
       </div>
     </section>
-    <section class="package-section">
-      <div class="title">
-        <h3>{{$t('Main.package.title')}}</h3>
-         <router-link :to="{name:'packages'}">
-         <span class="show-all">{{$t('More.more')}} <i class="far fa-angle-right"></i></span>
-       </router-link>
+    <section class="packages" v-if="hasPackage">
+      <div class="header">
+        <div class="title">
+          <h3>{{ $t('Main.package.title') }}</h3>
+        </div>
       </div>
       <div class="content">
         <v-row>
           <v-col
-            v-for="(item, i) in listItem"
+            v-for="(item, i) in DataPackages"
             :key="i"
             cols="12"
-            xs="6"
-            sm="6"
+            sm="12"
             md="3"
             xl="3"
             lg="3"
           >
-            <Packages :listItem="item" />
+            <myPackage :listItem="item" />
           </v-col>
         </v-row>
       </div>
-      <div class="sim-card search-content">
-       <div class="title">
-        <h3>{{$t('Main.simcard.title')}}</h3>
-       </div>
-       <SIMCard :ImageList="ImageList"/>
-      </div>
-      <div class="search-content">
-        <div class="title">
-          <h3>{{$t('Main.activity.title')}}</h3>
-           <router-link to="#">
-         <span class="show-all">{{$t('More.more')}} <i class="far fa-angle-right"></i></span>
-       </router-link>
-        </div>
-        <div class="contents">
-          <v-row>
-            <v-col
-              v-for="(item, i) in Activity"
-              :key="i"
-              cols="12"
-              xs="6"
-              sm="6"
-              md="3"
-              xl="3"
-              lg="3"
-            >
-              <Activity :listItem="item" />
-            </v-col>
-          </v-row>
-        </div>
-      </div>
     </section>
-    <section class="news-section">
-      <div class="title">
-        <h3>{{$t('Search.news')}}</h3>
-         <router-link :to="{name:'News'}">
-         <span class="show-all">{{$t('More.more')}} <i class="far fa-angle-right"></i></span>
-       </router-link>
+    <section class="News" v-if="hasNews">
+      <div class="header">
+        <div class="title">
+          <h3>{{ $t('News.title') }}</h3>
+        </div>
       </div>
       <div class="content">
         <v-row>
           <v-col
-            v-for="(item, i) in News"
+            v-for="(item, i) in DataNews[0]"
             :key="i"
             cols="12"
-            xs="12"
             sm="12"
             md="4"
             xl="4"
@@ -99,172 +69,182 @@
         </v-row>
       </div>
     </section>
+    <section class="activity" v-if="hasActivity">
+      <div class="header">
+        <div class="title">
+          <h3>{{ $t('Main.activity.title') }}</h3>
+        </div>
+      </div>
+      <div class="content">
+        <v-row>
+          <v-col
+            v-for="(item, i) in DataActivity"
+            :key="i"
+            cols="12"
+            sm="12"
+            md="3"
+            xl="3"
+            lg="3"
+          >
+            <Activity :listItem="item" />
+          </v-col>
+        </v-row>
+      </div>
+    </section>
   </div>
 </template>
 
 <script>
-import Packages from '@/components/Cards/Package.vue'
+import Loading from '../../components/Loading.vue'
+import myPackage from '../../components/Cards/Package.vue'
+import NewsCard from '../../components/Cards/NewsCard.vue'
 import Activity from '../../components/Cards/Activity.vue'
-import SIMCard from "../../components/Cards/SIMCard.vue"
-import NewsCard from '@/components/Cards/NewsCard.vue'
 export default {
   name: 'Search',
   components: {
-    Packages,
+    Loading,
+    myPackage,
     NewsCard,
     Activity,
-    SIMCard
   },
   layout: 'public',
   data() {
     return {
       loading: false,
-      search: null,
-      select:null,
-      TodoList: [
-        'Alabama',
-        'Alaska',
-        'American Samoa',
-        'Arizona',
-        'Arkansas',
-        'California',
-        'Colorado',
-        'Connecticut',
-        'Delaware',
-        'District of Columbia',
-        'Federated States of Micronesia',
-        'Florida',
-        'Georgia',
-        'Guam',
-        'Hawaii',
-        'Idaho',
-        'Illinois',
-        'Indiana',
-        'Iowa',
-        'Kansas',
-        'Kentucky',
-        'Louisiana',
-        'Maine',
-        'Marshall Islands',
-        'Maryland',
-        'Massachusetts',
-        'Michigan',
-        'Minnesota',
-        'Mississippi',
-        'Missouri',
-        'Montana',
-        'Nebraska',
-        'Nevada',
-        'New Hampshire',
-        'New Jersey',
-        'New Mexico',
-        'New York',
-        'North Carolina',
-        'North Dakota',
-        'Northern Mariana Islands',
-        'Ohio',
-        'Oklahoma',
-        'Oregon',
-        'Palau',
-        'Pennsylvania',
-        'Puerto Rico',
-        'Rhode Island',
-        'South Carolina',
-        'South Dakota',
-        'Tennessee',
-        'Texas',
-        'Utah',
-        'Vermont',
-        'Virgin Island',
-        'Virginia',
-        'Washington',
-        'West Virginia',
-        'Wisconsin',
-        'Wyoming',
-      ],
-      Activity: [
-        {
-          src: 'News1',
-          title: '🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�',
-        },
-        {
-          src: 'News1',
-          title:
-            '🔥🔥🔥 ພ້ອມກັນແລ້ວຫຼືຍັງ 🔥🔥🔥ໃຜຈະເປັນອັນດັບ1 ຂອງປະເທດແລະກາຍເປນນັກກິລາທີມຊາດ',
-        },
-        {
-          src: 'News1',
-          title:
-            '⚡ TPLUS Tiktok Challenge ⚡ແຈກບັດຕື່ມເງິນ50,000ກີບ 10ລາງວັນ✨',
-        },
-        {
-          src: 'News1',
-          title: '🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�',
-        },
-      ],
-      News: [
-        {
-          src: 'News1',
-          title:
-            ' ມືນີ້ເຮົາມີນັດກັນ 18:00 ໂມງ 📌ກັບການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBGMOBILE ',
-        },
-        {
-          src: 'News1',
-          title:
-            ' ມືນີ້ເຮົາມີນັດກັນ 18:00 ໂມງ 📌ກັບການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBGMOBILE ',
-        },
-        {
-          src: 'News1',
-          title:
-            ' ມືນີ້ເຮົາມີນັດກັນ 18:00 ໂມງ 📌ກັບການແຂ່ງຂັນຮອບຄັດເລືອກຂອງເກມກິລາ PUBGMOBILE ',
-        },
-      ],
-      listItem: [
-        {
-          src: 'package1',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-        {
-          src: 'package2',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-        {
-          src: 'package3',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-        {
-          src: 'package1',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-      ],
-      ImageList: [
-        {
-          src: 'News1',
-        },
-        {
-          src: 'News2',
-        },
-        {
-          src: 'News3',
-        },
-        {
-          src: 'News2',
-        },
-      ],
+      searchText: null,
+      noData: true,
+      DataPackages: [],
+      hasPackage: false,
+      hasNews: false,
+      hasActivity: false,
+      DataActivity: [],
+      DataNews: [],
     }
   },
   watch: {},
   mounted() {},
 
-  methods: {},
+  methods: {
+    async SearchData() {
+      if (this.searchText) {
+        this.loading = true
+        await this.$axios
+          .get(`search`, { params: { filter: this.searchText } })
+          .then((res) => {
+            if (res.status == 200) {
+              const packages = res.data.data.find(
+                (item) => item.packages
+              ).packages
+              const activity = res.data.data.find(
+                (item) => item.activities
+              ).activities
+              const news = res.data.data.find((item) => item.news).news
+              if (
+                news.length == 0 &&
+                activity.length == 0 &&
+                packages.length == 0
+              ) {
+                this.noData = true
+                this.DataPackages = []
+                this.DataActivity = []
+                this.DataNews = []
+                this.hasPackage = false
+                this.hasNews = false
+                this.hasActivity = false
+              } else {
+                this.noData = false
+                this.getPackage(packages)
+                this.getNews(news)
+                this.getActivity(activity)
+              }
+            }
+            this.loading = false
+          })
+          .catch((error) => {
+            if (error.response.status == 401) {
+              this.noData = true
+              this.DataPackages = []
+              this.DataActivity = []
+              this.DataNews = []
+              this.hasPackage = false
+              this.hasNews = false
+              this.hasActivity = false
+            }
+          })
+      } else {
+        this.noData = true
+        this.DataPackages = []
+        this.DataActivity = []
+        this.DataNews = []
+        this.hasPackage = false
+        this.hasNews = false
+        this.hasActivity = false
+      }
+    },
+    getPackage(data) {
+      const obj = []
+      if (data.length > 0) {
+        this.hasPackage = true
+        if (this.$store.getters.locale == 'en') {
+          for (const key in data) {
+            obj[key] = {
+              title: data[key].en_name,
+              slug: data[key].id,
+              image: data[key].image,
+            }
+          }
+        } else {
+          for (const key in data) {
+            obj[key] = {
+              title: data[key].la_name,
+              slug: data[key].id,
+              image: data[key].image,
+            }
+          }
+        }
+      } else {
+        this.hasPackage = false
+      }
+      this.DataPackages = obj
+    },
+    getNews(data) {
+      if (data.length > 0) {
+        this.hasNews = true
+        this.DataNews = data.map((item, i) => item.Posts)
+      } else {
+        this.hasNews = false
+      }
+    },
+    getActivity(data) {
+      const obj = []
+      if (data.length > 0) {
+        this.hasActivity = true
+        if (this.$store.getters.locale == 'en') {
+          const arr = data.find((item) => item.Posts).Posts
+          for (const i in arr) {
+            obj[i] = {
+              title: arr[i].PostTrans.find((item) => item.title).title,
+              slug: arr[i].PostTrans.find((item) => item.slug).slug,
+              image: arr[i].PostImageTrans.find((item) => item.image).image,
+            }
+          }
+        } else {
+          const arr = data.find((item) => item.Posts).Posts
+          for (const i in arr) {
+            obj[i] = {
+              title: arr[i].title,
+              image: arr[i].PostImages.find((item) => item.image).image,
+              slug: arr[i].slug,
+            }
+          }
+        }
+      } else {
+        this.hasActivity = false
+      }
+
+      this.DataActivity = obj
+    },
+  },
 }
 </script>
 
@@ -274,47 +254,54 @@ export default {
   background-color: $white;
 
   .search-box {
-    width: 50%;
+    width: 100%;
+    padding: 1rem 0;
     display: flex;
-    align-items: center;
     justify-content: center;
-    padding: 1rem 0;
-  }
-}
-.news-section {
-  width: 100%;
-  background-color: $gray-light;
+    align-items: center;
 
-  .title {
-    width: 100%;
-    padding: 1rem 0;
-  }
-}
-
-.package-section {
-  width: 100%;
-  background-color: $white;
-  .title {
-    width: 100%;
-    padding: 1rem 0;
-  }
-  .search-content {
-    width: 100%;
-    padding: 2rem 0;
-  }
-}
-
- .title {
-      width: 100%;
-      padding: 1rem 0;
+    .search {
+      width: 60%;
       display: flex;
-      justify-content: space-between;
       align-items: center;
+      border: 1.5px solid $primary-color;
+      border-radius: 50px;
+      padding: 0 5px;
+    }
+  }
+  .search-view {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
-      h3 {
-        font-size: 24px;
-        font-weight: 500;
-        color: $black;
+    .image {
+      width: 250px;
+      height: 250px;
+      overflow: hidden;
+      object-fit: cover;
+    }
+  }
+}
+
+.v-text-field {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+.header {
+  width: 100%;
+  padding: 2rem 0;
+}
+
+@media (max-width: 768px) {
+  .search-page {
+    .search-box {
+      .search {
+        width: 80%;
       }
     }
+  }
+}
 </style>

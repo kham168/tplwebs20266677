@@ -247,7 +247,13 @@ export default {
            }
         }
       }else{
-
+       for (const i in data) {
+           obj[i]={
+             title:data[i].la_name,
+             image:data[i].image,
+             slug:data[i].id
+           }
+        }
       }
       this.DataPackages = obj;
     }

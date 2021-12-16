@@ -22,7 +22,7 @@
                 >{{ $t('News.Postdate') }}:
                 {{ $moment(aNews.createdAt).format('DD/MM/YYYY') }}</span
               >
-              <v-btn small rounded color="success">
+              <v-btn @click="$store.commit('SET_SHARE')" small rounded color="success">
                 share
                 <v-icon x-small class="ml-2">fas fa-share</v-icon>
               </v-btn>
@@ -44,7 +44,7 @@
         </v-col>
       </v-row>
     </section>
-    <section class="Activity">
+    <!-- <section class="Activity">
       <div class="title">
         <h3 class="text-title">{{ $t('Main.activity.title') }}</h3>
       </div>
@@ -64,7 +64,8 @@
           </v-col>
         </v-row>
       </div>
-    </section>
+    </section> -->
+  <SocialSharing :title="aNews.title"/>
   </div>
 </template>
 
@@ -72,6 +73,7 @@
 import Activity from '@/components/Cards/Activity.vue'
 import NewsCard from '@/components/Cards/NewsCard.vue'
 import Loading from '../../components/Loading.vue'
+import SocialSharing from '../../components/Popup/Social-sharing'
 import { mapActions } from 'vuex'
 export default {
   name: 'Newsid',
@@ -79,6 +81,7 @@ export default {
     Activity,
     NewsCard,
     Loading,
+    SocialSharing
   },
   layout: 'public',
   data() {

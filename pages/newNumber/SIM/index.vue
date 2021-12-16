@@ -15,15 +15,10 @@
         </v-col>
       </v-row>
       <Empty v-show="empty == true" />
-      <div class="progress" v-show="progress == true">
-        <v-progress-circular
-          :size="50"
-          :value="20"
-          color="yellow"
-          indeterminate
-        ></v-progress-circular>
+      <div class="progress" >
+       <Loading v-show="progress == true"/>
       </div>
-      <div class="pagination" v-show="listCount > 6">
+      <div class="pagination" v-show="listCount > pageSize">
         <v-pagination v-model="page" :length="pages" circle @input="Updatepage">
         </v-pagination>
       </div>
@@ -34,11 +29,13 @@
 <script>
 import SIM from '@/components/SIM/simcard.vue'
 import Empty from '@/components/DataEmpty.vue'
+import Loading from '../../../components/Loading.vue'
 export default {
   name: 'TplusNuxtProjectIndex',
   components: {
     SIM,
     Empty,
+    Loading
   },
   data() {
     return {

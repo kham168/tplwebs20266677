@@ -8,7 +8,7 @@
         <div class="news-content" v-if="Loading">
           <v-row>
             <v-col
-              v-for="(item, i) in News[0]"
+              v-for="(item, i) in historyList[0]"
               :key="i"
               cols="12"
               xs="12"
@@ -20,12 +20,21 @@
               <NewsCard :ListItem="item" />
             </v-col>
           </v-row>
+          <div class="pagination"  v-show="listCount > pageSize">
+            <v-pagination
+              v-model="page"
+              :length="pages"
+              circle
+              @input="Updatepage"
+            >
+            </v-pagination>
+          </div>
         </div>
         <Loading v-else/>
          <Empty v-show="empty"/>
       </div>
     </section>
-    <section class="Activity">
+    <!-- <section class="Activity">
       <div class="activity-title">
         <h3>{{ $t('Main.activity.title') }}</h3>
         <router-link to="#">
@@ -50,7 +59,7 @@
           </v-col>
         </v-row>
       </div>
-    </section>
+    </section> -->
   </div>
 </template>
 
@@ -73,6 +82,10 @@ export default {
       News: [],
       empty: false,
       Loading:false,
+      page: 1,
+      listCount:0,
+      pageSize: 6,
+      historyList: [],
       Activity: [
         {
           src: 'News1',
@@ -100,13 +113,20 @@ export default {
   },
   
   mounted() {},
-
+  computed: {
+     pages() {
+      if (this.pageSize == null || this.listCount == null) return 0
+      return Math.ceil(this.listCount / this.pageSize)
+    },
+  },
   methods: {
     async fatchNews() {
       await this.$axios.get('posts-news-cli').then((res) => {
         if (res.status == 200) {
           if(res.data.data){
             this.News = res.data.data.map((item,i)=>item.Posts)
+            this.initPage();
+            this.Updatepage(this.page)
           }else{
             this.empty = true;
           }
@@ -119,6 +139,20 @@ export default {
            
          }
       })
+    },
+    initPage() {
+      this.listCount = this.News.length
+      if (this.listCount < this.pageSize) {
+        this.historyList = this.News
+      } else {
+        this.historyList = this.News.slice(0, this.pageSize)
+      }
+    },
+    Updatepage(pageIndex) {
+      let start = (pageIndex - 1) * this.pageSize
+      let end = pageIndex * this.pageSize
+      this.historyList = this.News.slice(start, end)
+      this.page = pageIndex
     },
   },
 }

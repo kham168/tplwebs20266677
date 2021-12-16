@@ -50,7 +50,7 @@
       <!-- end -->
 
       <!-- Translate -->
-      <div class="text-center">
+      <div class="text-center mx-3">
         <v-menu offset-y bottom transition="slide-y-transition">
           <template v-slot:activator="{ on, attrs }">
             <v-icon class="fa-globe-africa">fas fa-globe-africa</v-icon>

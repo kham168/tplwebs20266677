@@ -32,7 +32,9 @@ export default {
     return {}
   },
 
-  mounted() {},
+  mounted() {
+   
+  },
 
   methods: {
     ...mapGetters({
@@ -68,10 +70,10 @@ export default {
   }
   .title {
     width: 100%;
-    height: 90px;
+    height: 40px;
     padding: 0.5rem 1rem;
     display: -webkit-box;
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: 1;
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -88,7 +90,7 @@ export default {
     height: 85px;
     padding: 1rem 1rem;
     display: -webkit-box;
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;

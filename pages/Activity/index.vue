@@ -1,7 +1,7 @@
 <template>
   <div id="Index">
     <div class="carousel">
-      <Carousel/>
+      <Carousel />
     </div>
     <section class="activity section-Item">
       <div class="title">
@@ -23,10 +23,10 @@
           </v-col>
         </v-row>
       </div>
-       <Loading v-else />
-      <Empty v-show="acNoData"/>
+      <Loading v-else />
+      <Empty v-show="acNoData" />
     </section>
-     <section class="promotion section-Item">
+    <section class="promotion section-Item">
       <div class="title">
         <h3>{{ $t('Main.promotion') }}</h3>
       </div>
@@ -47,7 +47,7 @@
         </v-row>
       </div>
       <Loading v-else />
-      <Empty v-show="noData"/>
+      <Empty v-show="noData" />
     </section>
   </div>
 </template>
@@ -69,82 +69,93 @@ export default {
   data() {
     return {
       Activity: [],
-      Promotions:[],
-      noData:false,
-      loading:false,
-      acloading:false,
-      acNoData:false,
+      Promotions: [],
+      noData: false,
+      loading: false,
+      acloading: false,
+      acNoData: false,
     }
   },
   created() {
-   this.fatchDataPromotion();
-    this.fatchDataActivity();
-  },
-  
-  mounted() {
-    
+    this.fatchDataPromotion()
+    this.fatchDataActivity()
   },
 
+  mounted() {},
+
   methods: {
-   async fatchDataPromotion(){
-      await this.$axios.get('posts-promotion-cli').then((res)=>{
-         if(res.status == 200){
-           const data = res.data.data
-            if(this.$store.getters.locale == 'en'){
-            const arr = data.find(item => item.Posts).Posts
-            for (const i in arr) {
-              this.Promotions[i]={
-                title:arr[i].PostTrans.find(item => item.title).title,
-                slug:arr[i].PostTrans.find(item => item.slug).slug,
-                image:arr[i].PostImageTrans.map(item => item.image)
+    async fatchDataPromotion() {
+      await this.$axios
+        .get('posts-promotion-cli')
+        .then((res) => {
+          if (res.status == 200) {
+            const data = res.data.data
+            const obj = []
+            if (data.length > 0) {
+              this.noData = false
+              if (this.$store.getters.locale == 'en') {
+                const arr = data.find((item) => item.Posts).Posts
+                for (const i in arr) {
+                  obj[i] = {
+                    title: arr[i].PostTrans.find((item) => item.title).title,
+                    slug: arr[i].PostTrans.find((item) => item.slug).slug,
+                    image: arr[i].PostImageTrans.find((item) => item.image)
+                      .image,
+                  }
+                }
+              } else {
+                const arr = data.find((item) => item.Posts).Posts
+                for (const i in arr) {
+                  obj[i] = {
+                    title: arr[i].title,
+                    slug: arr[i].slug,
+                    image: arr[i].PostImages.find((item) => item.image).image,
+                  }
+                }
               }
+            } else {
+              this.noData = true
             }
-           }else{
-             const arr = data.find(item => item.Posts).Posts
-             for (const i in arr) {
-                 this.Promotions[i]={
-                   title:arr[i].title,
-                   slug:arr[i].slug,
-                   image:arr[i].PostImages.map(item => item.image)
-                 }
-             }
-           }
-         }
-         this.loading = true;
-      }).catch((error)=>{
-         this.loading = true;
-         if(error.response.status == 401){
-           this.noData = true;
-         }
-      })
+
+            this.Promotions = obj
+          }
+          this.loading = true
+        })
+        .catch((error) => {
+          this.loading = true
+          if (error.response.status == 401) {
+            this.noData = true
+          }
+        })
     },
-    async fatchDataActivity(){
-      await this.$axios.get('posts-event-cli').then((res)=>{
-        if(res.status == 200){
-          const data = res.data.data.find(item => item.Posts).Posts
-          if(!data.length == 0){
-            if(this.$store.getters.locale == 'en'){
-             const arr = data;
+    async fatchDataActivity() {
+      await this.$axios.get('posts-event-cli').then((res) => {
+        if (res.status == 200) {
+          const data = res.data.data.find((item) => item.Posts).Posts
+          if (!data.length == 0) {
+            this.acNoData = false
+            if (this.$store.getters.locale == 'en') {
+              const arr = data
               for (const i in arr) {
-                  this.Activity[i]={
-                    title:arr[i].PostTrans.find(item => item.title).title,
-                    slug:arr[i].PostTrans.find(item => item.slug).slug,
-                    image:arr[i].PostImageTrans.map(item => item.image)
-                  }
+                this.Activity[i] = {
+                  title: arr[i].PostTrans.find((item) => item.title).title,
+                  slug: arr[i].PostTrans.find((item) => item.slug).slug,
+                  image: arr[i].PostImageTrans.map((item) => item.image),
+                }
               }
-            }else{
-              const arr = data;
+            } else {
+              const arr = data
               for (const i in arr) {
-                  this.Activity[i]={
-                    title:arr[i].title,
-                    slug:arr[i].slug,
-                    image:arr[i].PostImages.map(item => item.image)
-                  }
+                this.Activity[i] = {
+                  title: arr[i].title,
+                  slug: arr[i].slug,
+                  image: arr[i].PostImages.map((item) => item.image),
+                }
               }
             }
-          }else{
-            this.acNoData = true;
-            this.acloading =true;
+          } else {
+            this.acNoData = true
+            this.acloading = true
           }
         }
       })
@@ -154,20 +165,20 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-.section-Item{
+.section-Item {
+  width: 100%;
+  margin: 1rem 0;
+  .title {
     width: 100%;
-    margin: 1rem 0;
-    .title{
-      width: 100%;
-      padding: 1rem 0;
-    }
-    .Item{
-        width: 100%;
-        padding: 1rem 0;
-    }
+    padding: 1rem 0;
+  }
+  .Item {
+    width: 100%;
+    padding: 1rem 0;
+  }
 }
 
-.promotion{
+.promotion {
   width: 100%;
   background-color: $gray-light;
 }

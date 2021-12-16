@@ -1,11 +1,15 @@
 <template>
   <div id="Main-Carousel">
     <swiper class="swiper" :options="swiperOption">
-      <swiper-slide v-for="(item,i) in Banners" :key="i">
+      <swiper-slide v-for="(item, i) in Banners" :key="i">
         <a :href="item.link" target="blank">
           <div class="banner">
             <!-- w 1280 h 350 -->
-            <v-img v-for="(img , i) in item.BanImages" :key="i" :src="img.image" :alt="item.banName" :lazy-src="require('@/assets/images/banner-lazy.png')"></v-img>
+            <v-img
+              :src="item.image"
+              :alt="item.banName"
+              :lazy-src="require('@/assets/images/banner-lazy.png')"
+            ></v-img>
           </div>
         </a>
       </swiper-slide>
@@ -47,9 +51,9 @@ export default {
   },
   mounted() {},
   computed: {
-    banners(){
-      return this.Banners.map(item => item.BanImages)
-    }
+    banners() {
+      return this.Banners.map((item) => item.BanImages)
+    },
   },
   methods: {
     async fatchBanner() {
@@ -57,7 +61,11 @@ export default {
         .get('banner')
         .then((res) => {
           if (res.status == 200) {
-            this.Banners = res.data.data
+            if(this.$store.getters.locale == 'en'){
+              this.Banners = res.data.data.map(item => item.BannerTrans[0])
+            }else{
+              this.Banners = res.data.data
+            }
           }
         })
         .catch((error) => {

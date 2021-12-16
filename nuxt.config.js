@@ -60,6 +60,7 @@ export default {
     // https://go.nuxtjs.dev/axios
     '@nuxtjs/axios',
     'cookie-universal-nuxt',
+    'vue-social-sharing/nuxt'
   ],
 
 

@@ -85,19 +85,19 @@
               <div class="download-app">
                 <h3>{{ $t('Footer.download') }}</h3>
                 <div class="content">
-                  <a href="#" class="app-link">
+                  <a href="https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US" target="_blank" class="app-link">
                     <v-img
                       :src="require('@/assets/images/google.svg')"
                       alt="appstore"
                     ></v-img>
                   </a>
-                  <a href="#" class="app-link">
+                  <a href="https://apps.apple.com/ca/app/my-tplus/id1550710444" target="_blank" class="app-link">
                     <v-img
                       :src="require('@/assets/images/appstore.svg')"
                       alt="appstore"
                     ></v-img>
                   </a>
-                  <a href="#" class="app-link">
+                  <a href="https://appgallery.huawei.com/#/app/C103841599" target="_blank" class="app-link">
                     <v-img
                       :src="require('@/assets/images/unnamed.svg')"
                       alt="appstore"
