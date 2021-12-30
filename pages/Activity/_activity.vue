@@ -5,6 +5,8 @@
     </div>
     <section class="activity" v-if="empty">
       <div class="container">
+
+        <!-- image -->
         <div class="image">
           <v-img
             v-for="(img, i) in image"
@@ -13,36 +15,42 @@
             alt="package-poster"
           ></v-img>
         </div>
+
+        <!-- title -->
         <div class="title">
           <h3>{{ Data.title }}</h3>
         </div>
-         <div class="share-to-social text-right">
-           <v-btn
-          @click="$store.commit('SET_SHARE')"
-          small
-          rounded
-          color="success"
-        >
-          share
-          <v-icon x-small class="ml-2">fas fa-share</v-icon>
-        </v-btn>
-         </div>
+
+        <!-- description -->
         <div class="description">
           <div class="subtitle">
             <h3>{{ $t('Activity.description') }}</h3>
           </div>
-          <p>
-            {{ Data.description }}
-          </p>
+
+          <!-- content -->
+          <div class="content" v-html="Data.description"></div>
+        </div>
+
+        <!-- end date -->
+        <div class="d-flex justify-space-between mx-1">
           <span
             >{{ $t('Activity.endDate') }}:
-            {{ $moment(endDate).format('DD/MM/YYYY') }}</span
+            {{ $moment(endDate).format('DD/MM/YYYY') }}
+          </span>
+          <v-btn
+            @click="$store.commit('SET_SHARE')"
+            small
+            rounded
+            color="success"
           >
+            share
+            <v-icon x-small class="ml-2">fas fa-share</v-icon>
+          </v-btn>
         </div>
       </div>
     </section>
     <Loading v-else />
-    <SocialShare :title="Data.title"/>
+    <SocialShare :title="Data.title" />
   </div>
 </template>
 
@@ -112,7 +120,7 @@ export default {
   align-items: center;
 
   .container {
-    width: 60%;
+    width: 800px;
     background-color: $white;
     .image {
       width: 100%;
@@ -122,26 +130,26 @@ export default {
     }
     .title {
       width: 100%;
-      padding: 1rem;
+      padding: 10px 5px;
 
       h3 {
         font-size: 18px;
         font-weight: 500;
+        letter-spacing: 1.5px;
         color: $black;
       }
     }
     .description {
       width: 100%;
-      padding: 0 1rem;
+      padding: 0 5px;
       .subtitle {
         padding: 1rem 0;
         font-size: 16px;
         color: $black;
       }
-      p {
+      .content{
         font-size: 14px;
         font-weight: 500;
-        line-height: 2;
         color: $gray-dark;
       }
     }

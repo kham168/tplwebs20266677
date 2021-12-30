@@ -14,7 +14,7 @@
       <!-- end -->
 
       <!-- News-Activity -->
-      <router-link :to="{ name: 'News' }">
+      <router-link :to="{ name: 'news' }">
         <span class="nav-menu-bar">{{
           $t('Menubar.nav-menu.new-activity')
         }}</span>
@@ -22,12 +22,12 @@
       <!-- end -->
 
       <!-- Bussiness -->
-      <router-link :to="{ name: 'Tplus-About-Us' }">
+      <router-link :to="{ name: 'tplus-about-us' }">
         <span class="nav-menu-bar">{{ $t('Menubar.nav-menu.bussiness') }}</span>
       </router-link>
       <!-- end -->
       <!-- help -->
-      <router-link :to="{ name: 'Help' }">
+      <router-link :to="{ name: 'help' }">
         <span class="nav-menu-bar">{{ $t('Home.contact') }}</span>
       </router-link>
       <!-- end -->
@@ -35,7 +35,7 @@
       <v-spacer />
 
       <!-- Search -->
-      <v-btn @click="$router.push({ name: 'Search' })" icon>
+      <v-btn @click="$router.push({ name: 'search' })" icon>
         <v-icon size="20">far fa-search</v-icon>
       </v-btn>
       <!-- end -->
@@ -43,7 +43,7 @@
       <!-- Login -->
       <nuxt-link
         v-if="$store.getters['user/LoggedIn'] == false"
-        to="/LoginForm/login"
+        :to="{name:'login-form-login'}"
         class="btn-login"
         >{{ $t('Menubar.nav-menu.sign in') }}</nuxt-link
       >
@@ -200,7 +200,7 @@
         <v-list-item>
           <v-list-item-title>
             <!-- News-Activity -->
-            <router-link :to="{ name: 'News' }">
+            <router-link :to="{ name: 'news' }">
               <span class="nav-menu-bar">{{
                 $t('Menubar.nav-menu.new-activity')
               }}</span>
@@ -211,7 +211,7 @@
         <v-list-item>
           <v-list-item-title>
             <!-- Bussiness -->
-            <router-link :to="{ name: 'Tplus-About-Us' }">
+            <router-link :to="{ name: 'tplus-about-us' }">
               <span class="nav-menu-bar">{{
                 $t('Menubar.nav-menu.bussiness')
               }}</span>
@@ -222,7 +222,7 @@
         <v-list-item>
           <v-list-item-title>
             <!-- help -->
-            <router-link :to="{ name: 'Help' }">
+            <router-link :to="{ name: 'help' }">
               <span class="nav-menu-bar">{{ $t('Home.contact') }}</span>
             </router-link>
             <!-- end -->
@@ -235,7 +235,7 @@
           <!-- Login -->
           <nuxt-link
             v-if="$store.getters['user/LoggedIn'] == false"
-            to="/LoginForm/login"
+            to="/login-form/login"
             class="btn-login"
             >{{ $t('Menubar.nav-menu.sign in') }}</nuxt-link
           >

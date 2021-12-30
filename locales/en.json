@@ -17,11 +17,11 @@
         "subheader": [
           {
             "text": "Prepaid Package",
-            "mymenu": [{ "menu": "Recommended packages", "to": "Packages" }]
+            "mymenu": [{ "menu": "Recommended packages", "to": "packages" }]
           },
           {
             "text": "Postpaid Package",
-            "mymenu": [{ "menu": "Recommended packages", "to": "Packages" }]
+            "mymenu": [{ "menu": "Recommended packages", "to": "packages" }]
           }
         ]
       },
@@ -31,8 +31,8 @@
           {
             "text": "Hardware",
             "mymenu": [
-              { "menu": "Phone Number", "to": "newNumber/SIM" },
-              { "menu": "Excusive number", "to": "newNumber/SIM/excusive" }
+              { "menu": "Phone Number", "to": "new-number-sim" },
+              { "menu": "Excusive number", "to": "new-number-sim" }
             ]
           },
           {
@@ -40,12 +40,12 @@
             "mymenu": [
               {
                 "menu": "EZ LOAD",
-                "to": "https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US",
+                "href": "https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US",
                 "target": "_blank"
               },
               {
                 "menu": "MY TPLUS",
-                "to": "https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US",
+                "href": "https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US",
                 "target": "_blank"
               }
             ]
@@ -58,18 +58,18 @@
           {
             "text": "Services",
             "mymenu": [
-              { "menu": "top up phone", "to": "refill/refillByCard" },
-              { "menu": "Prepaid Phone number", "to": "newNumber/SIM" },
-              { "menu": "Money Transfer", "to": "refill/transfer" }
+              { "menu": "top up phone", "to": "refill-refill-by-card" },
+              { "menu": "Prepaid Phone number", "to": "new-number-sim" },
+              { "menu": "Money Transfer", "to": "refill-transfer" }
             ]
           },
           {
             "text": "Services",
             "mymenu": [
-              { "menu": "international call", "to": "CallAbroad" },
+              { "menu": "international call", "to": "call-abroad" },
               {
                 "menu": "Money transfer",
-                "to": "https://www.codashop.com/lo-la/",
+                "href": "https://www.codashop.com/lo-la/",
                 "target": "_blank"
               }
             ]
@@ -82,39 +82,31 @@
     {
       "text": "Recharge",
       "icon": "fas fa-phone-alt",
-      "to": "refill-refillByCard"
+      "to": "refill-refill-by-card"
     },
     {
       "text": "phone number",
       "icon": "fas fa-sim-card",
-      "to": "newNumber-SIM"
+      "to": "new-number-sim"
     },
-    { "text": "Packages", "icon": "fas fa-gift", "to": "Packages" },
+    { "text": "Packages", "icon": "fas fa-gift", "to": "packages" },
     {
       "text": "Pay the games",
       "icon": "fas fa-gamepad-alt",
       "href": "https://www.codashop.com/lo-la/"
     },
-    { "text": "Promotion", "icon": "far fa-calendar-star", "to": "Activity" }
+    { "text": "Promotion", "icon": "far fa-calendar-star", "to": "activity" }
   ],
   "AboutMe": {
     "title": "About me",
-    "mymenu": [{ "icon": "fas fa-info-circle", "text": "Help", "to": "Help" }],
+    "mymenu": [{ "icon": "fas fa-info-circle", "text": "Help", "to": "help" }],
     "logout": "Logout"
   },
   "Packages": {
+    "category":"Package Categories",
     "Tab": [
       { "text": "Prepaid number", "to": "packages" },
       { "text": "Postpaid number", "to": "packages-postpaid" }
-    ],
-    "categories": [
-      { "text": "Package recommended" },
-      { "text": "Unlimit" },
-      { "text": "Popular" },
-      { "text": "Net and Call" },
-      { "text": "Free Data" },
-      { "text": "For Game" },
-      { "text": "Serie" }
     ]
   },
   "Login": {
@@ -141,7 +133,7 @@
   },
   "Refill": {
     "tab": [
-      { "text": "Top up with cash card", "to": "refill-refillByCard" },
+      { "text": "Top up with cash card", "to": "refill-refill-b-card" },
       { "text": "Money Transfer", "to": "refill-transfer" }
     ],
     "content": {
@@ -165,17 +157,17 @@
       {
         "title": "Services",
         "menu": [
-          { "text": "Refill Money", "to": "refill-refillByCard" },
-          { "text": "Packages", "to": "Packages" },
-          { "text": "New Number", "to": "newNumber-SIM" },
-          { "text": "Call Abroad service", "to": "CallAbroad" }
+          { "text": "Refill Money", "to": "refill-refill-by-card" },
+          { "text": "Packages", "to": "packages" },
+          { "text": "New Number", "to": "new-number-sim" },
+          { "text": "Call Abroad service", "to": "call-abroad" }
         ]
       },
       {
         "title": "About Us",
         "menu": [
-          { "text": "History", "to": "Tplus-About-Us" },
-          { "text": "Product", "to": "newNumber-SIM" }
+          { "text": "History", "to": "tplus-about-us" },
+          { "text": "Product", "to": "new-number-sim" }
         ]
       }
     ]
@@ -193,7 +185,8 @@
     "logged": "You have successfully logged in",
     "logout": "You have successfully logged out",
     "preorderSucc": "Booking completed",
-    "preorderErr": "Booking not completed"
+    "preorderErr": "Booking not completed",
+    "Otperror":"Your phone number is blocked!!"
   },
   "More": {
     "more": "Show all"
@@ -256,8 +249,8 @@
       "cancel": "Cancel"
     },
     "typeNumber": [
-      { "text": "General SIM", "to": "newNumber-SIM" },
-      { "text": "Nice SIM", "to": "newNumber-SIM-excusive" }
+      { "text": "General SIM", "to": "new-number-sim" },
+      { "text": "Nice SIM", "to": "new-number-sim-excusive" }
     ]
   },
   "Apply": {
@@ -354,5 +347,9 @@
   },
   "Social-Sharing": {
     "quote": "TPlus Teen People Like Us"
+  },
+  "OTP": {
+    "title": "The code will be sent via SMS via phone number.",
+    "confirm": "Confirm"
   }
 }

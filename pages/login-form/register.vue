@@ -92,11 +92,11 @@
           </v-row>
         </div>
         <div class="card-footer">
-          <nuxt-link :to="({name:'LoginForm-login'})" class="back">{{$t('Register.back')}}</nuxt-link>
+          <nuxt-link :to="({name:'login-form-login'})" class="back">{{$t('Register.back')}}</nuxt-link>
         </div>
       </div>
     </div>
-    <OTP :tel="data.tel"/>
+    <OTP :Items="data"/>
   </div>
 </template>
 
@@ -159,8 +159,8 @@ export default {
           }).catch((error)=>{
             this.btnLoading=false;
             if(error.response.status == 400){
-               this.warning(this.$t('Notific.warning'))
-            }else{
+               this.$store.commit('SET_OTP_POPUP')
+            } else{
              this.error(this.$t('Notific.error'))
             }
           })

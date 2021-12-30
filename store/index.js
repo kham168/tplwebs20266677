@@ -17,6 +17,7 @@ export const state =()=>({
         Chatbutton:false,
         websignLogo:null,
         socialShare:false,
+        zoomImage:false
     
 });
 
@@ -45,6 +46,9 @@ export const mutations ={
     },
     SET_SHARE(state){
       state.socialShare = !state.socialShare
+    },
+    SET_ZOOMIMAGE(state){
+      state.zoomImage = !state.zoomImage
     },
     SET_LOGO(state,img){
       state.websignLogo = img.img;

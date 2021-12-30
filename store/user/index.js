@@ -2,7 +2,8 @@ export const state = () => ({
   token: null,
   userProfile: {},
   msgErrors: '',
-  url_page:null
+  url_page: null,
+  refreshToken: null,
 })
 
 export const getters = {
@@ -35,11 +36,17 @@ export const getters = {
   ShowMsgErrors(state) {
     return state.msgErrors
   },
+  RefreshToken(state) {
+    return state.refreshToken
+  },
 }
 
 export const mutations = {
   AdminSigIn(state, token) {
     state.token = token
+  },
+  RefreshToken(state, token) {
+    state.refreshToken = token
   },
   destroyToken(state) {
     state.token = null
@@ -67,7 +74,8 @@ export const actions = {
             this.$cookies.set('access_token', response.accessToken)
             this.$cookies.set('refresh_token', response.refreshToken) // ເກັບ Token ໄວ້ໃນ Localstorage ເພື່ອຈະນຳໄປໃຊ້ຂໍຂໍ້ມູນ
             context.commit('AdminSigIn', response.accessToken)
-            this.$router.push({name:'index'})
+            context.commit('RefreshToken', response.refreshToken)
+            this.$router.push({ name: 'index' })
           }
         })
         .catch((error) => {
@@ -109,11 +117,30 @@ export const actions = {
       this.$cookies.remove('refresh_token')
       context.commit('destroyToken')
       this.$router.push({
-        name: 'Home',
+        name: 'index',
       })
       setTimeout(() => {
         window.location.reload()
       }, 300)
     }
+  },
+
+  RefreshToken(context) {
+    return new Promise((resolve, reject) => {
+      this.$axios
+        .$post('')
+        .then((res) => {
+          if (res) {
+            resolve(res)
+            this.$cookies.set('access_token', response.new_AccessToken)
+            this.$cookies.set('refresh_token', response.new_RefreshToken) // ເກັບ Token ໄວ້ໃນ Localstorage ເພື່ອຈະນຳໄປໃຊ້ຂໍຂໍ້ມູນ
+            context.commit('AdminSigIn', response.accessToken)
+            context.commit('RefreshToken', response.refreshToken)
+          }
+        })
+        .catch((error) => {
+          reject(error)
+        })
+    })
   },
 }

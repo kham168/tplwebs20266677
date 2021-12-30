@@ -58,7 +58,7 @@
                   <div class="menu-container">
                     <h3>{{ $t('Footer.contact') }}</h3>
                     <div class="menu-item">
-                      <router-link :to="{ name: 'Help' }">
+                      <router-link :to="{ name: 'help' }">
                         <span class="link">{{ $t('Footer.contact') }}</span>
                       </router-link>
                     </div>
@@ -69,9 +69,11 @@
                       <span class="item">{{ dataInfo.facebook }}</span>
                     </div>
                     <div class="menu-item">
-                     <a :href="`tel://+${dataInfo.phone}`">
-                        <span class="link">Call Center{{ dataInfo.phone }}</span>
-                     </a>
+                      <a :href="`tel://+${dataInfo.phone}`">
+                        <span class="link"
+                          >Call Center{{ dataInfo.phone }}</span
+                        >
+                      </a>
                     </div>
                     <div class="menu-item" v-if="$store.state.locale == 'la'">
                       <span class="item">{{ dataInfo.address }}</span>
@@ -87,19 +89,31 @@
               <div class="download-app">
                 <h3>{{ $t('Footer.download') }}</h3>
                 <div class="content">
-                  <a href="https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US" target="_blank" class="app-link">
+                  <a
+                    href="https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US"
+                    target="_blank"
+                    class="app-link"
+                  >
                     <v-img
                       :src="require('@/assets/images/google.svg')"
                       alt="appstore"
                     ></v-img>
                   </a>
-                  <a href="https://apps.apple.com/ca/app/my-tplus/id1550710444" target="_blank" class="app-link">
+                  <a
+                    href="https://apps.apple.com/ca/app/my-tplus/id1550710444"
+                    target="_blank"
+                    class="app-link"
+                  >
                     <v-img
                       :src="require('@/assets/images/appstore.svg')"
                       alt="appstore"
                     ></v-img>
                   </a>
-                  <a href="https://appgallery.huawei.com/#/app/C103841599" target="_blank" class="app-link">
+                  <a
+                    href="https://appgallery.huawei.com/#/app/C103841599"
+                    target="_blank"
+                    class="app-link"
+                  >
                     <v-img
                       :src="require('@/assets/images/unnamed.svg')"
                       alt="appstore"
@@ -155,14 +169,16 @@ export default {
         .get(`siteInfo`)
         .then((res) => {
           if (res.status == 200) {
-            const data = res.data.data.map((item,i) => item)
-            this.dataInfo = data.find(item => item)
+            const data = res.data.data.map((item, i) => item)
+            this.dataInfo = data.find((item) => item)
             this.$store.dispatch({
               type: 'set_webLogo',
               img: this.dataInfo.websiteLogo,
             })
-            if(this.$store.getters.locale == 'en'){
-              this.tranInfo = data.find(item => item.SiteInfoTrans).SiteInfoTrans[0]
+            if (this.$store.getters.locale == 'en') {
+              this.tranInfo = data.find(
+                (item) => item.SiteInfoTrans
+              ).SiteInfoTrans[0]
             }
           }
         })
@@ -233,7 +249,7 @@ export default {
             color: $white;
           }
         }
-        .item{
+        .item {
           font-size: 14px;
           font-weight: 500;
           transition: 0.3s ease;

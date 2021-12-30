@@ -5,10 +5,10 @@
         <div class="header">
           <h3>TPLUS</h3>
           <v-btn icon @click="$store.commit('SET_CHATAPP')">
-            <v-icon class="icon">far fa-times-circle</v-icon>
+            <v-icon light color="white">far fa-times-circle</v-icon>
           </v-btn>
         </div>
-        <div class="room">
+        <div class="room" ref="scrollPosition">
           <div class="profile">
             <v-avatar size="45" color="yellow">
               <img
@@ -19,83 +19,277 @@
             <span>TPLUS Bot</span>
           </div>
           <div
-            v-for="(chat, i) in chats"
+            v-for="(chat, i) in clientMessageBox"
             :key="i"
-            :class="chat.username == 'doe' ? 'message current-user' : 'message'"
+            :class="
+              chat.send_by === User.userId ? 'message current-user' : 'message'
+            "
           >
             <div class="message-inner">
-              <div class="username">{{ chat.username }}</div>
-              <div class="content">{{ chat.message }}</div>
+              <!-- <div class="username">{{ clientMessageBox }}</div> -->
+              <div
+                class="content"
+                v-if="
+                  chat.send_by !== User.userId &&
+                  chat.send_by !== undefined &&
+                  chat.message.answer === undefined &&
+                  chat.image_option === false
+                "
+              >
+                {{ chat.message }}
+              </div>
+              <div
+                class="content"
+                v-else-if="
+                  chat.send_by === User.userId &&
+                  chat.send_by !== undefined &&
+                  chat.message.answer === undefined &&
+                  chat.image_option === false
+                "
+              >
+                {{ chat.message }}
+              </div>
+              <div v-else-if="chat.image_option === true">
+                <v-img
+                  :src="`${imageUrl}${chat.message}`"
+                  max-width="100"
+                  max-height="100"
+                  @click.prevent="WatchImage(chat.message)"
+                ></v-img>
+              </div>
+              <div class="chat-questions" v-else>
+                <button
+                  v-for="(q, i) in chat.message.answer"
+                  :key="i"
+                  @click.prevent="AddQuestion(q.question, q.chatQuestionId)"
+                  type="button"
+                  v-show="q.multiOption === undefined"
+                >
+                  {{ q.question }}
+                </button>
+              </div>
             </div>
           </div>
           <div class="chat-questions">
-            <button v-for="(q, i) in questions" :key="i" @click.prevent="AddQuestion(q.text)" type="button">
-              {{ q.text }}
+            <button
+              v-for="(q, i) in questions"
+              :key="i"
+              @click.prevent="AddQuestion(q.question, q.chatQuestionId)"
+              type="button"
+            >
+              {{ q.question }}
             </button>
           </div>
         </div>
         <div class="footer">
-          <div class="file" v-if="files != ''">
+          <!-- <div class="file" v-if="files != ''">
             <span>{{ files.name }}</span>
             <v-btn @click="clearFile" x-small icon color="success">
               <v-icon class="icon" size="5">far fa-times-circle</v-icon>
             </v-btn>
-          </div>
-          <v-file-input
+          </div> -->
+          <!-- <v-file-input
             v-model="files"
             accept="image/png, image/jpeg, image/bmp"
             hide-input
             truncate-length="50"
-          ></v-file-input>
+          ></v-file-input> -->
           <div class="input-message">
-            <input type="text" name="message" required placeholder="Message" />
+            <v-form @submit.prevent="sendMessage">
+              <input
+              v-model="message"
+              type="text"
+              name="message"
+              placeholder="Typing message"
+              autocomplete="off"
+              autofocus
+            />
+            </v-form>
           </div>
-          <v-btn color="success" icon>
+          <v-btn @click="sendMessage" color="success" icon>
             <v-icon class="icon">fas fa-paper-plane</v-icon>
           </v-btn>
         </div>
       </div>
     </v-fab-transition>
+    <OpenImage :image="watchImage" />
   </div>
 </template>
 
 <script>
+import OpenImage from '../../components/Popup/Open-Image.vue'
+import { io } from 'socket.io-client'
 export default {
   name: 'Chatroom',
+  components: { OpenImage },
   data() {
     return {
       files: [],
-      chats: [
-        {
-          message: 'ສະບາຍດີ ຂ້ອຍຄື Bot the TPlus ຂ້ອຍສາມາດຕອບໄດ້ເມື່ອເຈົ້າຖາມ',
-          username: 'TPLUS',
-        },
-        { message: 'ໃຫ້ຂ້ອຍຊ່ວຍຫຍັງບໍ່', username: 'TPLUS' },
-      ],
-
-      questions: [
-        { text: 'ເຕີມເງິນແນວໃດ' },
-        { text: 'ປ່ຽນເປັນ eSIM ແນວໃດ' },
-        { text: 'ໂທຕ່າງປະເທດແນວໃດ' },
-        { text: 'ເນັດຊ້າ' },
-        { text: 'ແພັກເກັດ' },
-      ],
+      socket: null,
+      clientMessageBox: [],
+      message: null,
+      question_id: null,
+      questions: [],
+      User: {},
+      imageUrl: 'http://128.199.104.34:7000/images/chat-questions/',
+      watchImage: null,
+      dialog: false,
     }
   },
+  created() {
+    this.socket = io('http://128.199.104.34:7000')
+  },
 
-  mounted() {},
+  mounted() {
+    // connect socket
+    this.socket.emit('connection')
+    console.log(this.socket)
+    // handle method
+    this.socket.on('receive_message', (message) => {
+      console.log('message:',message)
+      this.receiveMessage(message)
+    })
+    this.getUserID()
+    this.LoadingChat()
+    this.ChatBaseQuestions()
+  },
 
   methods: {
     clearFile() {
       this.files = []
     },
 
-    AddQuestion(text){
-      var obj ={};
-      obj.message = text;
-      obj.username = 'doe';
-      this.chats.push(obj)
-    }
+    WatchImage(image) {
+      this.watchImage = image
+      this.$store.commit('SET_ZOOMIMAGE')
+    },
+
+    scrollToBottom() {
+      const el = this.$refs.scrollPosition
+      if (el) {
+        this.$nextTick(() => {
+          el.scrollTo(0, el.scrollHeight + 400)
+        })
+      }
+    },
+
+    AddQuestion(text, id) {
+      var obj = {}
+      obj.message = text
+      this.clientMessageBox.push(obj)
+      this.question_id = id
+      this.sendMessage()
+      this.scrollToBottom();
+    },
+    receiveMessage(message) {
+      try {
+        if (message.question != undefined && message.message == undefined) {
+          //choose question
+          //add your question select chat when asking
+          console.log('Bot chat')
+          this.clientMessageBox.push({
+            message: message.question,
+            bot: message.bot,
+            send_by: message.send_by,
+            image_option: false,
+          })
+        } else if (message.message != undefined) {
+          //client chat by self
+          //sent to admin  console.log(message)
+          console.log('Person chat')
+          message.image_option = false;
+          this.clientMessageBox.push(message)
+        } else {
+          //when { message.answer } is json data join in this
+
+          //parse string to json
+          let answer = eval(message.answer)
+
+          //check multiOption or not
+          if (answer[answer.length - 1].multiOption) {
+            // if is has multiOption join in this
+            console.log('Multi chat question')
+            //add question
+            this.clientMessageBox.push({ message: { answer: answer } })
+          } else {
+            //if data not multiOption join in this
+            console.log('nothing')
+          }
+        }
+      } catch (e) {
+        //reason 1: catch when if data not json
+        //reason 2: When admin chat back will join in this
+
+        if (message.answer != undefined) {
+          //join in this when get answer for asking question
+          console.log('show4')
+          this.clientMessageBox.push({
+            message: message.answer,
+            bot: message.bot,
+            send_by: message.send_by,
+            image_option: message.image_option,
+          })
+        } else {
+          console.log('show4')
+          //join in this when admin chat back
+          this.clientMessageBox.push({ message: message })
+        }
+
+        console.log(e)
+      }
+    },
+    loadMessage(res) {
+      let data = res.data['allMessage'].data
+
+      for (let i = 0; i < data.length; i++) {
+        try {
+          this.clientMessageBox.unshift(data[i])
+        } catch (e) {}
+      }
+      this.scrollToBottom();
+    },
+
+    async sendMessage() {
+      var args = {}
+      if (this.message != null) {
+        args.message = this.message
+        this.message = null
+      } else {
+        args = {
+          question_id: this.question_id,
+        }
+      }
+      const { data } = await this.$axios.post('chat', args)
+      return data
+    },
+    async LoadingChat() {
+      await this.$axios.get('chat?limit=1000?page=1').then((res) => {
+        console.log(res)
+        this.socket.emit('join_channel', res.data.channel)
+        if (res.message != 'No Message') {
+          this.loadMessage(res)
+        }
+      })
+      this.scrollToBottom();
+    },
+
+    async ChatBaseQuestions() {
+      await this.$axios.get('baseQuestion').then((res) => {
+        this.questions = res.data.baseQuestionData
+        console.log(this.questions)
+      })
+    },
+
+    async getUserID() {
+      await this.$axios
+        .get('user')
+        .then((res) => {
+          this.User = res.data.data.Customer
+        })
+        .catch((error) => {
+          console.error(error)
+        })
+    },
   },
 }
 </script>
@@ -104,12 +298,14 @@ export default {
 .Chat-app {
   width: 320px;
   height: 520px;
-  background: linear-gradient(
-    105.58deg,
-    #fddd1c 0.43%,
-    #ffe549 54.36%,
-    #ffeb73 100%
-  );
+  // background: linear-gradient(
+  //   105.58deg,
+  //   #fddd1c 0.43%,
+  //   #ffe549 54.36%,
+  //   #ffeb73 100%
+  // );
+  //background-color: #1e90ff;
+  background-color: #1e272e;
   position: fixed;
   z-index: 10002;
   right: 5px;
@@ -134,10 +330,11 @@ export default {
     width: 100%;
     height: 400px;
     background-color: $white;
-    border-radius: 1rem 1rem 0 0;
+    border-radius: 0;
     flex: 1 1 100%;
     padding: 10px;
-    overflow: auto;
+    overflow-y: scroll;
+    overflow-x: hidden;
     scroll-behavior: smooth;
 
     .profile {
@@ -164,7 +361,7 @@ export default {
         text-overflow: ellipsis;
         .username {
           color: $gray-dark;
-          font-weight: 500;
+          font-weight: 300;
           font-size: 12px;
           margin-bottom: 5px;
           padding-left: 5px;
@@ -174,10 +371,10 @@ export default {
         .content {
           display: inline-block;
           padding: 10px 20px;
-          background-color: #aaa69d;
+          background-color: #f5f5f5;
           border-radius: 0 30px 30px 30px;
 
-          color: $white;
+          color: #1e272e;
           font-size: 14px;
           line-height: 1.2rem;
           text-align: left;
@@ -193,7 +390,7 @@ export default {
         .message-inner {
           max-width: 75%;
           .content {
-            color: $white;
+            color: #1e272e;
             font-weight: 500;
             background-color: $primary-color;
             border-radius: 30px 0 30px 30px;
@@ -209,15 +406,16 @@ export default {
 
       button {
         border-radius: 30px;
-        border: 1.3px solid $primary-color;
+        border: 1.5px solid #1e272e;
         padding: 5px 1rem;
-        color: $primary-color;
+        color: #1e272e;
         font-size: 14px;
         transition: 0.3s ease-in-out;
         margin: 5px 10px;
+        text-align: left;
 
         &:hover {
-          background-color: $primary-color;
+          background-color: #1e272e;
           color: $white;
         }
       }
@@ -225,12 +423,14 @@ export default {
   }
   .footer {
     width: 100%;
-    padding: 1rem 1rem;
+    padding: 10px;
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
     align-items: center;
+    gap: 10px;
     position: relative;
+    background-color: $white;
 
     .file {
       width: 100%;
@@ -257,16 +457,19 @@ export default {
     }
 
     .input-message {
+      width: 100%;
+      height: 100%;
       input {
-        height: 2rem;
-        border-radius: 1.5rem;
+        width: 100%;
+        height: 45px;
         padding: 0 0.7rem;
         font-size: 14px;
         font-weight: 500;
-        background-color: $white;
+        background-color: #f5f5f5;
+        border-radius: 3px;
         &::placeholder {
           font-size: 14px;
-          font-weight: 500;
+          font-weight: 300;
           color: gray;
         }
 
@@ -287,7 +490,7 @@ export default {
   }
 
   .icon {
-    color: $white;
+    color: #1e272e;
   }
 }
 

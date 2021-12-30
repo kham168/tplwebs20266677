@@ -112,7 +112,7 @@ export default {
       }).then((res)=>{
          if(res.status == 200){
             console.log(res.data);
-            this.$router.push({name:'LoginForm-resetpassword',query:{tel:this.tel}})
+            this.$router.push({name:'login-form-resetpassword',query:{tel:this.tel}})
          }
          this.Sending = false;
        }).catch((error)=>{
@@ -131,7 +131,7 @@ export default {
     },
     reset(){
       this.$refs.form.reset();
-      this.$router.push({name:'LoginForm-login'})
+      this.$router.push({name:'login-form-login'})
     }
   },
 }

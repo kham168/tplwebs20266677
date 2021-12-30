@@ -1,13 +1,13 @@
 <template>
   <div id="Home-page">
     <!-- Banner -->
-    <div class="sectionItem home-container" :style="{ order: topping.banner }">
+    <div class="sectionItem home-container">
       <Banner />
     </div>
     <!-- end -->
 
     <!-- Main Menu -->
-    <section class="sectionItem menu-card" :style="{ order: topping.mainmenu }">
+    <section class="sectionItem menu-card">
       <div class="menu-content">
         <CardMenu :items="item" v-for="(item, i) in $t('MainMenu')" :key="i" />
       </div>
@@ -21,7 +21,7 @@
     >
       <div class="title">
         <h3 class="text-title">{{ $t('Main.package.title') }}</h3>
-        <router-link :to="{ name: 'Packages' }">
+        <router-link :to="{ name: 'packages' }">
           <span class="show-all"
             >{{ $t('More.more') }} <i class="far fa-angle-right"></i
           ></span>
@@ -45,14 +45,6 @@
       </div>
     </section>
     <!-- end -->
-    <!-- <section class="sectionItem Sim-Card">
-      <div class="title">
-        <h3 class="text-title">{{$t('Main.simcard.title')}}</h3>
-      </div>
-      <div class="package-content">
-       <SIMCard :ImageList="ImageList"/>
-      </div>
-    </section> -->
     <!-- Activity -->
     <section
       class="sectionItem activity-section"
@@ -60,7 +52,7 @@
     >
       <div class="title">
         <h3 class="text-title">{{ $t('Main.activity.title') }}</h3>
-        <router-link :to="{ name: 'Activity' }">
+        <router-link :to="{ name: 'activity' }">
           <span class="show-all"
             >{{ $t('More.more') }} <i class="far fa-angle-right"></i
           ></span>
@@ -91,7 +83,7 @@
     >
       <div class="title">
         <h3 class="text-title">{{ $t('Main.promotion') }}</h3>
-        <router-link :to="{ name: 'Activity' }">
+        <router-link :to="{ name: 'activity' }">
           <span class="show-all"
             >{{ $t('More.more') }} <i class="far fa-angle-right"></i
           ></span>
@@ -115,7 +107,7 @@
       </div>
     </section>
     <!--end-->
-    <section class="chat-button" style="order: 6">
+    <section class="chat-button">
       <Chatbutton />
     </section>
   </div>
@@ -142,11 +134,9 @@ export default {
     return {
       DataPackages: [],
       topping: {
-        banner: 1,
-        mainmenu: 2,
-        package: 3,
-        activity: 4,
-        promotion: 5,
+        package: 1,
+        activity: 2,
+        promotion: 3,
       },
       DataPackages: [],
       DataActivity: [],
@@ -177,6 +167,11 @@ export default {
             this.getPromotion();
             this.getActivity();
             this.getPackages();
+            this.topping={
+              package:data.map(item =>item.priority)[0],
+              activity:data.map(item =>item.priority)[1],
+              promotion:data.map(item =>item.priority)[2]
+            }
           }
         })
         .catch((error) => {
@@ -311,7 +306,7 @@ export default {
     justify-content: space-between;
     align-items: center;
     padding: 1rem 0;
-    font-size: 18px;
+    font-size: 24px;
     font-weight: 500;
   }
   .package-content {

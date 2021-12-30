@@ -140,7 +140,7 @@ export default {
                 this.Activity[i] = {
                   title: arr[i].PostTrans.find((item) => item.title).title,
                   slug: arr[i].PostTrans.find((item) => item.slug).slug,
-                  image: arr[i].PostImageTrans.map((item) => item.image),
+                  image: arr[i].PostImageTrans.find((item) => item.image).image,
                 }
               }
             } else {
@@ -149,15 +149,17 @@ export default {
                 this.Activity[i] = {
                   title: arr[i].title,
                   slug: arr[i].slug,
-                  image: arr[i].PostImages.map((item) => item.image),
+                  image: arr[i].PostImages.find((item) => item.image).image,
                 }
               }
             }
           } else {
             this.acNoData = true
-            this.acloading = true
           }
         }
+        this.acloading = true
+      }).catch((error)=>{
+        console.log(error);
       })
     },
   },
@@ -171,6 +173,11 @@ export default {
   .title {
     width: 100%;
     padding: 1rem 0;
+    h3{
+      font-size: 24px;
+      font-weight: 500;
+      color: $black;
+    }
   }
   .Item {
     width: 100%;

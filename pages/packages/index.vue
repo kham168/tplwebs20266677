@@ -5,7 +5,7 @@
     </div>
     <section class="package-container">
       <div class="prepaid-container">
-        <h3>ໜວດໝູ່ແພັກເກັດ</h3>
+        <h3>{{ $t('Packages.category') }}</h3>
         <div class="categories">
           <v-row>
             <v-col cols="12">
@@ -16,12 +16,12 @@
                   center-active
                 >
                   <v-chip
-                    :class="{ isActive: item.text == active, Chips }"
-                    @click="isActive(item.text)"
+                    :class="{ isActive: item.detail == active, Chips }"
+                    @click="isActive(item.detail, item.id)"
                     link
-                    v-for="(item, i) in $t('Packages.categories')"
+                    v-for="(item, i) in Categories"
                     :key="i"
-                    >{{ item.text }}</v-chip
+                    >{{ item.detail }}</v-chip
                   >
                 </v-chip-group>
               </div>
@@ -121,22 +121,25 @@ export default {
       historyList: [],
       DataPackages: [],
       Activity: [],
+      Categories: [],
     }
   },
   created() {
     this.fetchDataPackage()
+    this.getCategories()
   },
 
   mounted() {},
   computed: {
-     pages() {
+    pages() {
       if (this.pageSize == null || this.listCount == null) return 0
       return Math.ceil(this.listCount / this.pageSize)
     },
   },
   methods: {
-    isActive(text) {
+    async isActive(text, id) {
       this.active = text
+      this.getPackagesAfterLoggined(`simType/${id}/packages`)
     },
     fetchDataPackage() {
       if (this.$store.getters['user/isAuth']) {
@@ -151,9 +154,10 @@ export default {
         .then((res) => {
           if (res.status == 200) {
             const data = res.data.data
-            console.log(data);
             var obj = []
-            if (this.$store.getters.locale == 'en') {
+            if(data.length > 0){
+              this.noData = false;
+              if (this.$store.getters.locale == 'en') {
               for (const i in data) {
                 obj[i] = {
                   title: data[i].en_name,
@@ -170,9 +174,12 @@ export default {
                 }
               }
             }
+            }else{
+              this.noData = false;
+            }
             this.DataPackages = obj
-            this.initPage();
-            this.Updatepage(this.page);
+            this.initPage()
+            this.Updatepage(this.page)
           }
           this.loading = false
         })
@@ -184,32 +191,38 @@ export default {
         })
     },
     async getPackagesAfterLoggined(api) {
+      this.loading = true
       await this.$axios
         .get(api)
         .then((res) => {
           if (res.status == 200) {
             const data = res.data.data.newPackages
             var obj = []
-            if (this.$store.getters.locale == 'en') {
-              for (const i in data) {
-                obj[i] = {
-                  title: data[i].en_name,
-                  slug: data[i].id,
-                  image: data[i].image,
+            if (data.length > 0) {
+              this.noData = false
+              if (this.$store.getters.locale == 'en') {
+                for (const i in data) {
+                  obj[i] = {
+                    title: data[i].en_name,
+                    slug: data[i].id,
+                    image: data[i].image,
+                  }
+                }
+              } else {
+                for (const i in data) {
+                  obj[i] = {
+                    title: data[i].la_name,
+                    slug: data[i].id,
+                    image: data[i].image,
+                  }
                 }
               }
             } else {
-              for (const i in data) {
-                obj[i] = {
-                  title: data[i].la_name,
-                  slug: data[i].id,
-                  image: data[i].image,
-                }
-              }
+              this.noData = true
             }
             this.DataPackages = obj
-            this.initPage();
-            this.Updatepage(this.page);
+            this.initPage()
+            this.Updatepage(this.page)
           }
           this.loading = false
         })
@@ -220,7 +233,7 @@ export default {
           }
         })
     },
-     initPage() {
+    initPage() {
       this.listCount = this.DataPackages.length
       if (this.listCount < this.pageSize) {
         this.historyList = this.DataPackages
@@ -233,6 +246,19 @@ export default {
       let end = pageIndex * this.pageSize
       this.historyList = this.DataPackages.slice(start, end)
       this.page = pageIndex
+    },
+
+    async getCategories() {
+      await this.$axios
+        .get('sim-Types')
+        .then((res) => {
+          if (res.status == 200) {
+            this.Categories = res.data.data
+          }
+        })
+        .catch((error) => {
+          console.log(error)
+        })
     },
   },
 }

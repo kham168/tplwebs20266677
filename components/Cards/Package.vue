@@ -1,6 +1,6 @@
 <template>
   <div id="Package-card">
-    <router-link :to="{ name: 'Packages-slug', params: { slug: listItem.slug } }">
+    <router-link :to="{ name: 'packages-slug', params: { slug: listItem.slug } }">
       <div class="package-card transition">
         <div class="image-poster">
           <v-img

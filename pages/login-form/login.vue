@@ -82,10 +82,10 @@
                     >
                   </div>
                   <div class="sub-menu">
-                    <nuxt-link :to="{name:'LoginForm-forgetpassword'}" class="forget-password">
+                    <nuxt-link :to="{name:'login-form-forgetpassword'}" class="forget-password">
                       {{ $t('Login.forgetPass') }}</nuxt-link
                     >
-                    <nuxt-link to="/LoginForm/register" class="register">{{
+                    <nuxt-link :to="{name:'login-form-register'}" class="register">{{
                       $t('Login.registerhere')
                     }}</nuxt-link>
                   </div>

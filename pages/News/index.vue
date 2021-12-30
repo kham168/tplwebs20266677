@@ -20,7 +20,7 @@
               <NewsCard :ListItem="item" />
             </v-col>
           </v-row>
-          <div class="pagination"  v-show="listCount > pageSize">
+          <div class="pagination" v-show="listCount > pageSize">
             <v-pagination
               v-model="page"
               :length="pages"
@@ -30,8 +30,8 @@
             </v-pagination>
           </div>
         </div>
-        <Loading v-else/>
-         <Empty v-show="empty"/>
+        <Loading v-else />
+        <Empty v-show="empty" />
       </div>
     </section>
     <!-- <section class="Activity">
@@ -74,16 +74,16 @@ export default {
     NewsCard,
     Activity,
     Empty,
-    Loading
+    Loading,
   },
   layout: 'public',
   data() {
     return {
       News: [],
       empty: false,
-      Loading:false,
+      Loading: false,
       page: 1,
-      listCount:0,
+      listCount: 0,
       pageSize: 6,
       historyList: [],
       Activity: [
@@ -109,36 +109,39 @@ export default {
     }
   },
   created() {
-    this.fatchNews();
+    this.fatchNews()
   },
-  
+
   mounted() {},
   computed: {
-     pages() {
+    pages() {
       if (this.pageSize == null || this.listCount == null) return 0
       return Math.ceil(this.listCount / this.pageSize)
     },
   },
   methods: {
     async fatchNews() {
-      await this.$axios.get('posts-news-cli').then((res) => {
-        if (res.status == 200) {
-          if(res.data.data){
-            this.News = res.data.data.map((item,i)=>item.Posts)
-            this.initPage();
-            this.Updatepage(this.page)
-          }else{
-            this.empty = true;
+      await this.$axios
+        .get('posts-news-cli')
+        .then((res) => {
+          if (res.status == 200) {
+            const data = res.data.data.map((item, i) => item.Posts)
+            if (data[0].length > 0) {
+              this.News = data
+              this.initPage()
+              this.Updatepage(this.page)
+            } else {
+              this.empty = true
+            }
           }
-        }
-         this.Loading = true;
-      }).catch((error)=>{
-         if(error.response.status == 401){
-           this.empty =true;
-         }else{
-           
-         }
-      })
+          this.Loading = true
+        })
+        .catch((error) => {
+          if (error.response.status == 401) {
+            this.empty = true
+          } else {
+          }
+        })
     },
     initPage() {
       this.listCount = this.News.length
@@ -159,14 +162,14 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-.news-activity{
-  .news-container{
+.news-activity {
+  .news-container {
     .title {
-  width: 100%;
-  padding: 2rem 0;
-  font-size: 16px;
-  font-weight: 500;
-}
+      width: 100%;
+      padding: 2rem 0;
+      font-size: 16px;
+      font-weight: 500;
+    }
   }
 }
 .Activity {
@@ -189,7 +192,7 @@ export default {
   }
 }
 
-.text-center{
+.text-center {
   width: 100%;
   height: 300px;
   display: flex;

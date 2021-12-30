@@ -1,12 +1,8 @@
 <template>
   <div>
     <div class="container">
-      <v-dialog
-        v-model="$store.state.OptPopup"
-        max-width="600px"
-        persistent
-        dialog-transition
-      >
+      <!-- $store.state.OptPopup -->
+      <v-dialog v-model="$store.state.OptPopup" max-width="600px" persistent dialog-transition>
         <template>
           <div class="card-otp">
             <div class="card-header">
@@ -15,8 +11,8 @@
               </v-btn>
             </div>
             <div class="card-content">
-              <h4>ລະຫັດຈະຖືກສົ່ງໄປທາງ SMS ຜ່ານເບີໂທ {{tel}}</h4>
-              <div style="display: flex; flex-direction: row;">
+              <h4>{{ $t('OTP.title') }} {{ Items.tel }}</h4>
+              <div style="display: flex; flex-direction: row">
                 <v-otp-input
                   ref="otpInput"
                   v-model="data.otp"
@@ -30,9 +26,15 @@
                   @on-complete="handleOnComplete"
                 />
               </div>
+              <div id="timer"></div>
             </div>
             <div class="card-actions">
-              <v-btn @click="SubmitOTP" :loading="btnLoading" color="success">ຢືນຢັນ</v-btn>
+              <v-btn @click.prevent="RefreshOTP" :disabled="DisableButton" outlined class="mx-3">
+                <i class="far fa-undo-alt"></i>
+              </v-btn>
+              <v-btn @click="SubmitOTP" :loading="btnLoading" color="success">{{
+                $t('OTP.confirm')
+              }}</v-btn>
             </div>
           </div>
         </template>
@@ -42,64 +44,107 @@
 </template>
 
 <script>
-import {mapActions} from 'vuex'
+import { mapActions } from 'vuex'
 export default {
   name: 'Otp',
-  props:['tel'],
+  props: ['Items'],
   data() {
     return {
-      dialog: false,
-      btnLoading:false,
-      data:{
-        tel:this.tel,
-        otp:null
-      }
+      dialog: true,
+      btnLoading: false,
+      DisableButton:true,
+      data: {
+        tel: null,
+        otp: null,
+      },
     }
   },
 
   mounted() {
-   
+    this.CountDown()
   },
-
+  computed: {},
   methods: {
-     ...mapActions({
-      success:'modal/setSuccess',
-      warning:'modal/setWarning',
-      error:'modal/setError'
+    ...mapActions({
+      success: 'modal/setSuccess',
+      warning: 'modal/setWarning',
+      error: 'modal/setError',
     }),
-     handleOnComplete(value) {
-      console.log('OTP completed: ', value);
-      this.data.otp = value;
-      this.data.tel = this.tel
+    handleOnComplete(value) {
+      console.log('OTP completed: ', value)
+      this.data.otp = value
+      this.data.tel = this.Items.tel
     },
     handleOnChange(value) {
-      console.log(value);
+      console.log(value)
     },
     handleClearInput() {
-      this.$refs.otpInput.clearInput();
+      this.$refs.otpInput.clearInput()
     },
-
+    CountDown() {
+    var sec = 60
+    if(this.Items != null){
+      var timer =  setInterval(() => {
+        if(sec <= 0){
+          clearInterval(timer)
+          document.getElementById('timer').innerHTML = "Click on button reset for get OTP code !!"
+          this.DisableButton = false;
+        }else{
+          document.getElementById('timer').innerHTML = sec
+          this.DisableButton = true;
+        }
+        sec -= 1
+      }, 1000)
+    }
+    },
     // submit
-    SubmitOTP(){
-      console.log(this.data);
-      this.btnLoading=true;
-     if(this.data){
-        this.$store.dispatch('register/userOtp',this.data).then((res)=>{
-           if(res){
-             this.success(this.$t('Notific.success'));
-             this.$store.commit('SET_OTP_POPUP')
-             this.$router.push({name:'LoginForm-login'})
-           }
-           this.btnLoading=false;
-        }).catch((error)=>{
-           this.btnLoading=false;
-          if(error.response.status == 400){
-            this.warning(this.$t('Notific.warning'))
-          }else{
-            this.error(this.$t('Notific.error'))
-          }
-        })
-     }
+    SubmitOTP() {
+      this.btnLoading = true
+      if (this.data) {
+        this.$store
+          .dispatch('register/userOtp', this.data)
+          .then((res) => {
+            if (res) {
+              this.success(this.$t('Notific.success'))
+              this.$store.commit('SET_OTP_POPUP')
+              this.$router.push({ name: 'LoginForm-login' })
+            }
+            this.btnLoading = false
+          })
+          .catch((error) => {
+            this.btnLoading = false
+            if (error.response.status == 400) {
+              this.warning(this.$t('Notific.warning'))
+            } else {
+              this.error(this.$t('Notific.error'))
+            }
+          })
+      }
+    },
+    RefreshOTP(){
+      if(this.data){
+          this.$store.dispatch('register/userRegister',this.Items).then((res)=>{
+            console.log(res);
+               if(res){
+                 this.success(this.$t('Notific.success'))
+                 this.$store.commit('SET_OTP_POPUP')
+                 this.CountDown();
+               }
+                this.btnLoading=false;
+          }).catch((error)=>{
+            this.btnLoading=false;
+            if(error.response.status == 400){
+               this.warning(this.$t('Notific.warning'))
+            }else if(error.response.status == 408){
+              this.DisableButton = true;
+              this.error(this.$t('Notific.Otperror'))
+              document.getElementById('timer').innerHTML = this.$t('Notific.Otperror')
+            }
+            else{
+             this.error(this.$t('Notific.error'))
+            }
+          })
+        }
     }
   },
 }
@@ -142,25 +187,25 @@ export default {
 </style>
 
 <style lang="scss">
- .otp-input {
-    width: 50px;
-    height: 50px;
-    padding: 5px;
-    margin: 0 10px;
-    font-size: 20px;
-    border-radius: 4px;
-    border: 1px solid $primary-color;
-    text-align: center;
-    &.error {
-      border: 1px solid red !important;
-    }
-    &:focus{
-      border: 1.5px solid $primary-color !important;
-    }
+.otp-input {
+  width: 50px;
+  height: 50px;
+  padding: 5px;
+  margin: 0 10px;
+  font-size: 20px;
+  border-radius: 4px;
+  border: 1px solid $primary-color;
+  text-align: center;
+  &.error {
+    border: 1px solid red !important;
   }
-  .otp-input::-webkit-inner-spin-button,
-  .otp-input::-webkit-outer-spin-button {
-    -webkit-appearance: none;
-    margin: 0;
+  &:focus {
+    border: 1.5px solid $primary-color !important;
   }
+}
+.otp-input::-webkit-inner-spin-button,
+.otp-input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
 </style>

@@ -22,23 +22,24 @@
                 >{{ $t('News.Postdate') }}:
                 {{ $moment(aNews.createdAt).format('DD/MM/YYYY') }}</span
               >
-              <v-btn @click="$store.commit('SET_SHARE')" small rounded color="success">
+              <v-btn
+                @click="$store.commit('SET_SHARE')"
+                small
+                rounded
+                color="success"
+              >
                 share
                 <v-icon x-small class="ml-2">fas fa-share</v-icon>
               </v-btn>
             </div>
-            <div class="description">
-              <p>
-                {{ aNews.description }}
-              </p>
-            </div>
+            <div class="description" v-html="aNews.description"></div>
           </div>
           <Loading v-else />
         </v-col>
         <v-col cols="12" xs="12" sm="12" md="4" xl="4" lg="4">
           <div class="content">
-            <div class="card-News" v-for="(item,i) in News[0]" :key="i">
-              <NewsCard :ListItem="item"/>
+            <div class="card-News" v-for="(item, i) in News[0]" :key="i">
+              <NewsCard :ListItem="item" />
             </div>
           </div>
         </v-col>
@@ -65,7 +66,7 @@
         </v-row>
       </div>
     </section> -->
-  <SocialSharing :title="aNews.title"/>
+    <SocialSharing :title="aNews.title" />
   </div>
 </template>
 
@@ -81,7 +82,7 @@ export default {
     Activity,
     NewsCard,
     Loading,
-    SocialSharing
+    SocialSharing,
   },
   layout: 'public',
   data() {
@@ -140,7 +141,7 @@ export default {
   },
   created() {
     this.getNews()
-    this.fatchNews();
+    this.fatchNews()
   },
 
   mounted() {},
@@ -170,22 +171,25 @@ export default {
           this.error(this.$t('Notific.warning') + ' ' + error.response.status)
         })
     },
-     async fatchNews() {
-      await this.$axios.get('home').then((res) => {
-        if (res.status == 200) {
-          if(res.data.data){
-            const data = res.data.data.find((item,i)=>item.news) 
-            this.News = data.news.map((item,i)=>item.Posts)
-          }else{
-            this.empty = true;
+    async fatchNews() {
+      await this.$axios
+        .get('posts-news-cli-limit')
+        .then((res) => {
+          if (res.status == 200) {
+            if (res.data.data) {
+              const data = res.data.data.map(item => item.Posts)
+              this.News = data
+            } else {
+              this.empty = true
+            }
           }
-        }
-         this.Loading = true;
-      }).catch((error)=>{
-         if(error.response.status == 401){
-           this.empty =true;
-         }
-      })
+          this.Loading = true
+        })
+        .catch((error) => {
+          if (error.response.status == 401) {
+            this.empty = true
+          }
+        })
     },
   },
 }
@@ -224,12 +228,10 @@ export default {
   .description {
     width: 100%;
     padding: 2rem 0.5rem;
-    p {
-      font-size: 14px;
-      font-weight: 500;
-      line-height: 2;
-      color: $gray-dark;
-    }
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 2;
+    color: $gray-dark;
   }
 
   .content {

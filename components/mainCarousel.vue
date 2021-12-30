@@ -2,7 +2,7 @@
   <div id="Main-Carousel">
     <swiper class="swiper" :options="swiperOption">
       <swiper-slide v-for="(item, i) in Banners" :key="i">
-        <a :href="item.link" target="blank">
+        <a :href="item.link" target="_blank">
           <div class="banner">
             <!-- w 1280 h 350 -->
             <v-img
@@ -78,8 +78,15 @@ export default {
 
 <style  scoped>
 .banner {
-  width: 1280px;
+  width: 100%;
   height: 350px;
   object-fit: cover;
+}
+
+@media (max-width:768px) {
+  .banner{
+    width: 100%;
+    height: 100%;
+  }
 }
 </style>

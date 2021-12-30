@@ -1,6 +1,6 @@
 <template>
   <div id="SIM">
-    <router-link :to="{name:'newNumber-buySIM', query:{number:TodoList.MSISDN,type:type}}">
+    <router-link :to="{name:'new-number-buy-sim', query:{number:TodoList.MSISDN,type:type}}">
       <div class="card">
         <v-row>
           <v-col cols="8">

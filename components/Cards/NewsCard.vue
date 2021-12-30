@@ -1,6 +1,6 @@
 <template>
   <div id="News-card">
-        <router-link :to="{name:'News-newsID',params:{newsID:news.slug}}">
+        <router-link :to="{name:'news-newsID',params:{newsID:news.slug}}">
           <div class="News-card">
           <div class="news-image">
             <v-img

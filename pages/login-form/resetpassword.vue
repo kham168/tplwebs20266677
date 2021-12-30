@@ -119,7 +119,7 @@ export default {
     },
     reset() {
       this.$refs.form.reset()
-      this.$router.push({ name: 'LoginForm-forgetpassword' })
+      this.$router.push({ name: 'login-form-forgetpassword' })
     },
      ResetPassword(){
          this.Sending =true;
@@ -132,7 +132,7 @@ export default {
         }).then((res)=>{
             if(res.status == 200){
               this.success(this.$t('Notific.success'))
-              this.$router.push({name:'LoginForm-login'});
+              this.$router.push({name:'login-form-login'});
             }
 
             this.Sending =false;

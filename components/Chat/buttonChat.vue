@@ -3,11 +3,9 @@
     <div class="container">
       <div class="button">
         <v-fab-transition>
-          <v-badge color="primary" content="6">
             <v-btn @click="OpenChat"  elevation="10" fab>
             <v-icon class="icon">fas fa-sms</v-icon>
           </v-btn>
-         </v-badge>
         </v-fab-transition>
       </div>
     </div>

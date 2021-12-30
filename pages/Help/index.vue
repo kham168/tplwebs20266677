@@ -82,7 +82,7 @@
                 <p>
                   {{ $t('Help.contact.onlineChat') }}
                 </p>
-                <v-btn color="success">
+                <v-btn @click="OpenChat" color="success">
                   {{ $t('Help.contact.chatbutton') }}
                 </v-btn>
               </v-col>
@@ -267,6 +267,13 @@ export default {
           })
       }
     },
+     OpenChat(){
+      if(this.$store.getters['user/isAuth']){
+         this.$store.commit('SET_CHATAPP');
+      }else{
+        this.$router.push({name:'LoginForm-login'})
+      }
+    }
   },
 }
 </script>

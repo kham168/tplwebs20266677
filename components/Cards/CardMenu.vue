@@ -88,4 +88,22 @@ export default {
     }
   }
 }
+
+@media (max-width:768px) {
+  .card{
+    width: 100px;
+    height: 100px;
+
+    .card-icon{
+      i{
+        width: 45px;
+        height: 50px;
+        background-size: contain;
+        padding: 15px;
+        font-size: 14px;
+        font-weight: 600;
+      }
+    }
+  }
+}
 </style>

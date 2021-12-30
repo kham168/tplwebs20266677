@@ -16,19 +16,31 @@
                       {{ header.text }}
                     </span>
                   </v-list-item>
-                  <a
-                    v-for="(item, i) in header.mymenu"
-                    :key="i"
-                    link
-                    :href="item.to"
-                    :target="item.target"
-                  >
-                   <v-list-item>
-                      <v-list-item-title class="text-menu">
-                      {{ item.menu }}
-                    </v-list-item-title>
-                   </v-list-item>
-                  </a>
+                  <div class="" v-for="(item, i) in header.mymenu" :key="i">
+                    <a
+                      v-if="item.href"
+                      link
+                      :href="item.href"
+                      :target="item.target"
+                    >
+                      <v-list-item>
+                        <v-list-item-title class="text-menu">
+                          {{ item.menu }}
+                        </v-list-item-title>
+                      </v-list-item>
+                    </a>
+                    <router-link
+                      v-else
+                      link
+                      :to="{ name: item.to }"
+                    >
+                      <v-list-item>
+                        <v-list-item-title class="text-menu">
+                          {{ item.menu }}
+                        </v-list-item-title>
+                      </v-list-item>
+                    </router-link>
+                  </div>
                 </v-list>
               </div>
             </div>

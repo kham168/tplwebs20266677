@@ -17,11 +17,11 @@
         "subheader": [
           {
             "text": "ແພັກເກັດເບີເຕີມເງິນ",
-            "mymenu": [{ "menu": "ແພັກເກັດແນະນຳ", "to": "Packages" }]
+            "mymenu": [{ "menu": "ແພັກເກັດແນະນຳ", "to": "packages" }]
           },
           {
             "text": "ແພັກເກັດເບີລາຍເດືອນ",
-            "mymenu": [{ "menu": "ແພັກເກັດແນະນຳ", "to": "Packages" }]
+            "mymenu": [{ "menu": "ແພັກເກັດແນະນຳ", "to": "packages" }]
           }
         ]
       },
@@ -31,8 +31,8 @@
           {
             "text": "ອຸປະກອນ",
             "mymenu": [
-              { "menu": "ເບີທຳມະດາ", "to": "newNumber/SIM" },
-              { "menu": "ເບີງາມ", "to": "newNumber/SIM" }
+              { "menu": "ເບີທຳມະດາ", "to": "new-number-sim" },
+              { "menu": "ເບີງາມ", "to": "new-number-sim" }
             ]
           },
           {
@@ -40,12 +40,12 @@
             "mymenu": [
               {
                 "menu": "EZ LOAD",
-                "to": "https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US",
+                "href": "https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US",
                 "target": "_blank"
               },
               {
                 "menu": "MY TPLUS",
-                "to": "https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US",
+                "href": "https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US",
                 "target": "_blank"
               }
             ]
@@ -58,16 +58,20 @@
           {
             "text": "ບໍລິການ",
             "mymenu": [
-              { "menu": "ເຕີມເງິນ", "to": "refill/refillByCard" },
-              { "menu": "ເປີດເບີເຕີມເງິນໃໝ່", "to": "newNumber/SIM" },
-              { "menu": "ໂອນເງິນ", "to": "refill/transfer" }
-            ]
+              { "menu": "ເຕີມເງິນ", "to": "refill-refill-by-card" },
+              { "menu": "ເປີດເບີເຕີມເງິນໃໝ່", "to": "new-number-sim" },
+              { "menu": "ໂອນເງິນ", "to": "refill-transfer" }
+            ] 
           },
           {
             "text": "ບໍລິການເສີມ",
             "mymenu": [
-              { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ", "to": "CallAbroad" },
-              {"menu":"ເຕີມເກມ","to":"https://www.codashop.com/lo-la/", "target":"_blank"}
+              { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ", "to": "call-abroad" },
+              {
+                "menu": "ເຕີມເກມ",
+                "href": "https://www.codashop.com/lo-la/",
+                "target": "_blank"
+              }
             ]
           }
         ]
@@ -77,7 +81,7 @@
   "AboutMe": {
     "title": "ກ່ຽວກັບຂ້ອຍ",
     "mymenu": [
-      { "icon": "fas fa-info-circle", "text": "ຊ່ວຍເຫຼືອ", "to": "Help" }
+      { "icon": "fas fa-info-circle", "text": "ຊ່ວຍເຫຼືອ", "to": "help" }
     ],
     "logout": "ອອກຈາກລະບົບ"
   },
@@ -85,31 +89,23 @@
     {
       "text": "ເຕີມມູນຄ່າໂທ",
       "icon": "fas fa-phone-alt",
-      "to": "refill-refillByCard"
+      "to": "refill-refill-by-card"
     },
-    { "text": "ເບີງາມ", "icon": "fas fa-sim-card", "to": "newNumber-SIM" },
-    { "text": "ແພັກເກັດ", "icon": "fas fa-gift", "to": "Packages" },
+    { "text": "ເບີງາມ", "icon": "fas fa-sim-card", "to": "new-number-sim" },
+    { "text": "ແພັກເກັດ", "icon": "fas fa-gift", "to": "packages" },
     {
       "text": "ເຕີມເກມ",
       "icon": "fas fa-gamepad-alt",
       "href": "https://www.codashop.com/lo-la/"
     },
-    { "text": "ໂປຣໂມຊັ້ນ", "icon": "far fa-calendar-star", "to": "Activity" }
+    { "text": "ໂປຣໂມຊັ້ນ", "icon": "far fa-calendar-star", "to": "activity" }
   ],
   "Packages": {
+    "category":"ໜວດໝູ່ແພັກເກັດ",
     "Tab": [
       { "text": "ເບີເຕີມເງິນ", "to": "packages" },
       { "text": "ເບີລາຍເດືອນ", "to": "packages-postpaid" },
       { "text": "ແພັກເກັດເສີມ", "to": "packages-postpaid" }
-    ],
-    "categories": [
-      { "text": "ແພັກເກັດແນະນຳ" },
-      { "text": "ຫຼີ້ນບໍ່ຈຳກັດ" },
-      { "text": "ໂປຣເນັດແຮງ" },
-      { "text": "ເນັດ ແລະ ໂທ" },
-      { "text": "ຫຼີ້ນຟຣີບໍ່ເສຍດາຕ້າ" },
-      { "text": "ຫຼີ້ນເກມບໍ່ອັ້ນ" },
-      { "text": "ຊີຣີ້ ບັນເທີງ" }
     ]
   },
   "Login": {
@@ -136,7 +132,7 @@
   },
   "Refill": {
     "tab": [
-      { "text": "ເຕີມເງິນດ້ວຍບັດເຕີມເງິນ", "to": "refill-refillByCard" },
+      { "text": "ເຕີມເງິນດ້ວຍບັດເຕີມເງິນ", "to": "refill-refill-by-card" },
       { "text": "ໂອນເງີນ", "to": "refill-transfer" }
     ],
     "content": {
@@ -161,17 +157,17 @@
       {
         "title": "ບໍລິການ",
         "menu": [
-          { "text": "ເຕີມເງິນ", "to": "refill-refillByCard" },
-          { "text": "ແພັກເກັດ", "to": "Packages" },
-          { "text": "ເປີດເບີໃໝ່", "to": "newNumber-SIM" },
-          { "text": "ບໍລິການໂທໄປຕ່າງປະເທດ", "to": "CallAbroad" }
+          { "text": "ເຕີມເງິນ", "to": "refill-refill-by-card" },
+          { "text": "ແພັກເກັດ", "to": "packages" },
+          { "text": "ເປີດເບີໃໝ່", "to": "new-number-sim" },
+          { "text": "ບໍລິການໂທໄປຕ່າງປະເທດ", "to": "call-abroad" }
         ]
       },
       {
         "title": "ກ່ຽວກັບພວກເຮົາ",
         "menu": [
-          { "text": "ຄວາມເປັນມາ", "to": "Tplus-About-Us" },
-          { "text": "ຜະລິດຕະພັນ", "to": "newNumber-SIM" }
+          { "text": "ຄວາມເປັນມາ", "to": "tplus-about-us" },
+          { "text": "ຜະລິດຕະພັນ", "to": "new-number-sim" }
         ]
       }
     ]
@@ -189,7 +185,8 @@
     "logged": "ທ່ານເຂົ້າສູ່ລະບົບສຳເລັດ",
     "logout": "ທ່ານອອກຈາກລະບົບສຳເລັດ",
     "preorderSucc": "ສັ່ງຈອງສຳແລ້ວ",
-    "preorderErr": "ສັ່ງຈອງບໍ່ສຳເລັດ"
+    "preorderErr": "ສັ່ງຈອງບໍ່ສຳເລັດ",
+    "Otperror":"ເບີຂອງທ່ານໄດ້ຖືກບລ໊ອກແລ້ວ !!"
   },
   "More": {
     "more": "ສະແດງທັງໝົດ"
@@ -351,5 +348,9 @@
   },
   "Social-Sharing": {
     "quote": "ທີພລັດ ທີໜື່ງໃນໃຈໄວລຸ້ນ"
+  },
+  "OTP": {
+    "title": "ລະຫັດຈະຖືກສົ່ງໄປທາງ SMS ຜ່ານເບີໂທ",
+    "confirm": "ຢືນຢັນ"
   }
 }

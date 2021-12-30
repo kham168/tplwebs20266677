@@ -60,8 +60,17 @@ export default {
     // https://go.nuxtjs.dev/axios
     '@nuxtjs/axios',
     'cookie-universal-nuxt',
-    'vue-social-sharing/nuxt'
+    'vue-social-sharing/nuxt',
+    'nuxt-socket-io'
   ],
+
+  io: {
+    // module options
+    sockets: [{
+      name: 'home',
+      url: 'http://128.199.104.34:7000'
+    }]
+  },
 
 
   // Axios module configuration: https://go.nuxtjs.dev/config-axios
@@ -92,5 +101,8 @@ export default {
   // Build Configuration: https://go.nuxtjs.dev/config-build
   build: {
     standalone: true
-  }
+  },
+  server: {
+    host: "0.0.0.0"
+}
 }
