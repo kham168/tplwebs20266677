@@ -18,10 +18,10 @@ export const CardsSIMCard = () => import('../..\\components\\Cards\\SIMCard.vue'
 export const ChatButtonChat = () => import('../..\\components\\Chat\\buttonChat.vue' /* webpackChunkName: "components/chat-button-chat" */).then(c => wrapFunctional(c.default || c))
 export const ChatChatroom = () => import('../..\\components\\Chat\\Chatroom.vue' /* webpackChunkName: "components/chat-chatroom" */).then(c => wrapFunctional(c.default || c))
 export const NotificationModal = () => import('../..\\components\\Notification\\Modal.vue' /* webpackChunkName: "components/notification-modal" */).then(c => wrapFunctional(c.default || c))
-export const SIMSimcard = () => import('../..\\components\\SIM\\simcard.vue' /* webpackChunkName: "components/s-i-m-simcard" */).then(c => wrapFunctional(c.default || c))
 export const PopupOpenImage = () => import('../..\\components\\Popup\\Open-Image.vue' /* webpackChunkName: "components/popup-open-image" */).then(c => wrapFunctional(c.default || c))
 export const PopupOTP = () => import('../..\\components\\Popup\\OTP.vue' /* webpackChunkName: "components/popup-o-t-p" */).then(c => wrapFunctional(c.default || c))
 export const PopupSocialSharing = () => import('../..\\components\\Popup\\Social-sharing.vue' /* webpackChunkName: "components/popup-social-sharing" */).then(c => wrapFunctional(c.default || c))
+export const SIMSimcard = () => import('../..\\components\\SIM\\simcard.vue' /* webpackChunkName: "components/s-i-m-simcard" */).then(c => wrapFunctional(c.default || c))
 
 // nuxt/nuxt.js#8607
 function wrapFunctional(options) {

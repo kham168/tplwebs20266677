@@ -48435,10 +48435,10 @@ __webpack_require__.d(components_namespaceObject, "CardsSIMCard", function() { r
 __webpack_require__.d(components_namespaceObject, "ChatButtonChat", function() { return ChatButtonChat; });
 __webpack_require__.d(components_namespaceObject, "ChatChatroom", function() { return ChatChatroom; });
 __webpack_require__.d(components_namespaceObject, "NotificationModal", function() { return NotificationModal; });
-__webpack_require__.d(components_namespaceObject, "SIMSimcard", function() { return SIMSimcard; });
 __webpack_require__.d(components_namespaceObject, "PopupOpenImage", function() { return PopupOpenImage; });
 __webpack_require__.d(components_namespaceObject, "PopupOTP", function() { return PopupOTP; });
 __webpack_require__.d(components_namespaceObject, "PopupSocialSharing", function() { return PopupSocialSharing; });
+__webpack_require__.d(components_namespaceObject, "SIMSimcard", function() { return SIMSimcard; });
 
 // EXTERNAL MODULE: ./node_modules/vue/dist/vue.runtime.common.js
 var vue_runtime_common = __webpack_require__(1);
@@ -50620,10 +50620,10 @@ const CardsSIMCard = () => __webpack_require__.e(/* import() | components/cards-
 const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 9).then(__webpack_require__.bind(null, 619)).then(c => wrapFunctional(c.default || c));
 const ChatChatroom = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 204)).then(c => wrapFunctional(c.default || c));
 const NotificationModal = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 89)).then(c => wrapFunctional(c.default || c));
-const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 16).then(__webpack_require__.bind(null, 539)).then(c => wrapFunctional(c.default || c));
 const PopupOpenImage = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 203)).then(c => wrapFunctional(c.default || c));
 const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 14).then(__webpack_require__.bind(null, 574)).then(c => wrapFunctional(c.default || c));
-const PopupSocialSharing = () => __webpack_require__.e(/* import() | components/popup-social-sharing */ 15).then(__webpack_require__.bind(null, 575)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
+const PopupSocialSharing = () => __webpack_require__.e(/* import() | components/popup-social-sharing */ 15).then(__webpack_require__.bind(null, 575)).then(c => wrapFunctional(c.default || c));
+const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 16).then(__webpack_require__.bind(null, 539)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
 
 function wrapFunctional(options) {
   if (!options || !options.functional) {
@@ -52304,7 +52304,7 @@ const setupProgress = axios => {
   // runtimeConfig
   const runtimeConfig = ctx.$config && ctx.$config.axios || {}; // baseURL
 
-  const baseURL =  false ? undefined : runtimeConfig.baseURL || runtimeConfig.baseUrl || process.env._AXIOS_BASE_URL_ || 'http://localhost:3000/'; // Create fresh objects for all default header scopes
+  const baseURL =  false ? undefined : runtimeConfig.baseURL || runtimeConfig.baseUrl || process.env._AXIOS_BASE_URL_ || 'http://172.28.26.82:7001/api/v1/'; // Create fresh objects for all default header scopes
   // Axios creates only one which is shared across SSR requests!
   // https://github.com/mzabriskie/axios/blob/master/lib/defaults.js
 

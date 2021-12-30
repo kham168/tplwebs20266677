@@ -26,7 +26,7 @@ You can directly use them in pages and other components without the need to impo
 - `<ChatButtonChat>` | `<chat-button-chat>` (components/Chat/buttonChat.vue)
 - `<ChatChatroom>` | `<chat-chatroom>` (components/Chat/Chatroom.vue)
 - `<NotificationModal>` | `<notification-modal>` (components/Notification/Modal.vue)
-- `<SIMSimcard>` | `<s-i-m-simcard>` (components/SIM/simcard.vue)
 - `<PopupOpenImage>` | `<popup-open-image>` (components/Popup/Open-Image.vue)
 - `<PopupOTP>` | `<popup-o-t-p>` (components/Popup/OTP.vue)
 - `<PopupSocialSharing>` | `<popup-social-sharing>` (components/Popup/Social-sharing.vue)
+- `<SIMSimcard>` | `<s-i-m-simcard>` (components/SIM/simcard.vue)
