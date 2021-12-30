@@ -68,7 +68,7 @@ export default {
     // module options
     sockets: [{
       name: 'home',
-      url: 'http://128.199.104.34:7000'
+      url: 'http://172.28.26.82:7001'
     }]
   },
 
