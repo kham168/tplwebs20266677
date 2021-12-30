@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1926" height="1298" viewBox="0 0 1926 1298">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_164" data-name="Rectangle 164" width="1926" height="1298" transform="translate(-2441 1195)" fill="#fff"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.011" y1="0.987" x2="1" y2="0.017" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffff5a"/>
+      <stop offset="0.538" stop-color="#fdfd3f"/>
+      <stop offset="1" stop-color="#ffff76"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffff5a"/>
+      <stop offset="0.69" stop-color="#fafa29"/>
+      <stop offset="1" stop-color="#f6f600"/>
+    </linearGradient>
+  </defs>
+  <g id="bg-package" transform="translate(2441 -1195)" clip-path="url(#clip-path)">
+    <g id="Group_77" data-name="Group 77" transform="translate(-2439 -190.5)">
+      <g id="Group_75" data-name="Group 75">
+        <rect id="Rectangle_144" data-name="Rectangle 144" width="1920" height="1298" transform="translate(0 1385)" fill="url(#linear-gradient)"/>
+        <g id="Group_59" data-name="Group 59">
+          <path id="Path_39" data-name="Path 39" d="M441.317-50.017c114.664,0,292.319,137.2,544.456,172.074,226.385,31.312,532.85-47.611,638.545,35.38,45.185,35.478,141.309,192.27,264.225,246.585,170.635,75.4,374.9,53.418,404.011,128.653,59.32,153.283-262.157,214.484-262.157,307.16,0,116.648-510.964,190.2-638.545,235.864-237,84.835-288.14,135.874-579.693,135.874-123.8,0-218.1-99.022-323.226-135.874C213.621,979.188,0,849.412,0,608.118,0,407.15,17.665,307.9,113.779,182.631,177.3,99.84,263.245-50.017,441.317-50.017Z" transform="translate(-344.855 1470.214)" fill="url(#linear-gradient-2)"/>
+          <path id="Path_38" data-name="Path 38" d="M404.547-50.017c105.11,0,267.963,137.2,499.092,172.074,207.523,31.312,488.454-47.611,585.342,35.38,41.42,35.478,129.535,192.27,242.21,246.585,156.418,75.4,343.659,53.418,370.349,128.653,54.378,153.283-240.314,214.484-240.314,307.16,0,116.648-468.391,190.2-585.342,235.864-217.25,84.835-264.133,135.874-531.394,135.874-113.483,0-199.932-99.022-296.3-135.874C195.822,979.188,0,849.412,0,608.118,0,407.15,16.193,307.9,104.3,182.631,162.527,99.84,241.312-50.017,404.547-50.017Z" transform="translate(-344.855 1470.214)" fill="#ffff58"/>
+          <path id="Path_37" data-name="Path 37" d="M376.587-50.017c97.845,0,249.443,125.5,464.6,157.4,193.18,28.642,454.694-43.551,544.886,32.363,38.557,32.453,120.582,175.876,225.47,225.56,145.608,68.972,319.908,48.863,344.753,117.683,50.619,140.213-223.705,196.2-223.705,280.969,0,106.7-436.019,173.978-544.886,215.753C985.467,1057.314,941.825,1104,693.035,1104c-105.64,0-186.113-90.579-275.817-124.288C182.288,891.43,0,772.719,0,552,0,368.169,15.074,277.384,97.091,162.794,151.294,87.062,224.634-50.017,376.587-50.017Z" transform="translate(-272 1524)" fill="#fff"/>
+        </g>
+      </g>
+      <path id="Polygon_45" data-name="Polygon 45" d="M6.669,13.648a8.374,8.374,0,0,1,14.737,0h0A8.374,8.374,0,0,1,14.038,26h0A8.374,8.374,0,0,1,6.669,13.648Z" transform="translate(66 1956.462) rotate(90)" fill="#fedd12"/>
+      <path id="Polygon_51" data-name="Polygon 51" d="M6.669,13.648a8.374,8.374,0,0,1,14.737,0h0A8.374,8.374,0,0,1,14.038,26h0A8.374,8.374,0,0,1,6.669,13.648Z" transform="translate(40 2393.462) rotate(90)" fill="#fedd12"/>
+      <path id="Polygon_42" data-name="Polygon 42" d="M14,0l2.31,12.135L28,10.7l-10.262,6.06L22.652,28,14,19.61,5.348,28l4.915-11.245L0,10.7l11.69,1.44Z" transform="translate(95 2290)" fill="#ff0"/>
+      <path id="Polygon_50" data-name="Polygon 50" d="M14,0l2.31,12.135L28,10.7l-10.262,6.06L22.652,28,14,19.61,5.348,28l4.915-11.245L0,10.7l11.69,1.44Z" transform="translate(0 2157)" fill="#ff0"/>
+      <path id="Polygon_41" data-name="Polygon 41" d="M10,0l1.65,7.8L20,6.875l-7.33,3.9L16.18,18,10,12.607,3.82,18,7.33,10.771,0,6.875,8.35,7.8Z" transform="translate(99 1658)" fill="#ff0"/>
+      <path id="Polygon_49" data-name="Polygon 49" d="M10,0l1.65,7.8L20,6.875l-7.33,3.9L16.18,18,10,12.607,3.82,18,7.33,10.771,0,6.875,8.35,7.8Z" transform="translate(7 1787)" fill="#ff0"/>
+    </g>
+  </g>
+</svg>

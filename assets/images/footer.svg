@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1921" height="621" viewBox="0 0 1921 621">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_164" data-name="Rectangle 164" width="1921" height="621" transform="translate(-29 6762)" fill="#fff"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x2="1" y2="0.933" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fedd12"/>
+      <stop offset="0.628" stop-color="#ffef37"/>
+      <stop offset="1" stop-color="#ffff58"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" x2="0.5" y2="1" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffff5a"/>
+      <stop offset="0.69" stop-color="#fafa29"/>
+      <stop offset="1" stop-color="#f6f600"/>
+    </linearGradient>
+  </defs>
+  <g id="Mask_Group_1" data-name="Mask Group 1" transform="translate(29 -6762)" clip-path="url(#clip-path)">
+    <g id="Group_75" data-name="Group 75">
+      <path id="Subtraction_1" data-name="Subtraction 1" d="M1965,621H301.885a176.246,176.246,0,0,0,36.684-55.449,175.141,175.141,0,0,0,9.96-32.6A177.325,177.325,0,0,0,352,498c0-97.046-78.953-176-176-176a177.1,177.1,0,0,0-37.885,4.088,175.208,175.208,0,0,0-66.369,30.1A177.355,177.355,0,0,0,45,380.46V0H1965V621ZM50.115,621H45v-5.46c1.646,1.834,3.366,3.671,5.113,5.459Z" transform="translate(-73 6762)" fill="url(#linear-gradient)"/>
+      <circle id="Ellipse_2" data-name="Ellipse 2" cx="325" cy="325" r="325" transform="translate(-222 6857)" fill="url(#linear-gradient-2)"/>
+      <circle id="Ellipse_3" data-name="Ellipse 3" cx="267" cy="267" r="267" transform="translate(-164 6915)" fill="url(#linear-gradient-3)"/>
+      <path id="Polygon_2" data-name="Polygon 2" d="M12.64,5.879a5,5,0,0,1,8.2,0L28,16.139A5,5,0,0,1,23.9,24H9.584a5,5,0,0,1-4.1-7.861Z" transform="translate(1860 7178.259) rotate(90)" fill="#fedd12"/>
+      <path id="Polygon_9" data-name="Polygon 9" d="M12.64,5.879a5,5,0,0,1,8.2,0L28,16.139A5,5,0,0,1,23.9,24H9.584a5,5,0,0,1-4.1-7.861Z" transform="translate(1249 6878) rotate(90)" fill="#fedd12"/>
+      <path id="Polygon_3" data-name="Polygon 3" d="M12.64,5.879a5,5,0,0,1,8.2,0L28,16.139A5,5,0,0,1,23.9,24H9.584a5,5,0,0,1-4.1-7.861Z" transform="translate(1878 7013.259) rotate(90)" fill="#fedd12"/>
+      <path id="Polygon_10" data-name="Polygon 10" d="M12.64,5.879a5,5,0,0,1,8.2,0L28,16.139A5,5,0,0,1,23.9,24H9.584a5,5,0,0,1-4.1-7.861Z" transform="translate(845 7052) rotate(90)" fill="#fedd12"/>
+      <path id="Polygon_5" data-name="Polygon 5" d="M12.64,5.879a5,5,0,0,1,8.2,0L28,16.139A5,5,0,0,1,23.9,24H9.584a5,5,0,0,1-4.1-7.861Z" transform="translate(1668 6809.259) rotate(90)" fill="#fedd12"/>
+      <path id="Polygon_11" data-name="Polygon 11" d="M12.64,5.879a5,5,0,0,1,8.2,0L28,16.139A5,5,0,0,1,23.9,24H9.584a5,5,0,0,1-4.1-7.861Z" transform="translate(532 6837) rotate(90)" fill="#fedd12"/>
+      <path id="Polygon_6" data-name="Polygon 6" d="M12.64,5.879a5,5,0,0,1,8.2,0L28,16.139A5,5,0,0,1,23.9,24H9.584a5,5,0,0,1-4.1-7.861Z" transform="translate(1391 7178.259) rotate(90)" fill="#fedd12"/>
+      <path id="Polygon_7" data-name="Polygon 7" d="M12.64,5.879a5,5,0,0,1,8.2,0L28,16.139A5,5,0,0,1,23.9,24H9.584a5,5,0,0,1-4.1-7.861Z" transform="translate(456 7198) rotate(90)" fill="#fedd12"/>
+      <path id="Path_4" data-name="Path 4" d="M960,4898.979s4.513-6.61,12.2-3.75,12.282-5.122,12.282-5.122" transform="translate(37.761 2161.761)" fill="none" stroke="#fedd12" stroke-linecap="round" stroke-width="4"/>
+      <path id="Path_6" data-name="Path 6" d="M984.478,4898.979s-4.513-6.61-12.2-3.75S960,4890.107,960,4890.107" transform="translate(785.761 2321.634)" fill="none" stroke="#fedd12" stroke-linecap="round" stroke-width="4"/>
+      <path id="Path_7" data-name="Path 7" d="M984.478,4898.979s-4.513-6.61-12.2-3.75S960,4890.107,960,4890.107" transform="translate(773.522 2001.634)" fill="none" stroke="#fedd12" stroke-linecap="round" stroke-width="4"/>
+    </g>
+  </g>
+</svg>
