@@ -61,7 +61,7 @@
               { "menu": "ເຕີມເງິນ", "to": "refill-refill-by-card" },
               { "menu": "ເປີດເບີເຕີມເງິນໃໝ່", "to": "new-number-sim" },
               { "menu": "ໂອນເງິນ", "to": "refill-transfer" }
-            ] 
+            ]
           },
           {
             "text": "ບໍລິການເສີມ",
@@ -101,7 +101,7 @@
     { "text": "ໂປຣໂມຊັ້ນ", "icon": "far fa-calendar-star", "to": "activity" }
   ],
   "Packages": {
-    "category":"ໜວດໝູ່ແພັກເກັດ",
+    "category": "ໜວດໝູ່ແພັກເກັດ",
     "Tab": [
       { "text": "ເບີເຕີມເງິນ", "to": "packages" },
       { "text": "ເບີລາຍເດືອນ", "to": "packages-postpaid" },
@@ -186,7 +186,7 @@
     "logout": "ທ່ານອອກຈາກລະບົບສຳເລັດ",
     "preorderSucc": "ສັ່ງຈອງສຳແລ້ວ",
     "preorderErr": "ສັ່ງຈອງບໍ່ສຳເລັດ",
-    "Otperror":"ເບີຂອງທ່ານໄດ້ຖືກບລ໊ອກແລ້ວ !!"
+    "Otperror": "ເບີຂອງທ່ານໄດ້ຖືກບລ໊ອກແລ້ວ !!"
   },
   "More": {
     "more": "ສະແດງທັງໝົດ"
@@ -249,8 +249,8 @@
       "cancel": "ຍົກເລີກ"
     },
     "typeNumber": [
-      { "text": "ເບີທຳມະດາ", "to": "newNumber-SIM" },
-      { "text": "ເບີງາມ", "to": "newNumber-SIM-excusive" }
+      { "text": "ເບີທຳມະດາ", "to": "new-number-sim" },
+      { "text": "ເບີງາມ", "to": "new-number-sim-excusive" }
     ]
   },
   "Apply": {
