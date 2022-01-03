@@ -16702,30 +16702,36 @@ try {
     },
 
     async LoadingChat() {
-      await this.$axios.get('chat?limit=1000?page=1').then(res => {
-        console.log('Loading Chat', res);
-        this.socket.emit('join_channel', res.data.channel);
+      if (this.$store.getters['user/isAuth']) {
+        await this.$axios.get('chat?limit=1000?page=1').then(res => {
+          console.log('Loading Chat', res);
+          this.socket.emit('join_channel', res.data.channel);
 
-        if (res.message != 'No Message') {
-          this.loadMessage(res);
-        }
-      });
-      this.scrollToBottom();
+          if (res.message != 'No Message') {
+            this.loadMessage(res);
+          }
+        });
+        this.scrollToBottom();
+      }
     },
 
     async ChatBaseQuestions() {
-      await this.$axios.get('baseQuestion').then(res => {
-        this.questions = res.data.baseQuestionData;
-        console.log(this.questions);
-      });
+      if (this.$store.getters['user/isAuth']) {
+        await this.$axios.get('baseQuestion').then(res => {
+          this.questions = res.data.baseQuestionData;
+          console.log(this.questions);
+        });
+      }
     },
 
     async getUserID() {
-      await this.$axios.get('user').then(res => {
-        this.User = res.data.data.Customer;
-      }).catch(error => {
-        console.error(error);
-      });
+      if (this.$store.getters['user/isAuth']) {
+        await this.$axios.get('user').then(res => {
+          this.User = res.data.data.Customer;
+        }).catch(error => {
+          console.error(error);
+        });
+      }
     }
 
   }
@@ -30504,7 +30510,7 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("8dee91f0", content, true, context)
+  add("25a6087a", content, true, context)
 };
 
 /***/ }),
@@ -37746,7 +37752,7 @@ installComponents_default()(component, {VBtn: VBtn["a" /* default */],VDialog: V
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Chat/Chatroom.vue?vue&type=template&id=0f9fe8ef&scoped=true&
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Chat/Chatroom.vue?vue&type=template&id=e2bf6570&scoped=true&
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{directives:[{name:"show",rawName:"v-show",value:(_vm.$store.state.Chatapp),expression:"$store.state.Chatapp"}],attrs:{"id":"Chat-Room"}},[_c('v-fab-transition',[_c('div',{staticClass:"Chat-app"},[_c('div',{staticClass:"header"},[_c('h3',[_vm._v("TPLUS")]),_vm._v(" "),_c('v-btn',{attrs:{"icon":""},on:{"click":function($event){return _vm.$store.commit('SET_CHATAPP')}}},[_c('v-icon',{attrs:{"light":"","color":"white"}},[_vm._v("far fa-times-circle")])],1)],1),_vm._v(" "),_c('div',{ref:"scrollPosition",staticClass:"room"},[_c('div',{staticClass:"profile"},[_c('v-avatar',{attrs:{"size":"45","color":"yellow"}},[_c('img',{attrs:{"src":__webpack_require__(99),"alt":"profile"}})]),_vm._v(" "),_c('span',[_vm._v("TPLUS Bot")])],1),_vm._v(" "),_vm._l((_vm.clientMessageBox),function(chat,i){return _c('div',{key:i,class:chat.send_by === _vm.User.userId ? 'message current-user' : 'message'},[_c('div',{staticClass:"message-inner"},[(
                 chat.send_by !== _vm.User.userId &&
                 chat.send_by !== undefined &&
@@ -37761,7 +37767,7 @@ var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._sel
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./components/Chat/Chatroom.vue?vue&type=template&id=0f9fe8ef&scoped=true&
+// CONCATENATED MODULE: ./components/Chat/Chatroom.vue?vue&type=template&id=e2bf6570&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Chat/Chatroom.vue?vue&type=script&lang=js&
 var Chatroomvue_type_script_lang_js_ = __webpack_require__(81);
@@ -37812,7 +37818,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "0f9fe8ef",
+  "e2bf6570",
   "b220ebe8"
   
 )
@@ -45713,9 +45719,9 @@ Backoff.prototype.setJitter = function(jitter){
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_0f9fe8ef_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(187);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_0f9fe8ef_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_0f9fe8ef_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_0f9fe8ef_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_0f9fe8ef_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_e2bf6570_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(187);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_e2bf6570_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_e2bf6570_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_e2bf6570_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_e2bf6570_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -45726,7 +45732,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".Chat-app[data-v-0f9fe8ef]{width:320px;height:520px;background-color:#1e272e;position:fixed;z-index:10002;right:5px;bottom:0;border-radius:.3rem;box-shadow:0 2px 8px 0 rgba(99,99,99,.2)}.Chat-app .header[data-v-0f9fe8ef]{width:100%;height:45px;display:flex;justify-content:space-between;align-items:center;padding:0 .8rem}.Chat-app .header h3[data-v-0f9fe8ef]{font-size:18px;font-weight:500;color:#fff}.Chat-app .room[data-v-0f9fe8ef]{width:100%;height:400px;background-color:#fff;border-radius:0;flex:1 1 100%;padding:10px;overflow-y:scroll;overflow-x:hidden;scroll-behavior:smooth}.Chat-app .room .profile[data-v-0f9fe8ef]{padding:1rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}.Chat-app .room .profile span[data-v-0f9fe8ef]{font-size:18px;font-weight:500px;margin:.5rem}.Chat-app .room .message[data-v-0f9fe8ef]{display:flex;margin-bottom:15px}.Chat-app .room .message .message-inner[data-v-0f9fe8ef]{max-width:75%;text-overflow:ellipsis}.Chat-app .room .message .message-inner .username[data-v-0f9fe8ef]{color:#4f4f4f;font-weight:300;font-size:12px;margin-bottom:5px;padding-left:5px;padding-right:15px}.Chat-app .room .message .message-inner .content[data-v-0f9fe8ef]{display:inline-block;padding:10px 20px;background-color:#f5f5f5;border-radius:0 30px 30px 30px;color:#1e272e;font-size:14px;line-height:1.2rem;text-align:left;font-weight:500}.Chat-app .room .message.current-user[data-v-0f9fe8ef]{margin-top:30px;justify-content:flex-end;text-align:right}.Chat-app .room .message.current-user .message-inner[data-v-0f9fe8ef]{max-width:75%}.Chat-app .room .message.current-user .message-inner .content[data-v-0f9fe8ef]{color:#1e272e;font-weight:500;background-color:#fddd1c;border-radius:30px 0 30px 30px}.Chat-app .room .chat-questions[data-v-0f9fe8ef]{display:flex;flex-direction:row;flex-wrap:wrap}.Chat-app .room .chat-questions button[data-v-0f9fe8ef]{border-radius:30px;border:1.5px solid #1e272e;padding:5px 1rem;color:#1e272e;font-size:14px;transition:.3s ease-in-out;margin:5px 10px;text-align:left}.Chat-app .room .chat-questions button[data-v-0f9fe8ef]:hover{background-color:#1e272e;color:#fff}.Chat-app .footer[data-v-0f9fe8ef]{padding:10px;flex-direction:row;flex-wrap:nowrap;grid-gap:10px;gap:10px;position:relative;background-color:#fff}.Chat-app .footer[data-v-0f9fe8ef],.Chat-app .footer .file[data-v-0f9fe8ef]{width:100%;display:flex;align-items:center}.Chat-app .footer .file[data-v-0f9fe8ef]{position:absolute;top:-20px;background-color:#fee868;border-radius:.1rem;left:0;padding:0 .5rem;justify-content:space-between}.Chat-app .footer .file span[data-v-0f9fe8ef]{font-size:12px;font-weight:500;color:#fff;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;text-overflow:ellipsis}.Chat-app .footer .input-message[data-v-0f9fe8ef]{width:100%;height:100%}.Chat-app .footer .input-message input[data-v-0f9fe8ef]{width:100%;height:45px;padding:0 .7rem;font-size:14px;font-weight:500;background-color:#f5f5f5;border-radius:3px}.Chat-app .footer .input-message input[data-v-0f9fe8ef]::-moz-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-0f9fe8ef]:-ms-input-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-0f9fe8ef]::placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-0f9fe8ef]:focus{outline:none;font-size:14px}.Chat-app .v-text-field[data-v-0f9fe8ef]{padding-top:0!important;margin-top:0!important}.Chat-app .v-input[data-v-0f9fe8ef]{flex:none!important}.Chat-app .icon[data-v-0f9fe8ef]{color:#1e272e}@media(max-width:768px){.Chat-app[data-v-0f9fe8ef]{width:100%;height:100vh}.Chat-app .room[data-v-0f9fe8ef]{height:860px}.Chat-app .footer[data-v-0f9fe8ef]{width:100%}.Chat-app .footer .input-message[data-v-0f9fe8ef]{width:90%}.Chat-app .footer .input-message input[data-v-0f9fe8ef]{width:100%}}@media(max-width:600px){.Chat-app[data-v-0f9fe8ef]{width:100%;height:-webkit-fit-content;height:-moz-fit-content;height:fit-content}.Chat-app .room[data-v-0f9fe8ef]{height:640px}.Chat-app .footer[data-v-0f9fe8ef]{width:100%;grid-gap:1rem;gap:1rem}.Chat-app .footer .input-message[data-v-0f9fe8ef]{width:80%}.Chat-app .footer .input-message input[data-v-0f9fe8ef]{width:100%;height:2.5rem}}@media(max-width:420px){.Chat-app .room[data-v-0f9fe8ef]{height:566px}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".Chat-app[data-v-e2bf6570]{width:320px;height:520px;background-color:#1e272e;position:fixed;z-index:10002;right:5px;bottom:0;border-radius:.3rem;box-shadow:0 2px 8px 0 rgba(99,99,99,.2)}.Chat-app .header[data-v-e2bf6570]{width:100%;height:45px;display:flex;justify-content:space-between;align-items:center;padding:0 .8rem}.Chat-app .header h3[data-v-e2bf6570]{font-size:18px;font-weight:500;color:#fff}.Chat-app .room[data-v-e2bf6570]{width:100%;height:400px;background-color:#fff;border-radius:0;flex:1 1 100%;padding:10px;overflow-y:scroll;overflow-x:hidden;scroll-behavior:smooth}.Chat-app .room .profile[data-v-e2bf6570]{padding:1rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}.Chat-app .room .profile span[data-v-e2bf6570]{font-size:18px;font-weight:500px;margin:.5rem}.Chat-app .room .message[data-v-e2bf6570]{display:flex;margin-bottom:15px}.Chat-app .room .message .message-inner[data-v-e2bf6570]{max-width:75%;text-overflow:ellipsis}.Chat-app .room .message .message-inner .username[data-v-e2bf6570]{color:#4f4f4f;font-weight:300;font-size:12px;margin-bottom:5px;padding-left:5px;padding-right:15px}.Chat-app .room .message .message-inner .content[data-v-e2bf6570]{display:inline-block;padding:10px 20px;background-color:#f5f5f5;border-radius:0 30px 30px 30px;color:#1e272e;font-size:14px;line-height:1.2rem;text-align:left;font-weight:500}.Chat-app .room .message.current-user[data-v-e2bf6570]{margin-top:30px;justify-content:flex-end;text-align:right}.Chat-app .room .message.current-user .message-inner[data-v-e2bf6570]{max-width:75%}.Chat-app .room .message.current-user .message-inner .content[data-v-e2bf6570]{color:#1e272e;font-weight:500;background-color:#fddd1c;border-radius:30px 0 30px 30px}.Chat-app .room .chat-questions[data-v-e2bf6570]{display:flex;flex-direction:row;flex-wrap:wrap}.Chat-app .room .chat-questions button[data-v-e2bf6570]{border-radius:30px;border:1.5px solid #1e272e;padding:5px 1rem;color:#1e272e;font-size:14px;transition:.3s ease-in-out;margin:5px 10px;text-align:left}.Chat-app .room .chat-questions button[data-v-e2bf6570]:hover{background-color:#1e272e;color:#fff}.Chat-app .footer[data-v-e2bf6570]{padding:10px;flex-direction:row;flex-wrap:nowrap;grid-gap:10px;gap:10px;position:relative;background-color:#fff}.Chat-app .footer[data-v-e2bf6570],.Chat-app .footer .file[data-v-e2bf6570]{width:100%;display:flex;align-items:center}.Chat-app .footer .file[data-v-e2bf6570]{position:absolute;top:-20px;background-color:#fee868;border-radius:.1rem;left:0;padding:0 .5rem;justify-content:space-between}.Chat-app .footer .file span[data-v-e2bf6570]{font-size:12px;font-weight:500;color:#fff;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;text-overflow:ellipsis}.Chat-app .footer .input-message[data-v-e2bf6570]{width:100%;height:100%}.Chat-app .footer .input-message input[data-v-e2bf6570]{width:100%;height:45px;padding:0 .7rem;font-size:14px;font-weight:500;background-color:#f5f5f5;border-radius:3px}.Chat-app .footer .input-message input[data-v-e2bf6570]::-moz-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-e2bf6570]:-ms-input-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-e2bf6570]::placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-e2bf6570]:focus{outline:none;font-size:14px}.Chat-app .v-text-field[data-v-e2bf6570]{padding-top:0!important;margin-top:0!important}.Chat-app .v-input[data-v-e2bf6570]{flex:none!important}.Chat-app .icon[data-v-e2bf6570]{color:#1e272e}@media(max-width:768px){.Chat-app[data-v-e2bf6570]{width:100%;height:100vh}.Chat-app .room[data-v-e2bf6570]{height:860px}.Chat-app .footer[data-v-e2bf6570]{width:100%}.Chat-app .footer .input-message[data-v-e2bf6570]{width:90%}.Chat-app .footer .input-message input[data-v-e2bf6570]{width:100%}}@media(max-width:600px){.Chat-app[data-v-e2bf6570]{width:100%;height:-webkit-fit-content;height:-moz-fit-content;height:fit-content}.Chat-app .room[data-v-e2bf6570]{height:640px}.Chat-app .footer[data-v-e2bf6570]{width:100%;grid-gap:1rem;gap:1rem}.Chat-app .footer .input-message[data-v-e2bf6570]{width:80%}.Chat-app .footer .input-message input[data-v-e2bf6570]{width:100%;height:2.5rem}}@media(max-width:420px){.Chat-app .room[data-v-e2bf6570]{height:566px}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 

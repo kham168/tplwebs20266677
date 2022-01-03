@@ -97,13 +97,13 @@
           <div class="input-message">
             <v-form @submit.prevent="sendMessage">
               <input
-              v-model="message"
-              type="text"
-              name="message"
-              placeholder="Typing message"
-              autocomplete="off"
-              autofocus
-            />
+                v-model="message"
+                type="text"
+                name="message"
+                placeholder="Typing message"
+                autocomplete="off"
+                autofocus
+              />
             </v-form>
           </div>
           <v-btn @click="sendMessage" color="success" icon>
@@ -134,7 +134,7 @@ export default {
       imageUrl: 'http://128.199.104.34:7000/images/chat-questions/',
       watchImage: null,
       dialog: false,
-      ChatUrlBase: process.env.APP_CHAT || 'http://128.199.104.34:7000'
+      ChatUrlBase: process.env.APP_CHAT || 'http://128.199.104.34:7000',
     }
   },
   created() {
@@ -142,13 +142,12 @@ export default {
   },
 
   mounted() {
-    
     // connect socket
     this.socket.emit('connection')
     console.log(this.socket)
     // handle method
     this.socket.on('receive_message', (message) => {
-      console.log('message:',message)
+      console.log('message:', message)
       this.receiveMessage(message)
     })
     this.getUserID()
@@ -181,7 +180,7 @@ export default {
       this.clientMessageBox.push(obj)
       this.question_id = id
       this.sendMessage()
-      this.scrollToBottom();
+      this.scrollToBottom()
     },
     receiveMessage(message) {
       try {
@@ -199,7 +198,7 @@ export default {
           //client chat by self
           //sent to admin  console.log(message)
           console.log('Person chat')
-          message.image_option = false;
+          message.image_option = false
           this.clientMessageBox.push(message)
         } else {
           //when { message.answer } is json data join in this
@@ -248,7 +247,7 @@ export default {
           this.clientMessageBox.unshift(data[i])
         } catch (e) {}
       }
-      this.scrollToBottom();
+      this.scrollToBottom()
     },
 
     async sendMessage() {
@@ -262,29 +261,34 @@ export default {
         }
       }
       const { data } = await this.$axios.post('chat', args)
-      console.log('send msg',data);
+      console.log('send msg', data)
       return data
     },
     async LoadingChat() {
-      await this.$axios.get('chat?limit=1000?page=1').then((res) => {
-        console.log('Loading Chat',res)
+      if((this.$store.getters['user/isAuth'])){
+        await this.$axios.get('chat?limit=1000?page=1').then((res) => {
+        console.log('Loading Chat', res)
         this.socket.emit('join_channel', res.data.channel)
         if (res.message != 'No Message') {
           this.loadMessage(res)
         }
       })
-      this.scrollToBottom();
+      this.scrollToBottom()
+      }
     },
 
     async ChatBaseQuestions() {
-      await this.$axios.get('baseQuestion').then((res) => {
-        this.questions = res.data.baseQuestionData
-        console.log(this.questions)
-      })
+      if (this.$store.getters['user/isAuth']) {
+        await this.$axios.get('baseQuestion').then((res) => {
+          this.questions = res.data.baseQuestionData
+          console.log(this.questions)
+        })
+      }
     },
 
     async getUserID() {
-      await this.$axios
+     if(this.$store.getters['user/isAuth']){
+        await this.$axios
         .get('user')
         .then((res) => {
           this.User = res.data.data.Customer
@@ -292,6 +296,7 @@ export default {
         .catch((error) => {
           console.error(error)
         })
+     }
     },
   },
 }

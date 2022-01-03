@@ -218,7 +218,7 @@ export default {
                 }
               }
             } else {
-              const arr = promotion.promotions.Posts
+              const arr = promotion.promotions.find(item => item.Posts).Posts
               for (const i in arr) {
                 obj[i] = {
                   title: arr[i].title,
