@@ -45756,7 +45756,7 @@ const state = () => ({
     name: "English",
     value: "en"
   }],
-  locale: "la",
+  locale: "en",
   OptPopup: false,
   package_detail: false,
   Chatapp: false,
