@@ -91,3 +91,6 @@ sw.*
 
 # Vim swap files
 *.swp
+
+# Node module
+/node_modules
