@@ -261,7 +261,6 @@ export default {
 
 #Home-page {
   width: 100%;
-  background-color: red;
   -ms-box-orient: horizontal;
   display: -webkit-box;
   display: -moz-box;
