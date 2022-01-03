@@ -134,13 +134,15 @@ export default {
       imageUrl: 'http://128.199.104.34:7000/images/chat-questions/',
       watchImage: null,
       dialog: false,
+      ChatUrlBase: process.env.APP_CHAT || 'http://128.199.104.34:7000'
     }
   },
   created() {
-    this.socket = io('http://128.199.104.34:7000')
+    this.socket = io(this.ChatUrlBase)
   },
 
   mounted() {
+    
     // connect socket
     this.socket.emit('connection')
     console.log(this.socket)
@@ -260,11 +262,12 @@ export default {
         }
       }
       const { data } = await this.$axios.post('chat', args)
+      console.log('send msg',data);
       return data
     },
     async LoadingChat() {
       await this.$axios.get('chat?limit=1000?page=1').then((res) => {
-        console.log(res)
+        console.log('Loading Chat',res)
         this.socket.emit('join_channel', res.data.channel)
         if (res.message != 'No Message') {
           this.loadMessage(res)

@@ -1,7 +1,7 @@
 <template>
   <div id="Package-card">
     <router-link
-      :to="{ name: 'Activity-activity', params: { activity: listItem.slug } }"
+      :to="{ name: 'activity-activity', params: { activity: listItem.slug } }"
     >
       <div class="package-card transition">
         <div class="image-poster">

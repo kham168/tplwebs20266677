@@ -107,7 +107,7 @@ export default {
             if (res) {
               this.success(this.$t('Notific.success'))
               this.$store.commit('SET_OTP_POPUP')
-              this.$router.push({ name: 'LoginForm-login' })
+              this.$router.push({ name: 'login-form-login' })
             }
             this.btnLoading = false
           })

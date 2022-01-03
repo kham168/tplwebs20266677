@@ -64,13 +64,13 @@ export default {
     'nuxt-socket-io'
   ],
 
-  io: {
-    // module options
-    sockets: [{
-      name: 'home',
-      url: 'http://128.199.104.34:7000'
-    }]
-  },
+  // io: {
+  //   // module options
+  //   sockets: [{
+  //     name: 'home',
+  //     url: 'http://128.199.104.34:7000'
+  //   }]
+  // },
 
 
   // Axios module configuration: https://go.nuxtjs.dev/config-axios
