@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/Games", {data:[{}],fetch:{},mutations:[]});
