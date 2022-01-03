@@ -1,0 +1,74 @@
+{
+  "IoSocketStatus": {
+    "description": "Auto imported from node_modules/nuxt-socket-io/lib/components/SocketStatus.js"
+  },
+  "Carousel": {
+    "description": "Auto imported from components/Carousel.vue"
+  },
+  "DataEmpty": {
+    "description": "Auto imported from components/DataEmpty.vue"
+  },
+  "Footer": {
+    "description": "Auto imported from components/Footer.vue"
+  },
+  "HomeNav": {
+    "description": "Auto imported from components/homeNav.vue"
+  },
+  "Loading": {
+    "description": "Auto imported from components/Loading.vue"
+  },
+  "MainCarousel": {
+    "description": "Auto imported from components/mainCarousel.vue"
+  },
+  "Menubar": {
+    "description": "Auto imported from components/Menubar.vue"
+  },
+  "Navbar": {
+    "description": "Auto imported from components/Navbar.vue"
+  },
+  "Tab": {
+    "description": "Auto imported from components/Tab.vue"
+  },
+  "CardsActivity": {
+    "description": "Auto imported from components/Cards/Activity.vue"
+  },
+  "CardsCardMenu": {
+    "description": "Auto imported from components/Cards/CardMenu.vue"
+  },
+  "CardsGame": {
+    "description": "Auto imported from components/Cards/Game.vue"
+  },
+  "CardsJob": {
+    "description": "Auto imported from components/Cards/job.vue"
+  },
+  "CardsNewsCard": {
+    "description": "Auto imported from components/Cards/NewsCard.vue"
+  },
+  "CardsPackage": {
+    "description": "Auto imported from components/Cards/Package.vue"
+  },
+  "CardsSIMCard": {
+    "description": "Auto imported from components/Cards/SIMCard.vue"
+  },
+  "ChatButtonChat": {
+    "description": "Auto imported from components/Chat/buttonChat.vue"
+  },
+  "ChatChatroom": {
+    "description": "Auto imported from components/Chat/Chatroom.vue"
+  },
+  "NotificationModal": {
+    "description": "Auto imported from components/Notification/Modal.vue"
+  },
+  "PopupOpenImage": {
+    "description": "Auto imported from components/Popup/Open-Image.vue"
+  },
+  "PopupOTP": {
+    "description": "Auto imported from components/Popup/OTP.vue"
+  },
+  "PopupSocialSharing": {
+    "description": "Auto imported from components/Popup/Social-sharing.vue"
+  },
+  "SIMSimcard": {
+    "description": "Auto imported from components/SIM/simcard.vue"
+  }
+}
