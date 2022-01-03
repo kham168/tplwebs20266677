@@ -38882,7 +38882,7 @@ __webpack_require__.r(__webpack_exports__);
     if (locale) {
       store.commit("SET_LANG", locale);
     } else {
-      app.$cookies.set("lang", "la");
+      app.$cookies.set("lang", "en");
     }
   }
 });

@@ -7,7 +7,7 @@ export default function(context) {
     if (locale) {
       store.commit("SET_LANG", locale);
     } else {
-      app.$cookies.set("lang", "la");
+      app.$cookies.set("lang", "en");
     }
   }
 }
