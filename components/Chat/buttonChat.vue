@@ -28,7 +28,7 @@ export default {
       if(this.$store.getters['user/isAuth']){
          this.$store.commit('SET_CHATAPP');
       }else{
-        this.$router.push({name:'LoginForm-login'})
+        this.$router.push({name:'login-form-login'})
       }
     }
   },
