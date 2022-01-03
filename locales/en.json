@@ -85,13 +85,13 @@
       "to": "refill-refill-by-card"
     },
     {
-      "text": "phone number",
+      "text": "SIM",
       "icon": "fas fa-sim-card",
       "to": "new-number-sim"
     },
     { "text": "Packages", "icon": "fas fa-gift", "to": "packages" },
     {
-      "text": "Pay the games",
+      "text": "Pay games",
       "icon": "fas fa-gamepad-alt",
       "href": "https://www.codashop.com/lo-la/"
     },
