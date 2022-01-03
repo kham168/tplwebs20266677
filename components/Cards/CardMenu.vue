@@ -95,6 +95,7 @@ export default {
     height: 100px;
 
     .card-icon{
+      padding: 15px 0;
       i{
         width: 45px;
         height: 50px;
@@ -102,6 +103,15 @@ export default {
         padding: 15px;
         font-size: 14px;
         font-weight: 600;
+      }
+    }
+
+    .card-text{
+     padding: 15px 0;
+      h3{
+        font-size: 12px;
+        font-weight: 500;
+        text-transform: uppercase;
       }
     }
   }

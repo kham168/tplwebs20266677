@@ -526,7 +526,7 @@ export default {
 @media (max-width: 600px) {
   .Chat-app {
     width: 100%;
-    height: fit-content;
+    height: 100vh;
 
     .room {
       height: 640px;
