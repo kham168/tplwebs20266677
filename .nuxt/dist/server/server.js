@@ -38875,16 +38875,16 @@ __webpack_require__.r(__webpack_exports__);
     app,
     store
   } = context; // Server-side
+  // if (process.server) {
 
-  if (true) {
-    const locale = app.$cookies.get("lang");
+  const locale = app.$cookies.get("lang");
 
-    if (locale) {
-      store.commit("SET_LANG", locale);
-    } else {
-      app.$cookies.set("lang", "en");
-    }
-  }
+  if (locale) {
+    store.commit("SET_LANG", locale);
+  } else {
+    app.$cookies.set("lang", "en");
+  } // }
+
 });
 
 /***/ }),
