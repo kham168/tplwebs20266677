@@ -5,7 +5,7 @@ exports.modules = {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _colorable__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(11);
+/* harmony import */ var _colorable__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(10);
 /* harmony import */ var _themeable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6);
 /* harmony import */ var _registrable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(44);
 /* harmony import */ var _util_helpers__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(0);
@@ -283,7 +283,7 @@ const baseMixins = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_5__[/* default *
 var VLabel = __webpack_require__(463);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/colorable/index.js
-var colorable = __webpack_require__(11);
+var colorable = __webpack_require__(10);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/themeable/index.js
 var themeable = __webpack_require__(6);
@@ -436,7 +436,7 @@ var VLabel = __webpack_require__(455);
 var VMessages = __webpack_require__(465);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/colorable/index.js
-var colorable = __webpack_require__(11);
+var colorable = __webpack_require__(10);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/themeable/index.js
 var themeable = __webpack_require__(6);
@@ -1054,7 +1054,7 @@ var transitions = __webpack_require__(72);
 var intersect = __webpack_require__(69);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/colorable/index.js
-var colorable = __webpack_require__(11);
+var colorable = __webpack_require__(10);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/positionable/index.js
 var positionable = __webpack_require__(33);
@@ -2006,7 +2006,7 @@ var staticRenderFns = []
 // CONCATENATED MODULE: ./components/Popup/OTP.vue?vue&type=template&id=7af8cb54&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.common.js
-var vuex_common = __webpack_require__(15);
+var vuex_common = __webpack_require__(14);
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Popup/OTP.vue?vue&type=script&lang=js&
 //
@@ -2290,7 +2290,7 @@ var staticRenderFns = []
 // CONCATENATED MODULE: ./pages/login-form/resetpassword.vue?vue&type=template&id=93a03b4e&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.common.js
-var vuex_common = __webpack_require__(15);
+var vuex_common = __webpack_require__(14);
 
 // EXTERNAL MODULE: ./components/Popup/OTP.vue + 4 modules
 var OTP = __webpack_require__(574);
@@ -2481,7 +2481,7 @@ var VList = __webpack_require__(118);
 var VListItem = __webpack_require__(62);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/index.js + 1 modules
-var components_VList = __webpack_require__(12);
+var components_VList = __webpack_require__(11);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VMenu/VMenu.js + 1 modules
 var VMenu = __webpack_require__(442);

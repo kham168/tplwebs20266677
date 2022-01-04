@@ -10200,7 +10200,7 @@ var Loading = __webpack_require__(474);
 var Social_sharing = __webpack_require__(575);
 
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.common.js
-var vuex_common = __webpack_require__(15);
+var vuex_common = __webpack_require__(14);
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/activity/_activity.vue?vue&type=script&lang=js&
 //
