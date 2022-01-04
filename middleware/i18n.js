@@ -3,7 +3,7 @@ export default function(context) {
   const { app, store } = context;
   // Server-side
   console.log('i18n:','out if');
-    // if (process.server) {
+     if (process.client) {
     const locale = app.$cookies.get("lang");
     console.log('i18n:','in if');
     if (locale) {
@@ -13,4 +13,4 @@ export default function(context) {
       app.$cookies.set("lang", "en");
     }
   }
-//  }
+  }
