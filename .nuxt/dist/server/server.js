@@ -38876,9 +38876,10 @@ __webpack_require__.r(__webpack_exports__);
     store
   } = context; // Server-side
 
+  console.log('i18n:', 'hii');
+
   if (true) {
     const locale = app.$cookies.get("lang");
-    console.log('i18n:', locale);
 
     if (locale) {
       store.commit("SET_LANG", locale);
