@@ -5,8 +5,10 @@
     </div>
     <section class="package-container">
       <div class="prepaid-container">
-        <h3>{{ $t('Packages.category') }}</h3>
-        <div class="categories">
+        <h3 v-show="$store.getters['user/isAuth'] == null">
+          {{ $t('Packages.category') }}
+        </h3>
+        <div v-show="$store.getters['user/isAuth'] == null" class="categories">
           <v-row>
             <v-col cols="12">
               <div class="chip-container">
@@ -139,7 +141,49 @@ export default {
   methods: {
     async isActive(text, id) {
       this.active = text
-      this.getPackagesAfterLoggined(`simType/${id}/packages`)
+      if (this.$store.getters['user/isAuth'] == null) {
+        this.loading = true
+        await this.$axios
+          .get(`simType/${id}/packages`)
+          .then((res) => {
+            if (res.status == 200) {
+              const data = res.data.data.newPackages
+              var obj = []
+              if (data.length > 0) {
+                this.noData = false
+                if (this.$store.getters.locale == 'en') {
+                  for (const i in data) {
+                    obj[i] = {
+                      title: data[i].en_name,
+                      slug: data[i].id,
+                      image: data[i].image,
+                    }
+                  }
+                } else {
+                  for (const i in data) {
+                    obj[i] = {
+                      title: data[i].la_name,
+                      slug: data[i].id,
+                      image: data[i].image,
+                    }
+                  }
+                }
+              } else {
+                this.noData = true
+              }
+              this.DataPackages = obj
+              this.initPage()
+              this.Updatepage(this.page)
+            }
+            this.loading = false
+          })
+          .catch((error) => {
+            this.loading = false
+            if (error.response.status == 401) {
+              this.noData = true
+            }
+          })
+      }
     },
     fetchDataPackage() {
       if (this.$store.getters['user/isAuth']) {
@@ -155,27 +199,27 @@ export default {
           if (res.status == 200) {
             const data = res.data.data
             var obj = []
-            if(data.length > 0){
-              this.noData = false;
+            if (data.length > 0) {
+              this.noData = false
               if (this.$store.getters.locale == 'en') {
-              for (const i in data) {
-                obj[i] = {
-                  title: data[i].en_name,
-                  slug: data[i].id,
-                  image: data[i].image,
+                for (const i in data) {
+                  obj[i] = {
+                    title: data[i].en_name,
+                    slug: data[i].id,
+                    image: data[i].image,
+                  }
+                }
+              } else {
+                for (const i in data) {
+                  obj[i] = {
+                    title: data[i].la_name,
+                    slug: data[i].id,
+                    image: data[i].image,
+                  }
                 }
               }
             } else {
-              for (const i in data) {
-                obj[i] = {
-                  title: data[i].la_name,
-                  slug: data[i].id,
-                  image: data[i].image,
-                }
-              }
-            }
-            }else{
-              this.noData = false;
+              this.noData = false
             }
             this.DataPackages = obj
             this.initPage()
