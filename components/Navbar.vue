@@ -55,13 +55,13 @@
           <template v-slot:activator="{ on, attrs }">
             <v-icon class="fa-globe-africa">fas fa-globe-africa</v-icon>
             <v-btn small text v-bind="attrs" v-on="on">
-              {{ $store.state.locale }}
+              {{ $store.getters.locale }}
               <v-icon class="mx-1 fa-chevron-down">far fa-chevron-down</v-icon>
             </v-btn>
           </template>
           <v-list flat>
             <v-subheader>{{ $t('Menubar.nav-menu.translate') }}</v-subheader>
-            <v-list-item-group v-model="selectedItem">
+            <v-list-item-group>
               <v-list-item
                 v-for="(locale, i) in locales"
                 :key="i"
