@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/tplus/about-us", {data:[{}],fetch:{},mutations:[]});

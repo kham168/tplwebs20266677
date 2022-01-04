@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/new-number/sim/excusive", {data:[{},{}],fetch:{},mutations:[]});
