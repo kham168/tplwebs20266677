@@ -1,16 +1,16 @@
-export default function(context) {
+export default function (context) {
   // Universal keys
-  const { app, store } = context;
+  const { app, store } = context
   // Server-side
-  console.log('i18n:','out if');
-     if (process.client) {
-    const locale = app.$cookies.get("lang");
-    console.log('i18n:','in if');
+  console.log('i18n:', 'hiii')
+  if (process.server) {
+    const locale = app.$cookies.get('lang')
+    console.log('i18n:', 'in if')
     if (locale) {
-      console.log('locale:',locale);
-      store.commit("SET_LANG", locale);
+      console.log('locale:', locale)
+      store.commit('SET_LANG', locale)
     } else {
-      app.$cookies.set("lang", "en");
+      app.$cookies.set('lang', 'en')
     }
   }
-  }
+}
