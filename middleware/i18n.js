@@ -2,8 +2,8 @@ export default function (context) {
   // Universal keys
   const { app, store } = context
   // Server-side
-  console.log('process', process.static)
-  if (process.static) {
+  console.log('process', process.client)
+  if (process.client) {
     const locale = app.$cookies.get('lang')
     console.log('i18n:', 'in if')
     if (locale) {
