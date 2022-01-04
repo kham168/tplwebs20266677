@@ -76,10 +76,12 @@ export default {
     }
   },
   created() {
-    this.fatchData()
+    
   },
 
-  mounted() {},
+  mounted() {
+    this.fatchData()
+  },
 
   methods: {
     ...mapActions({
@@ -91,7 +93,6 @@ export default {
       await this.$axios
         .get(`posts/slug/${this.$route.params.activity}`)
         .then((res) => {
-          if (res.status == 200) {
             const data = res.data.data
             this.endDate = data.endDate
             if (this.$store.getters.locale == 'en') {
@@ -101,7 +102,6 @@ export default {
               this.Data = data
               this.image = data.PostImages
             }
-          }
           this.empty = true
         })
         .catch((error) => {
