@@ -1,1 +1,0 @@
-__NUXT_JSONP__("/login-form/login", {data:[{}],fetch:{},mutations:[]});

@@ -1147,7 +1147,7 @@ var VItemGroup = __webpack_require__(73);
   }
 }));
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/colorable/index.js
-var colorable = __webpack_require__(11);
+var colorable = __webpack_require__(10);
 
 // CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VTabs/VTabsSlider.js
 // Mixins

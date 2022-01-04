@@ -1,1 +1,0 @@
-__NUXT_JSONP__("/mypackage", {data:[{}],fetch:{},mutations:[]});

@@ -60,7 +60,7 @@ var staticRenderFns = []
 // CONCATENATED MODULE: ./components/Cards/Package.vue?vue&type=template&id=210fab0b&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.common.js
-var vuex_common = __webpack_require__(15);
+var vuex_common = __webpack_require__(14);
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Cards/Package.vue?vue&type=script&lang=js&
 //

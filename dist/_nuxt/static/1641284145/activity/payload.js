@@ -1,1 +1,0 @@
-__NUXT_JSONP__("/activity", {data:[{}],fetch:{},mutations:[]});

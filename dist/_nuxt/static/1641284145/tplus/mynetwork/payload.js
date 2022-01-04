@@ -1,1 +1,0 @@
-__NUXT_JSONP__("/tplus/mynetwork", {data:[{}],fetch:{},mutations:[]});
