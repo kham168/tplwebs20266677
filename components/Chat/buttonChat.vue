@@ -47,9 +47,13 @@ export default {
     bottom: 20px;
     z-index: 10005;
     .icon {
-      font-size: 24px;
+      font-size: 26px !important;
       color: $white;
     }
+
+    .theme--light.v-btn.v-btn--has-bg {
+    background-color: #1e272e !important;
+}
   }
 }
 </style>
