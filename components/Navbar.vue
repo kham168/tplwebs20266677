@@ -43,7 +43,7 @@
       <!-- Login -->
       <nuxt-link
         v-if="$store.getters['user/LoggedIn'] == false"
-        :to="{name:'login-form-login'}"
+        :to="{ name: 'login-form-login' }"
         class="btn-login"
         >{{ $t('Menubar.nav-menu.sign in') }}</nuxt-link
       >
@@ -165,13 +165,13 @@
       width="50%"
       class="hidden-md-and-up"
     >
-     <v-list flat>
+      <v-list flat>
         <nuxt-link to="/" class="mx-7">
           <v-icon class="mr-3">fas fa-home</v-icon>
           <span>Home</span>
         </nuxt-link>
-     </v-list>
-     <v-divider></v-divider>
+      </v-list>
+      <v-divider></v-divider>
       <v-list dense flat>
         <v-list-group
           :value="false"
@@ -187,11 +187,22 @@
           </template>
           <div class="list-item" v-for="(header, i) in item.subheader" :key="i">
             <v-subheader class="mx-5">{{ header.text }}</v-subheader>
-            <v-list-item v-for="(item, i) in header.mymenu" :key="i" link>
-              <v-list-item-title>
-                {{ item.menu }}
-              </v-list-item-title>
-            </v-list-item>
+            <div class="" v-for="(item, i) in header.mymenu" :key="i">
+              <a v-if="item.href" link :href="item.href" :target="item.target">
+                <v-list-item>
+                  <v-list-item-title class="text-menu">
+                    {{ item.menu }}
+                  </v-list-item-title>
+                </v-list-item>
+              </a>
+              <router-link v-else link :to="{ name: item.to }">
+                <v-list-item>
+                  <v-list-item-title class="text-menu">
+                    {{ item.menu }}
+                  </v-list-item-title>
+                </v-list-item>
+              </router-link>
+            </div>
           </div>
         </v-list-group>
       </v-list>
