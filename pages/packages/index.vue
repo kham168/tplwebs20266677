@@ -11,7 +11,7 @@
         <div v-show="$store.getters['user/isAuth'] == null" class="categories">
           <v-row>
             <v-col cols="12">
-              <div class="chip-container">
+              <div class="chip-container text-center">
                 <v-chip-group
                   mandatory
                   active-class="text-center"
@@ -319,13 +319,16 @@ export default {
 
   .chip-container {
     width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
     .Chips {
-      color: $primary-color;
+      color: $black;
       padding: 1.3rem 2rem;
       border-radius: 50px;
       background-color: $white;
-      border: 1.5px solid $primary-color;
+      border: 1.5px solid $black;
       margin: 0 1rem;
     }
 
@@ -335,6 +338,7 @@ export default {
       background-color: $primary-color;
       color: $black;
       margin: 0 1rem;
+       border: 1.5px solid $primary-color;
     }
 
     .theme--light.v-chip--active:hover::before,

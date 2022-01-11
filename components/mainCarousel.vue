@@ -79,7 +79,7 @@ export default {
 <style  scoped>
 .banner {
   width: 100%;
-  height: 350px;
+  height: 100%;
   object-fit: cover;
 }
 
