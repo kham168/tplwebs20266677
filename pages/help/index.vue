@@ -138,13 +138,15 @@
             ]"
             v-model="DataContact.email"
           ></v-text-field>
-          <v-text-field
+          <v-select
+            :items="titles"
+             item-text="title"
             :label="$t('Help.contactForm.topping')"
             outlined
             required
             :rules="[$validator.simpleValid($t('Validator.require'))]"
             v-model="DataContact.title"
-          ></v-text-field>
+          ></v-select>
           <v-textarea
             outlined
             :label="$t('Help.contactForm.description')"
@@ -155,7 +157,7 @@
         </v-form>
         <div class="action">
           <v-btn
-            @click.prevent="SendQuestion"
+            @click.prevent="SubmitContact"
             :disabled="!valid"
             :loading="btnSending"
             color="success"
@@ -200,6 +202,7 @@ export default {
       active: false,
       valid: true,
       btnSending: false,
+      titles:[],
       DataContact: {
         name: '',
         email: '',
@@ -217,6 +220,16 @@ export default {
       warning: 'modal/setWarning',
       error: 'modal/setError',
     }),
+
+    SubmitContact(){
+     if(this.$store.getters['user/isAuth']){
+       this.SendQuestion();
+     }else{
+        this.$router.push({name:'login-form-login'})
+     }
+    },
+
+    // post contact
     async SendQuestion() {
       this.$refs.form.validate()
       this.btnSending = true
@@ -245,6 +258,22 @@ export default {
           })
       }
     },
+
+    // get title contacts
+    async getTitleContacts(){
+      await this.$axios.get('titleContacts').then((res)=>{
+        if(res.status == 200){
+          const data = res.data.data
+          if(this.$store.getters.locale == 'en'){
+            this.titles = data.map(item => item.TitleContactTrans[0])
+          }else{
+            this.titles = data 
+          }
+        }
+      }).catch((error)=>{
+        console.log(error);
+      })
+    },
      OpenChat(){
       if(this.$store.getters['user/isAuth']){
          this.$store.commit('SET_CHATAPP');
@@ -253,6 +282,11 @@ export default {
       }
     }
   },
+
+  created() {
+    this.getTitleContacts();
+  },
+  
 }
 </script>
 
@@ -365,6 +399,13 @@ export default {
     width: 30%;
     margin: auto;
   }
+}
+
+.v-select__selection--comma {
+    margin: 4px 4px 7px 0;
+    overflow: auto !important;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 @media (max-width: 768px) {

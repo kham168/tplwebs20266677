@@ -997,7 +997,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(490);
+var content = __webpack_require__(489);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -1064,7 +1064,7 @@ var VProgressCircular = __webpack_require__(122);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(489)
+  var style0 = __webpack_require__(488)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -1092,7 +1092,7 @@ installComponents_default()(component, {VProgressCircular: VProgressCircular["a"
 
 /***/ }),
 
-/***/ 482:
+/***/ 480:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2055,7 +2055,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 488:
+/***/ 487:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2137,7 +2137,7 @@ installComponents_default()(component, {VImg: VImg["a" /* default */]})
 
 /***/ }),
 
-/***/ 489:
+/***/ 488:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2149,7 +2149,7 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ 490:
+/***/ 489:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -2163,69 +2163,69 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 613:
+/***/ 614:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(701);
+var content = __webpack_require__(702);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("2cf10f22", content, true, context)
+  add("1bde2b1e", content, true, context)
 };
 
 /***/ }),
 
-/***/ 700:
+/***/ 701:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_slug_vue_vue_type_style_index_0_id_bb8b8f96_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(613);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_slug_vue_vue_type_style_index_0_id_bb8b8f96_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_slug_vue_vue_type_style_index_0_id_bb8b8f96_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_slug_vue_vue_type_style_index_0_id_bb8b8f96_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_slug_vue_vue_type_style_index_0_id_bb8b8f96_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_slug_vue_vue_type_style_index_0_id_5724cc33_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(614);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_slug_vue_vue_type_style_index_0_id_5724cc33_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_slug_vue_vue_type_style_index_0_id_5724cc33_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_slug_vue_vue_type_style_index_0_id_5724cc33_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_slug_vue_vue_type_style_index_0_id_5724cc33_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
 
-/***/ 701:
+/***/ 702:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".card-package-detail[data-v-bb8b8f96]{width:100%;background-color:#fbfbfb;border-radius:.3rem;display:flex;justify-content:center;align-items:center}.card-package-detail .card-content[data-v-bb8b8f96]{width:80%;background-color:#fff;margin:50px 0;border-radius:.3rem;box-shadow:5px 5px 20px 6px rgba(0,0,0,.02)}.card-package-detail .card-content .header[data-v-bb8b8f96]{width:100%}.card-package-detail .card-content .header .bar[data-v-bb8b8f96]{width:100%;height:10px;border-radius:.3rem .3rem 0 0;background-color:#fddd1c}.card-package-detail .card-content .header i[data-v-bb8b8f96],.card-package-detail .card-content .header span[data-v-bb8b8f96]{font-size:14px;font-weight:500;margin:1rem .5rem}.card-package-detail .card-content .content[data-v-bb8b8f96]{width:100%;padding:1rem}.card-package-detail .card-content .content .image-card[data-v-bb8b8f96]{width:100%;border-radius:.3rem;overflow:hidden;-o-object-fit:cover;object-fit:cover}.card-package-detail .card-content .content .title[data-v-bb8b8f96]{width:100%;height:70px;padding:.5rem 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis}.card-package-detail .card-content .content .title h4[data-v-bb8b8f96]{font-size:14px;font-weight:500;color:#000}.card-package-detail .card-content .content .register-package[data-v-bb8b8f96]{width:100%;padding:0;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:center;grid-gap:1.5rem;gap:1.5rem}.card-package-detail .card-content .content .register-package .package-detail[data-v-bb8b8f96]{display:flex;flex-direction:row;align-items:center;grid-gap:.5rem;gap:.5rem}.card-package-detail .card-content .content .register-package .package-detail .icon[data-v-bb8b8f96]{width:2.5rem;height:2.5rem;padding:1rem;background-color:#fddd1c;border-radius:50%;color:#fff;display:flex;justify-content:center;align-items:center}.card-package-detail .card-content .content .register-package .package-detail .icon i[data-v-bb8b8f96]{font-size:16px;font-weight:500;color:#fff}.card-package-detail .card-content .content .register-package .package-detail .detail h4[data-v-bb8b8f96]{font-size:14px;font-weight:500;color:#000}.card-package-detail .card-content .content .register-package .package-detail .detail span[data-v-bb8b8f96]{font-size:12px;font-weight:500;color:#000}.card-package-detail .card-content .content .input-number[data-v-bb8b8f96]{width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;margin:70px 0}.card-package-detail .card-content .content .input-number .content[data-v-bb8b8f96]{width:80%;border:2px solid #fddd1c;padding:2rem}.card-package-detail .card-content .content .input-number .content h4[data-v-bb8b8f96],.card-package-detail .card-content .content .input-number .content span[data-v-bb8b8f96]{text-align:center;margin:0 0 1rem;font-size:16px;font-weight:500;color:#000}.card-package-detail .card-content .content .input-number .content span[data-v-bb8b8f96]{color:#4f4f4f;font-size:12px}.card-package-detail .card-content .content .input-number .card-action[data-v-bb8b8f96]{width:100%;display:flex;justify-content:center;align-items:center;padding:2rem}@media(max-width:768px){.card-package-detail[data-v-bb8b8f96]{width:100%;padding:1rem}.card-package-detail .card-content[data-v-bb8b8f96]{width:100%;margin:0}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".card-package-detail[data-v-5724cc33]{width:100%;background-color:#fbfbfb;border-radius:.3rem;display:flex;justify-content:center;align-items:center}.card-package-detail .card-content[data-v-5724cc33]{width:80%;background-color:#fff;margin:50px 0;border-radius:.3rem;box-shadow:5px 5px 20px 6px rgba(0,0,0,.02)}.card-package-detail .card-content .header[data-v-5724cc33]{width:100%}.card-package-detail .card-content .header .bar[data-v-5724cc33]{width:100%;height:10px;border-radius:.3rem .3rem 0 0;background-color:#fddd1c}.card-package-detail .card-content .header i[data-v-5724cc33],.card-package-detail .card-content .header span[data-v-5724cc33]{font-size:14px;font-weight:500;margin:1rem .5rem}.card-package-detail .card-content .content[data-v-5724cc33]{width:100%;padding:1rem}.card-package-detail .card-content .content .image-card[data-v-5724cc33]{width:100%;border-radius:.3rem;overflow:hidden;-o-object-fit:cover;object-fit:cover}.card-package-detail .card-content .content .title[data-v-5724cc33]{width:100%;height:70px;padding:.5rem 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis}.card-package-detail .card-content .content .title h4[data-v-5724cc33]{font-size:14px;font-weight:500;color:#000}.card-package-detail .card-content .content .register-package[data-v-5724cc33]{width:100%;padding:0;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:center;grid-gap:1.5rem;gap:1.5rem}.card-package-detail .card-content .content .register-package .package-detail[data-v-5724cc33]{display:flex;flex-direction:row;align-items:center;grid-gap:.5rem;gap:.5rem}.card-package-detail .card-content .content .register-package .package-detail .icon[data-v-5724cc33]{width:2.5rem;height:2.5rem;padding:1rem;background-color:#fddd1c;border-radius:50%;color:#fff;display:flex;justify-content:center;align-items:center}.card-package-detail .card-content .content .register-package .package-detail .icon i[data-v-5724cc33]{font-size:16px;font-weight:500;color:#fff}.card-package-detail .card-content .content .register-package .package-detail .detail h4[data-v-5724cc33]{font-size:14px;font-weight:500;color:#000}.card-package-detail .card-content .content .register-package .package-detail .detail span[data-v-5724cc33]{font-size:12px;font-weight:500;color:#000}.card-package-detail .card-content .content .input-number[data-v-5724cc33]{width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;margin:70px 0}.card-package-detail .card-content .content .input-number .content[data-v-5724cc33]{width:80%;border:2px solid #fddd1c;padding:2rem}.card-package-detail .card-content .content .input-number .content h4[data-v-5724cc33],.card-package-detail .card-content .content .input-number .content span[data-v-5724cc33]{text-align:center;margin:0 0 1rem;font-size:16px;font-weight:500;color:#000}.card-package-detail .card-content .content .input-number .content span[data-v-5724cc33]{color:#4f4f4f;font-size:12px}.card-package-detail .card-content .content .input-number .card-action[data-v-5724cc33]{width:100%;display:flex;justify-content:center;align-items:center;padding:2rem}@media(max-width:768px){.card-package-detail[data-v-5724cc33]{width:100%;padding:1rem}.card-package-detail .card-content[data-v-5724cc33]{width:100%;margin:0}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
 
 /***/ }),
 
-/***/ 739:
+/***/ 740:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/_slug.vue?vue&type=template&id=bb8b8f96&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Package-detail"}},[_vm._ssrNode("<div class=\"card-package-detail\" data-v-bb8b8f96>","</div>",[_vm._ssrNode("<div class=\"card-content\" data-v-bb8b8f96>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-bb8b8f96><div class=\"bar\" data-v-bb8b8f96></div></div> "),(_vm.loading)?_c('Loading'):_c('div',{staticClass:"content"},[_c('v-row',[_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"image-card"},[_c('v-img',{attrs:{"src":_vm.aPackage.image,"alt":"image-card"}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"8","xl":"8","lg":"8"}},[_c('div',{staticClass:"register-package"},[_c('div',{staticClass:"package-detail"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-gift"})]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h4',[_vm._v(_vm._s(_vm.aPackage.title))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('Subscribe.content.name')))])])]),_vm._v(" "),_c('div',{staticClass:"package-detail"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-tachometer-alt-average"})]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h4',[_vm._v(_vm._s(_vm.aPackage.capacity))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('Subscribe.content.capacity')))])])]),_vm._v(" "),_c('div',{staticClass:"package-detail"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"far fa-calendar-alt"})]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h4',[_vm._v(_vm._s(_vm.aPackage.date))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('Subscribe.content.date')))])])]),_vm._v(" "),_c('div',{staticClass:"package-detail"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-money-bill-alt"})]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h4',[_vm._v(_vm._s(_vm.aPackage.price))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('Subscribe.content.price')))])])])]),_vm._v(" "),_c('div',{staticClass:"input-number"},[_c('div',{staticClass:"content"},[_c('h4',[_vm._v(_vm._s(_vm.$t('Subscribe.content.onlineRegister')))]),_vm._v(" "),_c('v-form',{ref:"form",attrs:{"lazy-validation":""},model:{value:(_vm.valid),callback:function ($$v) {_vm.valid=$$v},expression:"valid"}},[_c('v-text-field',{attrs:{"label":_vm.$t('Login.phone'),"required":"","outlined":"","dense":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))],"type":"number","placeholder":"207xxxxxxx"},model:{value:(_vm.phone),callback:function ($$v) {_vm.phone=$$v},expression:"phone"}})],1),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('Subscribe.content.note')))])],1),_vm._v(" "),_c('div',{staticClass:"card-action"},[_c('v-btn',{attrs:{"disabled":!_vm.valid,"loading":_vm.btnSending,"color":"success"},on:{"click":function($event){$event.preventDefault();return _vm.RegisterPackage.apply(null, arguments)}}},[_vm._v(_vm._s(_vm.$t('Subscribe.content.button')))])],1)])])],1)],1),_vm._ssrNode(" "),_c('Empty',{directives:[{name:"show",rawName:"v-show",value:(_vm.noData),expression:"noData"}]})],2)])])}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/_slug.vue?vue&type=template&id=5724cc33&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Package-detail"}},[_vm._ssrNode("<div class=\"card-package-detail\" data-v-5724cc33>","</div>",[_vm._ssrNode("<div class=\"card-content\" data-v-5724cc33>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-5724cc33><div class=\"bar\" data-v-5724cc33></div></div> "),(_vm.loading)?_c('Loading'):_c('div',{staticClass:"content"},[_c('v-row',[_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"image-card"},[_c('v-img',{attrs:{"src":_vm.aPackage.image,"alt":"image-card"}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"8","xl":"8","lg":"8"}},[_c('div',{staticClass:"register-package"},[_c('div',{staticClass:"package-detail"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-gift"})]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h4',[_vm._v(_vm._s(_vm.aPackage.title))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('Subscribe.content.name')))])])]),_vm._v(" "),_c('div',{staticClass:"package-detail"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-tachometer-alt-average"})]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h4',[_vm._v(_vm._s(_vm.aPackage.capacity))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('Subscribe.content.capacity')))])])]),_vm._v(" "),_c('div',{staticClass:"package-detail"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"far fa-calendar-alt"})]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h4',[_vm._v(_vm._s(_vm.aPackage.date))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('Subscribe.content.date')))])])]),_vm._v(" "),_c('div',{staticClass:"package-detail"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-money-bill-alt"})]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h4',[_vm._v(_vm._s(_vm.aPackage.price))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('Subscribe.content.price')))])])])]),_vm._v(" "),_c('div',{staticClass:"input-number"},[_c('div',{staticClass:"content"},[_c('h4',[_vm._v(_vm._s(_vm.$t('Subscribe.content.onlineRegister')))]),_vm._v(" "),_c('v-form',{ref:"form",attrs:{"lazy-validation":""},model:{value:(_vm.valid),callback:function ($$v) {_vm.valid=$$v},expression:"valid"}},[_c('v-text-field',{attrs:{"label":_vm.$t('Login.phone'),"required":"","outlined":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))],"type":"number","placeholder":"207xxxxxxx","prefix":"+856"},model:{value:(_vm.phone),callback:function ($$v) {_vm.phone=$$v},expression:"phone"}})],1),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('Subscribe.content.note')))])],1),_vm._v(" "),_c('div',{staticClass:"card-action"},[_c('v-btn',{attrs:{"disabled":!_vm.valid,"loading":_vm.btnSending,"color":"success"},on:{"click":function($event){$event.preventDefault();return _vm.RegisterPackage.apply(null, arguments)}}},[_vm._v(_vm._s(_vm.$t('Subscribe.content.button')))])],1)])])],1)],1),_vm._ssrNode(" "),_c('Empty',{directives:[{name:"show",rawName:"v-show",value:(_vm.noData),expression:"noData"}]})],2)])])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/packages/_slug.vue?vue&type=template&id=bb8b8f96&scoped=true&
+// CONCATENATED MODULE: ./pages/packages/_slug.vue?vue&type=template&id=5724cc33&scoped=true&
 
 // EXTERNAL MODULE: ./components/Loading.vue + 4 modules
 var Loading = __webpack_require__(474);
 
 // EXTERNAL MODULE: ./components/DataEmpty.vue + 4 modules
-var DataEmpty = __webpack_require__(488);
+var DataEmpty = __webpack_require__(487);
 
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.common.js
 var vuex_common = __webpack_require__(14);
@@ -2429,7 +2429,7 @@ var installComponents = __webpack_require__(9);
 var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(441);
+var VBtn = __webpack_require__(442);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VCol.js
 var VCol = __webpack_require__(447);
@@ -2444,7 +2444,7 @@ var VImg = __webpack_require__(90);
 var VRow = __webpack_require__(448);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VTextField/VTextField.js + 5 modules
-var VTextField = __webpack_require__(482);
+var VTextField = __webpack_require__(480);
 
 // CONCATENATED MODULE: ./pages/packages/_slug.vue
 
@@ -2452,7 +2452,7 @@ var VTextField = __webpack_require__(482);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(700)
+  var style0 = __webpack_require__(701)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -2465,7 +2465,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "bb8b8f96",
+  "5724cc33",
   "696418e4"
   
 )

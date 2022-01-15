@@ -15,7 +15,7 @@
         <v-col cols="12" sm="12" md="6" xl="6" lg="6">
           <div class="image">
             <v-img
-              :src="require('@/assets/images/tplus-company.jpg')"
+              :src="require('@/assets/images/tplus-profile.jpeg')"
               alt="company"
             ></v-img>
           </div>

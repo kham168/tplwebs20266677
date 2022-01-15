@@ -65,9 +65,10 @@
                     required
                     :rules="[$validator.simpleValid($t('Validator.require'))]"
                     hint=""
-                    placeholder="0207xxxxxxx"
+                    placeholder="207xxxxxxx"
                     type="number"
                     v-model="data.tel"
+                    prefix="+856"
                   ></v-text-field>
                   <v-text-field
                     :label="$t('Login.password')"

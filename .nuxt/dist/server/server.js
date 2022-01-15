@@ -6652,66 +6652,6 @@ module.exports = function (name) {
 
 /***/ }),
 /* 46 */
-/***/ (function(module, exports) {
-
-module.exports = require("http");
-
-/***/ }),
-/* 47 */
-/***/ (function(module, exports) {
-
-module.exports = require("https");
-
-/***/ }),
-/* 48 */
-/***/ (function(module, exports) {
-
-module.exports = function (exec) {
-  try {
-    return !!exec();
-  } catch (error) {
-    return true;
-  }
-};
-
-
-/***/ }),
-/* 49 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony import */ var vue__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1);
-/* harmony import */ var vue__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(vue__WEBPACK_IMPORTED_MODULE_0__);
-
-/**
- * SSRBootable
- *
- * @mixin
- *
- * Used in layout components (drawer, toolbar, content)
- * to avoid an entry animation when using SSR
- */
-
-/* harmony default export */ __webpack_exports__["a"] = (vue__WEBPACK_IMPORTED_MODULE_0___default.a.extend({
-  name: 'ssr-bootable',
-  data: () => ({
-    isBooted: false
-  }),
-
-  mounted() {
-    // Use setAttribute instead of dataset
-    // because dataset does not work well
-    // with unit tests
-    window.requestAnimationFrame(() => {
-      this.$el.setAttribute('data-booted', 'true');
-      this.isBooted = true;
-    });
-  }
-
-}));
-
-/***/ }),
-/* 50 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6787,7 +6727,7 @@ function searchChildren(children) {
 }));
 
 /***/ }),
-/* 51 */
+/* 47 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6881,6 +6821,66 @@ const ClickOutside = {
 
 };
 /* harmony default export */ __webpack_exports__["a"] = (ClickOutside);
+
+/***/ }),
+/* 48 */
+/***/ (function(module, exports) {
+
+module.exports = require("http");
+
+/***/ }),
+/* 49 */
+/***/ (function(module, exports) {
+
+module.exports = require("https");
+
+/***/ }),
+/* 50 */
+/***/ (function(module, exports) {
+
+module.exports = function (exec) {
+  try {
+    return !!exec();
+  } catch (error) {
+    return true;
+  }
+};
+
+
+/***/ }),
+/* 51 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var vue__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(1);
+/* harmony import */ var vue__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(vue__WEBPACK_IMPORTED_MODULE_0__);
+
+/**
+ * SSRBootable
+ *
+ * @mixin
+ *
+ * Used in layout components (drawer, toolbar, content)
+ * to avoid an entry animation when using SSR
+ */
+
+/* harmony default export */ __webpack_exports__["a"] = (vue__WEBPACK_IMPORTED_MODULE_0___default.a.extend({
+  name: 'ssr-bootable',
+  data: () => ({
+    isBooted: false
+  }),
+
+  mounted() {
+    // Use setAttribute instead of dataset
+    // because dataset does not work well
+    // with unit tests
+    window.requestAnimationFrame(() => {
+      this.$el.setAttribute('data-booted', 'true');
+      this.isBooted = true;
+    });
+  }
+
+}));
 
 /***/ }),
 /* 52 */
@@ -12854,7 +12854,7 @@ Emitter.prototype.hasListeners = function(event){
 /* 58 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var fails = __webpack_require__(48);
+var fails = __webpack_require__(50);
 
 // Detect IE8's incomplete defineProperty implementation
 module.exports = !fails(function () {
@@ -12926,7 +12926,7 @@ exports.installTimerFunctions = installTimerFunctions;
 /* harmony import */ var _src_components_VList_VListItem_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VList_VListItem_sass__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(10);
 /* harmony import */ var _mixins_routable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(38);
-/* harmony import */ var _mixins_groupable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(74);
+/* harmony import */ var _mixins_groupable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(73);
 /* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(6);
 /* harmony import */ var _mixins_toggleable__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(13);
 /* harmony import */ var _directives_ripple__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(43);
@@ -15245,6 +15245,68 @@ const VExpandXTransition = createJavascriptTransition('expand-x-transition', exp
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return factory; });
+/* harmony import */ var _registrable__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(44);
+// Mixins
+
+function factory(namespace, child, parent) {
+  return Object(_registrable__WEBPACK_IMPORTED_MODULE_0__[/* inject */ "a"])(namespace, child, parent).extend({
+    name: 'groupable',
+    props: {
+      activeClass: {
+        type: String,
+
+        default() {
+          if (!this[namespace]) return undefined;
+          return this[namespace].activeClass;
+        }
+
+      },
+      disabled: Boolean
+    },
+
+    data() {
+      return {
+        isActive: false
+      };
+    },
+
+    computed: {
+      groupClasses() {
+        if (!this.activeClass) return {};
+        return {
+          [this.activeClass]: this.isActive
+        };
+      }
+
+    },
+
+    created() {
+      this[namespace] && this[namespace].register(this);
+    },
+
+    beforeDestroy() {
+      this[namespace] && this[namespace].unregister(this);
+    },
+
+    methods: {
+      toggle() {
+        this.$emit('change');
+      }
+
+    }
+  });
+}
+/* eslint-disable-next-line @typescript-eslint/no-redeclare */
+
+const Groupable = factory('itemGroup');
+/* unused harmony default export */ var _unused_webpack_default_export = (Groupable);
+
+/***/ }),
+/* 74 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return BaseItemGroup; });
 /* harmony import */ var _src_components_VItemGroup_VItemGroup_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(332);
 /* harmony import */ var _src_components_VItemGroup_VItemGroup_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VItemGroup_VItemGroup_sass__WEBPACK_IMPORTED_MODULE_0__);
@@ -15471,68 +15533,6 @@ const BaseItemGroup = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_3__[/* defaul
   }
 
 }));
-
-/***/ }),
-/* 74 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return factory; });
-/* harmony import */ var _registrable__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(44);
-// Mixins
-
-function factory(namespace, child, parent) {
-  return Object(_registrable__WEBPACK_IMPORTED_MODULE_0__[/* inject */ "a"])(namespace, child, parent).extend({
-    name: 'groupable',
-    props: {
-      activeClass: {
-        type: String,
-
-        default() {
-          if (!this[namespace]) return undefined;
-          return this[namespace].activeClass;
-        }
-
-      },
-      disabled: Boolean
-    },
-
-    data() {
-      return {
-        isActive: false
-      };
-    },
-
-    computed: {
-      groupClasses() {
-        if (!this.activeClass) return {};
-        return {
-          [this.activeClass]: this.isActive
-        };
-      }
-
-    },
-
-    created() {
-      this[namespace] && this[namespace].register(this);
-    },
-
-    beforeDestroy() {
-      this[namespace] && this[namespace].unregister(this);
-    },
-
-    methods: {
-      toggle() {
-        this.$emit('change');
-      }
-
-    }
-  });
-}
-/* eslint-disable-next-line @typescript-eslint/no-redeclare */
-
-const Groupable = factory('itemGroup');
-/* unused harmony default export */ var _unused_webpack_default_export = (Groupable);
 
 /***/ }),
 /* 75 */
@@ -18154,7 +18154,7 @@ module.exports = function (key, value) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var DESCRIPTORS = __webpack_require__(58);
-var definePropertyModule = __webpack_require__(131);
+var definePropertyModule = __webpack_require__(130);
 var createPropertyDescriptor = __webpack_require__(153);
 
 module.exports = DESCRIPTORS ? function (object, key, value) {
@@ -19612,7 +19612,7 @@ const baseMixins = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_11__[/* default 
 "use strict";
 /* harmony import */ var _src_components_VList_VListItemGroup_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(330);
 /* harmony import */ var _src_components_VList_VListItemGroup_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VList_VListItemGroup_sass__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _VItemGroup_VItemGroup__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(73);
+/* harmony import */ var _VItemGroup_VItemGroup__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(74);
 /* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(10);
 /* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(2);
 // Styles
@@ -20171,10 +20171,10 @@ var VAppBar = __webpack_require__(453);
 var VAvatar = __webpack_require__(116);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(441);
+var VBtn = __webpack_require__(442);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VDivider/VDivider.js
-var VDivider = __webpack_require__(439);
+var VDivider = __webpack_require__(438);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VIcon/VIcon.js
 var VIcon = __webpack_require__(117);
@@ -20198,7 +20198,7 @@ var VListItemGroup = __webpack_require__(121);
 var VListItemIcon = __webpack_require__(55);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VMenu/VMenu.js + 1 modules
-var VMenu = __webpack_require__(442);
+var VMenu = __webpack_require__(440);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VNavigationDrawer/VNavigationDrawer.js
 var VNavigationDrawer = __webpack_require__(449);
@@ -20207,7 +20207,7 @@ var VNavigationDrawer = __webpack_require__(449);
 var VSpacer = __webpack_require__(450);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSubheader/VSubheader.js
-var VSubheader = __webpack_require__(438);
+var VSubheader = __webpack_require__(437);
 
 // CONCATENATED MODULE: ./components/Navbar.vue
 
@@ -20476,7 +20476,7 @@ var installComponents_default = /*#__PURE__*/__webpack_require__.n(installCompon
 var VAvatar = __webpack_require__(116);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(441);
+var VBtn = __webpack_require__(442);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VCol.js
 var VCol = __webpack_require__(447);
@@ -26056,16 +26056,6 @@ const Proxyable = factory();
 
 /***/ }),
 /* 130 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony import */ var _VProgressCircular__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(122);
-
-
-/* harmony default export */ __webpack_exports__["a"] = (_VProgressCircular__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"]);
-
-/***/ }),
-/* 131 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
@@ -26092,6 +26082,16 @@ exports.f = DESCRIPTORS ? $defineProperty : function defineProperty(O, P, Attrib
   return O;
 };
 
+
+/***/ }),
+/* 131 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var _VProgressCircular__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(122);
+
+
+/* harmony default export */ __webpack_exports__["a"] = (_VProgressCircular__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"]);
 
 /***/ }),
 /* 132 */
@@ -26793,7 +26793,7 @@ module.exports = NATIVE_SYMBOL
 
 /* eslint-disable es/no-symbol -- required for testing */
 var V8_VERSION = __webpack_require__(296);
-var fails = __webpack_require__(48);
+var fails = __webpack_require__(50);
 
 // eslint-disable-next-line es/no-object-getownpropertysymbols -- required for testing
 module.exports = !!Object.getOwnPropertySymbols && !fails(function () {
@@ -26842,7 +26842,7 @@ module.exports = function (key) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var DESCRIPTORS = __webpack_require__(58);
-var fails = __webpack_require__(48);
+var fails = __webpack_require__(50);
 var createElement = __webpack_require__(210);
 
 // Thank's IE8 for his funny defineProperty
@@ -27503,8 +27503,8 @@ module.exports = yeast;
 
 
 const EventEmitter = __webpack_require__(180);
-const https = __webpack_require__(47);
-const http = __webpack_require__(46);
+const https = __webpack_require__(49);
+const http = __webpack_require__(48);
 const net = __webpack_require__(108);
 const tls = __webpack_require__(109);
 const { randomBytes, createHash } = __webpack_require__(110);
@@ -30607,8 +30607,8 @@ module.exports = function buildFullPath(baseURL, requestedURL) {
 
 var url = __webpack_require__(39);
 var URL = url.URL;
-var http = __webpack_require__(46);
-var https = __webpack_require__(47);
+var http = __webpack_require__(48);
+var https = __webpack_require__(49);
 var Writable = __webpack_require__(59).Writable;
 var assert = __webpack_require__(420);
 var debug = __webpack_require__(421);
@@ -31295,10 +31295,10 @@ Object.defineProperty(exports, '__esModule', { value: true });
 function _interopDefault (ex) { return (ex && (typeof ex === 'object') && 'default' in ex) ? ex['default'] : ex; }
 
 var Stream = _interopDefault(__webpack_require__(59));
-var http = _interopDefault(__webpack_require__(46));
+var http = _interopDefault(__webpack_require__(48));
 var Url = _interopDefault(__webpack_require__(39));
 var whatwgUrl = _interopDefault(__webpack_require__(219));
-var https = _interopDefault(__webpack_require__(47));
+var https = _interopDefault(__webpack_require__(49));
 var zlib = _interopDefault(__webpack_require__(98));
 
 // Based on https://github.com/tmpvar/jsdom/blob/aa85b2abf07766ff7bf5c1f6daafb3726f2f2db5/lib/jsdom/living/blob.js
@@ -37551,7 +37551,7 @@ var VAppBar = __webpack_require__(453);
 var VAvatar = __webpack_require__(116);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(441);
+var VBtn = __webpack_require__(442);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VIcon/VIcon.js
 var VIcon = __webpack_require__(117);
@@ -37572,7 +37572,7 @@ var VListItemIcon = __webpack_require__(55);
 var components_VList = __webpack_require__(11);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VMenu/VMenu.js + 1 modules
-var VMenu = __webpack_require__(442);
+var VMenu = __webpack_require__(440);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VNavigationDrawer/VNavigationDrawer.js
 var VNavigationDrawer = __webpack_require__(449);
@@ -37581,7 +37581,7 @@ var VNavigationDrawer = __webpack_require__(449);
 var VSpacer = __webpack_require__(450);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSubheader/VSubheader.js
-var VSubheader = __webpack_require__(438);
+var VSubheader = __webpack_require__(437);
 
 // CONCATENATED MODULE: ./components/homeNav.vue
 
@@ -37713,7 +37713,7 @@ var installComponents = __webpack_require__(9);
 var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(441);
+var VBtn = __webpack_require__(442);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VDialog/VDialog.js
 var VDialog = __webpack_require__(451);
@@ -37796,7 +37796,7 @@ var installComponents_default = /*#__PURE__*/__webpack_require__.n(installCompon
 var VAvatar = __webpack_require__(116);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(441);
+var VBtn = __webpack_require__(442);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/transitions/index.js + 2 modules
 var transitions = __webpack_require__(72);
@@ -39712,7 +39712,7 @@ exports.f = NASHORN_BUG ? function propertyIsEnumerable(V) {
 
 var global = __webpack_require__(7);
 var uncurryThis = __webpack_require__(23);
-var fails = __webpack_require__(48);
+var fails = __webpack_require__(50);
 var classof = __webpack_require__(154);
 
 var Object = global.Object;
@@ -39994,7 +39994,7 @@ module.exports = {
 var hasOwn = __webpack_require__(40);
 var ownKeys = __webpack_require__(304);
 var getOwnPropertyDescriptorModule = __webpack_require__(152);
-var definePropertyModule = __webpack_require__(131);
+var definePropertyModule = __webpack_require__(130);
 
 module.exports = function (target, source) {
   var keys = ownKeys(source);
@@ -40127,7 +40127,7 @@ exports.f = Object.getOwnPropertySymbols;
 /* 310 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var fails = __webpack_require__(48);
+var fails = __webpack_require__(50);
 var isCallable = __webpack_require__(24);
 
 var replacement = /#|\.prototype\./;
@@ -40276,7 +40276,7 @@ module.exports = function (argument) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var uncurryThis = __webpack_require__(23);
-var fails = __webpack_require__(48);
+var fails = __webpack_require__(50);
 var isCallable = __webpack_require__(24);
 var classof = __webpack_require__(167);
 var getBuiltIn = __webpack_require__(37);
@@ -43305,8 +43305,8 @@ function XMLHttpRequest(opts) {
    * Private variables
    */
   var self = this;
-  var http = __webpack_require__(46);
-  var https = __webpack_require__(47);
+  var http = __webpack_require__(48);
+  var https = __webpack_require__(49);
 
   // Holds http.js objects
   var request;
@@ -44999,8 +44999,8 @@ module.exports = createWebSocketStream;
 
 
 const EventEmitter = __webpack_require__(180);
-const http = __webpack_require__(46);
-const https = __webpack_require__(47);
+const http = __webpack_require__(48);
+const https = __webpack_require__(49);
 const net = __webpack_require__(108);
 const tls = __webpack_require__(109);
 const { createHash } = __webpack_require__(110);
@@ -45944,9 +45944,7 @@ const actions = {
 
           context.commit('AdminSigIn', response.accessToken);
           context.commit('RefreshToken', response.refreshToken);
-          this.$router.push({
-            name: 'index'
-          });
+          this.$router.back();
         }
       }).catch(error => {
         reject(error);
@@ -47069,8 +47067,8 @@ var utils = __webpack_require__(16);
 var settle = __webpack_require__(189);
 var buildFullPath = __webpack_require__(190);
 var buildURL = __webpack_require__(112);
-var http = __webpack_require__(46);
-var https = __webpack_require__(47);
+var http = __webpack_require__(48);
+var https = __webpack_require__(49);
 var httpFollow = __webpack_require__(191).http;
 var httpsFollow = __webpack_require__(191).https;
 var url = __webpack_require__(39);
@@ -48414,7 +48412,7 @@ module.exports = JSON.parse("{\"version\":\"2021e\",\"zones\":[\"Africa/Abidjan|
 /* 431 */
 /***/ (function(module) {
 
-module.exports = JSON.parse("{\"Home\":{\"home\":\"Home\",\"contact\":\"Contact Us\",\"about\":\"About Us\"},\"Menubar\":{\"nav-menu\":{\"sign in\":\"SIGN IN\",\"translate\":\"Translate\",\"new-activity\":\"News\",\"bussiness\":\"About Us\"},\"Packages\":[{\"header\":\"Packages\",\"subheader\":[{\"text\":\"Prepaid Package\",\"mymenu\":[{\"menu\":\"Recommended packages\",\"to\":\"packages\"}]},{\"text\":\"Postpaid Package\",\"mymenu\":[{\"menu\":\"Recommended packages\",\"to\":\"packages\"}]}]},{\"header\":\"Products\",\"subheader\":[{\"text\":\"Hardware\",\"mymenu\":[{\"menu\":\"Phone Number\",\"to\":\"new-number-sim\"},{\"menu\":\"Excusive number\",\"to\":\"new-number-sim\"}]},{\"text\":\"TPlus Apps\",\"mymenu\":[{\"menu\":\"EZ LOAD\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US\",\"target\":\"_blank\"},{\"menu\":\"MY TPLUS\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US\",\"target\":\"_blank\"}]}]},{\"header\":\"Services\",\"subheader\":[{\"text\":\"Services\",\"mymenu\":[{\"menu\":\"top up phone\",\"to\":\"refill-refill-by-card\"},{\"menu\":\"Prepaid Phone number\",\"to\":\"new-number-sim\"},{\"menu\":\"Money Transfer\",\"to\":\"refill-transfer\"}]},{\"text\":\"Services\",\"mymenu\":[{\"menu\":\"international call\",\"to\":\"call-abroad\"},{\"menu\":\"Money transfer\",\"href\":\"https://www.codashop.com/lo-la/\",\"target\":\"_blank\"}]}]}]},\"MainMenu\":[{\"text\":\"Recharge\",\"icon\":\"fas fa-phone-alt\",\"to\":\"refill-refill-by-card\"},{\"text\":\"SIM\",\"icon\":\"fas fa-sim-card\",\"to\":\"new-number-sim\"},{\"text\":\"Packages\",\"icon\":\"fas fa-gift\",\"to\":\"packages\"},{\"text\":\"Pay games\",\"icon\":\"fas fa-gamepad-alt\",\"href\":\"https://www.codashop.com/lo-la/\"},{\"text\":\"Promotion\",\"icon\":\"far fa-calendar-star\",\"to\":\"activity\"}],\"AboutMe\":{\"title\":\"About me\",\"mymenu\":[{\"icon\":\"fas fa-info-circle\",\"text\":\"Help\",\"to\":\"help\"}],\"logout\":\"Logout\"},\"Packages\":{\"category\":\"Package Categories\",\"Tab\":[{\"text\":\"Prepaid number\",\"to\":\"packages\"},{\"text\":\"Postpaid number\",\"to\":\"packages-postpaid\"}]},\"Login\":{\"title\":\"Welcome to TPLUS\",\"phone\":\"Phone Number\",\"password\":\"Password\",\"button\":\"Login\",\"forgetPass\":\"I forgot my password\",\"registerhere\":\"Register here\",\"require\":\"Enter your registered phone number.\",\"note\":\"* Note: You will receive an OTP verification code via SMS.\",\"cancel\":\"Cancel\",\"submit\":\"Submit\",\"reset\":\"Reset your New Password\",\"otp\":\"OTP Code\"},\"Register\":{\"title\":\"Register\",\"name\":\"Name\",\"surname\":\"Surname\",\"password\":\"Password\",\"button\":\"Register\",\"back\":\"Back\"},\"Refill\":{\"tab\":[{\"text\":\"Top up with cash card\",\"to\":\"refill-refill-b-card\"},{\"text\":\"Money Transfer\",\"to\":\"refill-transfer\"}],\"content\":{\"title\":\"Fill Amount\",\"enterAmount\":\"Enter Number\",\"amount\":\"Enter amount\",\"policy\":\"I accept the terms and conditions.\",\"button\":\"Submit\",\"history\":\"History of fill\",\"transferAmount\":\"Enter Amount\",\"phoneend\":\"Phone number end\",\"transfer\":\"Transfer\"}},\"Footer\":{\"slogan\":\"TPLUS People like us\",\"download\":\"Download apps\",\"policy\":\"Privacy Policy\",\"contact\":\"Contact Us\",\"footerMenu\":[{\"title\":\"Services\",\"menu\":[{\"text\":\"Refill Money\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Packages\",\"to\":\"packages\"},{\"text\":\"New Number\",\"to\":\"new-number-sim\"},{\"text\":\"Call Abroad service\",\"to\":\"call-abroad\"}]},{\"title\":\"About Us\",\"menu\":[{\"text\":\"History\",\"to\":\"tplus-about-us\"},{\"text\":\"Product\",\"to\":\"new-number-sim\"}]}]},\"Validator\":{\"require\":\"Please enter information\",\"email\":\"Email must be valid\",\"password\":\"Password must contain at least lowercase letter, one number, a special character and one uppercase letter\",\"allowPolicy\":\"You must agree to continue\"},\"Notific\":{\"success\":\"Completed\",\"warning\":\"Please check again\",\"error\":\"Not completed\",\"logged\":\"You have successfully logged in\",\"logout\":\"You have successfully logged out\",\"preorderSucc\":\"Booking completed\",\"preorderErr\":\"Booking not completed\",\"Otperror\":\"Your phone number is blocked!!\"},\"More\":{\"more\":\"Show all\"},\"Main\":{\"package\":{\"title\":\"Packages for you\"},\"simcard\":{\"title\":\"SIM Card \"},\"activity\":{\"title\":\"Activities for you\"},\"promotion\":\"Promotion exculsive\"},\"CallAbroad\":{\"title\":\"Call to National service\",\"National\":\"Select Conntry\",\"dataNation\":{\"country\":\"Country name\",\"countryCode\":\"Country Code\",\"Callprice\":\"price\",\"Messageprice\":\"price\"},\"howto\":\"How to call to National country easy\"},\"Subscribe\":{\"back\":\"Back\",\"content\":{\"name\":\"Package Name\",\"register\":\"Package Code\",\"capacity\":\"Capacity\",\"date\":\"Date of Use\",\"price\":\"Package Price\",\"onlineRegister\":\"Register package online\",\"note\":\"*Note: You will receive a confirmation SMS once the package is complete.\",\"button\":\"Register\"}},\"Search\":{\"search\":\"Search...\"},\"News\":{\"title\":\"News for you\",\"Postdate\":\"Post date\"},\"SimCard\":{\"title\":\"Search new number\",\"enterNumber\":\"specify the desired numbers\",\"type\":\"Type Of number\",\"reset\":\"Reset\",\"simAll\":\"All SIM Cards\",\"simCard\":\"Phone Number\",\"buySIM\":{\"title\":\"Enter information to booking a SIM card.\",\"number\":\"Your Booking number\",\"name\":\"Your name\",\"submit\":\"Submit\",\"cancel\":\"Cancel\"},\"typeNumber\":[{\"text\":\"General SIM\",\"to\":\"new-number-sim\"},{\"text\":\"Nice SIM\",\"to\":\"new-number-sim-excusive\"}]},\"Apply\":{\"title\":\"Job application form\",\"form\":{\"name\":\"Name\",\"surname\":\"Last name\",\"phone\":\"Tel\",\"email\":\"Email\",\"position\":\"Position\",\"file\":\"Upload files (Resume/CV)\",\"cancel\":\"Cancel\",\"apply\":\"Apply\"}},\"Help\":{\"title\":\"TPLUS  Welcome to help you\",\"subtitle\":\"Contacts and Problems\",\"contact\":{\"callcenter\":\"Enter code number *123# and callout Can you Call Center for 24 hours a day\",\"button\":\"Call now\",\"social\":\"Can you contact to TPLUS to Social Media\",\"chatTitle\":\"Inquire about TPLUS online\",\"onlineChat\":\"can ask questions with chat by TPlus team for 24 hours a day\",\"chatbutton\":\"Chat now\",\"faq\":\"Find questions by yourself (FAQ)\",\"locationTitle\":\"TPLUS Address (Head office)\",\"location\":\"Saysettha Rd, Nongbone, Saysettha, Vientiane, Laos\"},\"contactForm\":{\"title\":\"More Infomation contact\",\"name\":\"Name\",\"email\":\"Email\",\"topping\":\"Title\",\"description\":\"Description\",\"button\":\"Submit\"}},\"Activity\":{\"description\":\"Descriptions\",\"endDate\":\"End Date\"},\"About-Us\":{\"title\":\"About Us\",\"subtitle\":\"TPLUS Digital Sole Co, Ltd \",\"background\":{\"title\":\"TPLUS Profiles \",\"subtitle\":\"Background\",\"paragraph1\":\"TPLUS Digital Sole Co, Ltd formerly known as VimpelcomLao Co, Ltd. officially on July, 13, 2019 announced as TPLUS Digital Co, Ltd is one of the world’s largest integrated telecommunications services operators providing voice and data services through a range of traditional and broadband mobile and fixed technologies and TPUS Digital Co, Ltd 100 % is owned by the Telecommunication Public Company \",\"paragraph2\":\"TPLUS has been developed and remains an important part of VimpelCom’s board Management expansion strategy or a leading international provider of telecommunications completed its acquisition of Millicom Laos Co., Ltd (CELLULAR S.A) at Sweden and The Company started as a contract with the Government of Lao PDR on August 9, 1999. In period of 2002, the company was named Millicom Laos Co., Ltd. We have created a fundamentally constructed base to prepare the capital of financial, which has the integrity of which is to be provided for the purpose of privatization, Equipment for networking, including business plans related to trade and marketing meanwhile, there is a survey of social needs in the Laos PDR about the value of using the phone with the system GSM 900-1.800 MHZ. \",\"paragraph3\":\"In 2002, the Government of Lao PDR had an agreement approving the company to have a contract with Millicom Lao Co., Ltd and The Investment Agreement between the Government of Lao PDR and Millicom Laos Co., Ltd. of Sweden, dated 23 January 2002 at Vientiane Capital 20 years investment plan. 2011, Vimpelcom (Beeline) has businesses in Laos, replacing Millicom Laos Co., Ltd, which includes many services such as: Mobile communication, internet fiber, wireless internet, Postpaid and act… Beeline, a Russian mark was established in 1992 and headquartered base in Russia. VimpelcomLao Co, Ltd is one of the world's leading providers of mobile phone communications, basic phone, constant telecommunication and communications technology in Russia., Italy, Ukraine, Kazakhstan, Uzbekistan, Tajikistan, Armenia, Georgia, Kyrgyzstan, Laos, Algeria, Bangladesh and Pakistan. The Global Compact Operation, which covers a total of 782 million people. VimpelcomLao offers network services under the name as: Beeline\",\"paragraph4\":\"March 31, 2012, VimpelcomLao has a total of 205 million registered mobile phone in worldwide. In addition, VimpelcomLao conducts stock trading on the New York Stock Exchange under the sign VIP...\",\"paragraph5\":\"On October 27, 2017, the Government of the Lao PDR acquired 100% of all shares holder in VimpelcomLao Co., Ltd. Later, all shares were transferred to the Lao Telecommunication Public Company on 16 January 2019 and changed the company name from VimpelComLao to be TPLUS Digital Co., Ltd then changed to be TPLUS Digital Sole Co., Ltd on 10 September 2020 nowadays.\"},\"sumerize\":{\"title\":\"Briefing information of TPLUS Digital Sole Co., Limited \",\"section1\":{\"title\":\"Company name \",\"name\":\"Name: TPLUS Digital Sole Co., Ltd \"},\"section2\":{\"title\":\"Location\",\"road\":\"Head office: 23 Singha Rd, Village: Nongbone, District: Saysettha \",\"tel\":\"Tel: +856(0)20 7780 0700 \",\"post-box\":\"P.O Box 4693, Vientiane Capital, LAOS PDR \"},\"section3\":{\"title\":\"Business Model \",\"p1\":\"A limited company, and Lao Telecommunication \",\"p2\":\"Public Company holding share of 100% \"},\"section4\":{\"title\":\"Actual staffs \",\"lao-employee\":\"Permanent: 172 Persons\",\"contract-employee\":\"Service Provider: 92 Persons \",\"all\":\"Total: 264 Persons \"}},\"goal\":{\"title\":\"Purpose of establishing Company \",\"point1\":\"1) To support the economic and social development of the state, the economy of the country will gradually improve by step. \",\"point2\":\"2) To support to meet the demands of the domestic market, the increasing number of telecom and has become increasingly competitive. \",\"point3\":\"3) To facilitate communication in all groups of people. \",\"point4\":\"4) To expansion the network of TPLUS Digital Sole Companies Limited \",\"point5\":\"5) To be created the job, provides a stable career for people and earn money for better life. \"},\"bussiness-structure\":{\"title\":\"Organizational structure\"},\"mission\":{\"title\":\". Tasks and responsibilities of each department \",\"paragraph\":\"TPLUS Digital Sole Company Limited is the big Company and accepted in Telecommunications therefore, the task of duty must clearly distinguish tasks and responsibilities to allocate the function of the task properly based on the capacity of the personnel, then work according to the knowledge that has been learned. It also makes the company work within system and without any problems, each department has its role, but it has been linked to all sections.\"}},\"Social-Sharing\":{\"quote\":\"TPlus Teen People Like Us\"},\"OTP\":{\"title\":\"The code will be sent via SMS via phone number.\",\"confirm\":\"Confirm\"}}");
+module.exports = JSON.parse("{\"Home\":{\"home\":\"Home\",\"contact\":\"Contact Us\",\"about\":\"About Us\"},\"Menubar\":{\"nav-menu\":{\"sign in\":\"SIGN IN\",\"translate\":\"Translate\",\"new-activity\":\"News\",\"bussiness\":\"About Us\"},\"Packages\":[{\"header\":\"Packages\",\"subheader\":[{\"text\":\"Prepaid Package\",\"mymenu\":[{\"menu\":\"Recommended packages\",\"to\":\"packages\"}]},{\"text\":\"Postpaid Package\",\"mymenu\":[{\"menu\":\"Recommended packages\",\"to\":\"packages\"}]}]},{\"header\":\"Products\",\"subheader\":[{\"text\":\"Hardware\",\"mymenu\":[{\"menu\":\"Phone Number\",\"to\":\"new-number-sim\"},{\"menu\":\"Excusive number\",\"to\":\"new-number-sim\"}]},{\"text\":\"TPlus Apps\",\"mymenu\":[{\"menu\":\"EZ LOAD\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US\",\"target\":\"_blank\"},{\"menu\":\"MY TPLUS\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US\",\"target\":\"_blank\"}]}]},{\"header\":\"Services\",\"subheader\":[{\"text\":\"Services\",\"mymenu\":[{\"menu\":\"top up phone\",\"to\":\"refill-refill-by-card\"},{\"menu\":\"Prepaid Phone number\",\"to\":\"new-number-sim\"},{\"menu\":\"Money Transfer\",\"to\":\"refill-transfer\"}]},{\"text\":\"Services\",\"mymenu\":[{\"menu\":\"international call\",\"to\":\"call-abroad\"},{\"menu\":\"Money transfer\",\"href\":\"https://www.codashop.com/lo-la/\",\"target\":\"_blank\"}]}]}]},\"MainMenu\":[{\"text\":\"Recharge\",\"icon\":\"fas fa-phone-alt\",\"to\":\"refill-refill-by-card\"},{\"text\":\"SIM\",\"icon\":\"fas fa-sim-card\",\"to\":\"new-number-sim\"},{\"text\":\"Packages\",\"icon\":\"fas fa-gift\",\"to\":\"packages\"},{\"text\":\"Pay games\",\"icon\":\"fas fa-gamepad-alt\",\"href\":\"https://www.codashop.com/lo-la/\"},{\"text\":\"Promotion\",\"icon\":\"far fa-calendar-star\",\"to\":\"activity\"}],\"AboutMe\":{\"title\":\"About me\",\"mymenu\":[{\"icon\":\"fas fa-info-circle\",\"text\":\"Help\",\"to\":\"help\"}],\"logout\":\"Logout\"},\"Packages\":{\"category\":\"Package Categories\",\"Tab\":[{\"text\":\"Prepaid number\",\"to\":\"packages\"},{\"text\":\"Postpaid number\",\"to\":\"packages-postpaid\"}]},\"Login\":{\"title\":\"Welcome to TPLUS\",\"phone\":\"Phone Number\",\"password\":\"Password\",\"button\":\"Login\",\"forgetPass\":\"I forgot my password\",\"registerhere\":\"Register here\",\"require\":\"Enter your registered phone number.\",\"note\":\"* Note: You will receive an OTP verification code via SMS.\",\"cancel\":\"Cancel\",\"submit\":\"Submit\",\"reset\":\"Reset your New Password\",\"otp\":\"OTP Code\"},\"Register\":{\"title\":\"Register\",\"name\":\"Name\",\"surname\":\"Surname\",\"password\":\"Password\",\"button\":\"Register\",\"back\":\"Back\"},\"Refill\":{\"tab\":[{\"text\":\"Top up with cash card\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Money Transfer\",\"to\":\"refill-transfer\"}],\"content\":{\"title\":\"Fill Amount\",\"enterAmount\":\"Enter Number\",\"amount\":\"Enter amount\",\"codeNumber\":\"Enter your number code\",\"policy\":\"I accept the terms and conditions.\",\"button\":\"Submit\",\"history\":\"History of fill\",\"transferAmount\":\"Enter Amount\",\"phoneend\":\"Phone number end\",\"transfer\":\"Transfer\"}},\"Footer\":{\"slogan\":\"TPLUS People like us\",\"download\":\"Download apps\",\"policy\":\"Privacy Policy\",\"contact\":\"Contact Us\",\"footerMenu\":[{\"title\":\"Services\",\"menu\":[{\"text\":\"Refill Money\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Packages\",\"to\":\"packages\"},{\"text\":\"New Number\",\"to\":\"new-number-sim\"},{\"text\":\"Call Abroad service\",\"to\":\"call-abroad\"}]},{\"title\":\"About Us\",\"menu\":[{\"text\":\"History\",\"to\":\"tplus-about-us\"},{\"text\":\"Product\",\"to\":\"new-number-sim\"}]}]},\"Validator\":{\"require\":\"Please enter information\",\"email\":\"Email must be valid\",\"password\":\"Password must contain at least lowercase letter, one number, a special character and one uppercase letter\",\"allowPolicy\":\"You must agree to continue\"},\"Notific\":{\"success\":\"Completed\",\"warning\":\"Please check again\",\"error\":\"Not completed\",\"logged\":\"You have successfully logged in\",\"logout\":\"You have successfully logged out\",\"preorderSucc\":\"Booking completed\",\"preorderErr\":\"Booking not completed\",\"Otperror\":\"Your phone number is blocked!!\"},\"More\":{\"more\":\"Show all\"},\"Main\":{\"package\":{\"title\":\"Packages for you\"},\"simcard\":{\"title\":\"SIM Card \"},\"activity\":{\"title\":\"Activities for you\"},\"promotion\":\"Promotion exculsive\"},\"CallAbroad\":{\"title\":\"Call to National service\",\"National\":\"Select Conntry\",\"dataNation\":{\"country\":\"Country name\",\"countryCode\":\"Country Code\",\"Callprice\":\"price\",\"Messageprice\":\"price\"},\"howto\":\"How to call to National country easy\"},\"Subscribe\":{\"back\":\"Back\",\"content\":{\"name\":\"Package Name\",\"register\":\"Package Code\",\"capacity\":\"Capacity\",\"date\":\"Date of Use\",\"price\":\"Package Price\",\"onlineRegister\":\"Register package online\",\"note\":\"*Note: You will receive a confirmation SMS once the package is complete.\",\"button\":\"Register\"}},\"Search\":{\"search\":\"Search...\"},\"News\":{\"title\":\"News for you\",\"Postdate\":\"Post date\"},\"SimCard\":{\"title\":\"Search new number\",\"enterNumber\":\"specify the desired numbers\",\"type\":\"Type Of number\",\"reset\":\"Reset\",\"simAll\":\"All SIM Cards\",\"simCard\":\"Phone Number\",\"buySIM\":{\"title\":\"Enter information to booking a SIM card.\",\"number\":\"Your Booking number\",\"name\":\"Your name\",\"submit\":\"Submit\",\"cancel\":\"Cancel\"},\"typeNumber\":[{\"text\":\"General SIM\",\"to\":\"new-number-sim\"},{\"text\":\"Nice SIM\",\"to\":\"new-number-sim-excusive\"}]},\"Apply\":{\"title\":\"Job application form\",\"form\":{\"name\":\"Name\",\"surname\":\"Last name\",\"phone\":\"Tel\",\"email\":\"Email\",\"position\":\"Position\",\"file\":\"Upload files (Resume/CV)\",\"cancel\":\"Cancel\",\"apply\":\"Apply\"}},\"Help\":{\"title\":\"TPLUS  Welcome to help you\",\"subtitle\":\"Contacts and Problems\",\"contact\":{\"callcenter\":\"Enter code number *123# and callout Can you Call Center for 24 hours a day\",\"button\":\"Call now\",\"social\":\"Can you contact to TPLUS to Social Media\",\"chatTitle\":\"Inquire about TPLUS online\",\"onlineChat\":\"can ask questions with chat by TPlus team for 24 hours a day\",\"chatbutton\":\"Chat now\",\"faq\":\"Find questions by yourself (FAQ)\",\"locationTitle\":\"TPLUS Address (Head office)\",\"location\":\"Saysettha Rd, Nongbone, Saysettha, Vientiane, Laos\"},\"contactForm\":{\"title\":\"More Infomation contact\",\"name\":\"Name\",\"email\":\"Email\",\"topping\":\"Title\",\"description\":\"Description\",\"button\":\"Submit\"}},\"Activity\":{\"description\":\"Descriptions\",\"endDate\":\"End Date\"},\"About-Us\":{\"title\":\"About Us\",\"subtitle\":\"TPLUS Digital Sole Co, Ltd \",\"background\":{\"title\":\"TPLUS Profiles \",\"subtitle\":\"Background\",\"paragraph1\":\"TPLUS Digital Sole Co, Ltd formerly known as VimpelcomLao Co, Ltd. officially on July, 13, 2019 announced as TPLUS Digital Co, Ltd is one of the world’s largest integrated telecommunications services operators providing voice and data services through a range of traditional and broadband mobile and fixed technologies and TPUS Digital Co, Ltd 100 % is owned by the Telecommunication Public Company \",\"paragraph2\":\"TPLUS has been developed and remains an important part of VimpelCom’s board Management expansion strategy or a leading international provider of telecommunications completed its acquisition of Millicom Laos Co., Ltd (CELLULAR S.A) at Sweden and The Company started as a contract with the Government of Lao PDR on August 9, 1999. In period of 2002, the company was named Millicom Laos Co., Ltd. We have created a fundamentally constructed base to prepare the capital of financial, which has the integrity of which is to be provided for the purpose of privatization, Equipment for networking, including business plans related to trade and marketing meanwhile, there is a survey of social needs in the Laos PDR about the value of using the phone with the system GSM 900-1.800 MHZ. \",\"paragraph3\":\"In 2002, the Government of Lao PDR had an agreement approving the company to have a contract with Millicom Lao Co., Ltd and The Investment Agreement between the Government of Lao PDR and Millicom Laos Co., Ltd. of Sweden, dated 23 January 2002 at Vientiane Capital 20 years investment plan. 2011, Vimpelcom (Beeline) has businesses in Laos, replacing Millicom Laos Co., Ltd, which includes many services such as: Mobile communication, internet fiber, wireless internet, Postpaid and act… Beeline, a Russian mark was established in 1992 and headquartered base in Russia. VimpelcomLao Co, Ltd is one of the world's leading providers of mobile phone communications, basic phone, constant telecommunication and communications technology in Russia., Italy, Ukraine, Kazakhstan, Uzbekistan, Tajikistan, Armenia, Georgia, Kyrgyzstan, Laos, Algeria, Bangladesh and Pakistan. The Global Compact Operation, which covers a total of 782 million people. VimpelcomLao offers network services under the name as: Beeline\",\"paragraph4\":\"March 31, 2012, VimpelcomLao has a total of 205 million registered mobile phone in worldwide. In addition, VimpelcomLao conducts stock trading on the New York Stock Exchange under the sign VIP...\",\"paragraph5\":\"On October 27, 2017, the Government of the Lao PDR acquired 100% of all shares holder in VimpelcomLao Co., Ltd. Later, all shares were transferred to the Lao Telecommunication Public Company on 16 January 2019 and changed the company name from VimpelComLao to be TPLUS Digital Co., Ltd then changed to be TPLUS Digital Sole Co., Ltd on 10 September 2020 nowadays.\"},\"sumerize\":{\"title\":\"Briefing information of TPLUS Digital Sole Co., Limited \",\"section1\":{\"title\":\"Company name \",\"name\":\"Name: TPLUS Digital Sole Co., Ltd \"},\"section2\":{\"title\":\"Location\",\"road\":\"Head office: 23 Singha Rd, Village: Nongbone, District: Saysettha \",\"tel\":\"Tel: +856(0)20 7780 0700 \",\"post-box\":\"P.O Box 4693, Vientiane Capital, LAOS PDR \"},\"section3\":{\"title\":\"Business Model \",\"p1\":\"A limited company, and Lao Telecommunication \",\"p2\":\"Public Company holding share of 100% \"},\"section4\":{\"title\":\"Actual staffs \",\"lao-employee\":\"Permanent: 172 Persons\",\"contract-employee\":\"Service Provider: 92 Persons \",\"all\":\"Total: 264 Persons \"}},\"goal\":{\"title\":\"Purpose of establishing Company \",\"point1\":\"1) To support the economic and social development of the state, the economy of the country will gradually improve by step. \",\"point2\":\"2) To support to meet the demands of the domestic market, the increasing number of telecom and has become increasingly competitive. \",\"point3\":\"3) To facilitate communication in all groups of people. \",\"point4\":\"4) To expansion the network of TPLUS Digital Sole Companies Limited \",\"point5\":\"5) To be created the job, provides a stable career for people and earn money for better life. \"},\"bussiness-structure\":{\"title\":\"Organizational structure\"},\"mission\":{\"title\":\". Tasks and responsibilities of each department \",\"paragraph\":\"TPLUS Digital Sole Company Limited is the big Company and accepted in Telecommunications therefore, the task of duty must clearly distinguish tasks and responsibilities to allocate the function of the task properly based on the capacity of the personnel, then work according to the knowledge that has been learned. It also makes the company work within system and without any problems, each department has its role, but it has been linked to all sections.\"}},\"Social-Sharing\":{\"quote\":\"TPlus Teen People Like Us\"},\"OTP\":{\"title\":\"The code will be sent via SMS via phone number.\",\"confirm\":\"Confirm\"}}");
 
 /***/ }),
 /* 432 */
@@ -49260,61 +49258,61 @@ function shouldScrollToTop(route) {
 
 
 
-const _eb53c02c = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/index */ 22).then(__webpack_require__.bind(null, 716)));
+const _eb53c02c = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/index */ 22).then(__webpack_require__.bind(null, 717)));
 
-const _111fda0b = () => interopDefault(__webpack_require__.e(/* import() | pages/call-abroad/index */ 23).then(__webpack_require__.bind(null, 717)));
+const _111fda0b = () => interopDefault(__webpack_require__.e(/* import() | pages/call-abroad/index */ 23).then(__webpack_require__.bind(null, 718)));
 
-const _0f10b52a = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/index */ 19).then(__webpack_require__.bind(null, 718)));
+const _0f10b52a = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/index */ 19).then(__webpack_require__.bind(null, 719)));
 
-const _3166989a = () => interopDefault(__webpack_require__.e(/* import() | pages/Games/index */ 20).then(__webpack_require__.bind(null, 719)));
+const _3166989a = () => interopDefault(__webpack_require__.e(/* import() | pages/Games/index */ 20).then(__webpack_require__.bind(null, 720)));
 
-const _30cf1ff8 = () => interopDefault(__webpack_require__.e(/* import() | pages/help/index */ 24).then(__webpack_require__.bind(null, 713)));
+const _30cf1ff8 = () => interopDefault(__webpack_require__.e(/* import() | pages/help/index */ 24).then(__webpack_require__.bind(null, 714)));
 
-const _583b8ffe = () => interopDefault(__webpack_require__.e(/* import() | pages/mypackage/index */ 30).then(__webpack_require__.bind(null, 720)));
+const _583b8ffe = () => interopDefault(__webpack_require__.e(/* import() | pages/mypackage/index */ 30).then(__webpack_require__.bind(null, 721)));
 
-const _baac55b4 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/index */ 36).then(__webpack_require__.bind(null, 721)));
+const _baac55b4 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/index */ 36).then(__webpack_require__.bind(null, 722)));
 
-const _2b77874c = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index */ 38).then(__webpack_require__.bind(null, 714)));
+const _2b77874c = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index */ 38).then(__webpack_require__.bind(null, 715)));
 
-const _616eb57f = () => interopDefault(__webpack_require__.e(/* import() | pages/refill */ 39).then(__webpack_require__.bind(null, 722)));
+const _616eb57f = () => interopDefault(__webpack_require__.e(/* import() | pages/refill */ 39).then(__webpack_require__.bind(null, 723)));
 
-const _f2d97bba = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/index */ 40).then(__webpack_require__.bind(null, 723)));
+const _f2d97bba = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/index */ 40).then(__webpack_require__.bind(null, 724)));
 
-const _54b59ca4 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/refill-by-card */ 41).then(__webpack_require__.bind(null, 724)));
+const _54b59ca4 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/refill-by-card */ 41).then(__webpack_require__.bind(null, 725)));
 
-const _1a1116aa = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/transfer */ 42).then(__webpack_require__.bind(null, 725)));
+const _1a1116aa = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/transfer */ 42).then(__webpack_require__.bind(null, 726)));
 
-const _f543591e = () => interopDefault(__webpack_require__.e(/* import() | pages/search/index */ 43).then(__webpack_require__.bind(null, 726)));
+const _f543591e = () => interopDefault(__webpack_require__.e(/* import() | pages/search/index */ 43).then(__webpack_require__.bind(null, 727)));
 
-const _12cd6779 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/forgetpassword */ 26).then(__webpack_require__.bind(null, 727)));
+const _12cd6779 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/forgetpassword */ 26).then(__webpack_require__.bind(null, 728)));
 
-const _0e9e57f0 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/login */ 27).then(__webpack_require__.bind(null, 728)));
+const _0e9e57f0 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/login */ 27).then(__webpack_require__.bind(null, 729)));
 
-const _280367d4 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/register */ 28).then(__webpack_require__.bind(null, 729)));
+const _280367d4 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/register */ 28).then(__webpack_require__.bind(null, 730)));
 
-const _2a7c43ee = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/resetpassword */ 29).then(__webpack_require__.bind(null, 730)));
+const _2a7c43ee = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/resetpassword */ 29).then(__webpack_require__.bind(null, 731)));
 
-const _a325b87e = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/buy-sim */ 31).then(__webpack_require__.bind(null, 731)));
+const _a325b87e = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/buy-sim */ 31).then(__webpack_require__.bind(null, 732)));
 
-const _a2a2c6f0 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim */ 32).then(__webpack_require__.bind(null, 732)));
+const _a2a2c6f0 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim */ 32).then(__webpack_require__.bind(null, 733)));
 
-const _7adc0efa = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/index */ 34).then(__webpack_require__.bind(null, 733)));
+const _7adc0efa = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/index */ 34).then(__webpack_require__.bind(null, 734)));
 
-const _7949d472 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/excusive */ 33).then(__webpack_require__.bind(null, 734)));
+const _7949d472 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/excusive */ 33).then(__webpack_require__.bind(null, 735)));
 
-const _09fc2a1a = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/about-us */ 44).then(__webpack_require__.bind(null, 735)));
+const _09fc2a1a = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/about-us */ 44).then(__webpack_require__.bind(null, 736)));
 
-const _361179bd = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/mynetwork */ 45).then(__webpack_require__.bind(null, 736)));
+const _361179bd = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/mynetwork */ 45).then(__webpack_require__.bind(null, 737)));
 
-const _0e722d86 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/_activity */ 21).then(__webpack_require__.bind(null, 737)));
+const _0e722d86 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/_activity */ 21).then(__webpack_require__.bind(null, 738)));
 
-const _56b2e272 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/_apply */ 18).then(__webpack_require__.bind(null, 715)));
+const _56b2e272 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/_apply */ 18).then(__webpack_require__.bind(null, 716)));
 
-const _59323fbe = () => interopDefault(__webpack_require__.e(/* import() | pages/news/_newsID */ 35).then(__webpack_require__.bind(null, 738)));
+const _59323fbe = () => interopDefault(__webpack_require__.e(/* import() | pages/news/_newsID */ 35).then(__webpack_require__.bind(null, 739)));
 
-const _29c0e604 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/_slug */ 37).then(__webpack_require__.bind(null, 739)));
+const _29c0e604 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/_slug */ 37).then(__webpack_require__.bind(null, 740)));
 
-const _562a0c99 = () => interopDefault(__webpack_require__.e(/* import() | pages/index */ 25).then(__webpack_require__.bind(null, 740)));
+const _562a0c99 = () => interopDefault(__webpack_require__.e(/* import() | pages/index */ 25).then(__webpack_require__.bind(null, 741)));
 
 const emptyFn = () => {};
 
@@ -50140,7 +50138,7 @@ var homeNav = __webpack_require__(202);
 var VMain = __webpack_require__(354);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/ssr-bootable/index.js
-var ssr_bootable = __webpack_require__(49);
+var ssr_bootable = __webpack_require__(51);
 
 // CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VMain/VMain.js
 // Styles
@@ -50628,9 +50626,9 @@ function mergeProperty(storeModule, moduleData, property) {
   }
 }
 // CONCATENATED MODULE: ./.nuxt/components/index.js
-const IoSocketStatus = () => __webpack_require__.e(/* import() | components/io-socket-status */ 11).then(__webpack_require__.bind(null, 712)).then(c => wrapFunctional(c.default || c));
+const IoSocketStatus = () => __webpack_require__.e(/* import() | components/io-socket-status */ 11).then(__webpack_require__.bind(null, 713)).then(c => wrapFunctional(c.default || c));
 const Carousel = () => __webpack_require__.e(/* import() | components/carousel */ 8).then(__webpack_require__.bind(null, 507)).then(c => wrapFunctional(c.default || c));
-const DataEmpty = () => __webpack_require__.e(/* import() | components/data-empty */ 10).then(__webpack_require__.bind(null, 488)).then(c => wrapFunctional(c.default || c));
+const DataEmpty = () => __webpack_require__.e(/* import() | components/data-empty */ 10).then(__webpack_require__.bind(null, 487)).then(c => wrapFunctional(c.default || c));
 const components_Footer = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 124)).then(c => wrapFunctional(c.default || c));
 const HomeNav = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 202)).then(c => wrapFunctional(c.default || c));
 const Loading = () => __webpack_require__.e(/* import() | components/loading */ 12).then(__webpack_require__.bind(null, 474)).then(c => wrapFunctional(c.default || c));
@@ -50638,20 +50636,20 @@ const MainCarousel = () => __webpack_require__.e(/* import() | components/main-c
 const Menubar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 63)).then(c => wrapFunctional(c.default || c));
 const components_Navbar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 123)).then(c => wrapFunctional(c.default || c));
 const Tab = () => __webpack_require__.e(/* import() | components/tab */ 17).then(__webpack_require__.bind(null, 573)).then(c => wrapFunctional(c.default || c));
-const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 512)).then(c => wrapFunctional(c.default || c));
-const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 618)).then(c => wrapFunctional(c.default || c));
-const CardsGame = () => __webpack_require__.e(/* import() | components/cards-game */ 3).then(__webpack_require__.bind(null, 617)).then(c => wrapFunctional(c.default || c));
-const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 4).then(__webpack_require__.bind(null, 616)).then(c => wrapFunctional(c.default || c));
-const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 5).then(__webpack_require__.bind(null, 537)).then(c => wrapFunctional(c.default || c));
-const CardsPackage = () => __webpack_require__.e(/* import() | components/cards-package */ 6).then(__webpack_require__.bind(null, 538)).then(c => wrapFunctional(c.default || c));
-const CardsSIMCard = () => __webpack_require__.e(/* import() | components/cards-s-i-m-card */ 7).then(__webpack_require__.bind(null, 741)).then(c => wrapFunctional(c.default || c));
-const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 9).then(__webpack_require__.bind(null, 619)).then(c => wrapFunctional(c.default || c));
+const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 514)).then(c => wrapFunctional(c.default || c));
+const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 619)).then(c => wrapFunctional(c.default || c));
+const CardsGame = () => __webpack_require__.e(/* import() | components/cards-game */ 3).then(__webpack_require__.bind(null, 618)).then(c => wrapFunctional(c.default || c));
+const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 4).then(__webpack_require__.bind(null, 617)).then(c => wrapFunctional(c.default || c));
+const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 5).then(__webpack_require__.bind(null, 547)).then(c => wrapFunctional(c.default || c));
+const CardsPackage = () => __webpack_require__.e(/* import() | components/cards-package */ 6).then(__webpack_require__.bind(null, 548)).then(c => wrapFunctional(c.default || c));
+const CardsSIMCard = () => __webpack_require__.e(/* import() | components/cards-s-i-m-card */ 7).then(__webpack_require__.bind(null, 742)).then(c => wrapFunctional(c.default || c));
+const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 9).then(__webpack_require__.bind(null, 620)).then(c => wrapFunctional(c.default || c));
 const ChatChatroom = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 204)).then(c => wrapFunctional(c.default || c));
 const NotificationModal = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 89)).then(c => wrapFunctional(c.default || c));
 const PopupOpenImage = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 203)).then(c => wrapFunctional(c.default || c));
 const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 14).then(__webpack_require__.bind(null, 574)).then(c => wrapFunctional(c.default || c));
 const PopupSocialSharing = () => __webpack_require__.e(/* import() | components/popup-social-sharing */ 15).then(__webpack_require__.bind(null, 575)).then(c => wrapFunctional(c.default || c));
-const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 16).then(__webpack_require__.bind(null, 539)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
+const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 16).then(__webpack_require__.bind(null, 549)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
 
 function wrapFunctional(options) {
   if (!options || !options.functional) {
@@ -53216,8 +53214,7 @@ const createNext = ssrContext => opts => {
 
 /***/ }),
 /* 436 */,
-/* 437 */,
-/* 438 */
+/* 437 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53253,7 +53250,7 @@ const createNext = ssrContext => opts => {
 }));
 
 /***/ }),
-/* 439 */
+/* 438 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53298,228 +53295,8 @@ const createNext = ssrContext => opts => {
 }));
 
 /***/ }),
-/* 440 */,
-/* 441 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-
-// EXTERNAL MODULE: ./node_modules/vuetify/src/components/VBtn/VBtn.sass
-var VBtn = __webpack_require__(340);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSheet/VSheet.js
-var VSheet = __webpack_require__(21);
-
-// CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VSheet/index.js
-
-
-/* harmony default export */ var components_VSheet = (VSheet["a" /* default */]);
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VProgressCircular/index.js
-var VProgressCircular = __webpack_require__(130);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/groupable/index.js
-var groupable = __webpack_require__(74);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/toggleable/index.js
-var toggleable = __webpack_require__(13);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/elevatable/index.js
-var elevatable = __webpack_require__(82);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/positionable/index.js
-var positionable = __webpack_require__(33);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/routable/index.js
-var routable = __webpack_require__(38);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/sizeable/index.js
-var sizeable = __webpack_require__(75);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/util/mixins.js
-var mixins = __webpack_require__(2);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/util/console.js
-var console = __webpack_require__(3);
-
-// CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js
-// Styles
- // Extensions
-
- // Components
-
- // Mixins
-
-
-
-
-
-
- // Utilities
-
-
-
-const baseMixins = Object(mixins["a" /* default */])(components_VSheet, routable["a" /* default */], positionable["a" /* default */], sizeable["a" /* default */], Object(groupable["a" /* factory */])('btnToggle'), Object(toggleable["b" /* factory */])('inputValue')
-/* @vue/component */
-);
-/* harmony default export */ var VBtn_VBtn = __webpack_exports__["a"] = (baseMixins.extend().extend({
-  name: 'v-btn',
-  props: {
-    activeClass: {
-      type: String,
-
-      default() {
-        if (!this.btnToggle) return '';
-        return this.btnToggle.activeClass;
-      }
-
-    },
-    block: Boolean,
-    depressed: Boolean,
-    fab: Boolean,
-    icon: Boolean,
-    loading: Boolean,
-    outlined: Boolean,
-    plain: Boolean,
-    retainFocusOnClick: Boolean,
-    rounded: Boolean,
-    tag: {
-      type: String,
-      default: 'button'
-    },
-    text: Boolean,
-    tile: Boolean,
-    type: {
-      type: String,
-      default: 'button'
-    },
-    value: null
-  },
-  data: () => ({
-    proxyClass: 'v-btn--active'
-  }),
-  computed: {
-    classes() {
-      return {
-        'v-btn': true,
-        ...routable["a" /* default */].options.computed.classes.call(this),
-        'v-btn--absolute': this.absolute,
-        'v-btn--block': this.block,
-        'v-btn--bottom': this.bottom,
-        'v-btn--disabled': this.disabled,
-        'v-btn--is-elevated': this.isElevated,
-        'v-btn--fab': this.fab,
-        'v-btn--fixed': this.fixed,
-        'v-btn--has-bg': this.hasBg,
-        'v-btn--icon': this.icon,
-        'v-btn--left': this.left,
-        'v-btn--loading': this.loading,
-        'v-btn--outlined': this.outlined,
-        'v-btn--plain': this.plain,
-        'v-btn--right': this.right,
-        'v-btn--round': this.isRound,
-        'v-btn--rounded': this.rounded,
-        'v-btn--router': this.to,
-        'v-btn--text': this.text,
-        'v-btn--tile': this.tile,
-        'v-btn--top': this.top,
-        ...this.themeClasses,
-        ...this.groupClasses,
-        ...this.elevationClasses,
-        ...this.sizeableClasses
-      };
-    },
-
-    computedElevation() {
-      if (this.disabled) return undefined;
-      return elevatable["a" /* default */].options.computed.computedElevation.call(this);
-    },
-
-    computedRipple() {
-      var _this$ripple;
-
-      const defaultRipple = this.icon || this.fab ? {
-        circle: true
-      } : true;
-      if (this.disabled) return false;else return (_this$ripple = this.ripple) != null ? _this$ripple : defaultRipple;
-    },
-
-    hasBg() {
-      return !this.text && !this.plain && !this.outlined && !this.icon;
-    },
-
-    isElevated() {
-      return Boolean(!this.icon && !this.text && !this.outlined && !this.depressed && !this.disabled && !this.plain && (this.elevation == null || Number(this.elevation) > 0));
-    },
-
-    isRound() {
-      return Boolean(this.icon || this.fab);
-    },
-
-    styles() {
-      return { ...this.measurableStyles
-      };
-    }
-
-  },
-
-  created() {
-    const breakingProps = [['flat', 'text'], ['outline', 'outlined'], ['round', 'rounded']];
-    /* istanbul ignore next */
-
-    breakingProps.forEach(([original, replacement]) => {
-      if (this.$attrs.hasOwnProperty(original)) Object(console["a" /* breaking */])(original, replacement, this);
-    });
-  },
-
-  methods: {
-    click(e) {
-      // TODO: Remove this in v3
-      !this.retainFocusOnClick && !this.fab && e.detail && this.$el.blur();
-      this.$emit('click', e);
-      this.btnToggle && this.toggle();
-    },
-
-    genContent() {
-      return this.$createElement('span', {
-        staticClass: 'v-btn__content'
-      }, this.$slots.default);
-    },
-
-    genLoader() {
-      return this.$createElement('span', {
-        class: 'v-btn__loader'
-      }, this.$slots.loader || [this.$createElement(VProgressCircular["a" /* default */], {
-        props: {
-          indeterminate: true,
-          size: 23,
-          width: 2
-        }
-      })]);
-    }
-
-  },
-
-  render(h) {
-    const children = [this.genContent(), this.loading && this.genLoader()];
-    const {
-      tag,
-      data
-    } = this.generateRouteLink();
-    const setColor = this.hasBg ? this.setBackgroundColor : this.setTextColor;
-
-    if (tag === 'button') {
-      data.attrs.type = this.type;
-      data.attrs.disabled = this.disabled;
-    }
-
-    data.attrs.value = ['string', 'number'].includes(typeof this.value) ? this.value : JSON.stringify(this.value);
-    return h(tag, this.disabled ? data : setColor(this.color, data), children);
-  }
-
-}));
-
-/***/ }),
-/* 442 */
+/* 439 */,
+/* 440 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53537,7 +53314,7 @@ var activatable = __webpack_require__(42);
 var delayable = __webpack_require__(85);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/dependent/index.js
-var dependent = __webpack_require__(50);
+var dependent = __webpack_require__(46);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/stackable/index.js
 var stackable = __webpack_require__(86);
@@ -53951,7 +53728,7 @@ var toggleable = __webpack_require__(13);
 var themeable = __webpack_require__(6);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/click-outside/index.js
-var click_outside = __webpack_require__(51);
+var click_outside = __webpack_require__(47);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/resize/index.js
 var resize = __webpack_require__(71);
@@ -54445,6 +54222,227 @@ const VMenu_baseMixins = Object(mixins["a" /* default */])(dependent["a" /* defa
 }));
 
 /***/ }),
+/* 441 */,
+/* 442 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+
+// EXTERNAL MODULE: ./node_modules/vuetify/src/components/VBtn/VBtn.sass
+var VBtn = __webpack_require__(340);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSheet/VSheet.js
+var VSheet = __webpack_require__(21);
+
+// CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VSheet/index.js
+
+
+/* harmony default export */ var components_VSheet = (VSheet["a" /* default */]);
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VProgressCircular/index.js
+var VProgressCircular = __webpack_require__(131);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/groupable/index.js
+var groupable = __webpack_require__(73);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/toggleable/index.js
+var toggleable = __webpack_require__(13);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/elevatable/index.js
+var elevatable = __webpack_require__(82);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/positionable/index.js
+var positionable = __webpack_require__(33);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/routable/index.js
+var routable = __webpack_require__(38);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/sizeable/index.js
+var sizeable = __webpack_require__(75);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/util/mixins.js
+var mixins = __webpack_require__(2);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/util/console.js
+var console = __webpack_require__(3);
+
+// CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js
+// Styles
+ // Extensions
+
+ // Components
+
+ // Mixins
+
+
+
+
+
+
+ // Utilities
+
+
+
+const baseMixins = Object(mixins["a" /* default */])(components_VSheet, routable["a" /* default */], positionable["a" /* default */], sizeable["a" /* default */], Object(groupable["a" /* factory */])('btnToggle'), Object(toggleable["b" /* factory */])('inputValue')
+/* @vue/component */
+);
+/* harmony default export */ var VBtn_VBtn = __webpack_exports__["a"] = (baseMixins.extend().extend({
+  name: 'v-btn',
+  props: {
+    activeClass: {
+      type: String,
+
+      default() {
+        if (!this.btnToggle) return '';
+        return this.btnToggle.activeClass;
+      }
+
+    },
+    block: Boolean,
+    depressed: Boolean,
+    fab: Boolean,
+    icon: Boolean,
+    loading: Boolean,
+    outlined: Boolean,
+    plain: Boolean,
+    retainFocusOnClick: Boolean,
+    rounded: Boolean,
+    tag: {
+      type: String,
+      default: 'button'
+    },
+    text: Boolean,
+    tile: Boolean,
+    type: {
+      type: String,
+      default: 'button'
+    },
+    value: null
+  },
+  data: () => ({
+    proxyClass: 'v-btn--active'
+  }),
+  computed: {
+    classes() {
+      return {
+        'v-btn': true,
+        ...routable["a" /* default */].options.computed.classes.call(this),
+        'v-btn--absolute': this.absolute,
+        'v-btn--block': this.block,
+        'v-btn--bottom': this.bottom,
+        'v-btn--disabled': this.disabled,
+        'v-btn--is-elevated': this.isElevated,
+        'v-btn--fab': this.fab,
+        'v-btn--fixed': this.fixed,
+        'v-btn--has-bg': this.hasBg,
+        'v-btn--icon': this.icon,
+        'v-btn--left': this.left,
+        'v-btn--loading': this.loading,
+        'v-btn--outlined': this.outlined,
+        'v-btn--plain': this.plain,
+        'v-btn--right': this.right,
+        'v-btn--round': this.isRound,
+        'v-btn--rounded': this.rounded,
+        'v-btn--router': this.to,
+        'v-btn--text': this.text,
+        'v-btn--tile': this.tile,
+        'v-btn--top': this.top,
+        ...this.themeClasses,
+        ...this.groupClasses,
+        ...this.elevationClasses,
+        ...this.sizeableClasses
+      };
+    },
+
+    computedElevation() {
+      if (this.disabled) return undefined;
+      return elevatable["a" /* default */].options.computed.computedElevation.call(this);
+    },
+
+    computedRipple() {
+      var _this$ripple;
+
+      const defaultRipple = this.icon || this.fab ? {
+        circle: true
+      } : true;
+      if (this.disabled) return false;else return (_this$ripple = this.ripple) != null ? _this$ripple : defaultRipple;
+    },
+
+    hasBg() {
+      return !this.text && !this.plain && !this.outlined && !this.icon;
+    },
+
+    isElevated() {
+      return Boolean(!this.icon && !this.text && !this.outlined && !this.depressed && !this.disabled && !this.plain && (this.elevation == null || Number(this.elevation) > 0));
+    },
+
+    isRound() {
+      return Boolean(this.icon || this.fab);
+    },
+
+    styles() {
+      return { ...this.measurableStyles
+      };
+    }
+
+  },
+
+  created() {
+    const breakingProps = [['flat', 'text'], ['outline', 'outlined'], ['round', 'rounded']];
+    /* istanbul ignore next */
+
+    breakingProps.forEach(([original, replacement]) => {
+      if (this.$attrs.hasOwnProperty(original)) Object(console["a" /* breaking */])(original, replacement, this);
+    });
+  },
+
+  methods: {
+    click(e) {
+      // TODO: Remove this in v3
+      !this.retainFocusOnClick && !this.fab && e.detail && this.$el.blur();
+      this.$emit('click', e);
+      this.btnToggle && this.toggle();
+    },
+
+    genContent() {
+      return this.$createElement('span', {
+        staticClass: 'v-btn__content'
+      }, this.$slots.default);
+    },
+
+    genLoader() {
+      return this.$createElement('span', {
+        class: 'v-btn__loader'
+      }, this.$slots.loader || [this.$createElement(VProgressCircular["a" /* default */], {
+        props: {
+          indeterminate: true,
+          size: 23,
+          width: 2
+        }
+      })]);
+    }
+
+  },
+
+  render(h) {
+    const children = [this.genContent(), this.loading && this.genLoader()];
+    const {
+      tag,
+      data
+    } = this.generateRouteLink();
+    const setColor = this.hasBg ? this.setBackgroundColor : this.setTextColor;
+
+    if (tag === 'button') {
+      data.attrs.type = this.type;
+      data.attrs.disabled = this.disabled;
+    }
+
+    data.attrs.value = ['string', 'number'].includes(typeof this.value) ? this.value : JSON.stringify(this.value);
+    return h(tag, this.disabled ? data : setColor(this.color, data), children);
+  }
+
+}));
+
+/***/ }),
 /* 443 */,
 /* 444 */,
 /* 445 */,
@@ -54847,12 +54845,12 @@ const cache = new Map();
 /* harmony import */ var _VImg_VImg__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(90);
 /* harmony import */ var _mixins_applicationable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(84);
 /* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(10);
-/* harmony import */ var _mixins_dependent__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(50);
+/* harmony import */ var _mixins_dependent__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(46);
 /* harmony import */ var _mixins_mobile__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(96);
 /* harmony import */ var _mixins_overlayable__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(66);
-/* harmony import */ var _mixins_ssr_bootable__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(49);
+/* harmony import */ var _mixins_ssr_bootable__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(51);
 /* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(6);
-/* harmony import */ var _directives_click_outside__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(51);
+/* harmony import */ var _directives_click_outside__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(47);
 /* harmony import */ var _directives_resize__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(71);
 /* harmony import */ var _directives_touch__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(132);
 /* harmony import */ var _util_helpers__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(0);
@@ -55282,13 +55280,13 @@ const baseMixins = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_13__[/* default 
 /* harmony import */ var _src_components_VDialog_VDialog_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VDialog_VDialog_sass__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _VThemeProvider__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(435);
 /* harmony import */ var _mixins_activatable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(42);
-/* harmony import */ var _mixins_dependent__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(50);
+/* harmony import */ var _mixins_dependent__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(46);
 /* harmony import */ var _mixins_detachable__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(87);
 /* harmony import */ var _mixins_overlayable__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(66);
 /* harmony import */ var _mixins_returnable__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(88);
 /* harmony import */ var _mixins_stackable__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(86);
 /* harmony import */ var _mixins_toggleable__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(13);
-/* harmony import */ var _directives_click_outside__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(51);
+/* harmony import */ var _directives_click_outside__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(47);
 /* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(2);
 /* harmony import */ var _util_console__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(3);
 /* harmony import */ var _util_helpers__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(0);
@@ -56059,7 +56057,7 @@ var vue_runtime_common_default = /*#__PURE__*/__webpack_require__.n(vue_runtime_
   }
 }));
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/ssr-bootable/index.js
-var ssr_bootable = __webpack_require__(49);
+var ssr_bootable = __webpack_require__(51);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/toggleable/index.js
 var toggleable = __webpack_require__(13);

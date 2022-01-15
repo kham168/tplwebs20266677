@@ -9,12 +9,12 @@
                 :label="$t('Login.phone')"
                 required
                 outlined
-                dense
                 :rules="[$validator.simpleValid($t('Validator.require'))]"
                 placeholder="207xxxxxxx"
                 type="number"
                 v-model="data.telaphone"
                 counter="10"
+                prefix="+856"
               ></v-text-field>
             </v-col>
           </v-row>
@@ -22,7 +22,6 @@
             :label="$t('Refill.content.codeNumber')"
             required
             outlined
-            dense
             :rules="[$validator.simpleValid($t('Validator.require'))]"
             type="number"
             v-model="data.code"

@@ -54,11 +54,12 @@
                     v-model="loginData.phone"
                     type="number"
                     outlined
-                    placeholder="020 7xxxxxxx"
+                    placeholder="207xxxxxxx"
                     hint=""
                     :label="$t('Login.phone')"
                     required
                     :rules="[$validator.simpleValid($t('Validator.require'))]"
+                    prefix="+856"
                   ></v-text-field>
                   <v-text-field
                     v-model="loginData.password"
@@ -111,7 +112,7 @@ export default {
       valid: true,
       btnLoading: false,
       loginData: {
-        phone: 20,
+        phone: null,
         password: '',
       },
     }

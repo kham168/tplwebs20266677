@@ -1,7 +1,7 @@
 exports.ids = [3];
 exports.modules = {
 
-/***/ 481:
+/***/ 482:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/gaming.8b5c5b7.jpg";
@@ -14,7 +14,7 @@ module.exports = __webpack_require__.p + "img/gaming.8b5c5b7.jpg";
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(579);
+var content = __webpack_require__(580);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -26,7 +26,7 @@ module.exports.__inject__ = function (context) {
 
 /***/ }),
 
-/***/ 578:
+/***/ 579:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -38,7 +38,7 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ 579:
+/***/ 580:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -52,7 +52,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 617:
+/***/ 618:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -60,7 +60,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 __webpack_require__.r(__webpack_exports__);
 
 // CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Cards/Game.vue?vue&type=template&id=449e2649&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Game"}},[_vm._ssrNode("<div class=\"card\" data-v-449e2649>","</div>",[_c('nuxt-link',{attrs:{"to":"#"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":"","lazy-src":__webpack_require__(481),"alt":"game"}})],1),_vm._v(" "),_c('div',{staticClass:"name-game"},[_c('h4',[_vm._v("Game Name")])])])],1)])}
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Game"}},[_vm._ssrNode("<div class=\"card\" data-v-449e2649>","</div>",[_c('nuxt-link',{attrs:{"to":"#"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":"","lazy-src":__webpack_require__(482),"alt":"game"}})],1),_vm._v(" "),_c('div',{staticClass:"name-game"},[_c('h4',[_vm._v("Game Name")])])])],1)])}
 var staticRenderFns = []
 
 
@@ -111,7 +111,7 @@ var VImg = __webpack_require__(90);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(578)
+  var style0 = __webpack_require__(579)
 if (style0.__inject__) style0.__inject__(context)
 
 }

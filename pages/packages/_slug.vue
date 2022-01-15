@@ -60,11 +60,11 @@
                       :label="$t('Login.phone')"
                       required
                       outlined
-                      dense
                       :rules="[$validator.simpleValid($t('Validator.require'))]"
                       type="number"
                       placeholder="207xxxxxxx"
                       v-model="phone"
+                      prefix="+856"
                     ></v-text-field>
                   </v-form>
                   <span>{{ $t('Subscribe.content.note') }}</span>

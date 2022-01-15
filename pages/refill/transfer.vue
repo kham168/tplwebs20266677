@@ -7,21 +7,20 @@
             :label="$t('Refill.content.phoneend')"
             required
             outlined
-            dense
             :rules="[$validator.simpleValid($t('Validator.require'))]"
-            placeholder="0207xxxxxxx"
+            placeholder="207xxxxxxx"
             type="number"
             v-model="data.tel"
             counter="10"
             max="11"
             min="10"
             hint=""
+            prefix="+856"
           ></v-text-field>
           <v-text-field
             :label="$t('Refill.content.transferAmount')"
             required
             outlined
-            dense
             :rules="[$validator.simpleValid($t('Validator.require'))]"
             type="number"
             v-model="data.amount"

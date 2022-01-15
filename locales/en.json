@@ -133,13 +133,14 @@
   },
   "Refill": {
     "tab": [
-      { "text": "Top up with cash card", "to": "refill-refill-b-card" },
+      { "text": "Top up with cash card", "to": "refill-refill-by-card" },
       { "text": "Money Transfer", "to": "refill-transfer" }
     ],
     "content": {
       "title": "Fill Amount",
       "enterAmount": "Enter Number",
       "amount": "Enter amount",
+      "codeNumber": "Enter your number code",
       "policy": "I accept the terms and conditions.",
       "button": "Submit",
       "history": "History of fill",

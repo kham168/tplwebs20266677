@@ -8,7 +8,6 @@
               :items="items"
               v-model="Selectitem"
               outlined
-              dense
               required
               :rules="[$validator.simpleValid($t('Validator.require'))]"
             ></v-select>
@@ -17,11 +16,11 @@
             <v-text-field
               :label="$t('Login.phone')"
               outlined
-              placeholder="7xxxxxxx"
+              placeholder="207xxxxxxx"
               type="number"
-              dense
               required
               :rules="[$validator.simpleValid($t('Validator.require'))]"
+              prefix="+856"
             ></v-text-field>
           </v-col>
         </v-row>
