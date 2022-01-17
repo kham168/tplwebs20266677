@@ -75,7 +75,7 @@ export const actions = {
             this.$cookies.set('refresh_token', response.refreshToken) // ເກັບ Token ໄວ້ໃນ Localstorage ເພື່ອຈະນຳໄປໃຊ້ຂໍຂໍ້ມູນ
             context.commit('AdminSigIn', response.accessToken)
             context.commit('RefreshToken', response.refreshToken)
-            this.$router.back();
+            this.$router.push({name:'index'});
           }
         })
         .catch((error) => {
