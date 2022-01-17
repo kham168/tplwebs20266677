@@ -3,17 +3,20 @@
     <section class="call-abroad-container">
       <div class="calls-abroad">
         <div class="title">
-          <h3>{{$t('CallAbroad.title')}}</h3>
+          <h3>{{ $t('CallAbroad.title') }}</h3>
         </div>
         <div class="content">
           <v-row>
             <v-col cols="12">
               <v-select
                 :items="National"
+                item-text="name"
+                item-value="id"
                 v-model="SelectNat"
                 :label="$t('CallAbroad.National')"
                 outlined
                 required
+                @change="getDataCountry($event)"
               ></v-select>
             </v-col>
             <v-col cols="12" xs="12" sm="12" md="6" xl="6" lg="6">
@@ -31,8 +34,9 @@
                     <i class="fas fa-flag"></i>
                   </div>
                   <div class="message">
-                    <h3>ກຳປູເຈຍ</h3>
-                    <span>{{$t('CallAbroad.dataNation.country')}}</span>
+                    <h3 v-if="DataCountry.name">{{DataCountry.name}}</h3>
+                    <h3 v-else>....</h3>
+                    <span>{{ $t('CallAbroad.dataNation.country') }}</span>
                   </div>
                 </div>
                 <div class="listItems">
@@ -40,8 +44,9 @@
                     <i class="fab fa-centercode"></i>
                   </div>
                   <div class="message">
-                    <h3>855</h3>
-                    <span>{{$t('CallAbroad.dataNation.countryCode')}}</span>
+                    <h3 v-if="DataCountry.code">{{DataCountry.code}}</h3>
+                    <h3 v-else>....</h3>
+                    <span>{{ $t('CallAbroad.dataNation.countryCode') }}</span>
                   </div>
                 </div>
                 <div class="listItems">
@@ -49,17 +54,19 @@
                     <i class="fas fa-phone-alt"></i>
                   </div>
                   <div class="message">
-                    <h3>3990 ກີບ</h3>
-                    <span>{{$t('CallAbroad.dataNation.Callprice')}}</span>
+                    <h3 v-if="DataCountry.price">{{DataCountry.price}}</h3>
+                     <h3 v-else>....</h3>
+                    <span>{{ $t('CallAbroad.dataNation.Callprice') }}</span>
                   </div>
                 </div>
                 <div class="listItems">
                   <div class="icon">
-                    <i class="fas fa-sms"></i>
+                    <i class="fas fa-location"></i>
                   </div>
                   <div class="message">
-                    <h3>500 ກີບ</h3>
-                    <span>{{$t('CallAbroad.dataNation.Messageprice')}}</span>
+                    <h3 v-if="DataCountry.zone">{{DataCountry.zone}}</h3>
+                    <h3 v-else>....</h3>
+                    <span>{{ $t('CallAbroad.dataNation.zone') }}</span>
                   </div>
                 </div>
               </div>
@@ -69,7 +76,7 @@
       </div>
       <div class="how-to-call-abroad">
         <div class="title">
-          <h2>{{$t('CallAbroad.howto')}}</h2>
+          <h2>{{ $t('CallAbroad.howto') }}</h2>
         </div>
         <div class="image-call-abroad">
           <v-img
@@ -115,13 +122,55 @@ export default {
   data() {
     return {
       National: [],
+      DataCountry:{},
       SelectNat: null,
     }
   },
 
   mounted() {},
 
-  methods: {},
+  methods: {
+    async fetchDataCall() {
+     await this.$axios
+        .get('internationCalls')
+        .then((res) => {
+          if (res.status == 200) {
+            const data = res.data.data
+            if (this.$store.getters.locale == 'en') {
+              for (const i in data) {
+                this.National.push( {
+                  id:data[i].id,
+                  name: data[i].countryName_en,
+                  code: data[i].code,
+                  zone: data[i].Zones.zoneName_en,
+                  price: data[i].price_minute,
+                })
+              }
+            } else {
+              for (const i in data) {
+                this.National.push( {
+                  id:data[i].id,
+                  name: data[i].countryName_la,
+                  code: data[i].code,
+                  zone: data[i].Zones.zoneName_la,
+                  price: data[i].price_minute,
+                })
+              }
+            }
+          }
+        })
+        .catch((error) => {
+          console.log(error)
+        })
+    },
+    getDataCountry(e){
+     const data = this.National.filter((item)=>(item.id == e))
+     this.DataCountry = data[0]
+    }
+  },
+  created() {
+    this.fetchDataCall()
+  },
 }
 </script>
 
@@ -156,7 +205,7 @@ export default {
       flex-direction: row;
       align-items: center;
       flex-wrap: wrap;
-      gap: 4rem;
+      gap: 3rem;
       .listItems {
         display: flex;
         flex-direction: row;

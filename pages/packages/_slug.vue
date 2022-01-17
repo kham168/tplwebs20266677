@@ -15,7 +15,7 @@
             </v-col>
             <v-col cols="12" xs="12" sm="12" md="8" xl="8" lg="8">
               <div class="register-package">
-                <div class="package-detail">
+                <!-- <div class="package-detail">
                   <div class="icon">
                     <i class="fas fa-gift"></i>
                   </div>
@@ -23,7 +23,7 @@
                     <h4>{{ aPackage.title }}</h4>
                     <span>{{ $t('Subscribe.content.name') }}</span>
                   </div>
-                </div>
+                </div> -->
                 <div class="package-detail">
                   <div class="icon">
                    <i class="fas fa-tachometer-alt-average"></i>

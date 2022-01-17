@@ -53,6 +53,9 @@
                 <v-btn fab small class="mx-1">
                   <v-icon>fab fa-instagram</v-icon>
                 </v-btn>
+                 <v-btn fab small class="mx-1">
+                  <v-icon>fab fa-whatsapp</v-icon>
+                </v-btn>
               </v-col>
               <v-col cols="6">
                 <div class="image">
@@ -66,7 +69,7 @@
           </div>
         </v-col>
         <v-col cols="12" xs="12" sm="12" md="8" xl="8" lg="8">
-          <h2 class="text-center my-5">{{ $t('Help.contact.chatTitle') }}</h2>
+          <h2 class="text-center my-5" style="font-weight:500">{{ $t('Help.contact.chatTitle') }}</h2>
           <div class="contact-form">
             <v-row>
               <v-col cols="6">
@@ -339,7 +342,7 @@ export default {
       line-height: 2;
     }
     .image {
-      width: 70%;
+      width: 60%;
       object-position: center;
       object-fit: cover;
       overflow: hidden;

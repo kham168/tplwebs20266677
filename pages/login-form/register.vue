@@ -44,7 +44,6 @@
                     :label="$t('Register.name')"
                     v-model="data.name"
                     outlined
-                    dense
                     required
                     :rules="[$validator.simpleValid($t('Validator.require'))]"
                     hint=""
@@ -53,7 +52,6 @@
                     :label="$t('Register.surname')"
                     v-model="data.surname"
                     outlined
-                    dense
                     required
                     :rules="[$validator.simpleValid($t('Validator.require'))]"
                     hint=""
@@ -61,7 +59,6 @@
                   <v-text-field
                     :label="$t('Login.phone')"
                     outlined
-                    dense
                     required
                     :rules="[$validator.simpleValid($t('Validator.require'))]"
                     hint=""
@@ -74,7 +71,6 @@
                     :label="$t('Login.password')"
                     v-model="data.password"
                     outlined
-                    dense
                     required
                     :rules="[$validator.simpleValid($t('Validator.require')),$validator.passwordValid($t('Validator.password'))]"
                     hint=""
