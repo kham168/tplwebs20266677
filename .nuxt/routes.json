@@ -3,57 +3,49 @@
     "name": "activity",
     "path": "/activity",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\activity\\\\index.vue",
-    "chunkName": "pages/activity/index",
-    "_name": "_eb53c02c"
+    "chunkName": "pages/activity/index"
   },
   {
     "name": "call-abroad",
     "path": "/call-abroad",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\call-abroad\\\\index.vue",
-    "chunkName": "pages/call-abroad/index",
-    "_name": "_111fda0b"
+    "chunkName": "pages/call-abroad/index"
   },
   {
     "name": "FindJobs",
     "path": "/FindJobs",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\FindJobs\\\\index.vue",
-    "chunkName": "pages/FindJobs/index",
-    "_name": "_0f10b52a"
+    "chunkName": "pages/FindJobs/index"
   },
   {
     "name": "Games",
     "path": "/Games",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\Games\\\\index.vue",
-    "chunkName": "pages/Games/index",
-    "_name": "_3166989a"
+    "chunkName": "pages/Games/index"
   },
   {
     "name": "help",
     "path": "/help",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\help\\\\index.vue",
-    "chunkName": "pages/help/index",
-    "_name": "_30cf1ff8"
+    "chunkName": "pages/help/index"
   },
   {
     "name": "mypackage",
     "path": "/mypackage",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\mypackage\\\\index.vue",
-    "chunkName": "pages/mypackage/index",
-    "_name": "_583b8ffe"
+    "chunkName": "pages/mypackage/index"
   },
   {
     "name": "news",
     "path": "/news",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\news\\\\index.vue",
-    "chunkName": "pages/news/index",
-    "_name": "_baac55b4"
+    "chunkName": "pages/news/index"
   },
   {
     "name": "packages",
     "path": "/packages",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index.vue",
-    "chunkName": "pages/packages/index",
-    "_name": "_2b77874c"
+    "chunkName": "pages/packages/index"
   },
   {
     "path": "/refill",
@@ -64,67 +56,57 @@
         "name": "refill",
         "path": "",
         "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\refill\\\\index.vue",
-        "chunkName": "pages/refill/index",
-        "_name": "_f2d97bba"
+        "chunkName": "pages/refill/index"
       },
       {
         "name": "refill-refill-by-card",
         "path": "refill-by-card",
         "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\refill\\\\refill-by-card.vue",
-        "chunkName": "pages/refill/refill-by-card",
-        "_name": "_54b59ca4"
+        "chunkName": "pages/refill/refill-by-card"
       },
       {
         "name": "refill-transfer",
         "path": "transfer",
         "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\refill\\\\transfer.vue",
-        "chunkName": "pages/refill/transfer",
-        "_name": "_1a1116aa"
+        "chunkName": "pages/refill/transfer"
       }
-    ],
-    "_name": "_616eb57f"
+    ]
   },
   {
     "name": "search",
     "path": "/search",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\search\\\\index.vue",
-    "chunkName": "pages/search/index",
-    "_name": "_f543591e"
+    "chunkName": "pages/search/index"
   },
   {
     "name": "login-form-forgetpassword",
     "path": "/login-form/forgetpassword",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\login-form\\\\forgetpassword.vue",
-    "chunkName": "pages/login-form/forgetpassword",
-    "_name": "_12cd6779"
+    "chunkName": "pages/login-form/forgetpassword"
   },
   {
     "name": "login-form-login",
     "path": "/login-form/login",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\login-form\\\\login.vue",
-    "chunkName": "pages/login-form/login",
-    "_name": "_0e9e57f0"
+    "chunkName": "pages/login-form/login"
   },
   {
     "name": "login-form-register",
     "path": "/login-form/register",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\login-form\\\\register.vue",
-    "chunkName": "pages/login-form/register",
-    "_name": "_280367d4"
+    "chunkName": "pages/login-form/register"
   },
   {
     "name": "login-form-resetpassword",
     "path": "/login-form/resetpassword",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\login-form\\\\resetpassword.vue",
-    "chunkName": "pages/login-form/resetpassword",
-    "_name": "_2a7c43ee"
+    "chunkName": "pages/login-form/resetpassword"
   },
   {
     "name": "new-number-buy-sim",
     "path": "/new-number/buy-sim",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\new-number\\\\buy-sim.vue",
-    "chunkName": "pages/new-number/buy-sim",
-    "_name": "_a325b87e"
+    "chunkName": "pages/new-number/buy-sim"
   },
   {
     "path": "/new-number/sim",
@@ -135,66 +117,56 @@
         "name": "new-number-sim",
         "path": "",
         "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\new-number\\\\sim\\\\index.vue",
-        "chunkName": "pages/new-number/sim/index",
-        "_name": "_7adc0efa"
+        "chunkName": "pages/new-number/sim/index"
       },
       {
         "name": "new-number-sim-excusive",
         "path": "excusive",
         "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\new-number\\\\sim\\\\excusive.vue",
-        "chunkName": "pages/new-number/sim/excusive",
-        "_name": "_7949d472"
+        "chunkName": "pages/new-number/sim/excusive"
       }
-    ],
-    "_name": "_a2a2c6f0"
+    ]
   },
   {
     "name": "tplus-about-us",
     "path": "/tplus/about-us",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\tplus\\\\about-us.vue",
-    "chunkName": "pages/tplus/about-us",
-    "_name": "_09fc2a1a"
+    "chunkName": "pages/tplus/about-us"
   },
   {
     "name": "tplus-mynetwork",
     "path": "/tplus/mynetwork",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\tplus\\\\mynetwork.vue",
-    "chunkName": "pages/tplus/mynetwork",
-    "_name": "_361179bd"
+    "chunkName": "pages/tplus/mynetwork"
   },
   {
     "name": "activity-activity",
     "path": "/activity/:activity",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\activity\\\\_activity.vue",
-    "chunkName": "pages/activity/_activity",
-    "_name": "_0e722d86"
+    "chunkName": "pages/activity/_activity"
   },
   {
     "name": "FindJobs-apply",
     "path": "/FindJobs/:apply",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\FindJobs\\\\_apply.vue",
-    "chunkName": "pages/FindJobs/_apply",
-    "_name": "_56b2e272"
+    "chunkName": "pages/FindJobs/_apply"
   },
   {
     "name": "news-newsID",
     "path": "/news/:newsID",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\news\\\\_newsID.vue",
-    "chunkName": "pages/news/_newsID",
-    "_name": "_59323fbe"
+    "chunkName": "pages/news/_newsID"
   },
   {
     "name": "packages-slug",
     "path": "/packages/:slug",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\_slug.vue",
-    "chunkName": "pages/packages/_slug",
-    "_name": "_29c0e604"
+    "chunkName": "pages/packages/_slug"
   },
   {
     "name": "index",
     "path": "/",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\index.vue",
-    "chunkName": "pages/index",
-    "_name": "_562a0c99"
+    "chunkName": "pages/index"
   }
 ]

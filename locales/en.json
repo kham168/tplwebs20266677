@@ -58,15 +58,15 @@
           {
             "text": "Services",
             "mymenu": [
-              { "menu": "top up phone", "to": "refill-refill-by-card" },
+              { "menu": "Top up phone", "to": "refill-refill-by-card" },
               { "menu": "Prepaid Phone number", "to": "new-number-sim" },
               { "menu": "Money Transfer", "to": "refill-transfer" }
             ]
           },
           {
-            "text": "Services",
+            "text": "Add-On Services",
             "mymenu": [
-              { "menu": "international call", "to": "call-abroad" },
+              { "menu": "International call", "to": "call-abroad" },
               {
                 "menu": "Pay the games",
                 "href": "https://www.codashop.com/lo-la/",

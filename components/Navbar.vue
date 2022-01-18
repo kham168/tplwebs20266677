@@ -320,10 +320,10 @@ element.style {
 }
 
 .nav-menu-bar {
-  font-size: 14px;
+  font-size: 15px;
   text-transform: none;
   letter-spacing: 0;
-  font-weight: 500;
+  font-weight: 300;
   text-decoration: none;
 }
 .v-application a {
@@ -333,8 +333,8 @@ element.style {
 }
 
 a.btn-login {
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 15px;
+  font-weight: 300;
   color: $black;
 }
 </style>

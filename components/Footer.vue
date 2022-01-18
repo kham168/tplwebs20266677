@@ -9,6 +9,16 @@
                 <v-avatar size="45" color="red" tile>
                   <img :src="dataInfo.websiteLogo" alt="logo-footer" />
                 </v-avatar>
+                <h3
+                  v-if="$store.state.locale == 'la'"
+                  class="my-2"
+                  style="color: #fff; font-weight: 300"
+                >
+                  {{ dataInfo.siteName }}
+                </h3>
+                <h3 v-else class="my-2" style="color: #fff; font-weight: 300">
+                  {{ tranInfo.siteName }}
+                </h3>
                 <div class="slogan">
                   <h3>{{ $t('Footer.slogan') }}</h3>
                 </div>
@@ -63,23 +73,45 @@
                       </router-link>
                     </div>
                     <div class="menu-item">
-                      <span class="item">{{ dataInfo.email }}</span>
-                    </div>
-                    <div class="menu-item">
-                      <span class="item">{{ dataInfo.facebook }}</span>
-                    </div>
-                    <div class="menu-item">
                       <a :href="`tel://+${dataInfo.phone}`">
                         <span class="link"
-                          >Call Center{{ dataInfo.phone }}</span
+                          ><i
+                            class="fas fa-phone-alt mr-3"
+                            style="font-size: 14px"
+                          ></i
+                          >{{ dataInfo.phone }}</span
                         >
                       </a>
                     </div>
+                    <div class="menu-item">
+                      <span class="item"
+                        ><i
+                          class="fad fa-envelope-square mr-3"
+                          style="font-size: 18px"
+                        ></i
+                        >{{ dataInfo.email }}</span
+                      >
+                    </div>
+                    <!-- <div class="menu-item">
+                      <span class="item"><i class="fab fa-facebook-f"></i>{{ dataInfo.facebook }}</span>
+                    </div> -->
                     <div class="menu-item" v-if="$store.state.locale == 'la'">
-                      <span class="item">{{ dataInfo.address }}</span>
+                      <span class="item"
+                        ><i
+                          class="fad fa-map-marker-alt mr-3"
+                          style="font-size: 18px"
+                        ></i
+                        >{{ dataInfo.address }}</span
+                      >
                     </div>
                     <div class="menu-item" v-else>
-                      <span class="item">{{ tranInfo.address }}</span>
+                      <span class="item"
+                        ><i
+                          class="fad fa-map-marker-alt mr-3"
+                          style="font-size: 18px"
+                        ></i
+                        >{{ tranInfo.address }}</span
+                      >
                     </div>
                   </div>
                 </v-col>
@@ -208,9 +240,11 @@ export default {
       text-align: center;
       .slogan {
         margin: 0.5rem 0;
-        font-size: 14px;
-        font-weight: 500;
-        color: $white;
+        h3 {
+          font-size: 16px;
+          font-weight: 300;
+          color: $white;
+        }
       }
 
       .follow-us {
@@ -229,9 +263,9 @@ export default {
       margin-top: 50px;
 
       h3 {
-        font-size: 16px;
+        font-size: 18px;
         color: $white;
-        font-weight: 500;
+        font-weight: 300;
       }
 
       .menu-item {
@@ -240,8 +274,8 @@ export default {
         gap: 1rem;
         margin: 0.5rem 0;
         span.link {
-          font-size: 14px;
-          font-weight: 500;
+          font-size: 16px;
+          font-weight: 300;
           transition: 0.3s ease;
           color: $black;
 
@@ -251,7 +285,7 @@ export default {
         }
         .item {
           font-size: 14px;
-          font-weight: 500;
+          font-weight: 300;
           transition: 0.3s ease;
           color: $black;
         }
@@ -267,9 +301,9 @@ export default {
       flex-direction: column;
 
       h3 {
-        font-size: 16px;
+        font-size: 18px;
         color: $white;
-        font-weight: 500;
+        font-weight: 300;
       }
 
       .content {

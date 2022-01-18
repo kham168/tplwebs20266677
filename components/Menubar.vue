@@ -93,7 +93,13 @@ export default {
 
 .text-title {
   font-size: 16px;
-  font-weight: 500 !important;
+  font-weight: 300 !important;
   color: $primary-color;
+}
+
+.text-menu{
+  font-size: 14px;
+  font-weight: 500 !important;
+  color: $black;
 }
 </style>
