@@ -25,7 +25,7 @@
                     >
                       <v-list-item>
                         <v-list-item-title class="text-menu">
-                          {{ item.menu }}
+                         <span> {{ item.menu }}</span>
                         </v-list-item-title>
                       </v-list-item>
                     </a>
@@ -36,7 +36,7 @@
                     >
                       <v-list-item>
                         <v-list-item-title class="text-menu">
-                          {{ item.menu }}
+                         <span> {{ item.menu }}</span>
                         </v-list-item-title>
                       </v-list-item>
                     </router-link>
@@ -101,5 +101,11 @@ export default {
   font-size: 14px;
   font-weight: 500 !important;
   color: $black;
+}
+
+.v-list-item--dense .v-list-item__title, .v-list-item--dense .v-list-item__subtitle, .v-list--dense .v-list-item .v-list-item__title, .v-list--dense .v-list-item .v-list-item__subtitle {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 2rem !important;
 }
 </style>

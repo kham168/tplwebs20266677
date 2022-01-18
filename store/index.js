@@ -2,7 +2,7 @@
 export const state =()=>({
   locales: [
           {
-            name: "Laos",
+            name: "Lao",
             value: "la"
           },
           {

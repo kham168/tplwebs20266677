@@ -39,7 +39,7 @@
             "text": "TPlus Apps",
             "mymenu": [
               {
-                "menu": "EZ LOAD",
+                "menu": "Ez-Load",
                 "href": "https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US",
                 "target": "_blank"
               },
@@ -58,8 +58,8 @@
           {
             "text": "ບໍລິການ",
             "mymenu": [
-              { "menu": "ເຕີມເງິນ", "to": "refill-refill-by-card" },
-              { "menu": "ເປີດເບີເຕີມເງິນໃໝ່", "to": "new-number-sim" },
+              { "menu": "ຕື່ມມູນຄ່າໂທ", "to": "refill-refill-by-card" },
+              { "menu": "ເປີດເບີໃໝ່", "to": "new-number-sim" },
               { "menu": "ໂອນເງິນ", "to": "refill-transfer" }
             ]
           },
@@ -68,7 +68,7 @@
             "mymenu": [
               { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ", "to": "call-abroad" },
               {
-                "menu": "ເຕີມເກມ",
+                "menu": "ຕື່ມເກມ",
                 "href": "https://www.codashop.com/lo-la/",
                 "target": "_blank"
               }
@@ -87,14 +87,14 @@
   },
   "MainMenu": [
     {
-      "text": "ເຕີມມູນຄ່າໂທ",
+      "text": "ຕື່ມມູນຄ່າໂທ",
       "icon": "fas fa-phone-alt",
       "to": "refill-refill-by-card"
     },
     { "text": "ເບີງາມ", "icon": "fas fa-sim-card", "to": "new-number-sim" },
     { "text": "ແພັກເກັດ", "icon": "fas fa-gift", "to": "packages" },
     {
-      "text": "ເຕີມເກມ",
+      "text": "ຕື່ມເກມ",
       "icon": "fas fa-gamepad-alt",
       "href": "https://www.codashop.com/lo-la/"
     },

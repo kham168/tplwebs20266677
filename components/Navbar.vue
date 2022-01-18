@@ -68,7 +68,10 @@
                 link
                 @click="switchLocales(locale.value)"
               >
-                <v-list-item-title>{{ locale.name }}</v-list-item-title>
+              <v-list-item-icon>
+                <v-icon>far fa-language</v-icon>
+              </v-list-item-icon>
+              <v-list-item-title>{{ locale.name }}</v-list-item-title>
               </v-list-item>
             </v-list-item-group>
           </v-list>
