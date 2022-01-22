@@ -103,9 +103,8 @@
   "Packages": {
     "category": "ໜວດໝູ່ແພັກເກັດ",
     "Tab": [
-      { "text": "ເບີເຕີມເງິນ", "to": "packages" },
-      { "text": "ເບີລາຍເດືອນ", "to": "packages-postpaid" },
-      { "text": "ແພັກເກັດເສີມ", "to": "packages-postpaid" }
+      { "text": "ແພັກເກັດຕື່ມເງິນ", "to": "index" },
+      { "text": "ແພັກເກັດລາຍເດືອນ", "to": "index-postpaid" }
     ]
   },
   "Login": {

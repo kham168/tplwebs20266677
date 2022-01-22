@@ -105,8 +105,8 @@
   "Packages": {
     "category":"Package Categories",
     "Tab": [
-      { "text": "Prepaid number", "to": "packages" },
-      { "text": "Postpaid number", "to": "packages-postpaid" }
+      { "text": "Prepaid Packages", "to": "index" },
+      { "text": "Postpaid Packages", "to": "index-postpaid" }
     ]
   },
   "Login": {

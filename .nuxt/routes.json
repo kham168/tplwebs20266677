@@ -191,10 +191,25 @@
     "_name": "_29c0e604"
   },
   {
-    "name": "index",
     "path": "/",
     "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\index.vue",
     "chunkName": "pages/index",
+    "children": [
+      {
+        "name": "index",
+        "path": "",
+        "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\index\\\\index.vue",
+        "chunkName": "pages/index/index",
+        "_name": "_26d2cc6e"
+      },
+      {
+        "name": "index-postpaid",
+        "path": "postpaid",
+        "component": "D:\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\index\\\\postpaid.vue",
+        "chunkName": "pages/index/postpaid",
+        "_name": "_08412045"
+      }
+    ],
     "_name": "_562a0c99"
   }
 ]

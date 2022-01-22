@@ -32,6 +32,8 @@ const _56b2e272 = () => interopDefault(import('..\\pages\\FindJobs\\_apply.vue' 
 const _59323fbe = () => interopDefault(import('..\\pages\\news\\_newsID.vue' /* webpackChunkName: "pages/news/_newsID" */))
 const _29c0e604 = () => interopDefault(import('..\\pages\\packages\\_slug.vue' /* webpackChunkName: "pages/packages/_slug" */))
 const _562a0c99 = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages/index" */))
+const _26d2cc6e = () => interopDefault(import('..\\pages\\index\\index.vue' /* webpackChunkName: "pages/index/index" */))
+const _08412045 = () => interopDefault(import('..\\pages\\index\\postpaid.vue' /* webpackChunkName: "pages/index/postpaid" */))
 
 const emptyFn = () => {}
 
@@ -155,7 +157,15 @@ export const routerOptions = {
   }, {
     path: "/",
     component: _562a0c99,
-    name: "index"
+    children: [{
+      path: "",
+      component: _26d2cc6e,
+      name: "index"
+    }, {
+      path: "postpaid",
+      component: _08412045,
+      name: "index-postpaid"
+    }]
   }],
 
   fallback: false

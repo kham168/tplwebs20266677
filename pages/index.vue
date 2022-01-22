@@ -19,29 +19,9 @@
       class="sectionItem package-section"
       :style="{ order: topping.package }"
     >
-      <div class="title">
-        <h3 class="text-title">{{ $t('Main.package.title') }}</h3>
-        <router-link :to="{ name: 'packages' }">
-          <span class="show-all"
-            >{{ $t('More.more') }} <i class="far fa-angle-right"></i
-          ></span>
-        </router-link>
-      </div>
-      <div class="package-content">
-        <v-row>
-          <v-col
-            v-for="(item, i) in DataPackages"
-            :key="i"
-            cols="12"
-            xs="6"
-            sm="6"
-            md="3"
-            xl="3"
-            lg="3"
-          >
-            <Packages :listItem="item" />
-          </v-col>
-        </v-row>
+    <PackagesSection v-if="$store.getters['user/isAuth'] == null"/>
+      <div class="package-content" v-else>
+        <NormalSectionPackage :DataPackages="DataPackages"/>
       </div>
     </section>
     <!-- end -->
@@ -119,6 +99,8 @@ import CardMenu from '@/components/Cards/CardMenu.vue'
 import Packages from '@/components/Cards/Package.vue'
 import Chatbutton from '../components/Chat/buttonChat.vue'
 import Activity from '../components/Cards/Activity.vue'
+import PackagesSection from '../components/Sections/packageSection.vue'
+import NormalSectionPackage from '../components/Sections/NormalSection.vue'
 import { mapActions } from 'vuex'
 export default {
   name: 'Home',
@@ -128,6 +110,8 @@ export default {
     Packages,
     Chatbutton,
     Activity,
+    PackagesSection,
+    NormalSectionPackage
   },
   layout: 'public',
   data() {
@@ -298,16 +282,6 @@ export default {
 .package-section {
   width: 100%;
   background-color: $white;
-
-  .title {
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 0;
-    font-size: 24px;
-    font-weight: 500;
-  }
   .package-content {
     width: 100%;
     padding: 1rem 0;
