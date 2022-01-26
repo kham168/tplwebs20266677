@@ -387,8 +387,15 @@ export default {
   .footer-container {
     .footer-content {
       width: 100%;
+      padding: 2rem 20px;
       .info-content {
         text-align: left;
+
+        .content{
+          display: flex;
+          justify-content: flex-start;
+          align-items: center;
+        }
       }
 
       .download-app {

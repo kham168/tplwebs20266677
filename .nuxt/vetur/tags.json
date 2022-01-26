@@ -23,12 +23,6 @@
   "Tab": {
     "description": "Auto imported from components/Tab.vue"
   },
-  "ChatButtonChat": {
-    "description": "Auto imported from components/Chat/buttonChat.vue"
-  },
-  "ChatChatroom": {
-    "description": "Auto imported from components/Chat/Chatroom.vue"
-  },
   "CardsActivity": {
     "description": "Auto imported from components/Cards/Activity.vue"
   },
@@ -43,6 +37,12 @@
   },
   "CardsPackage": {
     "description": "Auto imported from components/Cards/Package.vue"
+  },
+  "ChatButtonChat": {
+    "description": "Auto imported from components/Chat/buttonChat.vue"
+  },
+  "ChatChatroom": {
+    "description": "Auto imported from components/Chat/Chatroom.vue"
   },
   "NotificationModal": {
     "description": "Auto imported from components/Notification/Modal.vue"
