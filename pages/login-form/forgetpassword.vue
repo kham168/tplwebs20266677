@@ -112,20 +112,17 @@ export default {
         phone:this.tel
       }).then((res)=>{
          if(res.status == 200){
-            console.log(res.data);
             this.$router.push({name:'login-form-resetpassword',query:{tel:this.tel}})
          }
          this.Sending = false;
        }).catch((error)=>{
          this.Sending = false;
-         console.log('err',error.response.status);
          if(error.response.status == 422){
-            this.warning(this.$t('Notific.warning'))
+            this.warning(this.$t('Notific.loggin.422'))
             const obj = error.response.data.error;
             this.server_error = obj.message
-            console.log(this.server_error);
          }else{
-            this.error(this.$t('Notific.error'))
+            this.error(this.$t('Notific.500'))
          }
        })
      }

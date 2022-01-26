@@ -32,7 +32,6 @@ export const mutations ={
 //set language
     SET_LANG(state, locale) {
       state.locale = locale;
-      console.log(state.locale);
       this.$cookies.set('lang',locale);
     },
     SET_OTP_POPUP(state){

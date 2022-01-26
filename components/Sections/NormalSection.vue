@@ -3,14 +3,15 @@
     <div class="mycontainer">
       <div class="title">
         <h3 class="text-title">{{ $t('Main.package.title') }}</h3>
-        <router-link :to="{ name: 'packages' }">
+        <router-link :to="{ name: 'packages-index' }">
           <span class="show-all"
             >{{ $t('More.more') }} <i class="far fa-angle-right"></i
           ></span>
         </router-link>
       </div>
-      <div class="banner-image-shape">
-        <v-img :src="require('@/assets/images/4g_tab.jpg')">
+       <Loading v-if="isLoading"/>
+      <div class="banner-image-shape" v-else>
+        <v-img :src="bg_image">
           <v-row>
               <v-col cols="12" sm="2" md="4" xl="4" lg="4"></v-col>
             <v-col cols="12" sm="10" md="8" xl="8" lg="8">
@@ -34,16 +35,20 @@
 import Packages from '../../components/Cards/Package.vue'
 import { Swiper, SwiperSlide } from 'vue-awesome-swiper'
 import 'swiper/css/swiper.css'
+import Loading from '@/components/Loading.vue'
 export default {
   name: 'Index',
-  props:['DataPackages'],
   components: {
     Swiper,
     SwiperSlide,
-    Packages
+    Packages,
+    Loading
   },
   data() {
     return {
+      isLoading:true,
+      bg_image:null,
+        DataPackages:[],
         swiperOption: {
            autoplay: {
             delay: 4500,
@@ -82,7 +87,48 @@ export default {
 
   mounted() {},
 
-  methods: {},
+  methods: {
+   async fethchDataPackages(){
+       this.isLoading = true;
+       await this.$axios.get('packages-list').then((res)=>{
+         if(res.status == 200){
+           const data = res.data.data.newPackages
+           this.bg_image = data[0].typePackage.image
+           this.getPackages(data)
+         }
+         this.isLoading = false;
+       }).catch((error)=>{
+         this.isLoading = false;
+         console.log(error);
+       })
+    },
+     getPackages(data){
+      var obj =[]
+      if(this.$store.getters.locale == 'en'){
+        for (const i in data) {
+           obj[i]={
+             title:data[i].NewPackageTrans.find(item => item.name).name,
+             image:data[i].NewPackageTrans.find(item => item.image).image,
+             slug:data[i].NewPackageTrans.find(item => item.slug).slug
+           }
+        }
+      }else{
+       for (const i in data) {
+           obj[i]={
+             title:data[i].name,
+             image:data[i].image,
+             slug:data[i].slug
+           }
+        }
+      }
+      this.DataPackages = obj;
+    }
+  },
+
+  created() {
+    this.fethchDataPackages();
+  },
+  
 }
 </script>
 
@@ -97,9 +143,13 @@ export default {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px 0;
-    font-size: 24px;
-    font-weight: 500;
+    padding:0;
+    margin: 15px 0;
+    .text-title{
+      font-size: 24px;
+      color: $black;
+      font-weight: 500;
+    }
   }
 
   .banner-image-shape {

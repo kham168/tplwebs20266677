@@ -7,10 +7,15 @@
       top
       right
       transition="slide-x-transition"
-      color="success"
+      color="#2ed573"
       elevation="0"
     >
-      {{success.message}}
+     <div class="modal-content-success">
+       <div class="icon">
+        <i class="fas fa-check-circle"></i>
+       </div>
+        <h3>{{success.message}}</h3>
+     </div>
     </v-snackbar>
 
     <!-- warning -->
@@ -20,10 +25,16 @@
       top
       right
       transition="slide-x-transition"
-      color="warning"
+      color="#ffa502"
       elevation="0"
     >
-       {{warning.message}}
+     <div class="modal-content-warning">
+       <div class="icon">
+        <i class="fad fa-exclamation-circle"></i>
+       </div>
+        <h3>{{warning.message}}</h3>
+     </div>
+      
     </v-snackbar>
 
     <!-- Error -->
@@ -33,10 +44,16 @@
       top
       right
       transition="slide-x-transition"
-      color="error"
+      color="#ff3838"
       elevation="0"
     >
-       {{error.message}}
+     <div class="modal-content-error">
+       <div class="icon">
+      <i class="fad fa-exclamation-circle"></i>
+       </div>
+        <h3>{{error.message}}</h3>
+     </div>
+      
     </v-snackbar>
   </div>
 </template>
@@ -49,7 +66,7 @@ export default {
   data() {
     return {
       timeout: 4000,
-      modal: false,
+      modal: true,
     }
   },
 
@@ -66,4 +83,91 @@ export default {
 </script>
 
 <style lang="scss" scoped>
+.modal-content-success{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #2ed573;
+  .icon{
+    width: 50px;
+    height: 50px;
+    background-color: #7bed9f;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    i{
+      font-size: 30px;
+      font-weight: 800;
+      color: $white;
+    }
+  }
+
+  h3{
+      font-size: 18px;
+      font-weight: 500;
+      color: $white;
+      
+    }
+}
+.modal-content-warning{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffa502;
+  .icon{
+    width: 50px;
+    height: 50px;
+    background-color: #feca57;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    i{
+      font-size: 30px;
+      font-weight: 800;
+      color: $white;
+    }
+  }
+
+  h3{
+      font-size: 18px;
+      font-weight: 500;
+      color: $white;
+      
+    }
+}
+.modal-content-error{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ff3838;
+  .icon{
+    width: 50px;
+    height: 50px;
+    background-color: #ff7979;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    i{
+      font-size: 30px;
+      font-weight: 800;
+      color: $white;
+    }
+  }
+
+  h3{
+      font-size: 18px;
+      font-weight: 500;
+      color: $white;
+      
+    }
+}
 </style>

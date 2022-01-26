@@ -76,6 +76,9 @@ export const actions = {
             context.commit('AdminSigIn', response.accessToken)
             context.commit('RefreshToken', response.refreshToken)
             this.$router.push({name:'index'});
+            setTimeout(() => {
+              window.location.reload();
+            }, 300);
           }
         })
         .catch((error) => {

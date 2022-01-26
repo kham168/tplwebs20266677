@@ -254,9 +254,9 @@ export default {
           .catch((error) => {
             this.btnSending = false
             if (error.response.status == 422) {
-              this.warning(this.$t('Notific.warning'))
+              this.warning(this.$t('Notific.refill.422'))
             } else {
-              this.error(this.$t('Notific.error'))
+              this.error(this.$t('Notific.500'))
             }
           })
       }

@@ -91,7 +91,7 @@ export default {
     return {
       selectedItem: 'LA',
       valid: true,
-      show:true,
+      show: true,
       Sending: false,
       data: {
         tel: this.$route.query.tel,
@@ -111,6 +111,7 @@ export default {
       success: 'modal/setSuccess',
       warning: 'modal/setWarning',
       error: 'modal/setError',
+      CustomerLogin: 'user/LoginUser',
     }),
     switchLocales(value) {
       this.SET_LANG(value)
@@ -121,32 +122,50 @@ export default {
       this.$refs.form.reset()
       this.$router.push({ name: 'login-form-forgetpassword' })
     },
-     ResetPassword(){
-         this.Sending =true;
-        this.$refs.form.validate();
-        if(this.data){
-            this.$axios.post('reset-password',{
-               phone:this.data.tel,
-               otp:this.data.otp,
-               newPassword:this.data.newpassword
-        }).then((res)=>{
-            if(res.status == 200){
-              this.success(this.$t('Notific.success'))
-              this.$router.push({name:'login-form-login'});
+    ResetPassword() {
+      this.Sending = true
+      this.$refs.form.validate()
+      if (this.data) {
+        this.$axios
+          .post('reset-password', {
+            phone: this.data.tel,
+            otp: this.data.otp,
+            newPassword: this.data.newpassword,
+          })
+          .then((res) => {
+            if (res.status == 200) {
+              const data ={
+                phone: this.data.tel,
+                password: this.data.newpassword
+              }
+              this.CustomerLogin(data)
+                .then(() => {
+                  this.success(this.$t('Notific.logged'))
+                  this.Sending = false
+                })
+                .catch((error) => {
+                  this.Sending = false
+                  if (error.response.status == 404) {
+                    this.error(this.$t('Notific.loggin.404'))
+                  } else if (error.response.status == 401) {
+                    this.warning(this.$t('Notific.loggin.401'))
+                  } else {
+                    this.error(this.$t('Notific.500'))
+                  }
+                })
             }
-
-            this.Sending =false;
-        }).catch((error)=>{
-            this.Sending = false;
-            if(error.response.status == 422){
-               this.warning(this.$t('Notific.warning'))
-            }else{
-              console.log("Error",error);
-              this.error(this.$t('Notific.error'))
+            this.Sending = false
+          })
+          .catch((error) => {
+            this.Sending = false
+            if (error.response.status == 422) {
+              this.warning(this.$t('Notific.refill.422'))
+            } else {
+              this.error(this.$t('Notific.500'))
             }
-        })
-        }
-    }
+          })
+      }
+    },
   },
 }
 </script>
@@ -205,10 +224,10 @@ export default {
       height: 100vh;
       width: 100%;
 
-      .content{
-          .container{
-              width: 100%;
-          }
+      .content {
+        .container {
+          width: 100%;
+        }
       }
     }
   }

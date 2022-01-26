@@ -150,9 +150,16 @@ export default {
           this.success(this.$t('Notific.logged'))
           this.btnLoading = false
         })
-        .catch(() => {
+        .catch((error) => {
           this.btnLoading = false
-          this.warning(this.$t('Notific.warning'))
+          if(error.response.status == 404){
+            this.error(this.$t('Notific.loggin.404'))
+          }else if(error.response.status == 401){
+            this.warning(this.$t('Notific.loggin.401'))
+          }else{
+             this.error(this.$t('Notific.500'))
+          }
+         
         })
     },
   },

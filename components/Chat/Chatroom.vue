@@ -144,7 +144,7 @@ export default {
   mounted() {
     // connect socket
     this.socket.emit('connection')
-    console.log(this.socket)
+    // console.log(this.socket)
     // handle method
     this.socket.on('receive_message', (message) => {
       console.log('message:', message)

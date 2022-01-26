@@ -16,12 +16,16 @@
         "header": "ແພັກເກັດ",
         "subheader": [
           {
-            "text": "ແພັກເກັດເບີເຕີມເງິນ",
-            "mymenu": [{ "menu": "ແພັກເກັດແນະນຳ", "to": "packages" }]
+            "text": "ແພັກເກັດເບີຕື່ມເງິນ",
+            "mymenu": [{ "menu": "ແພັກເກັດເບີຕື່ມເງິນ", "to": "packages-index" }]
           },
           {
             "text": "ແພັກເກັດເບີລາຍເດືອນ",
-            "mymenu": [{ "menu": "ແພັກເກັດແນະນຳ", "to": "packages" }]
+            "mymenu": [{ "menu": "ແພັກເກັດລາຍເດືອນ", "to": "packages-index-postpaid" }]
+          },
+          {
+            "text": "ແພັກເກັດຊິມເນັດ",
+            "mymenu": [{ "menu": "ແພັກເກັດຊິມເນັດ", "to": "packages-index-simnet" }]
           }
         ]
       },
@@ -92,7 +96,7 @@
       "to": "refill-refill-by-card"
     },
     { "text": "ເບີງາມ", "icon": "fas fa-sim-card", "to": "new-number-sim" },
-    { "text": "ແພັກເກັດ", "icon": "fas fa-gift", "to": "packages" },
+    { "text": "ແພັກເກັດ", "icon": "fas fa-gift", "to": "packages-index" },
     {
       "text": "ຕື່ມເກມ",
       "icon": "fas fa-gamepad-alt",
@@ -104,8 +108,46 @@
     "category": "ໜວດໝູ່ແພັກເກັດ",
     "Tab": [
       { "text": "ແພັກເກັດຕື່ມເງິນ", "to": "index" },
-      { "text": "ແພັກເກັດລາຍເດືອນ", "to": "index-postpaid" }
-    ]
+      { "text": "ແພັກເກັດລາຍເດືອນ", "to": "index-postpaid" },
+      { "text": "ແພັກເກັດຊິມເນັດ", "to": "index-simnet" }
+    ],
+    "all-packages":{
+      "tab":[
+        {"text":"ແພັກເກັດຕື່ມເງິນ","to":"packages-index"},
+        {"text":"ແພັກເກັດລາຍເດືອນ","to":"packages-index-postpaid"},
+        {"text":"ແພັກເກັດຊິມເນັດ","to":"packages-index-simnet"}
+      ],
+      "table":{
+        "search":"ຄົ້ນຫາ...",
+        "headers":[
+           {
+             "text":"ລຳດັບ",
+             "value":"No",
+             "sortable":false
+           },
+           {
+            "text":"ຊື່ແພັກເກັດ",
+            "value":"title",
+            "sortable":true
+          },
+          {
+            "text":"ອາຍຸໃຊ້ງານ",
+            "value":"day",
+            "sortable":true
+          },
+          {
+            "text":"ລາຄາ (LAK)",
+            "value":"price",
+            "sortable":true
+          },
+          {
+            "text":"ນຳໃຊ້ແພັກເກັດ",
+            "value":"register",
+            "sortable":false
+          }
+        ]
+      }
+    }
   },
   "Login": {
     "title": "TPLUS ຍິນດີຕ້ອນຮັບ",
@@ -131,17 +173,17 @@
   },
   "Refill": {
     "tab": [
-      { "text": "ເຕີມເງິນດ້ວຍບັດເຕີມເງິນ", "to": "refill-refill-by-card" },
+      { "text": "ຕື່ມມູນຄ່າໂທ", "to": "refill-refill-by-card" },
       { "text": "ໂອນເງີນ", "to": "refill-transfer" }
     ],
     "content": {
-      "title": "ຈຳນວນທີ່ຕ້ອງການເຕີມ",
+      "title": "ຈຳນວນທີ່ຕ້ອງການຕື່ມ",
       "enterAmount": "ລະບຸຈຳນວນ",
       "amount": "ປ້ອນຈຳນວນເງີນ",
       "policy": "ຂ້ອຍຍອມຮັບ ຂໍ້ຕົກລົງ ແລະ ເງືອນໄຂບໍລິການ",
-      "button": "ເຕີມເງີນ",
+      "button": "ຕື່ມມູນຄ່າໂທ",
       "history": "ປະຫວັດການເຕີມເງິນ",
-      "codeNumber": "ລະຫັດບັດເຕີມເງີນ",
+      "codeNumber": "ລະຫັດບັດຕື່ມເງີນ",
       "transferAmount": "ຈຳນວນທີ່ຕ້ອງການໂອນ",
       "phoneend": "ໝາຍເລກໂທລະສັບປາຍທາງ",
       "transfer": "ໂອນເງີນ"
@@ -150,14 +192,15 @@
   "Footer": {
     "slogan": "TPLUS ທີ 1 ໃນໃຈໄວລຸ້ນ",
     "download": "ດາວໂຫຼດແອບ TPLUS",
+    "tpus-queue":"ດາວໂຫຼດແອບທີພລັດຄິວ",
     "policy": "ນະໂຍບາຍຄວາມເປັນສ່ວນໂຕ",
     "contact": "ຕິດຕໍ່ພວກເຮົາ",
     "footerMenu": [
       {
         "title": "ບໍລິການ",
         "menu": [
-          { "text": "ເຕີມເງິນ", "to": "refill-refill-by-card" },
-          { "text": "ແພັກເກັດ", "to": "packages" },
+          { "text": "ຕື່ມເງິນ", "to": "refill-refill-by-card" },
+          { "text": "ແພັກເກັດ", "to": "packages-index" },
           { "text": "ເປີດເບີໃໝ່", "to": "new-number-sim" },
           { "text": "ບໍລິການໂທໄປຕ່າງປະເທດ", "to": "call-abroad" }
         ]
@@ -185,7 +228,25 @@
     "logout": "ທ່ານອອກຈາກລະບົບສຳເລັດ",
     "preorderSucc": "ສັ່ງຈອງສຳແລ້ວ",
     "preorderErr": "ສັ່ງຈອງບໍ່ສຳເລັດ",
-    "Otperror": "ເບີຂອງທ່ານໄດ້ຖືກບລ໊ອກແລ້ວ !!"
+    "Otperror": "ເບີຂອງທ່ານໄດ້ຖືກບລ໊ອກແລ້ວ !!",
+    "500":"ມີບາງຢ່າງຜິດພາດ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ",
+    "loggin":{
+      "404":"ບໍ່ພົບຜູ້ໃຊ້ນີ້ ກະລຸນາລົງທະບຽນເພື່ອເຂົ້າສູ່ລະບົບ",
+      "401":"ເບີໂທ ຫຼື ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ",
+      "422":"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່"
+    },
+    "packageRegis":{
+      "422":"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່",
+      "200":"ທ່ານລົງທະບຽນນຳໃຊ້ແພັກເກັດສຳເລັດແລ້ວ",
+      "401":"ບໍ່ມີຂໍ້ມູນແພັກເກັດ"
+    },
+    "refill":{
+      "422":"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່",
+      "200":"ທ່ານຕື່ມມູນຄ່າໂທສຳເລັດແລ້ວ"
+    },
+    "transfer":{
+      "200":"ທ່ານໂອນເງິນສຳເລັດແລ້ວ"
+    }
   },
   "More": {
     "more": "ສະແດງທັງໝົດ"

@@ -7,11 +7,12 @@ import scrollBehavior from './router.scrollBehavior.js'
 const _eb53c02c = () => interopDefault(import('..\\pages\\activity\\index.vue' /* webpackChunkName: "pages/activity/index" */))
 const _111fda0b = () => interopDefault(import('..\\pages\\call-abroad\\index.vue' /* webpackChunkName: "pages/call-abroad/index" */))
 const _0f10b52a = () => interopDefault(import('..\\pages\\FindJobs\\index.vue' /* webpackChunkName: "pages/FindJobs/index" */))
-const _3166989a = () => interopDefault(import('..\\pages\\Games\\index.vue' /* webpackChunkName: "pages/Games/index" */))
 const _30cf1ff8 = () => interopDefault(import('..\\pages\\help\\index.vue' /* webpackChunkName: "pages/help/index" */))
-const _583b8ffe = () => interopDefault(import('..\\pages\\mypackage\\index.vue' /* webpackChunkName: "pages/mypackage/index" */))
 const _baac55b4 = () => interopDefault(import('..\\pages\\news\\index.vue' /* webpackChunkName: "pages/news/index" */))
 const _2b77874c = () => interopDefault(import('..\\pages\\packages\\index.vue' /* webpackChunkName: "pages/packages/index" */))
+const _2f038094 = () => interopDefault(import('..\\pages\\packages\\index\\index.vue' /* webpackChunkName: "pages/packages/index/index" */))
+const _7a671738 = () => interopDefault(import('..\\pages\\packages\\index\\postpaid.vue' /* webpackChunkName: "pages/packages/index/postpaid" */))
+const _33224532 = () => interopDefault(import('..\\pages\\packages\\index\\simnet.vue' /* webpackChunkName: "pages/packages/index/simnet" */))
 const _616eb57f = () => interopDefault(import('..\\pages\\refill.vue' /* webpackChunkName: "pages/refill" */))
 const _f2d97bba = () => interopDefault(import('..\\pages\\refill\\index.vue' /* webpackChunkName: "pages/refill/index" */))
 const _54b59ca4 = () => interopDefault(import('..\\pages\\refill\\refill-by-card.vue' /* webpackChunkName: "pages/refill/refill-by-card" */))
@@ -26,7 +27,6 @@ const _a2a2c6f0 = () => interopDefault(import('..\\pages\\new-number\\sim.vue' /
 const _7adc0efa = () => interopDefault(import('..\\pages\\new-number\\sim\\index.vue' /* webpackChunkName: "pages/new-number/sim/index" */))
 const _7949d472 = () => interopDefault(import('..\\pages\\new-number\\sim\\excusive.vue' /* webpackChunkName: "pages/new-number/sim/excusive" */))
 const _09fc2a1a = () => interopDefault(import('..\\pages\\tplus\\about-us.vue' /* webpackChunkName: "pages/tplus/about-us" */))
-const _361179bd = () => interopDefault(import('..\\pages\\tplus\\mynetwork.vue' /* webpackChunkName: "pages/tplus/mynetwork" */))
 const _0e722d86 = () => interopDefault(import('..\\pages\\activity\\_activity.vue' /* webpackChunkName: "pages/activity/_activity" */))
 const _56b2e272 = () => interopDefault(import('..\\pages\\FindJobs\\_apply.vue' /* webpackChunkName: "pages/FindJobs/_apply" */))
 const _59323fbe = () => interopDefault(import('..\\pages\\news\\_newsID.vue' /* webpackChunkName: "pages/news/_newsID" */))
@@ -34,6 +34,7 @@ const _29c0e604 = () => interopDefault(import('..\\pages\\packages\\_slug.vue' /
 const _562a0c99 = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages/index" */))
 const _26d2cc6e = () => interopDefault(import('..\\pages\\index\\index.vue' /* webpackChunkName: "pages/index/index" */))
 const _08412045 = () => interopDefault(import('..\\pages\\index\\postpaid.vue' /* webpackChunkName: "pages/index/postpaid" */))
+const _9bd5a502 = () => interopDefault(import('..\\pages\\index\\simnet.vue' /* webpackChunkName: "pages/index/simnet" */))
 
 const emptyFn = () => {}
 
@@ -59,17 +60,9 @@ export const routerOptions = {
     component: _0f10b52a,
     name: "FindJobs"
   }, {
-    path: "/Games",
-    component: _3166989a,
-    name: "Games"
-  }, {
     path: "/help",
     component: _30cf1ff8,
     name: "help"
-  }, {
-    path: "/mypackage",
-    component: _583b8ffe,
-    name: "mypackage"
   }, {
     path: "/news",
     component: _baac55b4,
@@ -77,7 +70,19 @@ export const routerOptions = {
   }, {
     path: "/packages",
     component: _2b77874c,
-    name: "packages"
+    children: [{
+      path: "",
+      component: _2f038094,
+      name: "packages-index"
+    }, {
+      path: "postpaid",
+      component: _7a671738,
+      name: "packages-index-postpaid"
+    }, {
+      path: "simnet",
+      component: _33224532,
+      name: "packages-index-simnet"
+    }]
   }, {
     path: "/refill",
     component: _616eb57f,
@@ -135,10 +140,6 @@ export const routerOptions = {
     component: _09fc2a1a,
     name: "tplus-about-us"
   }, {
-    path: "/tplus/mynetwork",
-    component: _361179bd,
-    name: "tplus-mynetwork"
-  }, {
     path: "/activity/:activity",
     component: _0e722d86,
     name: "activity-activity"
@@ -165,6 +166,10 @@ export const routerOptions = {
       path: "postpaid",
       component: _08412045,
       name: "index-postpaid"
+    }, {
+      path: "simnet",
+      component: _9bd5a502,
+      name: "index-simnet"
     }]
   }],
 

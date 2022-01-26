@@ -52,7 +52,7 @@ export default {
   data() {
     return {
       policy: false,
-      valid: true,
+      valid: false,
       btnSending: false,
       data: {
         tel: null,
@@ -91,7 +91,7 @@ export default {
         .then((res) => {
           if (res.status == 200) {
             this.$refs.form.reset()
-            this.success(this.$t('Notific.success'))
+            this.success(this.$t('Notific.transfer.200'))
           }
           this.btnSending = false
         })
@@ -99,9 +99,11 @@ export default {
           this.btnSending = false
           if (error.response.status == 422) {
             const obj = error.response.data.error.message
-            this.warning(obj)
-          } else {
-            this.error(this.$t('Notific.error') + ':' + error.response.data.error.message)
+            this.warning(this.$t('Notific.refill.422'))
+          } else if(error.response.status == 500){
+            this.error(this.$t('Notific.500'))
+          }else if(error.response.status == 401){
+            this.$router.push({name:'login-form-login'})
           }
         })
     },

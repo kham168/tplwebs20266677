@@ -29,7 +29,6 @@
                   <v-text-field
                     :label="$t('SimCard.buySIM.number')"
                     outlined
-                    dense
                     required
                     readonly
                     v-model="$route.query.number"
@@ -39,7 +38,6 @@
                   <v-text-field
                     :label="$t('SimCard.buySIM.name')"
                     outlined
-                    dense
                     required
                     :rules="[$validator.simpleValid($t('Validator.require'))]"
                     v-model="order.name"
@@ -155,7 +153,7 @@ export default {
 <style lang="scss" scoped>
 .sim-container {
   width: 100%;
-  height: 550px;
+  height: 580px;
   background-color: $gray-light;
   position: relative;
   .banner {

@@ -2,7 +2,7 @@
   <div id="Footer">
     <div class="footer-container">
       <div class="footer-content">
-        <div class="container">
+        <div class="mycontainer">
           <v-row>
             <v-col cols="12" lg="3" xl="3" md="3" sm="12">
               <div class="info-content">
@@ -12,11 +12,11 @@
                 <h3
                   v-if="$store.state.locale == 'la'"
                   class="my-2"
-                  style="color: #fff; font-weight: 300"
+                  style="color: #000; font-weight: 500"
                 >
                   {{ dataInfo.siteName }}
                 </h3>
-                <h3 v-else class="my-2" style="color: #fff; font-weight: 300">
+                <h3 v-else class="my-2" style="color: #000; font-weight: 500">
                   {{ tranInfo.siteName }}
                 </h3>
                 <div class="slogan">
@@ -25,18 +25,26 @@
                 <div class="follow-us">
                   <v-btn
                     icon
-                    class="follow"
+                    class="follow facebook"
                     href="https://www.facebook.com/TPLUSLAO"
                     target="blank"
                   >
                     <v-icon size="15">fab fa-facebook-f</v-icon>
                   </v-btn>
-                  <v-btn icon class="follow">
+                  <v-btn icon class="follow youtube">
                     <v-icon size="15">fab fa-youtube</v-icon>
                   </v-btn>
-                  <v-btn icon class="follow">
+                  <v-btn icon class="follow instargram">
                     <v-icon size="15">fab fa-instagram</v-icon>
                   </v-btn>
+                </div>
+                <h3>{{$t('Footer.tpus-queue')}}</h3>
+                <div class="content">
+                  <div class="image-qrcode">
+                    <a href="https://queue.tplus.la:7888/?" target="_blank">
+                       <v-img :src="require('@/assets/images/tplus-queue.jpeg')"></v-img>
+                    </a>
+                  </div>
                 </div>
               </div>
             </v-col>
@@ -121,36 +129,9 @@
               <div class="download-app">
                 <h3>{{ $t('Footer.download') }}</h3>
                 <div class="content">
-                  <a
-                    href="https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US"
-                    target="_blank"
-                    class="app-link"
-                  >
-                    <v-img
-                      :src="require('@/assets/images/google.svg')"
-                      alt="appstore"
-                    ></v-img>
-                  </a>
-                  <a
-                    href="https://apps.apple.com/ca/app/my-tplus/id1550710444"
-                    target="_blank"
-                    class="app-link"
-                  >
-                    <v-img
-                      :src="require('@/assets/images/appstore.svg')"
-                      alt="appstore"
-                    ></v-img>
-                  </a>
-                  <a
-                    href="https://appgallery.huawei.com/#/app/C103841599"
-                    target="_blank"
-                    class="app-link"
-                  >
-                    <v-img
-                      :src="require('@/assets/images/unnamed.svg')"
-                      alt="appstore"
-                    ></v-img>
-                  </a>
+                  <div class="image-qrcode">
+                    <v-img :src="require('@/assets/images/my-tplus.jpeg')"></v-img>
+                  </div>
                 </div>
               </div>
             </v-col>
@@ -234,7 +215,7 @@ export default {
 
   .footer-content {
     width: 90%;
-    padding: 2rem 3rem;
+    padding: 2rem 0;
 
     .info-content {
       text-align: center;
@@ -242,18 +223,48 @@ export default {
         margin: 0.5rem 0;
         h3 {
           font-size: 16px;
-          font-weight: 300;
-          color: $white;
+          font-weight: 500;
+          color: $black;
+        }
+      }
+
+       h3 {
+        font-size: 18px;
+        color: $black;
+        font-weight: 500;
+      }
+
+      .content {
+        padding: 10px 0;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .image-qrcode{
+          width: 80px;
+          height: 80px;
+          border-radius: 2px;
         }
       }
 
       .follow-us {
         width: 100%;
+        margin-bottom: 20px;
 
-        .follow {
-          background-color: $white;
+        .follow.facebook{
+          background-color: #1B9CFC;
           margin-right: 0.5rem;
-          color: $primary-color;
+          color: $white;
+        }
+        .follow.youtube{
+          background-color: #ff3838;
+          margin-right: 0.5rem;
+          color: $white;
+        }
+        .follow.instargram{
+          background-color: #262626;
+          margin-right: 0.5rem;
+          color: $white;
         }
       }
     }
@@ -264,8 +275,8 @@ export default {
 
       h3 {
         font-size: 18px;
-        color: $white;
-        font-weight: 300;
+        color: $black;
+        font-weight: 500;
       }
 
       .menu-item {
@@ -275,7 +286,7 @@ export default {
         margin: 0.5rem 0;
         span.link {
           font-size: 16px;
-          font-weight: 300;
+          font-weight: 500;
           transition: 0.3s ease;
           color: $black;
 
@@ -285,7 +296,7 @@ export default {
         }
         .item {
           font-size: 14px;
-          font-weight: 300;
+          font-weight: 500;
           transition: 0.3s ease;
           color: $black;
         }
@@ -302,22 +313,20 @@ export default {
 
       h3 {
         font-size: 18px;
-        color: $white;
-        font-weight: 300;
+        color: $black;
+        font-weight: 500;
       }
 
       .content {
+        padding: 10px 0;
+        width: 100%;
         display: flex;
-        flex-direction: column;
         justify-content: center;
-        align-content: center;
-        padding: 0.5rem 0;
-
-        .app-link {
-          width: 100px;
-          margin: 0.5rem 0;
-          overflow: hidden;
-          object-fit: cover;
+        align-items: center;
+        .image-qrcode{
+          width: 80px;
+          height: 80px;
+          border-radius: 2px;
         }
       }
     }

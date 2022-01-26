@@ -87,9 +87,9 @@
             color="white"
             v-on="on"
             v-bind="attrs"
-            class="mx-1"
+            class="pa-1"
           >
-            <img :src="require('@/assets/images/avatar.jpg')" alt="profile" />
+            <i style="font-size:30px" class="fas fa-user-circle"></i>
           </v-avatar>
         </template>
         <v-list shaped>

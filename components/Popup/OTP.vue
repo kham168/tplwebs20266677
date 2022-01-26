@@ -2,7 +2,12 @@
   <div>
     <div class="container">
       <!-- $store.state.OptPopup -->
-      <v-dialog v-model="$store.state.OptPopup" max-width="600px" persistent dialog-transition>
+      <v-dialog
+        v-model="$store.state.OptPopup"
+        max-width="600px"
+        persistent
+        dialog-transition
+      >
         <template>
           <div class="card-otp">
             <div class="card-header">
@@ -29,7 +34,12 @@
               <div id="timer"></div>
             </div>
             <div class="card-actions">
-              <v-btn @click.prevent="RefreshOTP" :disabled="DisableButton" outlined class="mx-3">
+              <v-btn
+                @click.prevent="RefreshOTP"
+                :disabled="DisableButton"
+                outlined
+                class="mx-3"
+              >
                 <i class="far fa-undo-alt"></i>
               </v-btn>
               <v-btn @click="SubmitOTP" :loading="btnLoading" color="success">{{
@@ -52,7 +62,7 @@ export default {
     return {
       dialog: true,
       btnLoading: false,
-      DisableButton:true,
+      DisableButton: true,
       data: {
         tel: null,
         otp: null,
@@ -69,6 +79,7 @@ export default {
       success: 'modal/setSuccess',
       warning: 'modal/setWarning',
       error: 'modal/setError',
+      CustomerLogin: 'user/LoginUser',
     }),
     handleOnComplete(value) {
       console.log('OTP completed: ', value)
@@ -82,20 +93,21 @@ export default {
       this.$refs.otpInput.clearInput()
     },
     CountDown() {
-    var sec = 60
-    if(this.Items != null){
-      var timer =  setInterval(() => {
-        if(sec <= 0){
-          clearInterval(timer)
-          document.getElementById('timer').innerHTML = "Click on button reset for get OTP code !!"
-          this.DisableButton = false;
-        }else{
-          document.getElementById('timer').innerHTML = sec
-          this.DisableButton = true;
-        }
-        sec -= 1
-      }, 1000)
-    }
+      var sec = 60
+      if (this.Items != null) {
+        var timer = setInterval(() => {
+          if (sec <= 0) {
+            clearInterval(timer)
+            document.getElementById('timer').innerHTML =
+              'Click on button reset for get OTP code !!'
+            this.DisableButton = false
+          } else {
+            document.getElementById('timer').innerHTML = sec
+            this.DisableButton = true
+          }
+          sec -= 1
+        }, 1000)
+      }
     },
     // submit
     SubmitOTP() {
@@ -107,7 +119,21 @@ export default {
             if (res) {
               this.success(this.$t('Notific.success'))
               this.$store.commit('SET_OTP_POPUP')
-              this.$router.push({ name: 'login-form-login' })
+
+              // loggin 
+              const data = {
+                phone: this.Items.tel,
+                password: this.Items.password
+              }
+              this.CustomerLogin(data)
+                .then(() => {
+                  this.success(this.$t('Notific.logged'))
+                  this.btnLoading = false
+                })
+                .catch(() => {
+                  this.btnLoading = false
+                  this.warning(this.$t('Notific.warning'))
+                })
             }
             this.btnLoading = false
           })
@@ -121,31 +147,34 @@ export default {
           })
       }
     },
-    RefreshOTP(){
-      if(this.data){
-          this.$store.dispatch('register/userRegister',this.Items).then((res)=>{
-            console.log(res);
-               if(res){
-                 this.success(this.$t('Notific.success'))
-                 this.$store.commit('SET_OTP_POPUP')
-                 this.CountDown();
-               }
-                this.btnLoading=false;
-          }).catch((error)=>{
-            this.btnLoading=false;
-            if(error.response.status == 400){
-               this.warning(this.$t('Notific.warning'))
-            }else if(error.response.status == 408){
-              this.DisableButton = true;
-              this.error(this.$t('Notific.Otperror'))
-              document.getElementById('timer').innerHTML = this.$t('Notific.Otperror')
+    RefreshOTP() {
+      if (this.data) {
+        this.$store
+          .dispatch('register/userRegister', this.Items)
+          .then((res) => {
+            console.log(res)
+            if (res) {
+              this.success(this.$t('Notific.success'))
+              this.$store.commit('SET_OTP_POPUP')
+              this.CountDown()
             }
-            else{
-             this.error(this.$t('Notific.error'))
+            this.btnLoading = false
+          })
+          .catch((error) => {
+            this.btnLoading = false
+            if (error.response.status == 400) {
+              this.warning(this.$t('Notific.warning'))
+            } else if (error.response.status == 408) {
+              this.DisableButton = true
+              this.error(this.$t('Notific.Otperror'))
+              document.getElementById('timer').innerHTML =
+                this.$t('Notific.Otperror')
+            } else {
+              this.error(this.$t('Notific.error'))
             }
           })
-        }
-    }
+      }
+    },
   },
 }
 </script>

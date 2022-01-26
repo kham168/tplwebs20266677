@@ -21,7 +21,7 @@
     >
     <PackagesSection v-if="$store.getters['user/isAuth'] == null"/>
       <div class="package-content" v-else>
-        <NormalSectionPackage :DataPackages="DataPackages"/>
+        <NormalSectionPackage/>
       </div>
     </section>
     <!-- end -->
@@ -150,7 +150,6 @@ export default {
             this.DataHome = data
             this.getPromotion();
             this.getActivity();
-            this.getPackages();
             this.topping={
               package:data.map(item =>item.priority)[0],
               activity:data.map(item =>item.priority)[1],
@@ -214,28 +213,6 @@ export default {
 
             this.DataPromotions = obj
     },
-    getPackages(){
-      const data = this.DataHome.find(item => item.packages).packages
-      var obj =[]
-      if(this.$store.getters.locale == 'en'){
-        for (const i in data) {
-           obj[i]={
-             title:data[i].en_name,
-             image:data[i].image,
-             slug:data[i].id
-           }
-        }
-      }else{
-       for (const i in data) {
-           obj[i]={
-             title:data[i].la_name,
-             image:data[i].image,
-             slug:data[i].id
-           }
-        }
-      }
-      this.DataPackages = obj;
-    }
   },
 }
 </script>
@@ -297,6 +274,11 @@ export default {
     justify-content: space-between;
     align-items: center;
     padding: 0;
+    .text-title{
+      font-size: 24px;
+      color: $black;
+      font-weight: 500;
+    }
   }
   .activity-content {
     width: 100%;
@@ -313,6 +295,13 @@ export default {
     justify-content: space-between;
     align-items: center;
     padding: 0;
+
+    .text-title{
+      font-size: 24px;
+      color: $black;
+      font-weight: 500;
+    }
+   
   }
   .activity-content {
     width: 100%;

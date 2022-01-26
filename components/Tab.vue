@@ -4,10 +4,8 @@
            centered
            v-model="tab"
        >
-        <v-tab v-for="(tab , i) in tabs" :key="i" >
-           <NuxtLink :to="({name:tab.to})">
+        <v-tab v-for="(tab , i) in tabs" :key="i" @click.prevent="isNextRoute(tab.to)">
                {{tab.text}}
-           </NuxtLink>
         </v-tab>
        </v-tabs> 
         <div class="content">
@@ -22,15 +20,18 @@ export default {
     props:['tabs'],
     data() {
         return {
-            tab:this.$route.name,
+            tab:null,
         };
     },
 
     mounted() {
+       
     },
 
     methods: {
-        
+       isNextRoute(to){
+         this.$router.push({name:to})
+       } 
     },
 };
 </script>
@@ -38,7 +39,7 @@ export default {
 <style lang="scss" scoped>
 .content{
     width: 100%;
-    padding: 1rem;
+    padding: 0;
 }
 
 .v-application a {

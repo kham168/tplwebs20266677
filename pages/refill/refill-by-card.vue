@@ -83,16 +83,18 @@ export default {
         })
         .then((res) => {
           if (res.status == 200) {
-            this.success(this.$t('Notific.success'));
+            this.success(this.$t('Notific.refill.200'));
             this.$refs.form.reset();
           }
           this.btnSending = false;
         }).catch((error)=>{
            this.btnSending = false;
            if(error.response.status == 422){
-             this.warning(this.$t('Notific.warning'));
-           }else{
-             this.error(this.$t('Notific.error'));
+             this.warning(this.$t('Notific.refill.422'));
+           }else if(error.response.status == 500){
+             this.error(this.$t('Notific.500'));
+           }else if(error.response.status == 401){
+             this.$router.push({name:'login-form-login'})
            }
         })
     },

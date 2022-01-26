@@ -17,11 +17,15 @@
         "subheader": [
           {
             "text": "Prepaid Package",
-            "mymenu": [{ "menu": "Recommended packages", "to": "packages" }]
+            "mymenu": [{ "menu": "Recommended packages", "to": "packages-index" }]
           },
           {
             "text": "Postpaid Package",
-            "mymenu": [{ "menu": "Recommended packages", "to": "packages" }]
+            "mymenu": [{ "menu": "Recommended packages", "to": "packages-index-postpaid" }]
+          },
+          {
+            "text": "Sim Net Package",
+            "mymenu": [{ "menu": "Sim net packages", "to": "packages-index-simnet" }]
           }
         ]
       },
@@ -89,7 +93,7 @@
       "icon": "fas fa-sim-card",
       "to": "new-number-sim"
     },
-    { "text": "Packages", "icon": "fas fa-gift", "to": "packages" },
+    { "text": "Packages", "icon": "fas fa-gift", "to": "packages-index" },
     {
       "text": "Play Games",
       "icon": "fas fa-gamepad-alt",
@@ -106,8 +110,46 @@
     "category":"Package Categories",
     "Tab": [
       { "text": "Prepaid Packages", "to": "index" },
-      { "text": "Postpaid Packages", "to": "index-postpaid" }
-    ]
+      { "text": "Postpaid Packages", "to": "index-postpaid" },
+      { "text": "Sim Net Packages", "to": "index-simnet" }
+    ],
+    "all-packages":{
+      "tab":[
+        {"text":"Prepaid Packages","to":"packages-index"},
+        {"text":"Postpaid Packages","to":"packages-index-postpaid"},
+        {"text":"Sim Net Packages","to":"packages-index-simnet"}
+      ],
+      "table":{
+        "search":"Search...",
+        "headers":[
+           {
+             "text":"No",
+             "value":"No",
+             "sortable":false
+           },
+           {
+            "text":"Package Name",
+            "value":"title",
+            "sortable":true
+          },
+          {
+            "text":"Date of Use",
+            "value":"day",
+            "sortable":true
+          },
+          {
+            "text":"Price (LAK)",
+            "value":"price",
+            "sortable":true
+          },
+          {
+            "text":"Register Package",
+            "value":"register",
+            "sortable":false
+          }
+        ]
+      }
+    }
   },
   "Login": {
     "title": "Welcome to TPLUS",
@@ -133,8 +175,8 @@
   },
   "Refill": {
     "tab": [
-      { "text": "Top up with cash card", "to": "refill-refill-by-card" },
-      { "text": "Money Transfer", "to": "refill-transfer" }
+      { "text": "Refill balance", "to": "refill-refill-by-card" },
+      { "text": "Transfer balance", "to": "refill-transfer" }
     ],
     "content": {
       "title": "Fill Amount",
@@ -152,6 +194,7 @@
   "Footer": {
     "slogan": "Teen People Like Us",
     "download": "Download apps",
+    "tpus-queue":"TPlus Queue Download",
     "policy": "Privacy Policy",
     "contact": "Contact us",
     "footerMenu": [
@@ -159,7 +202,7 @@
         "title": "Services",
         "menu": [
           { "text": "Refill balance", "to": "refill-refill-by-card" },
-          { "text": "Packages", "to": "packages" },
+          { "text": "Packages", "to": "packages-index" },
           { "text": "New Number", "to": "new-number-sim" },
           { "text": "International Service", "to": "call-abroad" }
         ]
@@ -187,7 +230,25 @@
     "logout": "You have successfully logged out",
     "preorderSucc": "Booking completed",
     "preorderErr": "Booking not completed",
-    "Otperror":"Your phone number is blocked!!"
+    "Otperror":"Your phone number is blocked!!",
+    "500":"An error occurred. Please try again",
+    "loggin":{
+      "404":"User not found please register account",
+      "401":"Phone or Password is is not correct",
+      "422":"Your phone number is invalid. please check again"
+    },
+    "packageRegis":{
+      "422":"Your phone number is invalid. please check again",
+      "200":"You have successfully registered the package.",
+      "401":"Data package not found"
+    },
+    "refill":{
+      "422":"Data is invalid. please check again",
+      "200":"You have successfully refill balance"
+    },
+    "transfer":{
+      "200":"You have successfully transfer balance"
+    }
   },
   "More": {
     "more": "Show all"

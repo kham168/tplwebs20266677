@@ -124,25 +124,25 @@ export default {
     }),
     async getPackage() {
       await this.$axios
-        .get(`packages/${this.$route.params.slug}`)
+        .get(`packages-slug/${this.$route.params.slug}`)
         .then((res) => {
-          if (res.status == 200) {
+          if (res) {
             const data = res.data.data
             if (this.$store.getters.locale == 'en') {
               this.aPackage = {
-                title: data.en_name,
-                price:data.en_name.split('/')[0],
-                capacity:data.en_name.split('/')[1],
-                date:data.en_name.split('/')[2],
-                image: data.image,
+                title: data.NewPackageTrans[0].name,
+                price:data.NewPackageTrans[0].name.split('/')[0],
+                capacity:data.NewPackageTrans[0].name.split('/')[1],
+                date:data.NewPackageTrans[0].name.split('/')[2],
+                image: data.NewPackageTrans[0].image,
                 code: data.code,
               }
             } else {
               this.aPackage = {
-                title: data.la_name,
-                price:data.la_name.split('/')[0],
-                capacity:data.la_name.split('/')[1],
-                date:data.la_name.split('/')[2],
+                title: data.name,
+                price:data.name.split('/')[0],
+                capacity:data.name.split('/')[1],
+                date:data.name.split('/')[2],
                 image: data.image,
                 code: data.code,
               }
@@ -155,6 +155,7 @@ export default {
           this.loading = false
           if (error.response.status == 401) {
             this.noData = true
+             this.error(this.$t('Notific.packageRegis.401'))
           }
         })
     },
@@ -169,7 +170,7 @@ export default {
         })
         .then((res) => {
           if (res.status == 200) {
-            this.success(this.$t('Notific.success'))
+            this.success(this.$t('Notific.packageRegis.200'))
             setTimeout(() => {
                 window.location.reload();
                 this.$router.back();
@@ -179,7 +180,11 @@ export default {
         })
         .catch((error) => {
           this.btnSending = false
-          this.error(error.response.data.error.message)
+          if(error.response.status == 422){
+             this.warning(this.$t('Notific.packageRegis.422'))
+          }else if(error.response.status == 500){
+             this.error(this.$t('Notific.500'))
+          }
         })
     },
   },

@@ -3,14 +3,15 @@
     <div class="mycontainer">
       <div class="title">
         <h3 class="text-title">{{ $t('Main.package.title') }}</h3>
-        <router-link :to="{ name: 'packages' }">
+        <router-link :to="{ name: 'packages-index' }">
           <span class="show-all"
             >{{ $t('More.more') }} <i class="far fa-angle-right"></i
           ></span>
         </router-link>
       </div>
-      <div class="banner-image-shape">
-        <v-img :src="require('@/assets/images/4g_tab.jpg')">
+       <Loading v-if="isLoading"/>
+      <div class="banner-image-shape" v-else>
+        <v-img :src="bg_image">
           <v-row>
               <v-col cols="12" sm="2" md="4" xl="4" lg="4"></v-col>
             <v-col cols="12" sm="10" md="8" xl="8" lg="8">
@@ -34,47 +35,20 @@
 import Packages from '../../components/Cards/Package.vue'
 import { Swiper, SwiperSlide } from 'vue-awesome-swiper'
 import 'swiper/css/swiper.css'
+import Loading from '@/components/Loading.vue'
 export default {
   name: 'Index',
   components: {
     Swiper,
     SwiperSlide,
-    Packages
+    Packages,
+    Loading
   },
   data() {
     return {
-        DataPackages:[
-            {
-            title:'aaaa',
-            image:'https://scontent.flpq1-1.fna.fbcdn.net/v/t39.30808-6/s960x960/272026250_4966771446677811_323861399053665582_n.jpg?_nc_cat=107&ccb=1-5&_nc_sid=8bfeb9&_nc_eui2=AeE_ZxQIkVS3bOOJ5CIHyUDbFoV4mcGVaF4WhXiZwZVoXp1al2o5zVNpGNosUzGeykZvL2h-SQWuxxsX8IclkhFE&_nc_ohc=o1XKHStTJssAX9JuPFy&tn=OjrKnrAfamZmPj2t&_nc_ht=scontent.flpq1-1.fna&oh=00_AT-bNsXrNXy1UACjzJ-M2CmENKhSbTaIg6m3sMiufX68xg&oe=61F166A3',
-            slug:'aaaa'
-            },
-             {
-            title:'aaaa',
-            image:'https://scontent.flpq1-1.fna.fbcdn.net/v/t39.30808-6/s960x960/272026250_4966771446677811_323861399053665582_n.jpg?_nc_cat=107&ccb=1-5&_nc_sid=8bfeb9&_nc_eui2=AeE_ZxQIkVS3bOOJ5CIHyUDbFoV4mcGVaF4WhXiZwZVoXp1al2o5zVNpGNosUzGeykZvL2h-SQWuxxsX8IclkhFE&_nc_ohc=o1XKHStTJssAX9JuPFy&tn=OjrKnrAfamZmPj2t&_nc_ht=scontent.flpq1-1.fna&oh=00_AT-bNsXrNXy1UACjzJ-M2CmENKhSbTaIg6m3sMiufX68xg&oe=61F166A3',
-            slug:'aaaa'
-            },
-             {
-            title:'aaaa',
-            image:'https://scontent.flpq1-1.fna.fbcdn.net/v/t39.30808-6/s960x960/272026250_4966771446677811_323861399053665582_n.jpg?_nc_cat=107&ccb=1-5&_nc_sid=8bfeb9&_nc_eui2=AeE_ZxQIkVS3bOOJ5CIHyUDbFoV4mcGVaF4WhXiZwZVoXp1al2o5zVNpGNosUzGeykZvL2h-SQWuxxsX8IclkhFE&_nc_ohc=o1XKHStTJssAX9JuPFy&tn=OjrKnrAfamZmPj2t&_nc_ht=scontent.flpq1-1.fna&oh=00_AT-bNsXrNXy1UACjzJ-M2CmENKhSbTaIg6m3sMiufX68xg&oe=61F166A3',
-            slug:'aaaa'
-            },
-             {
-            title:'aaaa',
-            image:'https://scontent.flpq1-1.fna.fbcdn.net/v/t39.30808-6/s960x960/272026250_4966771446677811_323861399053665582_n.jpg?_nc_cat=107&ccb=1-5&_nc_sid=8bfeb9&_nc_eui2=AeE_ZxQIkVS3bOOJ5CIHyUDbFoV4mcGVaF4WhXiZwZVoXp1al2o5zVNpGNosUzGeykZvL2h-SQWuxxsX8IclkhFE&_nc_ohc=o1XKHStTJssAX9JuPFy&tn=OjrKnrAfamZmPj2t&_nc_ht=scontent.flpq1-1.fna&oh=00_AT-bNsXrNXy1UACjzJ-M2CmENKhSbTaIg6m3sMiufX68xg&oe=61F166A3',
-            slug:'aaaa'
-            },
-             {
-            title:'aaaa',
-            image:'https://scontent.flpq1-1.fna.fbcdn.net/v/t39.30808-6/s960x960/272026250_4966771446677811_323861399053665582_n.jpg?_nc_cat=107&ccb=1-5&_nc_sid=8bfeb9&_nc_eui2=AeE_ZxQIkVS3bOOJ5CIHyUDbFoV4mcGVaF4WhXiZwZVoXp1al2o5zVNpGNosUzGeykZvL2h-SQWuxxsX8IclkhFE&_nc_ohc=o1XKHStTJssAX9JuPFy&tn=OjrKnrAfamZmPj2t&_nc_ht=scontent.flpq1-1.fna&oh=00_AT-bNsXrNXy1UACjzJ-M2CmENKhSbTaIg6m3sMiufX68xg&oe=61F166A3',
-            slug:'aaaa'
-            },
-             {
-            title:'aaaa',
-            image:'https://scontent.flpq1-1.fna.fbcdn.net/v/t39.30808-6/s960x960/272026250_4966771446677811_323861399053665582_n.jpg?_nc_cat=107&ccb=1-5&_nc_sid=8bfeb9&_nc_eui2=AeE_ZxQIkVS3bOOJ5CIHyUDbFoV4mcGVaF4WhXiZwZVoXp1al2o5zVNpGNosUzGeykZvL2h-SQWuxxsX8IclkhFE&_nc_ohc=o1XKHStTJssAX9JuPFy&tn=OjrKnrAfamZmPj2t&_nc_ht=scontent.flpq1-1.fna&oh=00_AT-bNsXrNXy1UACjzJ-M2CmENKhSbTaIg6m3sMiufX68xg&oe=61F166A3',
-            slug:'aaaa'
-            },
-        ],
+      isLoading:true,
+      bg_image:null,
+        DataPackages:[],
         swiperOption: {
            autoplay: {
             delay: 4500,
@@ -113,7 +87,48 @@ export default {
 
   mounted() {},
 
-  methods: {},
+  methods: {
+   async fethchDataPackages(){
+       this.isLoading = true;
+       await this.$axios.get('home').then((res)=>{
+         if(res.status == 200){
+           const data = res.data.data[0].packages[1].postpaid
+           this.bg_image = data.image
+           this.getPackages(data.NewPackages)
+         }
+         this.isLoading = false;
+       }).catch((error)=>{
+         this.isLoading = false;
+         console.log(error);
+       })
+    },
+     getPackages(data){
+      var obj =[]
+      if(this.$store.getters.locale == 'en'){
+        for (const i in data) {
+           obj[i]={
+             title:data[i].NewPackageTrans.find(item => item.name).name,
+             image:data[i].NewPackageTrans.find(item => item.image).image,
+             slug:data[i].NewPackageTrans.find(item => item.slug).slug
+           }
+        }
+      }else{
+       for (const i in data) {
+           obj[i]={
+             title:data[i].name,
+             image:data[i].image,
+             slug:data[i].slug
+           }
+        }
+      }
+      this.DataPackages = obj;
+    }
+  },
+
+  created() {
+    this.fethchDataPackages();
+  },
+  
 }
 </script>
 
