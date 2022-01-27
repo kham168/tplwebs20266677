@@ -17,10 +17,10 @@ export const NotificationModal = () => import('../..\\components\\Notification\\
 export const PopupOpenImage = () => import('../..\\components\\Popup\\Open-Image.vue' /* webpackChunkName: "components/popup-open-image" */).then(c => wrapFunctional(c.default || c))
 export const PopupOTP = () => import('../..\\components\\Popup\\OTP.vue' /* webpackChunkName: "components/popup-o-t-p" */).then(c => wrapFunctional(c.default || c))
 export const PopupSocialSharing = () => import('../..\\components\\Popup\\Social-sharing.vue' /* webpackChunkName: "components/popup-social-sharing" */).then(c => wrapFunctional(c.default || c))
+export const SIMSimcard = () => import('../..\\components\\SIM\\simcard.vue' /* webpackChunkName: "components/s-i-m-simcard" */).then(c => wrapFunctional(c.default || c))
 export const SectionsNormalSection = () => import('../..\\components\\Sections\\NormalSection.vue' /* webpackChunkName: "components/sections-normal-section" */).then(c => wrapFunctional(c.default || c))
 export const SectionsPackageSection = () => import('../..\\components\\Sections\\packageSection.vue' /* webpackChunkName: "components/sections-package-section" */).then(c => wrapFunctional(c.default || c))
 export const SectionsSimpleTable = () => import('../..\\components\\Sections\\simple-table.vue' /* webpackChunkName: "components/sections-simple-table" */).then(c => wrapFunctional(c.default || c))
-export const SIMSimcard = () => import('../..\\components\\SIM\\simcard.vue' /* webpackChunkName: "components/s-i-m-simcard" */).then(c => wrapFunctional(c.default || c))
 
 // nuxt/nuxt.js#8607
 function wrapFunctional(options) {

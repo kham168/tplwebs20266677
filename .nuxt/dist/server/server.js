@@ -49230,10 +49230,10 @@ __webpack_require__.d(components_namespaceObject, "NotificationModal", function(
 __webpack_require__.d(components_namespaceObject, "PopupOpenImage", function() { return PopupOpenImage; });
 __webpack_require__.d(components_namespaceObject, "PopupOTP", function() { return PopupOTP; });
 __webpack_require__.d(components_namespaceObject, "PopupSocialSharing", function() { return PopupSocialSharing; });
+__webpack_require__.d(components_namespaceObject, "SIMSimcard", function() { return SIMSimcard; });
 __webpack_require__.d(components_namespaceObject, "SectionsNormalSection", function() { return SectionsNormalSection; });
 __webpack_require__.d(components_namespaceObject, "SectionsPackageSection", function() { return SectionsPackageSection; });
 __webpack_require__.d(components_namespaceObject, "SectionsSimpleTable", function() { return SectionsSimpleTable; });
-__webpack_require__.d(components_namespaceObject, "SIMSimcard", function() { return SIMSimcard; });
 
 // EXTERNAL MODULE: ./node_modules/vue/dist/vue.runtime.common.js
 var vue_runtime_common = __webpack_require__(1);
@@ -49441,7 +49441,7 @@ async function setContext(app, context) {
   // If context not defined, create it
   if (!app.context) {
     app.context = {
-      isStatic: true,
+      isStatic: false,
       isDev: false,
       isHMR: false,
       app,
@@ -51178,10 +51178,6 @@ const layouts = {
 
     isFetching() {
       return this.nbFetching > 0;
-    },
-
-    isPreview() {
-      return Boolean(this.$options.previewData);
     }
 
   },
@@ -51429,10 +51425,10 @@ const NotificationModal = () => Promise.resolve(/* import() */).then(__webpack_r
 const PopupOpenImage = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 200)).then(c => wrapFunctional(c.default || c));
 const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 11).then(__webpack_require__.bind(null, 557)).then(c => wrapFunctional(c.default || c));
 const PopupSocialSharing = () => __webpack_require__.e(/* import() | components/popup-social-sharing */ 12).then(__webpack_require__.bind(null, 558)).then(c => wrapFunctional(c.default || c));
+const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 13).then(__webpack_require__.bind(null, 537)).then(c => wrapFunctional(c.default || c));
 const SectionsNormalSection = () => __webpack_require__.e(/* import() | components/sections-normal-section */ 14).then(__webpack_require__.bind(null, 608)).then(c => wrapFunctional(c.default || c));
 const SectionsPackageSection = () => __webpack_require__.e(/* import() | components/sections-package-section */ 15).then(__webpack_require__.bind(null, 607)).then(c => wrapFunctional(c.default || c));
-const SectionsSimpleTable = () => __webpack_require__.e(/* import() | components/sections-simple-table */ 16).then(__webpack_require__.bind(null, 520)).then(c => wrapFunctional(c.default || c));
-const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 13).then(__webpack_require__.bind(null, 537)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
+const SectionsSimpleTable = () => __webpack_require__.e(/* import() | components/sections-simple-table */ 16).then(__webpack_require__.bind(null, 520)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
 
 function wrapFunctional(options) {
   if (!options || !options.functional) {
