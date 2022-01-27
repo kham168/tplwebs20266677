@@ -3,7 +3,7 @@
     <v-app-bar fixed app flat class="hidden-sm-and-down">
       <!-- logo section -->
       <router-link to="/">
-        <v-avatar size="40" color="yellow" tile>
+        <v-avatar size="40" color="transparent" tile>
           <img :src="$store.getters.Logo" alt="logo" />
         </v-avatar>
       </router-link>

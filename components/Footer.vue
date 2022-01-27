@@ -6,7 +6,7 @@
           <v-row>
             <v-col cols="12" lg="3" xl="3" md="3" sm="12">
               <div class="info-content">
-                <v-avatar size="45" color="red" tile>
+                <v-avatar size="45" color="transparent" tile>
                   <img :src="dataInfo.websiteLogo" alt="logo-footer" />
                 </v-avatar>
                 <h3

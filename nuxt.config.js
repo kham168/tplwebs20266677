@@ -4,8 +4,8 @@ export default {
   target:"server",
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
-    titleTemplate: '%s - tplus-nuxt-project',
-    title: 'tplus-nuxt-project',
+    titleTemplate: '%s  ',
+    title: 'tplus laos',
     htmlAttrs: {
       lang: 'en'
     },
@@ -16,7 +16,7 @@ export default {
       { name: 'format-detection', content: 'telephone=no' }
     ],
     link: [
-      { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }
+      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' }
     ]
   },
   // Global CSS: https://go.nuxtjs.dev/config-css
