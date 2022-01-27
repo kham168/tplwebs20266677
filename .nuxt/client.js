@@ -48,6 +48,7 @@ if ($config._app) {
   __webpack_public_path__ = urlJoin($config._app.cdnURL, $config._app.assetsPath)
 }
 
+<<<<<<< HEAD
 Object.assign(Vue.config, {"silent":false,"performance":true})
 
 const logs = NUXT.logs || []
@@ -108,6 +109,9 @@ if (!Vue.config.$nuxt) {
   Vue.config.$nuxt = {}
 }
 Vue.config.$nuxt.$nuxt = true
+=======
+Object.assign(Vue.config, {"silent":true,"performance":false})
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
 
 const errorHandler = Vue.config.errorHandler || console.error
 
@@ -590,9 +594,12 @@ function fixPrepatch (to, ___) {
     }
 
     checkForErrors(this)
+<<<<<<< HEAD
 
     // Hot reloading
     setTimeout(() => hotReloadAPI(this), 100)
+=======
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   })
 }
 
@@ -613,6 +620,7 @@ function nuxtReady (_app) {
   })
 }
 
+<<<<<<< HEAD
 const noopData = () => { return {} }
 const noopFetch = () => {}
 
@@ -724,6 +732,8 @@ function addHotReload ($component, depth) {
   }
 }
 
+=======
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
 async function mountApp (__app) {
   // Set global variables
   app = __app.app
@@ -753,9 +763,12 @@ async function mountApp (__app) {
     Vue.nextTick(() => {
       // Call window.{{globals.readyCallback}} callbacks
       nuxtReady(_app)
+<<<<<<< HEAD
 
       // Enable hot reloading
       hotReloadAPI(_app)
+=======
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
     })
   }
 

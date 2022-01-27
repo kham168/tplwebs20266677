@@ -13,6 +13,7 @@ import { createStore } from './store.js'
 
 /* Plugins */
 
+<<<<<<< HEAD
 import nuxt_plugin_plugin_69ad3040 from 'nuxt_plugin_plugin_69ad3040' // Source: .\\components\\plugin.js (mode: 'all')
 import nuxt_plugin_plugin_2e2273b4 from 'nuxt_plugin_plugin_2e2273b4' // Source: .\\vuetify\\plugin.js (mode: 'all')
 import nuxt_plugin_nuxtsocketio_5a22225f from 'nuxt_plugin_nuxtsocketio_5a22225f' // Source: .\\nuxt-socket-io.js (mode: 'all')
@@ -20,6 +21,15 @@ import nuxt_plugin_vuesocialsharingplugin_2205a048 from 'nuxt_plugin_vuesocialsh
 import nuxt_plugin_cookieuniversalnuxt_b3c503ea from 'nuxt_plugin_cookieuniversalnuxt_b3c503ea' // Source: .\\cookie-universal-nuxt.js (mode: 'all')
 import nuxt_plugin_axios_a409f73a from 'nuxt_plugin_axios_a409f73a' // Source: .\\axios.js (mode: 'all')
 import nuxt_plugin_moment_20111995 from 'nuxt_plugin_moment_20111995' // Source: .\\moment.js (mode: 'all')
+=======
+import nuxt_plugin_plugin_5ccd42f2 from 'nuxt_plugin_plugin_5ccd42f2' // Source: .\\components\\plugin.js (mode: 'all')
+import nuxt_plugin_plugin_163ea37c from 'nuxt_plugin_plugin_163ea37c' // Source: .\\vuetify\\plugin.js (mode: 'all')
+import nuxt_plugin_nuxtsocketio_20e05ced from 'nuxt_plugin_nuxtsocketio_20e05ced' // Source: .\\nuxt-socket-io.js (mode: 'all')
+import nuxt_plugin_vuesocialsharingplugin_acff1ee4 from 'nuxt_plugin_vuesocialsharingplugin_acff1ee4' // Source: .\\vue-social-sharing-plugin.js (mode: 'all')
+import nuxt_plugin_cookieuniversalnuxt_10b0e7bd from 'nuxt_plugin_cookieuniversalnuxt_10b0e7bd' // Source: .\\cookie-universal-nuxt.js (mode: 'all')
+import nuxt_plugin_axios_37a7dbd6 from 'nuxt_plugin_axios_37a7dbd6' // Source: .\\axios.js (mode: 'all')
+import nuxt_plugin_moment_9ffc7bba from 'nuxt_plugin_moment_9ffc7bba' // Source: .\\moment.js (mode: 'all')
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
 import nuxt_plugin_vuei18n_9dc1c90a from 'nuxt_plugin_vuei18n_9dc1c90a' // Source: ..\\plugins\\vue-i18n (mode: 'all')
 import nuxt_plugin_validate_c33f42e8 from 'nuxt_plugin_validate_c33f42e8' // Source: ..\\plugins\\validate (mode: 'all')
 import nuxt_plugin_vueotpinput_3c17012a from 'nuxt_plugin_vueotpinput_3c17012a' // Source: ..\\plugins\\vue-otp-input (mode: 'all')
@@ -92,7 +102,11 @@ async function createApp(ssrContext, config = {}) {
   // here we inject the router and store to all child components,
   // making them available everywhere as `this.$router` and `this.$store`.
   const app = {
+<<<<<<< HEAD
     head: {"titleTemplate":"%s  ","title":"tplus laos","htmlAttrs":{"lang":"en"},"meta":[{"charset":"utf-8"},{"name":"viewport","content":"width=device-width, initial-scale=1"},{"hid":"description","name":"description","content":""},{"name":"format-detection","content":"telephone=no"}],"link":[{"rel":"icon","type":"image\u002Fx-icon","href":"\u002FWhite-tplus-logo.png"},{"rel":"stylesheet","type":"text\u002Fcss","href":"https:\u002F\u002Ffonts.googleapis.com\u002Fcss?family=Roboto:100,300,400,500,700,900&display=swap"},{"rel":"stylesheet","type":"text\u002Fcss","href":"https:\u002F\u002Fcdn.jsdelivr.net\u002Fnpm\u002F@mdi\u002Ffont@latest\u002Fcss\u002Fmaterialdesignicons.min.css"}],"style":[],"script":[]},
+=======
+    head: {"titleTemplate":"%s - tplus-nuxt-project","title":"tplus-nuxt-project","htmlAttrs":{"lang":"en"},"meta":[{"charset":"utf-8"},{"name":"viewport","content":"width=device-width, initial-scale=1"},{"hid":"description","name":"description","content":""},{"name":"format-detection","content":"telephone=no"}],"link":[{"rel":"icon","type":"image\u002Fx-icon","href":"\u002Ffavicon.ico"},{"rel":"stylesheet","type":"text\u002Fcss","href":"https:\u002F\u002Ffonts.googleapis.com\u002Fcss?family=Roboto:100,300,400,500,700,900&display=swap"},{"rel":"stylesheet","type":"text\u002Fcss","href":"https:\u002F\u002Fcdn.jsdelivr.net\u002Fnpm\u002F@mdi\u002Ffont@latest\u002Fcss\u002Fmaterialdesignicons.min.css"}],"style":[],"script":[]},
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
 
     store,
     router,
@@ -221,6 +235,7 @@ async function createApp(ssrContext, config = {}) {
   }
   // Plugin execution
 
+<<<<<<< HEAD
   if (typeof nuxt_plugin_plugin_69ad3040 === 'function') {
     await nuxt_plugin_plugin_69ad3040(app.context, inject)
   }
@@ -247,6 +262,34 @@ async function createApp(ssrContext, config = {}) {
 
   if (typeof nuxt_plugin_moment_20111995 === 'function') {
     await nuxt_plugin_moment_20111995(app.context, inject)
+=======
+  if (typeof nuxt_plugin_plugin_5ccd42f2 === 'function') {
+    await nuxt_plugin_plugin_5ccd42f2(app.context, inject)
+  }
+
+  if (typeof nuxt_plugin_plugin_163ea37c === 'function') {
+    await nuxt_plugin_plugin_163ea37c(app.context, inject)
+  }
+
+  if (typeof nuxt_plugin_nuxtsocketio_20e05ced === 'function') {
+    await nuxt_plugin_nuxtsocketio_20e05ced(app.context, inject)
+  }
+
+  if (typeof nuxt_plugin_vuesocialsharingplugin_acff1ee4 === 'function') {
+    await nuxt_plugin_vuesocialsharingplugin_acff1ee4(app.context, inject)
+  }
+
+  if (typeof nuxt_plugin_cookieuniversalnuxt_10b0e7bd === 'function') {
+    await nuxt_plugin_cookieuniversalnuxt_10b0e7bd(app.context, inject)
+  }
+
+  if (typeof nuxt_plugin_axios_37a7dbd6 === 'function') {
+    await nuxt_plugin_axios_37a7dbd6(app.context, inject)
+  }
+
+  if (typeof nuxt_plugin_moment_9ffc7bba === 'function') {
+    await nuxt_plugin_moment_9ffc7bba(app.context, inject)
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   }
 
   if (typeof nuxt_plugin_vuei18n_9dc1c90a === 'function') {

@@ -11,8 +11,11 @@
         <NuxtLink v-else class="error-link" to="/">Back to the home page</NuxtLink>
       </p>
 
+<<<<<<< HEAD
       <p class="description" v-else>An error occurred while rendering the page. Check developer tools console for details.</p>
 
+=======
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
       <div class="logo">
         <a href="https://nuxtjs.org" target="_blank" rel="noopener">Nuxt</a>
       </div>

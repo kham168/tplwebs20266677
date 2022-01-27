@@ -1,4 +1,26 @@
 /*!
+<<<<<<< HEAD
+=======
+  * vue-router v3.5.3
+  * (c) 2021 Evan You
+  * @license MIT
+  */
+
+/*!
+ * Vue.js v2.6.14
+ * (c) 2014-2021 Evan You
+ * Released under the MIT License.
+ */
+
+/*!
+ * vuex v3.6.2
+ * (c) 2021 Evan You
+ * @license MIT
+ */
+
+
+/*!
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
  * The buffer module from node.js, for the browser.
  *
  * @author   Feross Aboukhadijeh <http://feross.org>
@@ -65,6 +87,7 @@ and limitations under the License.
 //! moment.js
 
 //! version : 0.5.34
+<<<<<<< HEAD
 
 
 /*!
@@ -84,3 +107,5 @@ and limitations under the License.
  * (c) 2021 Evan You
  * @license MIT
  */
+=======
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796

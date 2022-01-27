@@ -12,10 +12,13 @@ let store = {};
 
   // If store is an exported method = classic mode (deprecated)
 
+<<<<<<< HEAD
   if (typeof store === 'function') {
     return console.warn('Classic mode for store/ is deprecated and will be removed in Nuxt 3.')
   }
 
+=======
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   // Enforce store modules
   store.modules = store.modules || {}
 
@@ -24,6 +27,7 @@ let store = {};
   resolveStoreModules(require('..\\store\\modal\\index.js'), 'modal/index.js')
 
   // If the environment supports hot reloading...
+<<<<<<< HEAD
 
   if (process.client && module.hot) {
     // Whenever any Vuex module is updated...
@@ -39,6 +43,8 @@ let store = {};
       window.$nuxt.$store.hotUpdate(store)
     })
   }
+=======
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
 })()
 
 // createStore

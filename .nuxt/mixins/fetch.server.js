@@ -26,10 +26,13 @@ async function serverPrefetch() {
 
   // Add to ssrContext for window.__NUXT__.fetch
 
+<<<<<<< HEAD
   if (this.$ssrContext.nuxt.fetch[this._fetchKey] !== undefined) {
     console.warn(`Duplicate fetch key detected (${this._fetchKey}). This may lead to unexpected results.`)
   }
 
+=======
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   this.$ssrContext.nuxt.fetch[this._fetchKey] =
     this.$fetchState.error ? { _error: this.$fetchState.error } : purifyData(this._data)
 }

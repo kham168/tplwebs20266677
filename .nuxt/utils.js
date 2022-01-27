@@ -193,7 +193,11 @@ export async function setContext (app, context) {
   if (!app.context) {
     app.context = {
       isStatic: process.static,
+<<<<<<< HEAD
       isDev: true,
+=======
+      isDev: false,
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
       isHMR: false,
       app,
       store: app.store,
@@ -279,7 +283,11 @@ export async function setContext (app, context) {
   app.context.next = context.next
   app.context._redirected = false
   app.context._errored = false
+<<<<<<< HEAD
   app.context.isHMR = Boolean(context.isHMR)
+=======
+  app.context.isHMR = false
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   app.context.params = app.context.route.params || {}
   app.context.query = app.context.route.query || {}
 }
@@ -297,9 +305,12 @@ export function middlewareSeries (promises, appContext) {
 export function promisify (fn, context) {
   let promise
   if (fn.length === 2) {
+<<<<<<< HEAD
       console.warn('Callback-based asyncData, fetch or middleware calls are deprecated. ' +
         'Please switch to promises or async/await syntax')
 
+=======
+>>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
     // fn(context, callback)
     promise = new Promise((resolve) => {
       fn(context, function (err, data) {
