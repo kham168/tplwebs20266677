@@ -4,10 +4,6 @@ import { decode, parsePath, withoutBase, withoutTrailingSlash, normalizeURL } fr
 import { getMatchedComponentsInstances, getChildrenComponentInstancesUsingFetch, promisify, globalHandleError, urlJoin, sanitizeComponent } from './utils'
 import NuxtError from '..\\layouts\\error.vue'
 import NuxtLoading from './components/nuxt-loading.vue'
-<<<<<<< HEAD
-import NuxtBuildIndicator from './components/nuxt-build-indicator'
-=======
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
 
 import '..\\layouts\\css\\app.css'
 
@@ -15,11 +11,6 @@ import '..\\layouts\\fontawesome-pro-5.12.0\\css\\all.min.css'
 
 import '..\\assets\\scss\\main.scss'
 
-<<<<<<< HEAD
-import '..\\node_modules\\vuetify\\dist\\vuetify.css'
-
-=======
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
 import _6f6c098b from '..\\layouts\\default.vue'
 import _2d2495d5 from '..\\layouts\\home.vue'
 import _f7662442 from '..\\layouts\\public.vue'
@@ -59,11 +50,7 @@ export default {
       }
     }, [
       loadingEl,
-<<<<<<< HEAD
-      h(NuxtBuildIndicator),
-=======
 
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
       transitionEl
     ])
   },
@@ -114,6 +101,10 @@ export default {
 
     isFetching () {
       return this.nbFetching > 0
+    },
+
+    isPreview () {
+      return Boolean(this.$options.previewData)
     },
   },
 
@@ -199,13 +190,6 @@ export default {
     },
 
     setLayout (layout) {
-<<<<<<< HEAD
-      if(layout && typeof layout !== 'string') {
-        throw new Error('[nuxt] Avoid using non-string value as layout property.')
-      }
-
-=======
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
       if (!layout || !layouts['_' + layout]) {
         layout = 'default'
       }

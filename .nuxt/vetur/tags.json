@@ -2,24 +2,12 @@
   "IoSocketStatus": {
     "description": "Auto imported from node_modules/nuxt-socket-io/lib/components/SocketStatus.js"
   },
-<<<<<<< HEAD
-=======
-  "Carousel": {
-    "description": "Auto imported from components/Carousel.vue"
-  },
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   "DataEmpty": {
     "description": "Auto imported from components/DataEmpty.vue"
   },
   "Footer": {
     "description": "Auto imported from components/Footer.vue"
   },
-<<<<<<< HEAD
-=======
-  "HomeNav": {
-    "description": "Auto imported from components/homeNav.vue"
-  },
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   "Loading": {
     "description": "Auto imported from components/Loading.vue"
   },
@@ -41,12 +29,6 @@
   "CardsCardMenu": {
     "description": "Auto imported from components/Cards/CardMenu.vue"
   },
-<<<<<<< HEAD
-=======
-  "CardsGame": {
-    "description": "Auto imported from components/Cards/Game.vue"
-  },
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   "CardsJob": {
     "description": "Auto imported from components/Cards/job.vue"
   },
@@ -56,12 +38,6 @@
   "CardsPackage": {
     "description": "Auto imported from components/Cards/Package.vue"
   },
-<<<<<<< HEAD
-=======
-  "CardsSIMCard": {
-    "description": "Auto imported from components/Cards/SIMCard.vue"
-  },
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   "ChatButtonChat": {
     "description": "Auto imported from components/Chat/buttonChat.vue"
   },
@@ -80,7 +56,6 @@
   "PopupSocialSharing": {
     "description": "Auto imported from components/Popup/Social-sharing.vue"
   },
-<<<<<<< HEAD
   "SectionsNormalSection": {
     "description": "Auto imported from components/Sections/NormalSection.vue"
   },
@@ -90,8 +65,6 @@
   "SectionsSimpleTable": {
     "description": "Auto imported from components/Sections/simple-table.vue"
   },
-=======
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   "SIMSimcard": {
     "description": "Auto imported from components/SIM/simcard.vue"
   }

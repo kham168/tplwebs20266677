@@ -4,68 +4,37 @@ import { normalizeURL, decode } from 'ufo'
 import { interopDefault } from './utils'
 import scrollBehavior from './router.scrollBehavior.js'
 
-<<<<<<< HEAD
-const _eb53c02c = () => interopDefault(import('..\\pages\\activity\\index.vue' /* webpackChunkName: "pages/activity/index" */))
-const _111fda0b = () => interopDefault(import('..\\pages\\call-abroad\\index.vue' /* webpackChunkName: "pages/call-abroad/index" */))
-const _0f10b52a = () => interopDefault(import('..\\pages\\FindJobs\\index.vue' /* webpackChunkName: "pages/FindJobs/index" */))
-const _30cf1ff8 = () => interopDefault(import('..\\pages\\help\\index.vue' /* webpackChunkName: "pages/help/index" */))
-const _baac55b4 = () => interopDefault(import('..\\pages\\news\\index.vue' /* webpackChunkName: "pages/news/index" */))
-const _2b77874c = () => interopDefault(import('..\\pages\\packages\\index.vue' /* webpackChunkName: "pages/packages/index" */))
-const _2f038094 = () => interopDefault(import('..\\pages\\packages\\index\\index.vue' /* webpackChunkName: "pages/packages/index/index" */))
-const _7a671738 = () => interopDefault(import('..\\pages\\packages\\index\\postpaid.vue' /* webpackChunkName: "pages/packages/index/postpaid" */))
-const _33224532 = () => interopDefault(import('..\\pages\\packages\\index\\simnet.vue' /* webpackChunkName: "pages/packages/index/simnet" */))
-const _616eb57f = () => interopDefault(import('..\\pages\\refill.vue' /* webpackChunkName: "pages/refill" */))
-const _f2d97bba = () => interopDefault(import('..\\pages\\refill\\index.vue' /* webpackChunkName: "pages/refill/index" */))
-const _54b59ca4 = () => interopDefault(import('..\\pages\\refill\\refill-by-card.vue' /* webpackChunkName: "pages/refill/refill-by-card" */))
-const _1a1116aa = () => interopDefault(import('..\\pages\\refill\\transfer.vue' /* webpackChunkName: "pages/refill/transfer" */))
-const _f543591e = () => interopDefault(import('..\\pages\\search\\index.vue' /* webpackChunkName: "pages/search/index" */))
-const _12cd6779 = () => interopDefault(import('..\\pages\\login-form\\forgetpassword.vue' /* webpackChunkName: "pages/login-form/forgetpassword" */))
-const _0e9e57f0 = () => interopDefault(import('..\\pages\\login-form\\login.vue' /* webpackChunkName: "pages/login-form/login" */))
-const _280367d4 = () => interopDefault(import('..\\pages\\login-form\\register.vue' /* webpackChunkName: "pages/login-form/register" */))
-const _2a7c43ee = () => interopDefault(import('..\\pages\\login-form\\resetpassword.vue' /* webpackChunkName: "pages/login-form/resetpassword" */))
-const _a325b87e = () => interopDefault(import('..\\pages\\new-number\\buy-sim.vue' /* webpackChunkName: "pages/new-number/buy-sim" */))
-const _a2a2c6f0 = () => interopDefault(import('..\\pages\\new-number\\sim.vue' /* webpackChunkName: "pages/new-number/sim" */))
-const _7adc0efa = () => interopDefault(import('..\\pages\\new-number\\sim\\index.vue' /* webpackChunkName: "pages/new-number/sim/index" */))
-const _7949d472 = () => interopDefault(import('..\\pages\\new-number\\sim\\excusive.vue' /* webpackChunkName: "pages/new-number/sim/excusive" */))
-const _09fc2a1a = () => interopDefault(import('..\\pages\\tplus\\about-us.vue' /* webpackChunkName: "pages/tplus/about-us" */))
-const _0e722d86 = () => interopDefault(import('..\\pages\\activity\\_activity.vue' /* webpackChunkName: "pages/activity/_activity" */))
-const _56b2e272 = () => interopDefault(import('..\\pages\\FindJobs\\_apply.vue' /* webpackChunkName: "pages/FindJobs/_apply" */))
-const _59323fbe = () => interopDefault(import('..\\pages\\news\\_newsID.vue' /* webpackChunkName: "pages/news/_newsID" */))
-const _29c0e604 = () => interopDefault(import('..\\pages\\packages\\_slug.vue' /* webpackChunkName: "pages/packages/_slug" */))
-const _562a0c99 = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages/index" */))
-const _26d2cc6e = () => interopDefault(import('..\\pages\\index\\index.vue' /* webpackChunkName: "pages/index/index" */))
-const _08412045 = () => interopDefault(import('..\\pages\\index\\postpaid.vue' /* webpackChunkName: "pages/index/postpaid" */))
-const _9bd5a502 = () => interopDefault(import('..\\pages\\index\\simnet.vue' /* webpackChunkName: "pages/index/simnet" */))
-=======
-const _51a212d8 = () => interopDefault(import('..\\pages\\Activity\\index.vue' /* webpackChunkName: "pages/Activity/index" */))
-const _b0d841fe = () => interopDefault(import('..\\pages\\call-abroad\\index.vue' /* webpackChunkName: "pages/call-abroad/index" */))
-const _1135c3f4 = () => interopDefault(import('..\\pages\\FindJobs\\index.vue' /* webpackChunkName: "pages/FindJobs/index" */))
-const _c6b1e3e0 = () => interopDefault(import('..\\pages\\Games\\index.vue' /* webpackChunkName: "pages/Games/index" */))
-const _2221dba2 = () => interopDefault(import('..\\pages\\Help\\index.vue' /* webpackChunkName: "pages/Help/index" */))
-const _165f0277 = () => interopDefault(import('..\\pages\\mypackage\\index.vue' /* webpackChunkName: "pages/mypackage/index" */))
-const _d806de60 = () => interopDefault(import('..\\pages\\News\\index.vue' /* webpackChunkName: "pages/News/index" */))
-const _2d9c9616 = () => interopDefault(import('..\\pages\\packages\\index.vue' /* webpackChunkName: "pages/packages/index" */))
-const _e48c0916 = () => interopDefault(import('..\\pages\\refill.vue' /* webpackChunkName: "pages/refill" */))
-const _f93d0926 = () => interopDefault(import('..\\pages\\refill\\index.vue' /* webpackChunkName: "pages/refill/index" */))
-const _5801cba4 = () => interopDefault(import('..\\pages\\refill\\refill-by-card.vue' /* webpackChunkName: "pages/refill/refill-by-card" */))
-const _5c8de120 = () => interopDefault(import('..\\pages\\refill\\transfer.vue' /* webpackChunkName: "pages/refill/transfer" */))
-const _6cf0cc9b = () => interopDefault(import('..\\pages\\Search\\index.vue' /* webpackChunkName: "pages/Search/index" */))
-const _fe7fd322 = () => interopDefault(import('..\\pages\\login-form\\forgetpassword.vue' /* webpackChunkName: "pages/login-form/forgetpassword" */))
-const _05cd5852 = () => interopDefault(import('..\\pages\\login-form\\login.vue' /* webpackChunkName: "pages/login-form/login" */))
-const _1cebf16c = () => interopDefault(import('..\\pages\\login-form\\register.vue' /* webpackChunkName: "pages/login-form/register" */))
-const _40e27853 = () => interopDefault(import('..\\pages\\login-form\\resetpassword.vue' /* webpackChunkName: "pages/login-form/resetpassword" */))
-const _330c84ea = () => interopDefault(import('..\\pages\\new-number\\buy-sim.vue' /* webpackChunkName: "pages/new-number/buy-sim" */))
-const _9e58a95c = () => interopDefault(import('..\\pages\\new-number\\sim.vue' /* webpackChunkName: "pages/new-number/sim" */))
-const _058eae20 = () => interopDefault(import('..\\pages\\new-number\\sim\\index.vue' /* webpackChunkName: "pages/new-number/sim/index" */))
-const _612b2288 = () => interopDefault(import('..\\pages\\new-number\\sim\\excusive.vue' /* webpackChunkName: "pages/new-number/sim/excusive" */))
-const _1b0b01dd = () => interopDefault(import('..\\pages\\Tplus\\About-Us.vue' /* webpackChunkName: "pages/Tplus/About-Us" */))
-const _f7590f5a = () => interopDefault(import('..\\pages\\Tplus\\mynetwork.vue' /* webpackChunkName: "pages/Tplus/mynetwork" */))
-const _004b9f30 = () => interopDefault(import('..\\pages\\Activity\\_activity.vue' /* webpackChunkName: "pages/Activity/_activity" */))
-const _1723593d = () => interopDefault(import('..\\pages\\FindJobs\\_apply.vue' /* webpackChunkName: "pages/FindJobs/_apply" */))
-const _8a0d4d6a = () => interopDefault(import('..\\pages\\News\\_newsID.vue' /* webpackChunkName: "pages/News/_newsID" */))
-const _2be5f4ce = () => interopDefault(import('..\\pages\\packages\\_slug.vue' /* webpackChunkName: "pages/packages/_slug" */))
-const _05032fe3 = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages/index" */))
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
+const _2951fb56 = () => interopDefault(import('..\\pages\\activity\\index.vue' /* webpackChunkName: "pages/activity/index" */))
+const _770c5bc0 = () => interopDefault(import('..\\pages\\call-abroad\\index.vue' /* webpackChunkName: "pages/call-abroad/index" */))
+const _70119795 = () => interopDefault(import('..\\pages\\FindJobs\\index.vue' /* webpackChunkName: "pages/FindJobs/index" */))
+const _27dfefe3 = () => interopDefault(import('..\\pages\\help\\index.vue' /* webpackChunkName: "pages/help/index" */))
+const _cc8ab5de = () => interopDefault(import('..\\pages\\news\\index.vue' /* webpackChunkName: "pages/news/index" */))
+const _e70f2c92 = () => interopDefault(import('..\\pages\\packages\\index.vue' /* webpackChunkName: "pages/packages/index" */))
+const _c78e422a = () => interopDefault(import('..\\pages\\packages\\index\\index.vue' /* webpackChunkName: "pages/packages/index/index" */))
+const _8667a03a = () => interopDefault(import('..\\pages\\packages\\index\\postpaid.vue' /* webpackChunkName: "pages/packages/index/postpaid" */))
+const _1288e6c6 = () => interopDefault(import('..\\pages\\packages\\index\\simnet.vue' /* webpackChunkName: "pages/packages/index/simnet" */))
+const _60705eb4 = () => interopDefault(import('..\\pages\\refill.vue' /* webpackChunkName: "pages/refill" */))
+const _06a07964 = () => interopDefault(import('..\\pages\\refill\\index.vue' /* webpackChunkName: "pages/refill/index" */))
+const _ed405e3a = () => interopDefault(import('..\\pages\\refill\\refill-by-card.vue' /* webpackChunkName: "pages/refill/refill-by-card" */))
+const _4da6fcc2 = () => interopDefault(import('..\\pages\\refill\\transfer.vue' /* webpackChunkName: "pages/refill/transfer" */))
+const _090a56c8 = () => interopDefault(import('..\\pages\\search\\index.vue' /* webpackChunkName: "pages/search/index" */))
+const _1d0b642e = () => interopDefault(import('..\\pages\\login-form\\forgetpassword.vue' /* webpackChunkName: "pages/login-form/forgetpassword" */))
+const _1d02c7b3 = () => interopDefault(import('..\\pages\\login-form\\login.vue' /* webpackChunkName: "pages/login-form/login" */))
+const _76535f6e = () => interopDefault(import('..\\pages\\login-form\\register.vue' /* webpackChunkName: "pages/login-form/register" */))
+const _2d26f6b4 = () => interopDefault(import('..\\pages\\login-form\\resetpassword.vue' /* webpackChunkName: "pages/login-form/resetpassword" */))
+const _0610d8ac = () => interopDefault(import('..\\pages\\new-number\\buy-sim.vue' /* webpackChunkName: "pages/new-number/buy-sim" */))
+const _0faf7ef3 = () => interopDefault(import('..\\pages\\new-number\\sim.vue' /* webpackChunkName: "pages/new-number/sim" */))
+const _2e96ae2f = () => interopDefault(import('..\\pages\\new-number\\sim\\index.vue' /* webpackChunkName: "pages/new-number/sim/index" */))
+const _88a225c6 = () => interopDefault(import('..\\pages\\new-number\\sim\\excusive.vue' /* webpackChunkName: "pages/new-number/sim/excusive" */))
+const _5c02cd5e = () => interopDefault(import('..\\pages\\tplus\\about-us.vue' /* webpackChunkName: "pages/tplus/about-us" */))
+const _6615e271 = () => interopDefault(import('..\\pages\\activity\\_activity.vue' /* webpackChunkName: "pages/activity/_activity" */))
+const _d87c0c88 = () => interopDefault(import('..\\pages\\FindJobs\\_apply.vue' /* webpackChunkName: "pages/FindJobs/_apply" */))
+const _4983614c = () => interopDefault(import('..\\pages\\news\\_newsID.vue' /* webpackChunkName: "pages/news/_newsID" */))
+const _ea7c6f22 = () => interopDefault(import('..\\pages\\packages\\_slug.vue' /* webpackChunkName: "pages/packages/_slug" */))
+const _5e63e8c4 = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages/index" */))
+const _50c07184 = () => interopDefault(import('..\\pages\\index\\index.vue' /* webpackChunkName: "pages/index/index" */))
+const _694202b0 = () => interopDefault(import('..\\pages\\index\\postpaid.vue' /* webpackChunkName: "pages/index/postpaid" */))
+const _2831aeaa = () => interopDefault(import('..\\pages\\index\\simnet.vue' /* webpackChunkName: "pages/index/simnet" */))
 
 const emptyFn = () => {}
 
@@ -79,243 +48,129 @@ export const routerOptions = {
   scrollBehavior,
 
   routes: [{
-<<<<<<< HEAD
     path: "/activity",
-    component: _eb53c02c,
+    component: _2951fb56,
     name: "activity"
   }, {
     path: "/call-abroad",
-    component: _111fda0b,
+    component: _770c5bc0,
     name: "call-abroad"
   }, {
     path: "/FindJobs",
-    component: _0f10b52a,
+    component: _70119795,
     name: "FindJobs"
   }, {
     path: "/help",
-    component: _30cf1ff8,
+    component: _27dfefe3,
     name: "help"
   }, {
     path: "/news",
-    component: _baac55b4,
+    component: _cc8ab5de,
     name: "news"
   }, {
     path: "/packages",
-    component: _2b77874c,
+    component: _e70f2c92,
     children: [{
       path: "",
-      component: _2f038094,
+      component: _c78e422a,
       name: "packages-index"
     }, {
       path: "postpaid",
-      component: _7a671738,
+      component: _8667a03a,
       name: "packages-index-postpaid"
     }, {
       path: "simnet",
-      component: _33224532,
+      component: _1288e6c6,
       name: "packages-index-simnet"
     }]
   }, {
     path: "/refill",
-    component: _616eb57f,
+    component: _60705eb4,
     children: [{
       path: "",
-      component: _f2d97bba,
+      component: _06a07964,
       name: "refill"
     }, {
       path: "refill-by-card",
-      component: _54b59ca4,
+      component: _ed405e3a,
       name: "refill-refill-by-card"
     }, {
       path: "transfer",
-      component: _1a1116aa,
+      component: _4da6fcc2,
       name: "refill-transfer"
     }]
   }, {
     path: "/search",
-    component: _f543591e,
+    component: _090a56c8,
     name: "search"
   }, {
     path: "/login-form/forgetpassword",
-    component: _12cd6779,
+    component: _1d0b642e,
     name: "login-form-forgetpassword"
   }, {
     path: "/login-form/login",
-    component: _0e9e57f0,
+    component: _1d02c7b3,
     name: "login-form-login"
   }, {
     path: "/login-form/register",
-    component: _280367d4,
+    component: _76535f6e,
     name: "login-form-register"
   }, {
     path: "/login-form/resetpassword",
-    component: _2a7c43ee,
+    component: _2d26f6b4,
     name: "login-form-resetpassword"
   }, {
     path: "/new-number/buy-sim",
-    component: _a325b87e,
+    component: _0610d8ac,
     name: "new-number-buy-sim"
   }, {
     path: "/new-number/sim",
-    component: _a2a2c6f0,
+    component: _0faf7ef3,
     children: [{
       path: "",
-      component: _7adc0efa,
+      component: _2e96ae2f,
       name: "new-number-sim"
     }, {
       path: "excusive",
-      component: _7949d472,
+      component: _88a225c6,
       name: "new-number-sim-excusive"
     }]
   }, {
     path: "/tplus/about-us",
-    component: _09fc2a1a,
+    component: _5c02cd5e,
     name: "tplus-about-us"
   }, {
     path: "/activity/:activity",
-    component: _0e722d86,
+    component: _6615e271,
     name: "activity-activity"
   }, {
     path: "/FindJobs/:apply",
-    component: _56b2e272,
+    component: _d87c0c88,
     name: "FindJobs-apply"
   }, {
     path: "/news/:newsID",
-    component: _59323fbe,
+    component: _4983614c,
     name: "news-newsID"
   }, {
     path: "/packages/:slug",
-    component: _29c0e604,
+    component: _ea7c6f22,
     name: "packages-slug"
   }, {
     path: "/",
-    component: _562a0c99,
+    component: _5e63e8c4,
     children: [{
       path: "",
-      component: _26d2cc6e,
+      component: _50c07184,
       name: "index"
     }, {
       path: "postpaid",
-      component: _08412045,
+      component: _694202b0,
       name: "index-postpaid"
     }, {
       path: "simnet",
-      component: _9bd5a502,
+      component: _2831aeaa,
       name: "index-simnet"
     }]
-=======
-    path: "/Activity",
-    component: _51a212d8,
-    name: "Activity"
-  }, {
-    path: "/call-abroad",
-    component: _b0d841fe,
-    name: "call-abroad"
-  }, {
-    path: "/FindJobs",
-    component: _1135c3f4,
-    name: "FindJobs"
-  }, {
-    path: "/Games",
-    component: _c6b1e3e0,
-    name: "Games"
-  }, {
-    path: "/Help",
-    component: _2221dba2,
-    name: "Help"
-  }, {
-    path: "/mypackage",
-    component: _165f0277,
-    name: "mypackage"
-  }, {
-    path: "/News",
-    component: _d806de60,
-    name: "News"
-  }, {
-    path: "/packages",
-    component: _2d9c9616,
-    name: "packages"
-  }, {
-    path: "/refill",
-    component: _e48c0916,
-    children: [{
-      path: "",
-      component: _f93d0926,
-      name: "refill"
-    }, {
-      path: "refill-by-card",
-      component: _5801cba4,
-      name: "refill-refill-by-card"
-    }, {
-      path: "transfer",
-      component: _5c8de120,
-      name: "refill-transfer"
-    }]
-  }, {
-    path: "/Search",
-    component: _6cf0cc9b,
-    name: "Search"
-  }, {
-    path: "/login-form/forgetpassword",
-    component: _fe7fd322,
-    name: "login-form-forgetpassword"
-  }, {
-    path: "/login-form/login",
-    component: _05cd5852,
-    name: "login-form-login"
-  }, {
-    path: "/login-form/register",
-    component: _1cebf16c,
-    name: "login-form-register"
-  }, {
-    path: "/login-form/resetpassword",
-    component: _40e27853,
-    name: "login-form-resetpassword"
-  }, {
-    path: "/new-number/buy-sim",
-    component: _330c84ea,
-    name: "new-number-buy-sim"
-  }, {
-    path: "/new-number/sim",
-    component: _9e58a95c,
-    children: [{
-      path: "",
-      component: _058eae20,
-      name: "new-number-sim"
-    }, {
-      path: "excusive",
-      component: _612b2288,
-      name: "new-number-sim-excusive"
-    }]
-  }, {
-    path: "/Tplus/About-Us",
-    component: _1b0b01dd,
-    name: "Tplus-About-Us"
-  }, {
-    path: "/Tplus/mynetwork",
-    component: _f7590f5a,
-    name: "Tplus-mynetwork"
-  }, {
-    path: "/Activity/:activity",
-    component: _004b9f30,
-    name: "Activity-activity"
-  }, {
-    path: "/FindJobs/:apply",
-    component: _1723593d,
-    name: "FindJobs-apply"
-  }, {
-    path: "/News/:newsID",
-    component: _8a0d4d6a,
-    name: "News-newsID"
-  }, {
-    path: "/packages/:slug",
-    component: _2be5f4ce,
-    name: "packages-slug"
-  }, {
-    path: "/",
-    component: _05032fe3,
-    name: "index"
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
   }],
 
   fallback: false

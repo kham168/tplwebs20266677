@@ -148,13 +148,8 @@ export default (ctx, inject) => {
   const runtimeConfig = ctx.$config && ctx.$config.axios || {}
   // baseURL
   const baseURL = process.browser
-<<<<<<< HEAD
     ? (runtimeConfig.browserBaseURL || runtimeConfig.browserBaseUrl || runtimeConfig.baseURL || runtimeConfig.baseUrl || 'http://128.199.104.34:7000/api/v1/')
       : (runtimeConfig.baseURL || runtimeConfig.baseUrl || process.env._AXIOS_BASE_URL_ || 'http://128.199.104.34:7000/api/v1/')
-=======
-    ? (runtimeConfig.browserBaseURL || runtimeConfig.browserBaseUrl || runtimeConfig.baseURL || runtimeConfig.baseUrl || 'http://172.28.26.82:7001/api/v1/')
-      : (runtimeConfig.baseURL || runtimeConfig.baseUrl || process.env._AXIOS_BASE_URL_ || 'http://172.28.26.82:7001/api/v1/')
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
 
   // Create fresh objects for all default header scopes
   // Axios creates only one which is shared across SSR requests!

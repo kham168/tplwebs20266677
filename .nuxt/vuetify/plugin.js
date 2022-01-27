@@ -1,9 +1,5 @@
 import Vue from 'vue'
-<<<<<<< HEAD
-import Vuetify from 'vuetify'
-=======
 import Vuetify from 'vuetify/lib/framework'
->>>>>>> fc05e408536b8faf7ec83680db9ffe1a537a7796
 
 import options from './options'
 
