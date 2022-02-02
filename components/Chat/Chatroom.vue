@@ -134,7 +134,7 @@ export default {
       imageUrl: 'http://172.28.26.82:7001/images/chat-questions/',
       watchImage: null,
       dialog: false,
-      ChatUrlBase: process.env.APP_CHAT || 'http://128.199.104.34:7000',
+      ChatUrlBase: process.env.APP_CHAT || 'http://172.28.26.82:7000',
     }
   },
   created() {

@@ -56,9 +56,6 @@
   "PopupSocialSharing": {
     "description": "Auto imported from components/Popup/Social-sharing.vue"
   },
-  "SIMSimcard": {
-    "description": "Auto imported from components/SIM/simcard.vue"
-  },
   "SectionsNormalSection": {
     "description": "Auto imported from components/Sections/NormalSection.vue"
   },
@@ -67,5 +64,8 @@
   },
   "SectionsSimpleTable": {
     "description": "Auto imported from components/Sections/simple-table.vue"
+  },
+  "SIMSimcard": {
+    "description": "Auto imported from components/SIM/simcard.vue"
   }
 }
