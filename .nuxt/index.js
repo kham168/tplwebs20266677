@@ -13,13 +13,13 @@ import { createStore } from './store.js'
 
 /* Plugins */
 
-import nuxt_plugin_plugin_69ad3040 from 'nuxt_plugin_plugin_69ad3040' // Source: .\\components\\plugin.js (mode: 'all')
-import nuxt_plugin_plugin_2e2273b4 from 'nuxt_plugin_plugin_2e2273b4' // Source: .\\vuetify\\plugin.js (mode: 'all')
-import nuxt_plugin_nuxtsocketio_5a22225f from 'nuxt_plugin_nuxtsocketio_5a22225f' // Source: .\\nuxt-socket-io.js (mode: 'all')
-import nuxt_plugin_vuesocialsharingplugin_2205a048 from 'nuxt_plugin_vuesocialsharingplugin_2205a048' // Source: .\\vue-social-sharing-plugin.js (mode: 'all')
-import nuxt_plugin_cookieuniversalnuxt_b3c503ea from 'nuxt_plugin_cookieuniversalnuxt_b3c503ea' // Source: .\\cookie-universal-nuxt.js (mode: 'all')
-import nuxt_plugin_axios_a409f73a from 'nuxt_plugin_axios_a409f73a' // Source: .\\axios.js (mode: 'all')
-import nuxt_plugin_moment_20111995 from 'nuxt_plugin_moment_20111995' // Source: .\\moment.js (mode: 'all')
+import nuxt_plugin_plugin_785d3e0b from 'nuxt_plugin_plugin_785d3e0b' // Source: .\\components\\plugin.js (mode: 'all')
+import nuxt_plugin_plugin_ca499c6e from 'nuxt_plugin_plugin_ca499c6e' // Source: .\\vuetify\\plugin.js (mode: 'all')
+import nuxt_plugin_nuxtsocketio_724a3f18 from 'nuxt_plugin_nuxtsocketio_724a3f18' // Source: .\\nuxt-socket-io.js (mode: 'all')
+import nuxt_plugin_vuesocialsharingplugin_599442a7 from 'nuxt_plugin_vuesocialsharingplugin_599442a7' // Source: .\\vue-social-sharing-plugin.js (mode: 'all')
+import nuxt_plugin_cookieuniversalnuxt_c1a8a354 from 'nuxt_plugin_cookieuniversalnuxt_c1a8a354' // Source: .\\cookie-universal-nuxt.js (mode: 'all')
+import nuxt_plugin_axios_3a512aae from 'nuxt_plugin_axios_3a512aae' // Source: .\\axios.js (mode: 'all')
+import nuxt_plugin_moment_1e7fbcaa from 'nuxt_plugin_moment_1e7fbcaa' // Source: .\\moment.js (mode: 'all')
 import nuxt_plugin_vuei18n_9dc1c90a from 'nuxt_plugin_vuei18n_9dc1c90a' // Source: ..\\plugins\\vue-i18n (mode: 'all')
 import nuxt_plugin_validate_c33f42e8 from 'nuxt_plugin_validate_c33f42e8' // Source: ..\\plugins\\validate (mode: 'all')
 import nuxt_plugin_vueotpinput_3c17012a from 'nuxt_plugin_vueotpinput_3c17012a' // Source: ..\\plugins\\vue-otp-input (mode: 'all')
@@ -221,32 +221,32 @@ async function createApp(ssrContext, config = {}) {
   }
   // Plugin execution
 
-  if (typeof nuxt_plugin_plugin_69ad3040 === 'function') {
-    await nuxt_plugin_plugin_69ad3040(app.context, inject)
+  if (typeof nuxt_plugin_plugin_785d3e0b === 'function') {
+    await nuxt_plugin_plugin_785d3e0b(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_plugin_2e2273b4 === 'function') {
-    await nuxt_plugin_plugin_2e2273b4(app.context, inject)
+  if (typeof nuxt_plugin_plugin_ca499c6e === 'function') {
+    await nuxt_plugin_plugin_ca499c6e(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_nuxtsocketio_5a22225f === 'function') {
-    await nuxt_plugin_nuxtsocketio_5a22225f(app.context, inject)
+  if (typeof nuxt_plugin_nuxtsocketio_724a3f18 === 'function') {
+    await nuxt_plugin_nuxtsocketio_724a3f18(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_vuesocialsharingplugin_2205a048 === 'function') {
-    await nuxt_plugin_vuesocialsharingplugin_2205a048(app.context, inject)
+  if (typeof nuxt_plugin_vuesocialsharingplugin_599442a7 === 'function') {
+    await nuxt_plugin_vuesocialsharingplugin_599442a7(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_cookieuniversalnuxt_b3c503ea === 'function') {
-    await nuxt_plugin_cookieuniversalnuxt_b3c503ea(app.context, inject)
+  if (typeof nuxt_plugin_cookieuniversalnuxt_c1a8a354 === 'function') {
+    await nuxt_plugin_cookieuniversalnuxt_c1a8a354(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_axios_a409f73a === 'function') {
-    await nuxt_plugin_axios_a409f73a(app.context, inject)
+  if (typeof nuxt_plugin_axios_3a512aae === 'function') {
+    await nuxt_plugin_axios_3a512aae(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_moment_20111995 === 'function') {
-    await nuxt_plugin_moment_20111995(app.context, inject)
+  if (typeof nuxt_plugin_moment_1e7fbcaa === 'function') {
+    await nuxt_plugin_moment_1e7fbcaa(app.context, inject)
   }
 
   if (typeof nuxt_plugin_vuei18n_9dc1c90a === 'function') {
