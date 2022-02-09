@@ -3771,7 +3771,7 @@ module.exports = __webpack_require__.p + "img/Calling.f1aa391.svg";
 /***/ 613:
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/CallAbroad.7fd6218.svg";
+module.exports = __webpack_require__.p + "img/CallAbroad.7cd0a36.svg";
 
 /***/ }),
 
@@ -4033,7 +4033,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "123e460b",
-  "dd78bd3a"
+  "0160b123"
   
 )
 

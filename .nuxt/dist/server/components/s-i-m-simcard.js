@@ -22,7 +22,7 @@ module.exports.__inject__ = function (context) {
 /***/ 533:
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/SIM-Icon.50a7fbb.svg";
+module.exports = __webpack_require__.p + "img/SIM-Icon.777dc39.svg";
 
 /***/ }),
 
@@ -157,7 +157,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "3896d6b6",
-  "247ecad2"
+  "01e292d7"
   
 )
 

@@ -70,7 +70,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "21536ddd",
-  "68c94ef1"
+  "c99d319e"
   
 )
 
@@ -266,7 +266,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "027470aa",
-  "83d84290"
+  "12523210"
   
 )
 
@@ -362,7 +362,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 /***/ 533:
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/SIM-Icon.50a7fbb.svg";
+module.exports = __webpack_require__.p + "img/SIM-Icon.777dc39.svg";
 
 /***/ }),
 
@@ -497,7 +497,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "3896d6b6",
-  "247ecad2"
+  "01e292d7"
   
 )
 
@@ -977,7 +977,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "14d4fd3d",
-  "1ea7637a"
+  "36d9888c"
   
 )
 

@@ -16396,10 +16396,10 @@ try {
       question_id: null,
       questions: [],
       User: {},
-      imageUrl: 'https://api.tplus.la/api/images/chat-questions/',
+      imageUrl: 'https://api.tplus.la/images/chat-questions/',
       watchImage: null,
       dialog: false,
-      ChatUrlBase: process.env.VUE_APP_CHAT || 'https://api.tplus.la/api'
+      ChatUrlBase: process.env.VUE_APP_CHAT || 'https://api.tplus.la'
     };
   },
 
@@ -17307,7 +17307,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "7b709ad3",
-  "af1f5092"
+  "0e1ad112"
   
 )
 
@@ -21070,7 +21070,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "4f807e3f",
-  "e873142a"
+  "5bda55ab"
   
 )
 
@@ -21241,7 +21241,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "ce4de632",
-  "585d9809"
+  "ea749f6e"
   
 )
 
@@ -21522,7 +21522,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "5146a584",
-  "25d75c14"
+  "85af9c94"
   
 )
 
@@ -31533,7 +31533,7 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("2b45ab1c", content, true, context)
+  add("758004d3", content, true, context)
 };
 
 /***/ }),
@@ -31637,7 +31637,7 @@ events.forEach(function (event) {
 // Error types with codes
 var RedirectionError = createErrorType(
   "ERR_FR_REDIRECTION_FAILURE",
-  "Redirected request failed"
+  ""
 );
 var TooManyRedirectsError = createErrorType(
   "ERR_FR_TOO_MANY_REDIRECTS",
@@ -31788,16 +31788,10 @@ RedirectableRequest.prototype.setTimeout = function (msecs, callback) {
 
   // Stops a timeout from triggering
   function clearTimer() {
-    // Clear the timeout
     if (self._timeout) {
       clearTimeout(self._timeout);
       self._timeout = null;
     }
-
-    // Clean up all attached listeners
-    self.removeListener("abort", clearTimer);
-    self.removeListener("error", clearTimer);
-    self.removeListener("response", clearTimer);
     if (callback) {
       self.removeListener("timeout", callback);
     }
@@ -31821,9 +31815,8 @@ RedirectableRequest.prototype.setTimeout = function (msecs, callback) {
 
   // Clean up on events
   this.on("socket", destroyOnTimeout);
-  this.on("abort", clearTimer);
-  this.on("error", clearTimer);
-  this.on("response", clearTimer);
+  this.once("response", clearTimer);
+  this.once("error", clearTimer);
 
   return this;
 };
@@ -31987,33 +31980,19 @@ RedirectableRequest.prototype._processResponse = function (response) {
     }
 
     // Drop the Host header, as the redirect might lead to a different host
-    var currentHostHeader = removeMatchingHeaders(/^host$/i, this._options.headers);
-
-    // If the redirect is relative, carry over the host of the last request
-    var currentUrlParts = url.parse(this._currentUrl);
-    var currentHost = currentHostHeader || currentUrlParts.host;
-    var currentUrl = /^\w+:/.test(location) ? this._currentUrl :
-      url.format(Object.assign(currentUrlParts, { host: currentHost }));
-
-    // Determine the URL of the redirection
-    var redirectUrl;
-    try {
-      redirectUrl = url.resolve(currentUrl, location);
-    }
-    catch (cause) {
-      this.emit("error", new RedirectionError(cause));
-      return;
-    }
+    var previousHostName = removeMatchingHeaders(/^host$/i, this._options.headers) ||
+      url.parse(this._currentUrl).hostname;
 
     // Create the redirected request
+    var redirectUrl = url.resolve(this._currentUrl, location);
     debug("redirecting to", redirectUrl);
     this._isRedirect = true;
     var redirectUrlParts = url.parse(redirectUrl);
     Object.assign(this._options, redirectUrlParts);
 
-    // Drop the confidential headers when redirecting to another domain
-    if (!(redirectUrlParts.host === currentHost || isSubdomainOf(redirectUrlParts.host, currentHost))) {
-      removeMatchingHeaders(/^(?:authorization|cookie)$/i, this._options.headers);
+    // Drop the Authorization header if redirecting to another host
+    if (redirectUrlParts.hostname !== previousHostName) {
+      removeMatchingHeaders(/^authorization$/i, this._options.headers);
     }
 
     // Evaluate the beforeRedirect callback
@@ -32034,7 +32013,9 @@ RedirectableRequest.prototype._processResponse = function (response) {
       this._performRequest();
     }
     catch (cause) {
-      this.emit("error", new RedirectionError(cause));
+      var error = new RedirectionError("Redirected request failed: " + cause.message);
+      error.cause = cause;
+      this.emit("error", error);
     }
   }
   else {
@@ -32148,20 +32129,13 @@ function removeMatchingHeaders(regex, headers) {
       delete headers[header];
     }
   }
-  return (lastValue === null || typeof lastValue === "undefined") ?
-    undefined : String(lastValue).trim();
+  return lastValue;
 }
 
 function createErrorType(code, defaultMessage) {
-  function CustomError(cause) {
+  function CustomError(message) {
     Error.captureStackTrace(this, this.constructor);
-    if (!cause) {
-      this.message = defaultMessage;
-    }
-    else {
-      this.message = defaultMessage + ": " + cause.message;
-      this.cause = cause;
-    }
+    this.message = message || defaultMessage;
   }
   CustomError.prototype = new Error();
   CustomError.prototype.constructor = CustomError;
@@ -32178,11 +32152,6 @@ function abortRequest(request) {
   request.abort();
 }
 
-function isSubdomainOf(subdomain, domain) {
-  const dot = subdomain.length - domain.length - 1;
-  return dot > 0 && subdomain[dot] === "." && subdomain.endsWith(domain);
-}
-
 // Exports
 module.exports = wrap({ http: http, https: https });
 module.exports.wrap = wrap;
@@ -32192,7 +32161,7 @@ module.exports.wrap = wrap;
 /* 190 */
 /***/ (function(module) {
 
-module.exports = JSON.parse("{\"name\":\"axios\",\"version\":\"0.21.4\",\"description\":\"Promise based HTTP client for the browser and node.js\",\"main\":\"index.js\",\"scripts\":{\"test\":\"grunt test\",\"start\":\"node ./sandbox/server.js\",\"build\":\"NODE_ENV=production grunt build\",\"preversion\":\"npm test\",\"version\":\"npm run build && grunt version && git add -A dist && git add CHANGELOG.md bower.json package.json\",\"postversion\":\"git push && git push --tags\",\"examples\":\"node ./examples/server.js\",\"coveralls\":\"cat coverage/lcov.info | ./node_modules/coveralls/bin/coveralls.js\",\"fix\":\"eslint --fix lib/**/*.js\"},\"repository\":{\"type\":\"git\",\"url\":\"https://github.com/axios/axios.git\"},\"keywords\":[\"xhr\",\"http\",\"ajax\",\"promise\",\"node\"],\"author\":\"Matt Zabriskie\",\"license\":\"MIT\",\"bugs\":{\"url\":\"https://github.com/axios/axios/issues\"},\"homepage\":\"https://axios-http.com\",\"devDependencies\":{\"coveralls\":\"^3.0.0\",\"es6-promise\":\"^4.2.4\",\"grunt\":\"^1.3.0\",\"grunt-banner\":\"^0.6.0\",\"grunt-cli\":\"^1.2.0\",\"grunt-contrib-clean\":\"^1.1.0\",\"grunt-contrib-watch\":\"^1.0.0\",\"grunt-eslint\":\"^23.0.0\",\"grunt-karma\":\"^4.0.0\",\"grunt-mocha-test\":\"^0.13.3\",\"grunt-ts\":\"^6.0.0-beta.19\",\"grunt-webpack\":\"^4.0.2\",\"istanbul-instrumenter-loader\":\"^1.0.0\",\"jasmine-core\":\"^2.4.1\",\"karma\":\"^6.3.2\",\"karma-chrome-launcher\":\"^3.1.0\",\"karma-firefox-launcher\":\"^2.1.0\",\"karma-jasmine\":\"^1.1.1\",\"karma-jasmine-ajax\":\"^0.1.13\",\"karma-safari-launcher\":\"^1.0.0\",\"karma-sauce-launcher\":\"^4.3.6\",\"karma-sinon\":\"^1.0.5\",\"karma-sourcemap-loader\":\"^0.3.8\",\"karma-webpack\":\"^4.0.2\",\"load-grunt-tasks\":\"^3.5.2\",\"minimist\":\"^1.2.0\",\"mocha\":\"^8.2.1\",\"sinon\":\"^4.5.0\",\"terser-webpack-plugin\":\"^4.2.3\",\"typescript\":\"^4.0.5\",\"url-search-params\":\"^0.10.0\",\"webpack\":\"^4.44.2\",\"webpack-dev-server\":\"^3.11.0\"},\"browser\":{\"./lib/adapters/http.js\":\"./lib/adapters/xhr.js\"},\"jsdelivr\":\"dist/axios.min.js\",\"unpkg\":\"dist/axios.min.js\",\"typings\":\"./index.d.ts\",\"dependencies\":{\"follow-redirects\":\"^1.14.0\"},\"bundlesize\":[{\"path\":\"./dist/axios.min.js\",\"threshold\":\"5kB\"}],\"_resolved\":\"https://registry.npmjs.org/axios/-/axios-0.21.4.tgz\",\"_integrity\":\"sha512-ut5vewkiu8jjGBdqpM44XxjuCjq9LAKeHVmoVfHVzy8eHgxxq8SbAVQNovDA8mVi05kP0Ea/n/UzcSHcTJQfNg==\",\"_from\":\"axios@0.21.4\"}");
+module.exports = JSON.parse("{\"_from\":\"axios@^0.21.1\",\"_id\":\"axios@0.21.4\",\"_inBundle\":false,\"_integrity\":\"sha512-ut5vewkiu8jjGBdqpM44XxjuCjq9LAKeHVmoVfHVzy8eHgxxq8SbAVQNovDA8mVi05kP0Ea/n/UzcSHcTJQfNg==\",\"_location\":\"/axios\",\"_phantomChildren\":{},\"_requested\":{\"type\":\"range\",\"registry\":true,\"raw\":\"axios@^0.21.1\",\"name\":\"axios\",\"escapedName\":\"axios\",\"rawSpec\":\"^0.21.1\",\"saveSpec\":null,\"fetchSpec\":\"^0.21.1\"},\"_requiredBy\":[\"/@nuxtjs/axios\"],\"_resolved\":\"https://registry.npmjs.org/axios/-/axios-0.21.4.tgz\",\"_shasum\":\"c67b90dc0568e5c1cf2b0b858c43ba28e2eda575\",\"_spec\":\"axios@^0.21.1\",\"_where\":\"D:\\\\Hal all projects\\\\TPlus projects\\\\tplus-nuxt-project\\\\node_modules\\\\@nuxtjs\\\\axios\",\"author\":{\"name\":\"Matt Zabriskie\"},\"browser\":{\"./lib/adapters/http.js\":\"./lib/adapters/xhr.js\"},\"bugs\":{\"url\":\"https://github.com/axios/axios/issues\"},\"bundleDependencies\":false,\"bundlesize\":[{\"path\":\"./dist/axios.min.js\",\"threshold\":\"5kB\"}],\"dependencies\":{\"follow-redirects\":\"^1.14.0\"},\"deprecated\":false,\"description\":\"Promise based HTTP client for the browser and node.js\",\"devDependencies\":{\"coveralls\":\"^3.0.0\",\"es6-promise\":\"^4.2.4\",\"grunt\":\"^1.3.0\",\"grunt-banner\":\"^0.6.0\",\"grunt-cli\":\"^1.2.0\",\"grunt-contrib-clean\":\"^1.1.0\",\"grunt-contrib-watch\":\"^1.0.0\",\"grunt-eslint\":\"^23.0.0\",\"grunt-karma\":\"^4.0.0\",\"grunt-mocha-test\":\"^0.13.3\",\"grunt-ts\":\"^6.0.0-beta.19\",\"grunt-webpack\":\"^4.0.2\",\"istanbul-instrumenter-loader\":\"^1.0.0\",\"jasmine-core\":\"^2.4.1\",\"karma\":\"^6.3.2\",\"karma-chrome-launcher\":\"^3.1.0\",\"karma-firefox-launcher\":\"^2.1.0\",\"karma-jasmine\":\"^1.1.1\",\"karma-jasmine-ajax\":\"^0.1.13\",\"karma-safari-launcher\":\"^1.0.0\",\"karma-sauce-launcher\":\"^4.3.6\",\"karma-sinon\":\"^1.0.5\",\"karma-sourcemap-loader\":\"^0.3.8\",\"karma-webpack\":\"^4.0.2\",\"load-grunt-tasks\":\"^3.5.2\",\"minimist\":\"^1.2.0\",\"mocha\":\"^8.2.1\",\"sinon\":\"^4.5.0\",\"terser-webpack-plugin\":\"^4.2.3\",\"typescript\":\"^4.0.5\",\"url-search-params\":\"^0.10.0\",\"webpack\":\"^4.44.2\",\"webpack-dev-server\":\"^3.11.0\"},\"homepage\":\"https://axios-http.com\",\"jsdelivr\":\"dist/axios.min.js\",\"keywords\":[\"xhr\",\"http\",\"ajax\",\"promise\",\"node\"],\"license\":\"MIT\",\"main\":\"index.js\",\"name\":\"axios\",\"repository\":{\"type\":\"git\",\"url\":\"git+https://github.com/axios/axios.git\"},\"scripts\":{\"build\":\"NODE_ENV=production grunt build\",\"coveralls\":\"cat coverage/lcov.info | ./node_modules/coveralls/bin/coveralls.js\",\"examples\":\"node ./examples/server.js\",\"fix\":\"eslint --fix lib/**/*.js\",\"postversion\":\"git push && git push --tags\",\"preversion\":\"npm test\",\"start\":\"node ./sandbox/server.js\",\"test\":\"grunt test\",\"version\":\"npm run build && grunt version && git add -A dist && git add CHANGELOG.md bower.json package.json\"},\"typings\":\"./index.d.ts\",\"unpkg\":\"dist/axios.min.js\",\"version\":\"0.21.4\"}");
 
 /***/ }),
 /* 191 */
@@ -33475,7 +33444,7 @@ Object.defineProperty(Response.prototype, Symbol.toStringTag, {
 });
 
 const INTERNALS$2 = Symbol('Request internals');
-const URL = Url.URL || whatwgUrl.URL;
+const URL = whatwgUrl.URL;
 
 // fix an issue where "format", "parse" aren't a named export for node <10
 const parse_url = Url.parse;
@@ -33738,17 +33707,9 @@ AbortError.prototype = Object.create(Error.prototype);
 AbortError.prototype.constructor = AbortError;
 AbortError.prototype.name = 'AbortError';
 
-const URL$1 = Url.URL || whatwgUrl.URL;
-
 // fix an issue where "PassThrough", "resolve" aren't a named export for node <10
 const PassThrough$1 = Stream.PassThrough;
-
-const isDomainOrSubdomain = function isDomainOrSubdomain(destination, original) {
-	const orig = new URL$1(original).hostname;
-	const dest = new URL$1(destination).hostname;
-
-	return orig === dest || orig[orig.length - dest.length - 1] === '.' && orig.endsWith(dest);
-};
+const resolve_url = Url.resolve;
 
 /**
  * Fetch function
@@ -33836,19 +33797,7 @@ function fetch(url, opts) {
 				const location = headers.get('Location');
 
 				// HTTP fetch step 5.3
-				let locationURL = null;
-				try {
-					locationURL = location === null ? null : new URL$1(location, request.url).toString();
-				} catch (err) {
-					// error here can only be invalid URL in Location: header
-					// do not throw when options.redirect == manual
-					// let the user extract the errorneous redirect URL
-					if (request.redirect !== 'manual') {
-						reject(new FetchError(`uri requested responds with an invalid redirect URL: ${location}`, 'invalid-redirect'));
-						finalize();
-						return;
-					}
-				}
+				const locationURL = location === null ? null : resolve_url(request.url, location);
 
 				// HTTP fetch step 5.5
 				switch (request.redirect) {
@@ -33895,12 +33844,6 @@ function fetch(url, opts) {
 							timeout: request.timeout,
 							size: request.size
 						};
-
-						if (!isDomainOrSubdomain(request.url, locationURL)) {
-							for (const name of ['authorization', 'www-authenticate', 'cookie', 'cookie2']) {
-								requestOpts.headers.delete(name);
-							}
-						}
 
 						// HTTP-redirect fetch step 9
 						if (res.statusCode !== 303 && request.body && getTotalBytes(request) === null) {
@@ -38523,7 +38466,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "10a064cc",
-  "ac75413a"
+  "bd56e1ba"
   
 )
 
@@ -38545,7 +38488,7 @@ installComponents_default()(component, {VBtn: VBtn["a" /* default */],VDialog: V
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Chat/Chatroom.vue?vue&type=template&id=30f0fc29&scoped=true&
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Chat/Chatroom.vue?vue&type=template&id=5676cd89&scoped=true&
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{directives:[{name:"show",rawName:"v-show",value:(_vm.$store.state.Chatapp),expression:"$store.state.Chatapp"}],attrs:{"id":"Chat-Room"}},[_c('v-fab-transition',[_c('div',{staticClass:"Chat-app"},[_c('div',{staticClass:"header"},[_c('h3',[_vm._v("TPLUS")]),_vm._v(" "),_c('v-btn',{attrs:{"icon":""},on:{"click":function($event){return _vm.$store.commit('SET_CHATAPP')}}},[_c('v-icon',{attrs:{"light":"","color":"white"}},[_vm._v("far fa-times-circle")])],1)],1),_vm._v(" "),_c('div',{ref:"scrollPosition",staticClass:"room"},[_c('div',{staticClass:"profile"},[_c('v-avatar',{attrs:{"size":"45","color":"yellow"}},[_c('img',{attrs:{"src":__webpack_require__(357),"alt":"profile"}})]),_vm._v(" "),_c('span',[_vm._v("TPLUS Bot")])],1),_vm._v(" "),_vm._l((_vm.clientMessageBox),function(chat,i){return _c('div',{key:i,class:chat.send_by === _vm.User.userId ? 'message current-user' : 'message'},[_c('div',{staticClass:"message-inner"},[(
                 chat.send_by !== _vm.User.userId &&
                 chat.send_by !== undefined &&
@@ -38560,7 +38503,7 @@ var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._sel
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./components/Chat/Chatroom.vue?vue&type=template&id=30f0fc29&scoped=true&
+// CONCATENATED MODULE: ./components/Chat/Chatroom.vue?vue&type=template&id=5676cd89&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Chat/Chatroom.vue?vue&type=script&lang=js&
 var Chatroomvue_type_script_lang_js_ = __webpack_require__(79);
@@ -38611,8 +38554,8 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "30f0fc29",
-  "4a15fecc"
+  "5676cd89",
+  "44ca31e8"
   
 )
 
@@ -39834,7 +39777,7 @@ module.exports = __webpack_require__.p + "img/404.ce716fb.svg";
 /* 223 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/Page.6aaad5c.svg";
+module.exports = __webpack_require__.p + "img/Page.7c3ac99.svg";
 
 /***/ }),
 /* 224 */
@@ -41674,7 +41617,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 /* 356 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/Bg-Footer.8eceb96.svg";
+module.exports = __webpack_require__.p + "img/Bg-Footer.a0faa0b.svg";
 
 /***/ }),
 /* 357 */
@@ -46504,9 +46447,9 @@ Backoff.prototype.setJitter = function(jitter){
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_30f0fc29_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(185);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_30f0fc29_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_30f0fc29_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_30f0fc29_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_30f0fc29_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_5676cd89_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(185);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_5676cd89_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_5676cd89_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_5676cd89_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_5676cd89_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -46517,7 +46460,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".Chat-app[data-v-30f0fc29]{width:320px;height:520px;background-color:#1e272e;position:fixed;z-index:10002;right:5px;bottom:0;border-radius:.3rem;box-shadow:0 2px 8px 0 rgba(99,99,99,.2)}.Chat-app .header[data-v-30f0fc29]{width:100%;height:45px;display:flex;justify-content:space-between;align-items:center;padding:0 .8rem}.Chat-app .header h3[data-v-30f0fc29]{font-size:18px;font-weight:500;color:#fff}.Chat-app .room[data-v-30f0fc29]{width:100%;height:400px;background-color:#fff;border-radius:0;flex:1 1 100%;padding:10px;overflow-y:scroll;overflow-x:hidden;scroll-behavior:smooth}.Chat-app .room .profile[data-v-30f0fc29]{padding:1rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}.Chat-app .room .profile span[data-v-30f0fc29]{font-size:18px;font-weight:500px;margin:.5rem}.Chat-app .room .message[data-v-30f0fc29]{display:flex;margin-bottom:15px}.Chat-app .room .message .message-inner[data-v-30f0fc29]{max-width:75%;text-overflow:ellipsis}.Chat-app .room .message .message-inner .username[data-v-30f0fc29]{color:#4f4f4f;font-weight:300;font-size:12px;margin-bottom:5px;padding-left:5px;padding-right:15px}.Chat-app .room .message .message-inner .content[data-v-30f0fc29]{display:inline-block;padding:10px 20px;background-color:#f5f5f5;border-radius:0 30px 30px 30px;color:#1e272e;font-size:14px;line-height:1.2rem;text-align:left;font-weight:500}.Chat-app .room .message.current-user[data-v-30f0fc29]{margin-top:30px;justify-content:flex-end;text-align:right}.Chat-app .room .message.current-user .message-inner[data-v-30f0fc29]{max-width:75%}.Chat-app .room .message.current-user .message-inner .content[data-v-30f0fc29]{color:#1e272e;font-weight:500;background-color:#fddd1c;border-radius:30px 0 30px 30px}.Chat-app .room .chat-questions[data-v-30f0fc29]{display:flex;flex-direction:row;flex-wrap:wrap}.Chat-app .room .chat-questions button[data-v-30f0fc29]{border-radius:30px;border:1.5px solid #1e272e;padding:5px 1rem;color:#1e272e;font-size:14px;transition:.3s ease-in-out;margin:5px 10px;text-align:left}.Chat-app .room .chat-questions button[data-v-30f0fc29]:hover{background-color:#1e272e;color:#fff}.Chat-app .footer[data-v-30f0fc29]{padding:10px;flex-direction:row;flex-wrap:nowrap;grid-gap:10px;gap:10px;position:relative;background-color:#fff}.Chat-app .footer[data-v-30f0fc29],.Chat-app .footer .file[data-v-30f0fc29]{width:100%;display:flex;align-items:center}.Chat-app .footer .file[data-v-30f0fc29]{position:absolute;top:-20px;background-color:#fee868;border-radius:.1rem;left:0;padding:0 .5rem;justify-content:space-between}.Chat-app .footer .file span[data-v-30f0fc29]{font-size:12px;font-weight:500;color:#fff;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;text-overflow:ellipsis}.Chat-app .footer .input-message[data-v-30f0fc29]{width:100%;height:100%}.Chat-app .footer .input-message input[data-v-30f0fc29]{width:100%;height:45px;padding:0 .7rem;font-size:14px;font-weight:500;background-color:#f5f5f5;border-radius:3px}.Chat-app .footer .input-message input[data-v-30f0fc29]::-moz-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-30f0fc29]:-ms-input-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-30f0fc29]::placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-30f0fc29]:focus{outline:none;font-size:14px}.Chat-app .v-text-field[data-v-30f0fc29]{padding-top:0!important;margin-top:0!important}.Chat-app .v-input[data-v-30f0fc29]{flex:none!important}.Chat-app .icon[data-v-30f0fc29]{color:#1e272e}@media(max-width:768px){.Chat-app[data-v-30f0fc29]{width:100%;height:100vh}.Chat-app .room[data-v-30f0fc29]{height:860px}.Chat-app .footer[data-v-30f0fc29]{width:100%}.Chat-app .footer .input-message[data-v-30f0fc29]{width:90%}.Chat-app .footer .input-message input[data-v-30f0fc29]{width:100%}}@media(max-width:600px){.Chat-app[data-v-30f0fc29]{width:100%;height:100vh}.Chat-app .room[data-v-30f0fc29]{height:640px}.Chat-app .footer[data-v-30f0fc29]{width:100%;grid-gap:1rem;gap:1rem}.Chat-app .footer .input-message[data-v-30f0fc29]{width:80%}.Chat-app .footer .input-message input[data-v-30f0fc29]{width:100%;height:2.5rem}}@media(max-width:420px){.Chat-app .room[data-v-30f0fc29]{height:566px}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".Chat-app[data-v-5676cd89]{width:320px;height:520px;background-color:#1e272e;position:fixed;z-index:10002;right:5px;bottom:0;border-radius:.3rem;box-shadow:0 2px 8px 0 rgba(99,99,99,.2)}.Chat-app .header[data-v-5676cd89]{width:100%;height:45px;display:flex;justify-content:space-between;align-items:center;padding:0 .8rem}.Chat-app .header h3[data-v-5676cd89]{font-size:18px;font-weight:500;color:#fff}.Chat-app .room[data-v-5676cd89]{width:100%;height:400px;background-color:#fff;border-radius:0;flex:1 1 100%;padding:10px;overflow-y:scroll;overflow-x:hidden;scroll-behavior:smooth}.Chat-app .room .profile[data-v-5676cd89]{padding:1rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}.Chat-app .room .profile span[data-v-5676cd89]{font-size:18px;font-weight:500px;margin:.5rem}.Chat-app .room .message[data-v-5676cd89]{display:flex;margin-bottom:15px}.Chat-app .room .message .message-inner[data-v-5676cd89]{max-width:75%;text-overflow:ellipsis}.Chat-app .room .message .message-inner .username[data-v-5676cd89]{color:#4f4f4f;font-weight:300;font-size:12px;margin-bottom:5px;padding-left:5px;padding-right:15px}.Chat-app .room .message .message-inner .content[data-v-5676cd89]{display:inline-block;padding:10px 20px;background-color:#f5f5f5;border-radius:0 30px 30px 30px;color:#1e272e;font-size:14px;line-height:1.2rem;text-align:left;font-weight:500}.Chat-app .room .message.current-user[data-v-5676cd89]{margin-top:30px;justify-content:flex-end;text-align:right}.Chat-app .room .message.current-user .message-inner[data-v-5676cd89]{max-width:75%}.Chat-app .room .message.current-user .message-inner .content[data-v-5676cd89]{color:#1e272e;font-weight:500;background-color:#fddd1c;border-radius:30px 0 30px 30px}.Chat-app .room .chat-questions[data-v-5676cd89]{display:flex;flex-direction:row;flex-wrap:wrap}.Chat-app .room .chat-questions button[data-v-5676cd89]{border-radius:30px;border:1.5px solid #1e272e;padding:5px 1rem;color:#1e272e;font-size:14px;transition:.3s ease-in-out;margin:5px 10px;text-align:left}.Chat-app .room .chat-questions button[data-v-5676cd89]:hover{background-color:#1e272e;color:#fff}.Chat-app .footer[data-v-5676cd89]{padding:10px;flex-direction:row;flex-wrap:nowrap;grid-gap:10px;gap:10px;position:relative;background-color:#fff}.Chat-app .footer[data-v-5676cd89],.Chat-app .footer .file[data-v-5676cd89]{width:100%;display:flex;align-items:center}.Chat-app .footer .file[data-v-5676cd89]{position:absolute;top:-20px;background-color:#fee868;border-radius:.1rem;left:0;padding:0 .5rem;justify-content:space-between}.Chat-app .footer .file span[data-v-5676cd89]{font-size:12px;font-weight:500;color:#fff;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;text-overflow:ellipsis}.Chat-app .footer .input-message[data-v-5676cd89]{width:100%;height:100%}.Chat-app .footer .input-message input[data-v-5676cd89]{width:100%;height:45px;padding:0 .7rem;font-size:14px;font-weight:500;background-color:#f5f5f5;border-radius:3px}.Chat-app .footer .input-message input[data-v-5676cd89]::-moz-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-5676cd89]:-ms-input-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-5676cd89]::placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-5676cd89]:focus{outline:none;font-size:14px}.Chat-app .v-text-field[data-v-5676cd89]{padding-top:0!important;margin-top:0!important}.Chat-app .v-input[data-v-5676cd89]{flex:none!important}.Chat-app .icon[data-v-5676cd89]{color:#1e272e}@media(max-width:768px){.Chat-app[data-v-5676cd89]{width:100%;height:100vh}.Chat-app .room[data-v-5676cd89]{height:860px}.Chat-app .footer[data-v-5676cd89]{width:100%}.Chat-app .footer .input-message[data-v-5676cd89]{width:90%}.Chat-app .footer .input-message input[data-v-5676cd89]{width:100%}}@media(max-width:600px){.Chat-app[data-v-5676cd89]{width:100%;height:100vh}.Chat-app .room[data-v-5676cd89]{height:640px}.Chat-app .footer[data-v-5676cd89]{width:100%;grid-gap:1rem;gap:1rem}.Chat-app .footer .input-message[data-v-5676cd89]{width:80%}.Chat-app .footer .input-message input[data-v-5676cd89]{width:100%;height:2.5rem}}@media(max-width:420px){.Chat-app .room[data-v-5676cd89]{height:566px}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -50031,67 +49974,67 @@ function shouldScrollToTop(route) {
 
 
 
-const _2951fb56 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/index */ 21).then(__webpack_require__.bind(null, 705)));
+const _0c3ce69b = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/index */ 21).then(__webpack_require__.bind(null, 705)));
 
-const _770c5bc0 = () => interopDefault(__webpack_require__.e(/* import() | pages/call-abroad/index */ 22).then(__webpack_require__.bind(null, 706)));
+const _50686c8c = () => interopDefault(__webpack_require__.e(/* import() | pages/call-abroad/index */ 22).then(__webpack_require__.bind(null, 706)));
 
-const _70119795 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/index */ 19).then(__webpack_require__.bind(null, 707)));
+const _de11084a = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/index */ 19).then(__webpack_require__.bind(null, 707)));
 
-const _27dfefe3 = () => interopDefault(__webpack_require__.e(/* import() | pages/help/index */ 23).then(__webpack_require__.bind(null, 703)));
+const _e98231ae = () => interopDefault(__webpack_require__.e(/* import() | pages/help/index */ 23).then(__webpack_require__.bind(null, 703)));
 
-const _cc8ab5de = () => interopDefault(__webpack_require__.e(/* import() | pages/news/index */ 37).then(__webpack_require__.bind(null, 708)));
+const _05ccc752 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/index */ 37).then(__webpack_require__.bind(null, 708)));
 
-const _e70f2c92 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index */ 39).then(__webpack_require__.bind(null, 709)));
+const _a5436406 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index */ 39).then(__webpack_require__.bind(null, 709)));
 
-const _c78e422a = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/index */ 40).then(__webpack_require__.bind(null, 710)));
+const _d9868036 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/index */ 40).then(__webpack_require__.bind(null, 710)));
 
-const _8667a03a = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/postpaid */ 41).then(__webpack_require__.bind(null, 711)));
+const _292df4a9 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/postpaid */ 41).then(__webpack_require__.bind(null, 711)));
 
-const _1288e6c6 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/simnet */ 42).then(__webpack_require__.bind(null, 712)));
+const _3f986a3a = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/simnet */ 42).then(__webpack_require__.bind(null, 712)));
 
-const _60705eb4 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill */ 43).then(__webpack_require__.bind(null, 713)));
+const _038d18a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill */ 43).then(__webpack_require__.bind(null, 713)));
 
-const _06a07964 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/index */ 44).then(__webpack_require__.bind(null, 714)));
+const _042e0114 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/index */ 44).then(__webpack_require__.bind(null, 714)));
 
-const _ed405e3a = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/refill-by-card */ 45).then(__webpack_require__.bind(null, 715)));
+const _ff389c46 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/refill-by-card */ 45).then(__webpack_require__.bind(null, 715)));
 
-const _4da6fcc2 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/transfer */ 46).then(__webpack_require__.bind(null, 716)));
+const _55f9b3ce = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/transfer */ 46).then(__webpack_require__.bind(null, 716)));
 
-const _090a56c8 = () => interopDefault(__webpack_require__.e(/* import() | pages/search/index */ 47).then(__webpack_require__.bind(null, 717)));
+const _02f91262 = () => interopDefault(__webpack_require__.e(/* import() | pages/search/index */ 47).then(__webpack_require__.bind(null, 717)));
 
-const _1d0b642e = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/forgetpassword */ 28).then(__webpack_require__.bind(null, 718)));
+const _3ce23828 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/forgetpassword */ 28).then(__webpack_require__.bind(null, 718)));
 
-const _1d02c7b3 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/login */ 29).then(__webpack_require__.bind(null, 719)));
+const _c7fe9b0e = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/login */ 29).then(__webpack_require__.bind(null, 719)));
 
-const _76535f6e = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/register */ 30).then(__webpack_require__.bind(null, 720)));
+const _191bb07a = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/register */ 30).then(__webpack_require__.bind(null, 720)));
 
-const _2d26f6b4 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/resetpassword */ 31).then(__webpack_require__.bind(null, 721)));
+const _ccee890c = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/resetpassword */ 31).then(__webpack_require__.bind(null, 721)));
 
-const _0610d8ac = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/buy-sim */ 32).then(__webpack_require__.bind(null, 722)));
+const _8581ac1c = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/buy-sim */ 32).then(__webpack_require__.bind(null, 722)));
 
-const _0faf7ef3 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim */ 33).then(__webpack_require__.bind(null, 723)));
+const _30956339 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim */ 33).then(__webpack_require__.bind(null, 723)));
 
-const _2e96ae2f = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/index */ 35).then(__webpack_require__.bind(null, 724)));
+const _259a8f29 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/index */ 35).then(__webpack_require__.bind(null, 724)));
 
-const _88a225c6 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/excusive */ 34).then(__webpack_require__.bind(null, 725)));
+const _2810b1e3 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/excusive */ 34).then(__webpack_require__.bind(null, 725)));
 
-const _5c02cd5e = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/about-us */ 48).then(__webpack_require__.bind(null, 726)));
+const _7ce8b1a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/about-us */ 48).then(__webpack_require__.bind(null, 726)));
 
-const _6615e271 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/_activity */ 20).then(__webpack_require__.bind(null, 727)));
+const _1d4433b7 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/_activity */ 20).then(__webpack_require__.bind(null, 727)));
 
-const _d87c0c88 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/_apply */ 18).then(__webpack_require__.bind(null, 704)));
+const _e0cec394 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/_apply */ 18).then(__webpack_require__.bind(null, 704)));
 
-const _4983614c = () => interopDefault(__webpack_require__.e(/* import() | pages/news/_newsID */ 36).then(__webpack_require__.bind(null, 728)));
+const _51019f12 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/_newsID */ 36).then(__webpack_require__.bind(null, 728)));
 
-const _ea7c6f22 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/_slug */ 38).then(__webpack_require__.bind(null, 729)));
+const _a8b0a696 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/_slug */ 38).then(__webpack_require__.bind(null, 729)));
 
-const _5e63e8c4 = () => interopDefault(__webpack_require__.e(/* import() | pages/index */ 24).then(__webpack_require__.bind(null, 730)));
+const _d5f166ec = () => interopDefault(__webpack_require__.e(/* import() | pages/index */ 24).then(__webpack_require__.bind(null, 730)));
 
-const _50c07184 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/index */ 25).then(__webpack_require__.bind(null, 731)));
+const _3fc08e90 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/index */ 25).then(__webpack_require__.bind(null, 731)));
 
-const _694202b0 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/postpaid */ 26).then(__webpack_require__.bind(null, 732)));
+const _ebb03214 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/postpaid */ 26).then(__webpack_require__.bind(null, 732)));
 
-const _2831aeaa = () => interopDefault(__webpack_require__.e(/* import() | pages/index/simnet */ 27).then(__webpack_require__.bind(null, 733)));
+const _2fafec70 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/simnet */ 27).then(__webpack_require__.bind(null, 733)));
 
 const emptyFn = () => {};
 
@@ -50104,126 +50047,126 @@ const routerOptions = {
   scrollBehavior: router_scrollBehavior,
   routes: [{
     path: "/activity",
-    component: _2951fb56,
+    component: _0c3ce69b,
     name: "activity"
   }, {
     path: "/call-abroad",
-    component: _770c5bc0,
+    component: _50686c8c,
     name: "call-abroad"
   }, {
     path: "/FindJobs",
-    component: _70119795,
+    component: _de11084a,
     name: "FindJobs"
   }, {
     path: "/help",
-    component: _27dfefe3,
+    component: _e98231ae,
     name: "help"
   }, {
     path: "/news",
-    component: _cc8ab5de,
+    component: _05ccc752,
     name: "news"
   }, {
     path: "/packages",
-    component: _e70f2c92,
+    component: _a5436406,
     children: [{
       path: "",
-      component: _c78e422a,
+      component: _d9868036,
       name: "packages-index"
     }, {
       path: "postpaid",
-      component: _8667a03a,
+      component: _292df4a9,
       name: "packages-index-postpaid"
     }, {
       path: "simnet",
-      component: _1288e6c6,
+      component: _3f986a3a,
       name: "packages-index-simnet"
     }]
   }, {
     path: "/refill",
-    component: _60705eb4,
+    component: _038d18a4,
     children: [{
       path: "",
-      component: _06a07964,
+      component: _042e0114,
       name: "refill"
     }, {
       path: "refill-by-card",
-      component: _ed405e3a,
+      component: _ff389c46,
       name: "refill-refill-by-card"
     }, {
       path: "transfer",
-      component: _4da6fcc2,
+      component: _55f9b3ce,
       name: "refill-transfer"
     }]
   }, {
     path: "/search",
-    component: _090a56c8,
+    component: _02f91262,
     name: "search"
   }, {
     path: "/login-form/forgetpassword",
-    component: _1d0b642e,
+    component: _3ce23828,
     name: "login-form-forgetpassword"
   }, {
     path: "/login-form/login",
-    component: _1d02c7b3,
+    component: _c7fe9b0e,
     name: "login-form-login"
   }, {
     path: "/login-form/register",
-    component: _76535f6e,
+    component: _191bb07a,
     name: "login-form-register"
   }, {
     path: "/login-form/resetpassword",
-    component: _2d26f6b4,
+    component: _ccee890c,
     name: "login-form-resetpassword"
   }, {
     path: "/new-number/buy-sim",
-    component: _0610d8ac,
+    component: _8581ac1c,
     name: "new-number-buy-sim"
   }, {
     path: "/new-number/sim",
-    component: _0faf7ef3,
+    component: _30956339,
     children: [{
       path: "",
-      component: _2e96ae2f,
+      component: _259a8f29,
       name: "new-number-sim"
     }, {
       path: "excusive",
-      component: _88a225c6,
+      component: _2810b1e3,
       name: "new-number-sim-excusive"
     }]
   }, {
     path: "/tplus/about-us",
-    component: _5c02cd5e,
+    component: _7ce8b1a4,
     name: "tplus-about-us"
   }, {
     path: "/activity/:activity",
-    component: _6615e271,
+    component: _1d4433b7,
     name: "activity-activity"
   }, {
     path: "/FindJobs/:apply",
-    component: _d87c0c88,
+    component: _e0cec394,
     name: "FindJobs-apply"
   }, {
     path: "/news/:newsID",
-    component: _4983614c,
+    component: _51019f12,
     name: "news-newsID"
   }, {
     path: "/packages/:slug",
-    component: _ea7c6f22,
+    component: _a8b0a696,
     name: "packages-slug"
   }, {
     path: "/",
-    component: _5e63e8c4,
+    component: _d5f166ec,
     children: [{
       path: "",
-      component: _50c07184,
+      component: _3fc08e90,
       name: "index"
     }, {
       path: "postpaid",
-      component: _694202b0,
+      component: _ebb03214,
       name: "index-postpaid"
     }, {
       path: "simnet",
-      component: _2831aeaa,
+      component: _2fafec70,
       name: "index-simnet"
     }]
   }],
@@ -50499,7 +50442,7 @@ var error_component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "2b1b4b56",
-  "4ee6942a"
+  "756053ea"
   
 )
 
@@ -50810,7 +50753,7 @@ var nuxt_loading_component = Object(componentNormalizer["a" /* default */])(
   false,
   nuxt_loading_injectStyles,
   null,
-  "732cb802"
+  "78a2107c"
   
 )
 
@@ -50877,7 +50820,7 @@ var default_component = Object(componentNormalizer["a" /* default */])(
   false,
   null,
   null,
-  "cc9fcd3a"
+  "08b8e923"
   
 )
 
@@ -50990,7 +50933,7 @@ var home_component = Object(componentNormalizer["a" /* default */])(
   false,
   home_injectStyles,
   "3269178a",
-  "7983332d"
+  "40f27b6d"
   
 )
 
@@ -51074,7 +51017,7 @@ var public_component = Object(componentNormalizer["a" /* default */])(
   false,
   public_injectStyles,
   "4456a31d",
-  "beebb392"
+  "49485e77"
   
 )
 
@@ -53113,7 +53056,7 @@ const setupProgress = axios => {
   // runtimeConfig
   const runtimeConfig = ctx.$config && ctx.$config.axios || {}; // baseURL
 
-  const baseURL =  false ? undefined : runtimeConfig.baseURL || runtimeConfig.baseUrl || process.env._AXIOS_BASE_URL_ || 'http://128.199.104.34:7000/api/v1/'; // Create fresh objects for all default header scopes
+  const baseURL =  false ? undefined : runtimeConfig.baseURL || runtimeConfig.baseUrl || process.env._AXIOS_BASE_URL_ || 'https://api.tplus.la/api/v1/'; // Create fresh objects for all default header scopes
   // Axios creates only one which is shared across SSR requests!
   // https://github.com/mzabriskie/axios/blob/master/lib/defaults.js
 

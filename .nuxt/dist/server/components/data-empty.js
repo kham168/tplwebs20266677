@@ -87,7 +87,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "027470aa",
-  "83d84290"
+  "12523210"
   
 )
 

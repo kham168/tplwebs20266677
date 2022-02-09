@@ -29,7 +29,7 @@ module.exports = __webpack_require__.p + "img/tplus-profile.ef3796c.jpeg";
 /***/ 667:
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/Group.61df46c.svg";
+module.exports = __webpack_require__.p + "img/Group.e9a0bfb.svg";
 
 /***/ }),
 
@@ -438,7 +438,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "0b75d682",
-  "179258df"
+  "5055611f"
   
 )
 
