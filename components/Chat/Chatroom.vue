@@ -131,10 +131,10 @@ export default {
       question_id: null,
       questions: [],
       User: {},
-      imageUrl: 'http://172.28.26.82:7001/images/chat-questions/',
+      imageUrl: 'https://api.tplus.la/api/images/chat-questions/',
       watchImage: null,
       dialog: false,
-      ChatUrlBase: process.env.APP_CHAT || 'http://172.28.26.82:7000',
+      ChatUrlBase: process.env.VUE_APP_CHAT || 'https://api.tplus.la/api',
     }
   },
   created() {
