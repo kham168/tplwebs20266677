@@ -74,12 +74,14 @@ export default {
       error: 'modal/setError',
     }),
     SubmitForm() {
-      this.$refs.form.validate()
-      if(this.data && this.data.amount > 0){
+      if(this.$refs.form.validate()){
+        if(this.data && this.data.amount > 0){
         this.TransferMoney()
       }else{
         this.warning(this.$t('Notific.warning'))
       }
+      }
+      
     },
     async TransferMoney() {
       this.btnSending = true

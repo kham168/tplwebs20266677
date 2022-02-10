@@ -3,7 +3,7 @@ export default function({$axios,store}){
 
     $axios.interceptors.request.use((config) => {
         config.params = config.params || {};
-        config.params['lang'] = store.getters.locale;
+       config.params['lang'] = store.getters.locale;
         return config;
     });
 

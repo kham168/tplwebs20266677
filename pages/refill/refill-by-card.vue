@@ -71,8 +71,9 @@ export default {
       error: 'modal/setError',
     }),
     SubmitForm() {
-      this.$refs.form.validate()
-      this.refillByCard();
+      if(this.$refs.form.validate()){
+        this.refillByCard();
+      }
     },
     async refillByCard() {
       this.btnSending = true

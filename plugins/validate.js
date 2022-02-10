@@ -10,12 +10,16 @@
   return  v => /(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}/.test(v) || `${value}`
  }
 
+ const maxLength = (value) =>{
+    return v => (v && v.length > 8) || `${value}`
+ }
+
 
  export default ({ app }, inject) => {
     inject('validator', {
        simpleValid,
        emailValid,
-       passwordValid
-      
+       passwordValid,
+       maxLength
     });
  }

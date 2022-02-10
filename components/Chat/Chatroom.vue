@@ -144,10 +144,10 @@ export default {
   mounted() {
     // connect socket
     this.socket.emit('connection')
-    // console.log(this.socket)
+    //  console.log(this.socket)
     // handle method
     this.socket.on('receive_message', (message) => {
-      console.log('message:', message)
+      // console.log('message:', message)
       this.receiveMessage(message)
     })
     this.getUserID()
@@ -187,7 +187,7 @@ export default {
         if (message.question != undefined && message.message == undefined) {
           //choose question
           //add your question select chat when asking
-          console.log('Bot chat')
+          // console.log('Bot chat')
           this.clientMessageBox.push({
             message: message.question,
             bot: message.bot,
@@ -197,7 +197,7 @@ export default {
         } else if (message.message != undefined) {
           //client chat by self
           //sent to admin  console.log(message)
-          console.log('Person chat')
+          // console.log('Person chat')
           message.image_option = false
           this.clientMessageBox.push(message)
         } else {
@@ -209,12 +209,12 @@ export default {
           //check multiOption or not
           if (answer[answer.length - 1].multiOption) {
             // if is has multiOption join in this
-            console.log('Multi chat question')
+            // console.log('Multi chat question')
             //add question
             this.clientMessageBox.push({ message: { answer: answer } })
           } else {
             //if data not multiOption join in this
-            console.log('nothing')
+            // console.log('nothing')
           }
         }
       } catch (e) {
@@ -223,7 +223,7 @@ export default {
 
         if (message.answer != undefined) {
           //join in this when get answer for asking question
-          console.log('show4')
+          // console.log('show4')
           this.clientMessageBox.push({
             message: message.answer,
             bot: message.bot,
@@ -231,12 +231,12 @@ export default {
             image_option: message.image_option,
           })
         } else {
-          console.log('show4')
+          // console.log('show4')
           //join in this when admin chat back
           this.clientMessageBox.push({ message: message })
         }
 
-        console.log(e)
+         console.log(e)
       }
     },
     loadMessage(res) {
@@ -261,13 +261,13 @@ export default {
         }
       }
       const { data } = await this.$axios.post('chat', args)
-      console.log('send msg', data)
+      // console.log('send msg', data)
       return data
     },
     async LoadingChat() {
       if((this.$store.getters['user/isAuth'])){
         await this.$axios.get('chat?limit=1000?page=1').then((res) => {
-        console.log('Loading Chat', res)
+        // console.log('Loading Chat', res)
         this.socket.emit('join_channel', res.data.channel)
         if (res.message != 'No Message') {
           this.loadMessage(res)
@@ -281,7 +281,7 @@ export default {
       if (this.$store.getters['user/isAuth']) {
         await this.$axios.get('baseQuestion').then((res) => {
           this.questions = res.data.baseQuestionData
-          console.log(this.questions)
+          // console.log(this.questions)
         })
       }
     },

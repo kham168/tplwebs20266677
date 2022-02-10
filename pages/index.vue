@@ -158,7 +158,6 @@ export default {
           }
         })
         .catch((error) => {
-          console.log(error)
           this.error(this.$t('Notific.error') + '' + error.response.status)
         })
     },

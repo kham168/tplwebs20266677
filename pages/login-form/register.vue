@@ -72,8 +72,8 @@
                     v-model="data.password"
                     outlined
                     required
-                    :rules="[$validator.simpleValid($t('Validator.require')),$validator.passwordValid($t('Validator.password'))]"
-                    hint=""
+                    :rules="[$validator.simpleValid($t('Validator.require')),$validator.passwordValid($t('Validator.password')),$validator.maxLength($t('Validator.maxLength'))]"
+                     hint=""
                     :append-icon="show ? 'fas fa-eye-slash' : 'fas fa-eye'"
                     :type="show ? 'password' : 'text'"
                     @click:append="show = !show"
@@ -147,7 +147,6 @@ export default {
       if(this.$refs.form.validate()===true){
         if(this.data){
           this.$store.dispatch('register/userRegister',this.data).then((res)=>{
-            console.log(res);
                if(res){
                  this.success(this.$t('Notific.success'))
                  this.$store.commit('SET_OTP_POPUP')
@@ -157,7 +156,12 @@ export default {
             this.btnLoading=false;
             if(error.response.status == 400){
                this.$store.commit('SET_OTP_POPUP')
-            } else{
+            } else if (error.response.status == 422){
+              this.error(this.$t('Notific.already'))
+            } else if(error.response.status == 408){
+              this.error(this.$t('Notific.Otperror'))
+            }
+            else{
              this.error(this.$t('Notific.error'))
             }
           })

@@ -11,9 +11,9 @@
         <template>
           <div class="card-otp">
             <div class="card-header">
-              <v-btn icon @click="$store.commit('SET_OTP_POPUP')">
+              <!-- <v-btn icon @click="$store.commit('SET_OTP_POPUP')">
                 <v-icon class="fa-times-circle">fas fa-times-circle</v-icon>
-              </v-btn>
+              </v-btn> -->
             </div>
             <div class="card-content">
               <h4>{{ $t('OTP.title') }} {{ Items.tel }}</h4>
@@ -27,11 +27,10 @@
                   :should-auto-focus="true"
                   :is-input-num="true"
                   required
-                  @on-change="handleOnChange"
                   @on-complete="handleOnComplete"
                 />
               </div>
-              <div id="timer"></div>
+              <div id="timer" style="font-size: 18px">{{ timer }}</div>
             </div>
             <div class="card-actions">
               <v-btn
@@ -42,9 +41,13 @@
               >
                 <i class="far fa-undo-alt"></i>
               </v-btn>
-              <v-btn @click="SubmitOTP" :loading="btnLoading" color="success">{{
-                $t('OTP.confirm')
-              }}</v-btn>
+              <v-btn
+                @click="SubmitOTP"
+                :disabled="onDisable"
+                :loading="btnLoading"
+                color="success"
+                >{{ $t('OTP.confirm') }}</v-btn
+              >
             </div>
           </div>
         </template>
@@ -63,6 +66,8 @@ export default {
       dialog: true,
       btnLoading: false,
       DisableButton: true,
+      onDisable: false,
+      timer: 60,
       data: {
         tel: null,
         otp: null,
@@ -73,6 +78,7 @@ export default {
   mounted() {
     this.CountDown()
   },
+  watch: {},
   computed: {},
   methods: {
     ...mapActions({
@@ -81,32 +87,27 @@ export default {
       error: 'modal/setError',
       CustomerLogin: 'user/LoginUser',
     }),
+
+    // input opt
     handleOnComplete(value) {
-      console.log('OTP completed: ', value)
       this.data.otp = value
       this.data.tel = this.Items.tel
     },
-    handleOnChange(value) {
-      console.log(value)
-    },
-    handleClearInput() {
-      this.$refs.otpInput.clearInput()
-    },
+    // Count for input OTP
     CountDown() {
-      var sec = 60
-      if (this.Items != null) {
-        var timer = setInterval(() => {
-          if (sec <= 0) {
-            clearInterval(timer)
-            document.getElementById('timer').innerHTML =
-              'Click on button reset for get OTP code !!'
-            this.DisableButton = false
-          } else {
-            document.getElementById('timer').innerHTML = sec
-            this.DisableButton = true
-          }
-          sec -= 1
-        }, 1000)
+      if (this.Items) {
+        if (this.timer > 0) {
+          this.onDisable = false
+          this.DisableButton = true
+          setTimeout(() => {
+            this.timer -= 1
+            this.CountDown()
+          }, 1000)
+        } else {
+          this.timer = 0
+          this.onDisable = true
+          this.DisableButton = false
+        }
       }
     },
     // submit
@@ -120,10 +121,10 @@ export default {
               this.success(this.$t('Notific.success'))
               this.$store.commit('SET_OTP_POPUP')
 
-              // loggin 
+              // loggin
               const data = {
                 phone: this.Items.tel,
-                password: this.Items.password
+                password: this.Items.password,
               }
               this.CustomerLogin(data)
                 .then(() => {
@@ -147,15 +148,17 @@ export default {
           })
       }
     },
+
+    // Refresh OTP
     RefreshOTP() {
       if (this.data) {
         this.$store
           .dispatch('register/userRegister', this.Items)
           .then((res) => {
-            console.log(res)
             if (res) {
               this.success(this.$t('Notific.success'))
               this.$store.commit('SET_OTP_POPUP')
+              this.timer = 60
               this.CountDown()
             }
             this.btnLoading = false
@@ -163,7 +166,8 @@ export default {
           .catch((error) => {
             this.btnLoading = false
             if (error.response.status == 400) {
-              this.warning(this.$t('Notific.warning'))
+              this.timer = 60
+              this.CountDown()
             } else if (error.response.status == 408) {
               this.DisableButton = true
               this.error(this.$t('Notific.Otperror'))

@@ -54,7 +54,7 @@
                   :label="$t('Login.password')"
                   outlined
                   required
-                  :rules="[$validator.simpleValid($t('Validator.require'))]"
+                  :rules="[$validator.simpleValid($t('Validator.require')),$validator.passwordValid($t('Validator.password')),$validator.maxLength($t('Validator.maxLength'))]"
                   v-model="data.newpassword"
                   :append-icon="show ? 'fas fa-eye-slash' : 'fas fa-eye'"
                   :type="show ? 'password' : 'text'"
