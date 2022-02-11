@@ -1006,7 +1006,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 472:
+/***/ 469:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2445,12 +2445,13 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 569:
+/***/ 554:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 
-// UNUSED EXPORTS: defaultMenuProps
+// EXPORTS
+__webpack_require__.d(__webpack_exports__, "b", function() { return /* binding */ defaultMenuProps; });
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/esnext.array.last-item.js
 var esnext_array_last_item = __webpack_require__(521);
@@ -2892,7 +2893,7 @@ var mixins = __webpack_require__(2);
 var VInput = __webpack_require__(451);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VTextField/VTextField.js + 5 modules
-var VTextField_VTextField = __webpack_require__(472);
+var VTextField_VTextField = __webpack_require__(469);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/comparable/index.js
 var comparable = __webpack_require__(496);
@@ -3749,52 +3750,80 @@ const baseMixins = Object(mixins["a" /* default */])(VTextField_VTextField["a" /
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(615);
+var content = __webpack_require__(616);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("1e148372", content, true, context)
+  add("4de6b299", content, true, context)
 };
 
 /***/ }),
 
-/***/ 612:
+/***/ 574:
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/Calling.f1aa391.svg";
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__(617);
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+__webpack_require__(5).default("50788f08", content, true)
 
 /***/ }),
 
 /***/ 613:
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/CallAbroad.7cd0a36.svg";
+module.exports = __webpack_require__.p + "img/Calling.f1aa391.svg";
 
 /***/ }),
 
 /***/ 614:
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
+/***/ (function(module, exports, __webpack_require__) {
 
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_123e460b_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(573);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_123e460b_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_123e460b_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_123e460b_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_123e460b_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
+module.exports = __webpack_require__.p + "img/CallAbroad.7cd0a36.svg";
 
 /***/ }),
 
 /***/ 615:
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_22e783c6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(573);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_22e783c6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_22e783c6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_22e783c6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_22e783c6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
+/***/ 616:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".calls-abroad[data-v-123e460b]{width:100%;padding:1rem 0;display:flex;flex-direction:column;justify-content:center;align-items:center}.calls-abroad .title[data-v-123e460b]{width:100%;padding:1rem 0;text-align:center}.calls-abroad .content[data-v-123e460b]{width:70%;padding:2rem 0}.calls-abroad .content .image[data-v-123e460b]{width:100%;height:100%;-o-object-fit:cover;object-fit:cover}.calls-abroad .content .description[data-v-123e460b]{padding:2rem 1rem;display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;grid-gap:3rem;gap:3rem}.calls-abroad .content .description .listItems[data-v-123e460b]{display:flex;flex-direction:row;align-items:center;grid-gap:1rem;gap:1rem;margin-top:1rem}.calls-abroad .content .description .listItems .icon[data-v-123e460b]{width:3rem;height:3rem;border-radius:50%;background-color:#fddd1c;display:flex;justify-content:center;align-items:center}.calls-abroad .content .description .listItems .icon i[data-v-123e460b]{color:#fff;font-size:18px;font-weight:600}.calls-abroad .content .description .listItems .message h3[data-v-123e460b]{font-size:18px;font-weight:600}.calls-abroad .content .description .listItems .message span[data-v-123e460b]{font-size:14px}.how-to-call-abroad[data-v-123e460b]{width:100%;padding:1rem 0;margin:30px 0}.how-to-call-abroad .title[data-v-123e460b]{width:100%;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;grid-gap:2rem;gap:2rem}.how-to-call-abroad .image-call-abroad[data-v-123e460b]{width:100%;margin:2rem 0}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".calls-abroad[data-v-22e783c6]{width:100%;padding:1rem 0;display:flex;flex-direction:column;justify-content:center;align-items:center}.calls-abroad .title[data-v-22e783c6]{width:100%;padding:1rem 0;text-align:center}.calls-abroad .content[data-v-22e783c6]{width:70%;padding:2rem 0}.calls-abroad .content .image[data-v-22e783c6]{width:100%;height:100%;-o-object-fit:cover;object-fit:cover}.calls-abroad .content .description[data-v-22e783c6]{padding:2rem 1rem;display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;grid-gap:3rem;gap:3rem}.calls-abroad .content .description .listItems[data-v-22e783c6]{display:flex;flex-direction:row;align-items:center;grid-gap:1rem;gap:1rem;margin-top:1rem}.calls-abroad .content .description .listItems .icon[data-v-22e783c6]{width:3rem;height:3rem;border-radius:50%;background-color:#fddd1c;display:flex;justify-content:center;align-items:center}.calls-abroad .content .description .listItems .icon i[data-v-22e783c6]{color:#fff;font-size:18px;font-weight:600}.calls-abroad .content .description .listItems .message h3[data-v-22e783c6]{font-size:18px;font-weight:600}.calls-abroad .content .description .listItems .message span[data-v-22e783c6]{font-size:14px}.how-to-call-abroad[data-v-22e783c6]{width:100%;padding:1rem 0;margin:30px 0}.how-to-call-abroad .title[data-v-22e783c6]{width:100%;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;grid-gap:2rem;gap:2rem}.how-to-call-abroad .image-call-abroad[data-v-22e783c6]{width:100%;margin:2rem 0}", ""]);
+// Exports
+module.exports = ___CSS_LOADER_EXPORT___;
+
+
+/***/ }),
+
+/***/ 617:
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
+var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+___CSS_LOADER_EXPORT___.push([module.i, ".v-autocomplete.v-input>.v-input__control>.v-input__slot{cursor:text}.v-autocomplete input{align-self:center}.v-autocomplete.v-select.v-input--is-focused input{min-width:64px}.v-autocomplete:not(.v-input--is-focused).v-select--chips input{max-height:0;padding:0}.v-autocomplete--is-selecting-index input{opacity:0}.v-autocomplete.v-text-field--enclosed:not(.v-text-field--solo):not(.v-text-field--single-line):not(.v-text-field--outlined) .v-select__slot>input{margin-top:24px}.v-autocomplete.v-text-field--enclosed:not(.v-text-field--solo):not(.v-text-field--single-line):not(.v-text-field--outlined).v-input--dense .v-select__slot>input{margin-top:20px}.v-autocomplete:not(.v-input--is-disabled).v-select.v-text-field input{pointer-events:inherit}.v-autocomplete__content.v-menu__content,.v-autocomplete__content.v-menu__content .v-card{border-radius:0}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -3808,14 +3837,24 @@ module.exports = ___CSS_LOADER_EXPORT___;
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/call-abroad/index.vue?vue&type=template&id=123e460b&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Calls-Abroad"}},[_vm._ssrNode("<section class=\"call-abroad-container\" data-v-123e460b>","</section>",[_vm._ssrNode("<div class=\"calls-abroad\" data-v-123e460b>","</div>",[_vm._ssrNode("<div class=\"title\" data-v-123e460b><h3 data-v-123e460b>"+_vm._ssrEscape(_vm._s(_vm.$t('CallAbroad.title')))+"</h3></div> "),_vm._ssrNode("<div class=\"content\" data-v-123e460b>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12"}},[_c('v-select',{attrs:{"items":_vm.National,"item-text":"name","item-value":"id","label":_vm.$t('CallAbroad.National'),"outlined":"","required":""},on:{"change":function($event){return _vm.getDataCountry($event)}},model:{value:(_vm.SelectNat),callback:function ($$v) {_vm.SelectNat=$$v},expression:"SelectNat"}})],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(612),"alt":"Call-abroad"}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"description"},[_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-flag"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.name)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.name))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.country')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fab fa-centercode"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.code)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.code))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.countryCode')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-phone-alt"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.price)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.price))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.Callprice')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-location"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.zone)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.zone))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.zone')))])])])])])],1)],1)],2),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"how-to-call-abroad\" data-v-123e460b>","</div>",[_vm._ssrNode("<div class=\"title\" data-v-123e460b><h2 data-v-123e460b>"+_vm._ssrEscape(_vm._s(_vm.$t('CallAbroad.howto')))+"</h2></div> "),_vm._ssrNode("<div class=\"image-call-abroad\" data-v-123e460b>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(613),"alt":"call-abroad"}})],1)],2)],2)])}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/call-abroad/index.vue?vue&type=template&id=22e783c6&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Calls-Abroad"}},[_vm._ssrNode("<section class=\"call-abroad-container\" data-v-22e783c6>","</section>",[_vm._ssrNode("<div class=\"calls-abroad\" data-v-22e783c6>","</div>",[_vm._ssrNode("<div class=\"title\" data-v-22e783c6><h3 data-v-22e783c6>"+_vm._ssrEscape(_vm._s(_vm.$t('CallAbroad.title')))+"</h3></div> "),_vm._ssrNode("<div class=\"content\" data-v-22e783c6>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12"}},[_c('v-combobox',{attrs:{"label":_vm.$t('CallAbroad.National'),"outlined":"","small-chips":"","items":_vm.National,"item-text":"name","item-value":"id"},on:{"change":function($event){return _vm.getDataCountry($event)}},model:{value:(_vm.SelectNat),callback:function ($$v) {_vm.SelectNat=$$v},expression:"SelectNat"}})],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(613),"alt":"Call-abroad"}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"description"},[_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-flag"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.name)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.name))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.country')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fab fa-centercode"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.code)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.code))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.countryCode')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-phone-alt"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.price)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.price))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.Callprice')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-location"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.zone)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.zone))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.zone')))])])])])])],1)],1)],2),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"how-to-call-abroad\" data-v-22e783c6>","</div>",[_vm._ssrNode("<div class=\"title\" data-v-22e783c6><h2 data-v-22e783c6>"+_vm._ssrEscape(_vm._s(_vm.$t('CallAbroad.howto')))+"</h2></div> "),_vm._ssrNode("<div class=\"image-call-abroad\" data-v-22e783c6>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(614),"alt":"call-abroad"}})],1)],2)],2)])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/call-abroad/index.vue?vue&type=template&id=123e460b&scoped=true&
+// CONCATENATED MODULE: ./pages/call-abroad/index.vue?vue&type=template&id=22e783c6&scoped=true&
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/call-abroad/index.vue?vue&type=script&lang=js&
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 //
 //
 //
@@ -3981,7 +4020,7 @@ var staticRenderFns = []
     },
 
     getDataCountry(e) {
-      const data = this.National.filter(item => item.id == e);
+      const data = this.National.filter(item => item.id == e.id);
       this.DataCountry = data[0];
     }
 
@@ -4004,14 +4043,660 @@ var installComponents_default = /*#__PURE__*/__webpack_require__.n(installCompon
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VCol.js
 var VCol = __webpack_require__(443);
 
+// EXTERNAL MODULE: ./node_modules/vuetify/src/components/VAutocomplete/VAutocomplete.sass
+var VAutocomplete = __webpack_require__(574);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSelect/VSelect.js + 3 modules
+var VSelect = __webpack_require__(554);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VTextField/VTextField.js + 5 modules
+var VTextField = __webpack_require__(469);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/util/mergeData.js
+var mergeData = __webpack_require__(29);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/util/helpers.js
+var helpers = __webpack_require__(0);
+
+// CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VAutocomplete/VAutocomplete.js
+// Styles
+ // Extensions
+
+
+ // Utilities
+
+
+
+const defaultMenuProps = { ...VSelect["b" /* defaultMenuProps */],
+  offsetY: true,
+  offsetOverflow: true,
+  transition: false
+};
+/* @vue/component */
+
+/* harmony default export */ var VAutocomplete_VAutocomplete = (VSelect["a" /* default */].extend({
+  name: 'v-autocomplete',
+  props: {
+    allowOverflow: {
+      type: Boolean,
+      default: true
+    },
+    autoSelectFirst: {
+      type: Boolean,
+      default: false
+    },
+    filter: {
+      type: Function,
+      default: (item, queryText, itemText) => {
+        return itemText.toLocaleLowerCase().indexOf(queryText.toLocaleLowerCase()) > -1;
+      }
+    },
+    hideNoData: Boolean,
+    menuProps: {
+      type: VSelect["a" /* default */].options.props.menuProps.type,
+      default: () => defaultMenuProps
+    },
+    noFilter: Boolean,
+    searchInput: {
+      type: String
+    }
+  },
+
+  data() {
+    return {
+      lazySearch: this.searchInput
+    };
+  },
+
+  computed: {
+    classes() {
+      return { ...VSelect["a" /* default */].options.computed.classes.call(this),
+        'v-autocomplete': true,
+        'v-autocomplete--is-selecting-index': this.selectedIndex > -1
+      };
+    },
+
+    computedItems() {
+      return this.filteredItems;
+    },
+
+    selectedValues() {
+      return this.selectedItems.map(item => this.getValue(item));
+    },
+
+    hasDisplayedItems() {
+      return this.hideSelected ? this.filteredItems.some(item => !this.hasItem(item)) : this.filteredItems.length > 0;
+    },
+
+    currentRange() {
+      if (this.selectedItem == null) return 0;
+      return String(this.getText(this.selectedItem)).length;
+    },
+
+    filteredItems() {
+      if (!this.isSearching || this.noFilter || this.internalSearch == null) return this.allItems;
+      return this.allItems.filter(item => {
+        const value = Object(helpers["n" /* getPropertyFromItem */])(item, this.itemText);
+        const text = value != null ? String(value) : '';
+        return this.filter(item, String(this.internalSearch), text);
+      });
+    },
+
+    internalSearch: {
+      get() {
+        return this.lazySearch;
+      },
+
+      set(val) {
+        // emit update event only when the new
+        // search value is different from previous
+        if (this.lazySearch !== val) {
+          this.lazySearch = val;
+          this.$emit('update:search-input', val);
+        }
+      }
+
+    },
+
+    isAnyValueAllowed() {
+      return false;
+    },
+
+    isDirty() {
+      return this.searchIsDirty || this.selectedItems.length > 0;
+    },
+
+    isSearching() {
+      return this.multiple && this.searchIsDirty || this.searchIsDirty && this.internalSearch !== this.getText(this.selectedItem);
+    },
+
+    menuCanShow() {
+      if (!this.isFocused) return false;
+      return this.hasDisplayedItems || !this.hideNoData;
+    },
+
+    $_menuProps() {
+      const props = VSelect["a" /* default */].options.computed.$_menuProps.call(this);
+      props.contentClass = `v-autocomplete__content ${props.contentClass || ''}`.trim();
+      return { ...defaultMenuProps,
+        ...props
+      };
+    },
+
+    searchIsDirty() {
+      return this.internalSearch != null && this.internalSearch !== '';
+    },
+
+    selectedItem() {
+      if (this.multiple) return null;
+      return this.selectedItems.find(i => {
+        return this.valueComparator(this.getValue(i), this.getValue(this.internalValue));
+      });
+    },
+
+    listData() {
+      const data = VSelect["a" /* default */].options.computed.listData.call(this);
+      data.props = { ...data.props,
+        items: this.virtualizedItems,
+        noFilter: this.noFilter || !this.isSearching || !this.filteredItems.length,
+        searchInput: this.internalSearch
+      };
+      return data;
+    }
+
+  },
+  watch: {
+    filteredItems: 'onFilteredItemsChanged',
+    internalValue: 'setSearch',
+
+    isFocused(val) {
+      if (val) {
+        document.addEventListener('copy', this.onCopy);
+        this.$refs.input && this.$refs.input.select();
+      } else {
+        document.removeEventListener('copy', this.onCopy);
+        this.blur();
+        this.updateSelf();
+      }
+    },
+
+    isMenuActive(val) {
+      if (val || !this.hasSlot) return;
+      this.lazySearch = null;
+    },
+
+    items(val, oldVal) {
+      // If we are focused, the menu
+      // is not active, hide no data is enabled,
+      // and items change
+      // User is probably async loading
+      // items, try to activate the menu
+      if (!(oldVal && oldVal.length) && this.hideNoData && this.isFocused && !this.isMenuActive && val.length) this.activateMenu();
+    },
+
+    searchInput(val) {
+      this.lazySearch = val;
+    },
+
+    internalSearch: 'onInternalSearchChanged',
+    itemText: 'updateSelf'
+  },
+
+  created() {
+    this.setSearch();
+  },
+
+  destroyed() {
+    document.removeEventListener('copy', this.onCopy);
+  },
+
+  methods: {
+    onFilteredItemsChanged(val, oldVal) {
+      // TODO: How is the watcher triggered
+      // for duplicate items? no idea
+      if (val === oldVal) return;
+      this.setMenuIndex(-1);
+      this.$nextTick(() => {
+        if (!this.internalSearch || val.length !== 1 && !this.autoSelectFirst) return;
+        this.$refs.menu.getTiles();
+        this.setMenuIndex(0);
+      });
+    },
+
+    onInternalSearchChanged() {
+      this.updateMenuDimensions();
+    },
+
+    updateMenuDimensions() {
+      // Type from menuable is not making it through
+      this.isMenuActive && this.$refs.menu && this.$refs.menu.updateDimensions();
+    },
+
+    changeSelectedIndex(keyCode) {
+      // Do not allow changing of selectedIndex
+      // when search is dirty
+      if (this.searchIsDirty) return;
+
+      if (this.multiple && keyCode === helpers["t" /* keyCodes */].left) {
+        if (this.selectedIndex === -1) {
+          this.selectedIndex = this.selectedItems.length - 1;
+        } else {
+          this.selectedIndex--;
+        }
+      } else if (this.multiple && keyCode === helpers["t" /* keyCodes */].right) {
+        if (this.selectedIndex >= this.selectedItems.length - 1) {
+          this.selectedIndex = -1;
+        } else {
+          this.selectedIndex++;
+        }
+      } else if (keyCode === helpers["t" /* keyCodes */].backspace || keyCode === helpers["t" /* keyCodes */].delete) {
+        this.deleteCurrentItem();
+      }
+    },
+
+    deleteCurrentItem() {
+      const curIndex = this.selectedIndex;
+      const curItem = this.selectedItems[curIndex]; // Do nothing if input or item is disabled
+
+      if (!this.isInteractive || this.getDisabled(curItem)) return;
+      const lastIndex = this.selectedItems.length - 1; // Select the last item if
+      // there is no selection
+
+      if (this.selectedIndex === -1 && lastIndex !== 0) {
+        this.selectedIndex = lastIndex;
+        return;
+      }
+
+      const length = this.selectedItems.length;
+      const nextIndex = curIndex !== length - 1 ? curIndex : curIndex - 1;
+      const nextItem = this.selectedItems[nextIndex];
+
+      if (!nextItem) {
+        this.setValue(this.multiple ? [] : null);
+      } else {
+        this.selectItem(curItem);
+      }
+
+      this.selectedIndex = nextIndex;
+    },
+
+    clearableCallback() {
+      this.internalSearch = null;
+      VSelect["a" /* default */].options.methods.clearableCallback.call(this);
+    },
+
+    genInput() {
+      const input = VTextField["a" /* default */].options.methods.genInput.call(this);
+      input.data = Object(mergeData["a" /* default */])(input.data, {
+        attrs: {
+          'aria-activedescendant': Object(helpers["m" /* getObjectValueByPath */])(this.$refs.menu, 'activeTile.id'),
+          autocomplete: Object(helpers["m" /* getObjectValueByPath */])(input.data, 'attrs.autocomplete', 'off')
+        },
+        domProps: {
+          value: this.internalSearch
+        }
+      });
+      return input;
+    },
+
+    genInputSlot() {
+      const slot = VSelect["a" /* default */].options.methods.genInputSlot.call(this);
+      slot.data.attrs.role = 'combobox';
+      return slot;
+    },
+
+    genSelections() {
+      return this.hasSlot || this.multiple ? VSelect["a" /* default */].options.methods.genSelections.call(this) : [];
+    },
+
+    onClick(e) {
+      if (!this.isInteractive) return;
+      this.selectedIndex > -1 ? this.selectedIndex = -1 : this.onFocus();
+      if (!this.isAppendInner(e.target)) this.activateMenu();
+    },
+
+    onInput(e) {
+      if (this.selectedIndex > -1 || !e.target) return;
+      const target = e.target;
+      const value = target.value; // If typing and menu is not currently active
+
+      if (target.value) this.activateMenu();
+      this.internalSearch = value;
+      this.badInput = target.validity && target.validity.badInput;
+    },
+
+    onKeyDown(e) {
+      const keyCode = e.keyCode;
+
+      if (e.ctrlKey || ![helpers["t" /* keyCodes */].home, helpers["t" /* keyCodes */].end].includes(keyCode)) {
+        VSelect["a" /* default */].options.methods.onKeyDown.call(this, e);
+      } // The ordering is important here
+      // allows new value to be updated
+      // and then moves the index to the
+      // proper location
+
+
+      this.changeSelectedIndex(keyCode);
+    },
+
+    onSpaceDown(e) {},
+
+    onTabDown(e) {
+      VSelect["a" /* default */].options.methods.onTabDown.call(this, e);
+      this.updateSelf();
+    },
+
+    onUpDown(e) {
+      // Prevent screen from scrolling
+      e.preventDefault(); // For autocomplete / combobox, cycling
+      // interfers with native up/down behavior
+      // instead activate the menu
+
+      this.activateMenu();
+    },
+
+    selectItem(item) {
+      VSelect["a" /* default */].options.methods.selectItem.call(this, item);
+      this.setSearch();
+    },
+
+    setSelectedItems() {
+      VSelect["a" /* default */].options.methods.setSelectedItems.call(this); // #4273 Don't replace if searching
+      // #4403 Don't replace if focused
+
+      if (!this.isFocused) this.setSearch();
+    },
+
+    setSearch() {
+      // Wait for nextTick so selectedItem
+      // has had time to update
+      this.$nextTick(() => {
+        if (!this.multiple || !this.internalSearch || !this.isMenuActive) {
+          this.internalSearch = !this.selectedItems.length || this.multiple || this.hasSlot ? null : this.getText(this.selectedItem);
+        }
+      });
+    },
+
+    updateSelf() {
+      if (!this.searchIsDirty && !this.internalValue) return;
+
+      if (!this.multiple && !this.valueComparator(this.internalSearch, this.getValue(this.internalValue))) {
+        this.setSearch();
+      }
+    },
+
+    hasItem(item) {
+      return this.selectedValues.indexOf(this.getValue(item)) > -1;
+    },
+
+    onCopy(event) {
+      var _event$clipboardData, _event$clipboardData2;
+
+      if (this.selectedIndex === -1) return;
+      const currentItem = this.selectedItems[this.selectedIndex];
+      const currentItemText = this.getText(currentItem);
+      (_event$clipboardData = event.clipboardData) == null ? void 0 : _event$clipboardData.setData('text/plain', currentItemText);
+      (_event$clipboardData2 = event.clipboardData) == null ? void 0 : _event$clipboardData2.setData('text/vnd.vuetify.autocomplete.item+plain', currentItemText);
+      event.preventDefault();
+    }
+
+  }
+}));
+// CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VCombobox/VCombobox.js
+// Styles
+ // Extensions
+
+
+ // Utils
+
+
+/* @vue/component */
+
+/* harmony default export */ var VCombobox = (VAutocomplete_VAutocomplete.extend({
+  name: 'v-combobox',
+  props: {
+    delimiters: {
+      type: Array,
+      default: () => []
+    },
+    returnObject: {
+      type: Boolean,
+      default: true
+    }
+  },
+  data: () => ({
+    editingIndex: -1
+  }),
+  computed: {
+    computedCounterValue() {
+      return this.multiple ? this.selectedItems.length : (this.internalSearch || '').toString().length;
+    },
+
+    hasSlot() {
+      return VSelect["a" /* default */].options.computed.hasSlot.call(this) || this.multiple;
+    },
+
+    isAnyValueAllowed() {
+      return true;
+    },
+
+    menuCanShow() {
+      if (!this.isFocused) return false;
+      return this.hasDisplayedItems || !!this.$slots['no-data'] && !this.hideNoData;
+    },
+
+    searchIsDirty() {
+      return this.internalSearch != null;
+    }
+
+  },
+  methods: {
+    onInternalSearchChanged(val) {
+      if (val && this.multiple && this.delimiters.length) {
+        const delimiter = this.delimiters.find(d => val.endsWith(d));
+
+        if (delimiter != null) {
+          this.internalSearch = val.slice(0, val.length - delimiter.length);
+          this.updateTags();
+        }
+      }
+
+      this.updateMenuDimensions();
+    },
+
+    genInput() {
+      const input = VAutocomplete_VAutocomplete.options.methods.genInput.call(this);
+      delete input.data.attrs.name;
+      input.data.on.paste = this.onPaste;
+      return input;
+    },
+
+    genChipSelection(item, index) {
+      const chip = VSelect["a" /* default */].options.methods.genChipSelection.call(this, item, index); // Allow user to update an existing value
+
+      if (this.multiple) {
+        chip.componentOptions.listeners = { ...chip.componentOptions.listeners,
+          dblclick: () => {
+            this.editingIndex = index;
+            this.internalSearch = this.getText(item);
+            this.selectedIndex = -1;
+          }
+        };
+      }
+
+      return chip;
+    },
+
+    onChipInput(item) {
+      VSelect["a" /* default */].options.methods.onChipInput.call(this, item);
+      this.editingIndex = -1;
+    },
+
+    // Requires a manual definition
+    // to overwrite removal in v-autocomplete
+    onEnterDown(e) {
+      e.preventDefault(); // If has menu index, let v-select-list handle
+
+      if (this.getMenuIndex() > -1) return;
+      this.$nextTick(this.updateSelf);
+    },
+
+    onFilteredItemsChanged(val, oldVal) {
+      if (!this.autoSelectFirst) return;
+      VAutocomplete_VAutocomplete.options.methods.onFilteredItemsChanged.call(this, val, oldVal);
+    },
+
+    onKeyDown(e) {
+      const keyCode = e.keyCode;
+
+      if (e.ctrlKey || ![helpers["t" /* keyCodes */].home, helpers["t" /* keyCodes */].end].includes(keyCode)) {
+        VSelect["a" /* default */].options.methods.onKeyDown.call(this, e);
+      } // If user is at selection index of 0
+      // create a new tag
+
+
+      if (this.multiple && keyCode === helpers["t" /* keyCodes */].left && this.$refs.input.selectionStart === 0) {
+        this.updateSelf();
+      } else if (keyCode === helpers["t" /* keyCodes */].enter) {
+        this.onEnterDown(e);
+      } // The ordering is important here
+      // allows new value to be updated
+      // and then moves the index to the
+      // proper location
+
+
+      this.changeSelectedIndex(keyCode);
+    },
+
+    onTabDown(e) {
+      // When adding tags, if searching and
+      // there is not a filtered options,
+      // add the value to the tags list
+      if (this.multiple && this.internalSearch && this.getMenuIndex() === -1) {
+        e.preventDefault();
+        e.stopPropagation();
+        return this.updateTags();
+      }
+
+      VAutocomplete_VAutocomplete.options.methods.onTabDown.call(this, e);
+    },
+
+    selectItem(item) {
+      // Currently only supports items:<string[]>
+      if (this.editingIndex > -1) {
+        this.updateEditing();
+      } else {
+        VAutocomplete_VAutocomplete.options.methods.selectItem.call(this, item); // if selected item contains search value,
+        // remove the search string
+
+        if (this.internalSearch && this.multiple && this.getText(item).toLocaleLowerCase().includes(this.internalSearch.toLocaleLowerCase())) {
+          this.internalSearch = null;
+        }
+      }
+    },
+
+    setSelectedItems() {
+      if (this.internalValue == null || this.internalValue === '') {
+        this.selectedItems = [];
+      } else {
+        this.selectedItems = this.multiple ? this.internalValue : [this.internalValue];
+      }
+    },
+
+    setValue(value) {
+      VSelect["a" /* default */].options.methods.setValue.call(this, value != null ? value : this.internalSearch);
+    },
+
+    updateEditing() {
+      const value = this.internalValue.slice();
+      const index = this.selectedItems.findIndex(item => this.getText(item) === this.internalSearch); // If user enters a duplicate text on chip edit,
+      // don't add it, move it to the end of the list
+
+      if (index > -1) {
+        const item = typeof value[index] === 'object' ? Object.assign({}, value[index]) : value[index];
+        value.splice(index, 1);
+        value.push(item);
+      } else {
+        value[this.editingIndex] = this.internalSearch;
+      }
+
+      this.setValue(value);
+      this.editingIndex = -1;
+      this.internalSearch = null;
+    },
+
+    updateCombobox() {
+      // If search is not dirty, do nothing
+      if (!this.searchIsDirty) return; // The internal search is not matching
+      // the internal value, update the input
+
+      if (this.internalSearch !== this.getText(this.internalValue)) this.setValue(); // Reset search if using slot to avoid a double input
+
+      const isUsingSlot = Boolean(this.$scopedSlots.selection) || this.hasChips;
+      if (isUsingSlot) this.internalSearch = null;
+    },
+
+    updateSelf() {
+      this.multiple ? this.updateTags() : this.updateCombobox();
+    },
+
+    updateTags() {
+      const menuIndex = this.getMenuIndex(); // If the user is not searching
+      // and no menu item is selected
+      // or if the search is empty
+      // do nothing
+
+      if (menuIndex < 0 && !this.searchIsDirty || !this.internalSearch) return;
+
+      if (this.editingIndex > -1) {
+        return this.updateEditing();
+      }
+
+      const index = this.selectedItems.findIndex(item => this.internalSearch === this.getText(item)); // If the duplicate item is an object,
+      // copy it, so that it can be added again later
+
+      const itemToSelect = index > -1 && typeof this.selectedItems[index] === 'object' ? Object.assign({}, this.selectedItems[index]) : this.internalSearch; // If it already exists, do nothing
+      // this might need to change to bring
+      // the duplicated item to the last entered
+
+      if (index > -1) {
+        const internalValue = this.internalValue.slice();
+        internalValue.splice(index, 1);
+        this.setValue(internalValue);
+      } // If menu index is greater than 1
+      // the selection is handled elsewhere
+      // TODO: find out where
+
+
+      if (menuIndex > -1) return this.internalSearch = null;
+      this.selectItem(itemToSelect);
+      this.internalSearch = null;
+    },
+
+    onPaste(event) {
+      var _event$clipboardData;
+
+      if (!this.multiple || this.searchIsDirty) return;
+      const pastedItemText = (_event$clipboardData = event.clipboardData) == null ? void 0 : _event$clipboardData.getData('text/vnd.vuetify.autocomplete.item+plain');
+
+      if (pastedItemText && this.findExistingIndex(pastedItemText) === -1) {
+        event.preventDefault();
+        VSelect["a" /* default */].options.methods.selectItem.call(this, pastedItemText);
+      }
+    },
+
+    clearableCallback() {
+      this.editingIndex = -1;
+      VAutocomplete_VAutocomplete.options.methods.clearableCallback.call(this);
+    }
+
+  }
+}));
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VImg/VImg.js + 2 modules
 var VImg = __webpack_require__(87);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VRow.js
 var VRow = __webpack_require__(444);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSelect/VSelect.js + 3 modules
-var VSelect = __webpack_require__(569);
 
 // CONCATENATED MODULE: ./pages/call-abroad/index.vue
 
@@ -4019,7 +4704,7 @@ var VSelect = __webpack_require__(569);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(614)
+  var style0 = __webpack_require__(615)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -4032,7 +4717,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "123e460b",
+  "22e783c6",
   "0160b123"
   
 )
@@ -4045,7 +4730,7 @@ var component = Object(componentNormalizer["a" /* default */])(
 
 
 
-installComponents_default()(component, {VCol: VCol["a" /* default */],VImg: VImg["a" /* default */],VRow: VRow["a" /* default */],VSelect: VSelect["a" /* default */]})
+installComponents_default()(component, {VCol: VCol["a" /* default */],VCombobox: VCombobox,VImg: VImg["a" /* default */],VRow: VRow["a" /* default */]})
 
 
 /***/ })

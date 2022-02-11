@@ -134,7 +134,7 @@ export default {
       page: 1,
       empty: false,
       listCount: 0,
-      pageSize: 9,
+      pageSize: 1000,
       progress: false,
       historyList: [],
     }
@@ -154,59 +154,62 @@ export default {
     handleOnChange(value) {
       this.numbers = value
     },
-    handleClearInput() {
-      this.$refs.otpInput.clearInput()
-    },
     async SearchNumber() {
-      this.hidden = true
-      this.progress = true
-      if (this.selectItem == 'ເບີທຳມະດາ' || this.selectItem == 'General SIM') {
-        await this.$axios
-          .post('search-phone_number', {
-            searchPhoneNumber: this.numbers,
-          })
-          .then((res) => {
-            if (res.status == 200) {
-              if (res.data.data == '') {
-                this.empty = true
-              } else {
-                this.DataNumbers = res.data.data
-                this.initPage()
-                this.Updatepage(this.page)
-                this.empty = false
+      if (this.numbers && this.selectItem) {
+        this.hidden = true
+        this.progress = true
+        if (
+          this.selectItem == 'ເບີທຳມະດາ' ||
+          this.selectItem == 'General SIM'
+        ) {
+          await this.$axios
+            .post('search-phone_number', {
+              searchPhoneNumber: this.numbers,
+            })
+            .then((res) => {
+              if (res.status == 200) {
+                if (res.data.data == '') {
+                  this.empty = true
+                } else {
+                  this.DataNumbers = res.data.data
+                  this.initPage()
+                  this.Updatepage(this.page)
+                  this.empty = false
+                }
               }
-            }
-            this.progress = false
-          })
-          .catch((error) => {
-            this.hidden = false
-            this.progress = false
-            console.log(error)
-          })
-      } else if (this.selectItem == 'ເບີງາມ' || this.selectItem == 'Nice SIM') {
-        await this.$axios
-          .post('search-nice-phone_number', {
-            searchPhoneNumber: this.numbers,
-          })
-          .then((res) => {
-            if (res.status == 200) {
-              if (res.data.data == '') {
-                this.empty = true
-              } else {
-                this.DataNumbers = res.data.data
-                this.initPage()
-                this.Updatepage(this.page)
-                this.empty = false
+              this.progress = false
+            })
+            .catch((error) => {
+              this.hidden = false
+              this.progress = false
+            })
+        } else if (
+          this.selectItem == 'ເບີງາມ' ||
+          this.selectItem == 'Nice SIM'
+        ) {
+          await this.$axios
+            .post('search-nice-phone_number', {
+              searchPhoneNumber: this.numbers,
+            })
+            .then((res) => {
+              if (res.status == 200) {
+                if (res.data.data == '') {
+                  this.empty = true
+                } else {
+                  this.DataNumbers = res.data.data
+                  this.initPage()
+                  this.Updatepage(this.page)
+                  this.empty = false
+                }
               }
-            }
-            this.progress = false
-          })
-          .catch((error) => {
-            this.hidden = false
-            this.progress = false
-            console.log(error)
-          })
-      }
+              this.progress = false
+            })
+            .catch((error) => {
+              this.hidden = false
+              this.progress = false
+            })
+        }
+      } 
     },
     reset() {
       window.location.reload()

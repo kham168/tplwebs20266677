@@ -7,7 +7,7 @@ exports.modules = {
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(471);
+var content = __webpack_require__(472);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -27,7 +27,7 @@ module.exports.__inject__ = function (context) {
 __webpack_require__.r(__webpack_exports__);
 
 // CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/DataEmpty.vue?vue&type=template&id=027470aa&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Data-empty"}},[_vm._ssrNode("<div class=\"table-empty\" data-v-027470aa>","</div>",[_vm._ssrNode("<div class=\"image\" data-v-027470aa>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(469),"alt":"empty"}})],1)])])}
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Data-empty"}},[_vm._ssrNode("<div class=\"table-empty\" data-v-027470aa>","</div>",[_vm._ssrNode("<div class=\"image\" data-v-027470aa>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(470),"alt":"empty"}})],1)])])}
 var staticRenderFns = []
 
 
@@ -73,7 +73,7 @@ var VImg = __webpack_require__(87);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(470)
+  var style0 = __webpack_require__(471)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -101,14 +101,14 @@ installComponents_default()(component, {VImg: VImg["a" /* default */]})
 
 /***/ }),
 
-/***/ 469:
+/***/ 470:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/empty.ac8cc9d.svg";
 
 /***/ }),
 
-/***/ 470:
+/***/ 471:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -120,7 +120,7 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ 471:
+/***/ 472:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports

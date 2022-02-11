@@ -7,7 +7,7 @@
  }
 
  const passwordValid = (value) =>{
-  return  v => /(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{6,}/.test(v) || `${value}`
+  return  v => /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{6,}$/.test(v) || `${value}`
  }
 
  const maxLength = (value) =>{

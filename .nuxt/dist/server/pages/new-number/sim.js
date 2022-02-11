@@ -858,7 +858,7 @@ __webpack_require__(5).default("4f4f805e", content, true)
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(471);
+var content = __webpack_require__(472);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -1032,7 +1032,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 __webpack_require__.r(__webpack_exports__);
 
 // CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/DataEmpty.vue?vue&type=template&id=027470aa&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Data-empty"}},[_vm._ssrNode("<div class=\"table-empty\" data-v-027470aa>","</div>",[_vm._ssrNode("<div class=\"image\" data-v-027470aa>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(469),"alt":"empty"}})],1)])])}
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Data-empty"}},[_vm._ssrNode("<div class=\"table-empty\" data-v-027470aa>","</div>",[_vm._ssrNode("<div class=\"image\" data-v-027470aa>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(470),"alt":"empty"}})],1)])])}
 var staticRenderFns = []
 
 
@@ -1078,7 +1078,7 @@ var VImg = __webpack_require__(87);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(470)
+  var style0 = __webpack_require__(471)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -1107,39 +1107,6 @@ installComponents_default()(component, {VImg: VImg["a" /* default */]})
 /***/ }),
 
 /***/ 469:
-/***/ (function(module, exports, __webpack_require__) {
-
-module.exports = __webpack_require__.p + "img/empty.ac8cc9d.svg";
-
-/***/ }),
-
-/***/ 470:
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_DataEmpty_vue_vue_type_style_index_0_id_027470aa_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(454);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_DataEmpty_vue_vue_type_style_index_0_id_027470aa_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_DataEmpty_vue_vue_type_style_index_0_id_027470aa_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_DataEmpty_vue_vue_type_style_index_0_id_027470aa_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_DataEmpty_vue_vue_type_style_index_0_id_027470aa_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
-
-/***/ }),
-
-/***/ 471:
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
-var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-___CSS_LOADER_EXPORT___.push([module.i, ".table-empty[data-v-027470aa]{width:100%;height:300px;display:flex;justify-content:center;align-items:center;border-radius:.2rem;border:2px solid #fddd1c;margin:1rem 0}.table-empty .image[data-v-027470aa]{width:200px;height:200px;overflow:hidden;-o-object-fit:cover;object-fit:cover}", ""]);
-// Exports
-module.exports = ___CSS_LOADER_EXPORT___;
-
-
-/***/ }),
-
-/***/ 472:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2066,6 +2033,39 @@ const dirtyTypes = ['color', 'file', 'time', 'date', 'datetime-local', 'week', '
 
   }
 }));
+
+/***/ }),
+
+/***/ 470:
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "img/empty.ac8cc9d.svg";
+
+/***/ }),
+
+/***/ 471:
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_DataEmpty_vue_vue_type_style_index_0_id_027470aa_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(454);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_DataEmpty_vue_vue_type_style_index_0_id_027470aa_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_DataEmpty_vue_vue_type_style_index_0_id_027470aa_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_DataEmpty_vue_vue_type_style_index_0_id_027470aa_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_DataEmpty_vue_vue_type_style_index_0_id_027470aa_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
+/***/ 472:
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
+var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+___CSS_LOADER_EXPORT___.push([module.i, ".table-empty[data-v-027470aa]{width:100%;height:300px;display:flex;justify-content:center;align-items:center;border-radius:.2rem;border:2px solid #fddd1c;margin:1rem 0}.table-empty .image[data-v-027470aa]{width:200px;height:200px;overflow:hidden;-o-object-fit:cover;object-fit:cover}", ""]);
+// Exports
+module.exports = ___CSS_LOADER_EXPORT___;
+
 
 /***/ }),
 
@@ -13362,7 +13362,7 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("2c7472a8", content, true, context)
+  add("601e8dbc", content, true, context)
 };
 
 /***/ }),
@@ -13665,9 +13665,9 @@ module.exports = __webpack_require__.p + "img/SIM-Icon.777dc39.svg";
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_simcard_vue_vue_type_style_index_0_id_3896d6b6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(509);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_simcard_vue_vue_type_style_index_0_id_3896d6b6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_simcard_vue_vue_type_style_index_0_id_3896d6b6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_simcard_vue_vue_type_style_index_0_id_3896d6b6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_simcard_vue_vue_type_style_index_0_id_3896d6b6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_simcard_vue_vue_type_style_index_0_id_9beb9142_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(509);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_simcard_vue_vue_type_style_index_0_id_9beb9142_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_simcard_vue_vue_type_style_index_0_id_9beb9142_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_simcard_vue_vue_type_style_index_0_id_9beb9142_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_simcard_vue_vue_type_style_index_0_id_9beb9142_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -13679,7 +13679,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".card[data-v-3896d6b6]{width:100%;height:-webkit-fit-content;height:-moz-fit-content;height:fit-content;border:2px solid #fddd1c;border-radius:1rem}.card .header[data-v-3896d6b6]{width:100%;padding:.5rem .2rem 0 1rem;display:flex;align-items:center}.card .header .bar[data-v-3896d6b6]{width:4px;height:20px;background-color:#000}.card .header span[data-v-3896d6b6]{font-size:16px;font-weight:500;color:#000;margin:0 .5rem}.card .header .text[data-v-3896d6b6]{color:#fddd1c}.card .header .excusive[data-v-3896d6b6]{background-color:#fddd1c}.card .card-body[data-v-3896d6b6]{width:100%;padding:.4rem 1rem;font-size:16px;font-weight:500}.card .footer[data-v-3896d6b6]{width:100%;background-color:#fddd1c;text-align:center;font-size:14px;font-weight:300;color:#fff;border-radius:0 1rem 0 .8rem;margin-top:.2rem}.card .sim-icon[data-v-3896d6b6]{width:100%;display:flex;justify-content:center;align-items:center;margin:1rem 0;padding:.5rem}@media(max-width:768px){.card .sim-icon[data-v-3896d6b6]{width:80%;padding:0;margin:.5rem 0 0}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".card[data-v-9beb9142]{width:100%;height:-webkit-fit-content;height:-moz-fit-content;height:fit-content;border:2px solid #fddd1c;border-radius:1rem}.card .header[data-v-9beb9142]{width:100%;padding:.5rem .2rem 0 1rem;display:flex;align-items:center}.card .header .bar[data-v-9beb9142]{width:4px;height:20px;background-color:#000}.card .header span[data-v-9beb9142]{font-size:16px;font-weight:500;color:#000;margin:0 .5rem}.card .header .text[data-v-9beb9142]{color:#fddd1c}.card .header .excusive[data-v-9beb9142]{background-color:#fddd1c}.card .card-body[data-v-9beb9142]{width:100%;padding:.4rem 1rem;font-size:16px;font-weight:500}.card .footer[data-v-9beb9142]{width:100%;background-color:#fddd1c;text-align:center;font-size:18px;font-weight:500;color:#fff;border-radius:0 1rem 0 .8rem;margin-top:.2rem}.card .sim-icon[data-v-9beb9142]{width:100%;display:flex;justify-content:center;align-items:center;margin:1rem 0;padding:.5rem}@media(max-width:768px){.card .sim-icon[data-v-9beb9142]{width:80%;padding:0;margin:.5rem 0 0}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -13693,12 +13693,12 @@ module.exports = ___CSS_LOADER_EXPORT___;
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/SIM/simcard.vue?vue&type=template&id=3896d6b6&scoped=true&
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/SIM/simcard.vue?vue&type=template&id=9beb9142&scoped=true&
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"SIM"}},[_c('router-link',{attrs:{"to":{name:'new-number-buy-sim', query:{number:_vm.TodoList.MSISDN,type:_vm.type}}}},[_c('div',{staticClass:"card"},[_c('v-row',[_c('v-col',{attrs:{"cols":"8"}},[_c('div',{staticClass:"header"},[_c('div',{staticClass:"bar"}),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('SimCard.simCard')))])]),_vm._v(" "),_c('div',{staticClass:"card-body"},[_c('h3',[_vm._v(_vm._s(_vm.TodoList.MSISDN))])]),_vm._v(" "),_c('div',{staticClass:"footer"},[_c('span',[_vm._v(_vm._s(_vm.FormatMoney(_vm.TodoList.Price)))])])]),_vm._v(" "),_c('v-col',{attrs:{"cols":"4"}},[_c('div',{staticClass:"sim-icon"},[_c('v-img',{attrs:{"src":__webpack_require__(533),"alt":"SIM-icon"}})],1)])],1)],1)])],1)}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./components/SIM/simcard.vue?vue&type=template&id=3896d6b6&scoped=true&
+// CONCATENATED MODULE: ./components/SIM/simcard.vue?vue&type=template&id=9beb9142&scoped=true&
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/SIM/simcard.vue?vue&type=script&lang=js&
 //
@@ -13790,7 +13790,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "3896d6b6",
+  "9beb9142",
   "01e292d7"
   
 )
@@ -13807,263 +13807,13 @@ installComponents_default()(component, {VCol: VCol["a" /* default */],VImg: VImg
 
 /***/ }),
 
-/***/ 556:
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony import */ var _src_components_VPagination_VPagination_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(511);
-/* harmony import */ var _src_components_VPagination_VPagination_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VPagination_VPagination_sass__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _VIcon__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(42);
-/* harmony import */ var _directives_resize__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(69);
-/* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(10);
-/* harmony import */ var _mixins_intersectable__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(452);
-/* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(6);
-/* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(2);
-
- // Directives
-
- // Mixins
-
-
-
- // Utilities
-
-
-/* @vue/component */
-
-/* harmony default export */ __webpack_exports__["a"] = (Object(_util_mixins__WEBPACK_IMPORTED_MODULE_6__[/* default */ "a"])(_mixins_colorable__WEBPACK_IMPORTED_MODULE_3__[/* default */ "a"], Object(_mixins_intersectable__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"])({
-  onVisible: ['init']
-}), _mixins_themeable__WEBPACK_IMPORTED_MODULE_5__[/* default */ "a"]).extend({
-  name: 'v-pagination',
-  directives: {
-    Resize: _directives_resize__WEBPACK_IMPORTED_MODULE_2__[/* default */ "a"]
-  },
-  props: {
-    circle: Boolean,
-    disabled: Boolean,
-    length: {
-      type: Number,
-      default: 0,
-      validator: val => val % 1 === 0
-    },
-    nextIcon: {
-      type: String,
-      default: '$next'
-    },
-    prevIcon: {
-      type: String,
-      default: '$prev'
-    },
-    totalVisible: [Number, String],
-    value: {
-      type: Number,
-      default: 0
-    },
-    pageAriaLabel: {
-      type: String,
-      default: '$vuetify.pagination.ariaLabel.page'
-    },
-    currentPageAriaLabel: {
-      type: String,
-      default: '$vuetify.pagination.ariaLabel.currentPage'
-    },
-    previousAriaLabel: {
-      type: String,
-      default: '$vuetify.pagination.ariaLabel.previous'
-    },
-    nextAriaLabel: {
-      type: String,
-      default: '$vuetify.pagination.ariaLabel.next'
-    },
-    wrapperAriaLabel: {
-      type: String,
-      default: '$vuetify.pagination.ariaLabel.wrapper'
-    }
-  },
-
-  data() {
-    return {
-      maxButtons: 0,
-      selected: null
-    };
-  },
-
-  computed: {
-    classes() {
-      return {
-        'v-pagination': true,
-        'v-pagination--circle': this.circle,
-        'v-pagination--disabled': this.disabled,
-        ...this.themeClasses
-      };
-    },
-
-    items() {
-      const totalVisible = parseInt(this.totalVisible, 10);
-
-      if (totalVisible === 0) {
-        return [];
-      }
-
-      const maxLength = Math.min(Math.max(0, totalVisible) || this.length, Math.max(0, this.maxButtons) || this.length, this.length);
-
-      if (this.length <= maxLength) {
-        return this.range(1, this.length);
-      }
-
-      const even = maxLength % 2 === 0 ? 1 : 0;
-      const left = Math.floor(maxLength / 2);
-      const right = this.length - left + 1 + even;
-
-      if (this.value > left && this.value < right) {
-        const firstItem = 1;
-        const lastItem = this.length;
-        const start = this.value - left + 2;
-        const end = this.value + left - 2 - even;
-        const secondItem = start - 1 === firstItem + 1 ? 2 : '...';
-        const beforeLastItem = end + 1 === lastItem - 1 ? end + 1 : '...';
-        return [1, secondItem, ...this.range(start, end), beforeLastItem, this.length];
-      } else if (this.value === left) {
-        const end = this.value + left - 1 - even;
-        return [...this.range(1, end), '...', this.length];
-      } else if (this.value === right) {
-        const start = this.value - left + 1;
-        return [1, '...', ...this.range(start, this.length)];
-      } else {
-        return [...this.range(1, left), '...', ...this.range(right, this.length)];
-      }
-    }
-
-  },
-  watch: {
-    value() {
-      this.init();
-    }
-
-  },
-
-  mounted() {
-    this.init();
-  },
-
-  methods: {
-    init() {
-      this.selected = null;
-      this.$nextTick(this.onResize); // TODO: Change this (f75dee3a, cbdf7caa)
-
-      setTimeout(() => this.selected = this.value, 100);
-    },
-
-    onResize() {
-      const width = this.$el && this.$el.parentElement ? this.$el.parentElement.clientWidth : window.innerWidth;
-      this.maxButtons = Math.floor((width - 96) / 42);
-    },
-
-    next(e) {
-      e.preventDefault();
-      this.$emit('input', this.value + 1);
-      this.$emit('next');
-    },
-
-    previous(e) {
-      e.preventDefault();
-      this.$emit('input', this.value - 1);
-      this.$emit('previous');
-    },
-
-    range(from, to) {
-      const range = [];
-      from = from > 0 ? from : 1;
-
-      for (let i = from; i <= to; i++) {
-        range.push(i);
-      }
-
-      return range;
-    },
-
-    genIcon(h, icon, disabled, fn, label) {
-      return h('li', [h('button', {
-        staticClass: 'v-pagination__navigation',
-        class: {
-          'v-pagination__navigation--disabled': disabled
-        },
-        attrs: {
-          disabled,
-          type: 'button',
-          'aria-label': label
-        },
-        on: disabled ? {} : {
-          click: fn
-        }
-      }, [h(_VIcon__WEBPACK_IMPORTED_MODULE_1__[/* default */ "a"], [icon])])]);
-    },
-
-    genItem(h, i) {
-      const color = i === this.value && (this.color || 'primary');
-      const isCurrentPage = i === this.value;
-      const ariaLabel = isCurrentPage ? this.currentPageAriaLabel : this.pageAriaLabel;
-      return h('button', this.setBackgroundColor(color, {
-        staticClass: 'v-pagination__item',
-        class: {
-          'v-pagination__item--active': i === this.value
-        },
-        attrs: {
-          type: 'button',
-          'aria-current': isCurrentPage,
-          'aria-label': this.$vuetify.lang.t(ariaLabel, i)
-        },
-        on: {
-          click: () => this.$emit('input', i)
-        }
-      }), [i.toString()]);
-    },
-
-    genItems(h) {
-      return this.items.map((i, index) => {
-        return h('li', {
-          key: index
-        }, [isNaN(Number(i)) ? h('span', {
-          class: 'v-pagination__more'
-        }, [i.toString()]) : this.genItem(h, i)]);
-      });
-    },
-
-    genList(h, children) {
-      return h('ul', {
-        directives: [{
-          modifiers: {
-            quiet: true
-          },
-          name: 'resize',
-          value: this.onResize
-        }],
-        class: this.classes
-      }, children);
-    }
-
-  },
-
-  render(h) {
-    const children = [this.genIcon(h, this.$vuetify.rtl ? this.nextIcon : this.prevIcon, this.value <= 1, this.previous, this.$vuetify.lang.t(this.previousAriaLabel)), this.genItems(h), this.genIcon(h, this.$vuetify.rtl ? this.prevIcon : this.nextIcon, this.value >= this.length, this.next, this.$vuetify.lang.t(this.nextAriaLabel))];
-    return h('nav', {
-      attrs: {
-        role: 'navigation',
-        'aria-label': this.$vuetify.lang.t(this.wrapperAriaLabel)
-      }
-    }, [this.genList(h, children)]);
-  }
-
-}));
-
-/***/ }),
-
-/***/ 569:
+/***/ 554:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 
-// UNUSED EXPORTS: defaultMenuProps
+// EXPORTS
+__webpack_require__.d(__webpack_exports__, "b", function() { return /* binding */ defaultMenuProps; });
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/esnext.array.last-item.js
 var esnext_array_last_item = __webpack_require__(521);
@@ -14505,7 +14255,7 @@ var mixins = __webpack_require__(2);
 var VInput = __webpack_require__(451);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VTextField/VTextField.js + 5 modules
-var VTextField_VTextField = __webpack_require__(472);
+var VTextField_VTextField = __webpack_require__(469);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/comparable/index.js
 var comparable = __webpack_require__(496);
@@ -15356,63 +15106,314 @@ const baseMixins = Object(mixins["a" /* default */])(VTextField_VTextField["a" /
 
 /***/ }),
 
-/***/ 592:
+/***/ 557:
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var _src_components_VPagination_VPagination_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(511);
+/* harmony import */ var _src_components_VPagination_VPagination_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VPagination_VPagination_sass__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _VIcon__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(42);
+/* harmony import */ var _directives_resize__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(69);
+/* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(10);
+/* harmony import */ var _mixins_intersectable__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(452);
+/* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(6);
+/* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(2);
+
+ // Directives
+
+ // Mixins
+
+
+
+ // Utilities
+
+
+/* @vue/component */
+
+/* harmony default export */ __webpack_exports__["a"] = (Object(_util_mixins__WEBPACK_IMPORTED_MODULE_6__[/* default */ "a"])(_mixins_colorable__WEBPACK_IMPORTED_MODULE_3__[/* default */ "a"], Object(_mixins_intersectable__WEBPACK_IMPORTED_MODULE_4__[/* default */ "a"])({
+  onVisible: ['init']
+}), _mixins_themeable__WEBPACK_IMPORTED_MODULE_5__[/* default */ "a"]).extend({
+  name: 'v-pagination',
+  directives: {
+    Resize: _directives_resize__WEBPACK_IMPORTED_MODULE_2__[/* default */ "a"]
+  },
+  props: {
+    circle: Boolean,
+    disabled: Boolean,
+    length: {
+      type: Number,
+      default: 0,
+      validator: val => val % 1 === 0
+    },
+    nextIcon: {
+      type: String,
+      default: '$next'
+    },
+    prevIcon: {
+      type: String,
+      default: '$prev'
+    },
+    totalVisible: [Number, String],
+    value: {
+      type: Number,
+      default: 0
+    },
+    pageAriaLabel: {
+      type: String,
+      default: '$vuetify.pagination.ariaLabel.page'
+    },
+    currentPageAriaLabel: {
+      type: String,
+      default: '$vuetify.pagination.ariaLabel.currentPage'
+    },
+    previousAriaLabel: {
+      type: String,
+      default: '$vuetify.pagination.ariaLabel.previous'
+    },
+    nextAriaLabel: {
+      type: String,
+      default: '$vuetify.pagination.ariaLabel.next'
+    },
+    wrapperAriaLabel: {
+      type: String,
+      default: '$vuetify.pagination.ariaLabel.wrapper'
+    }
+  },
+
+  data() {
+    return {
+      maxButtons: 0,
+      selected: null
+    };
+  },
+
+  computed: {
+    classes() {
+      return {
+        'v-pagination': true,
+        'v-pagination--circle': this.circle,
+        'v-pagination--disabled': this.disabled,
+        ...this.themeClasses
+      };
+    },
+
+    items() {
+      const totalVisible = parseInt(this.totalVisible, 10);
+
+      if (totalVisible === 0) {
+        return [];
+      }
+
+      const maxLength = Math.min(Math.max(0, totalVisible) || this.length, Math.max(0, this.maxButtons) || this.length, this.length);
+
+      if (this.length <= maxLength) {
+        return this.range(1, this.length);
+      }
+
+      const even = maxLength % 2 === 0 ? 1 : 0;
+      const left = Math.floor(maxLength / 2);
+      const right = this.length - left + 1 + even;
+
+      if (this.value > left && this.value < right) {
+        const firstItem = 1;
+        const lastItem = this.length;
+        const start = this.value - left + 2;
+        const end = this.value + left - 2 - even;
+        const secondItem = start - 1 === firstItem + 1 ? 2 : '...';
+        const beforeLastItem = end + 1 === lastItem - 1 ? end + 1 : '...';
+        return [1, secondItem, ...this.range(start, end), beforeLastItem, this.length];
+      } else if (this.value === left) {
+        const end = this.value + left - 1 - even;
+        return [...this.range(1, end), '...', this.length];
+      } else if (this.value === right) {
+        const start = this.value - left + 1;
+        return [1, '...', ...this.range(start, this.length)];
+      } else {
+        return [...this.range(1, left), '...', ...this.range(right, this.length)];
+      }
+    }
+
+  },
+  watch: {
+    value() {
+      this.init();
+    }
+
+  },
+
+  mounted() {
+    this.init();
+  },
+
+  methods: {
+    init() {
+      this.selected = null;
+      this.$nextTick(this.onResize); // TODO: Change this (f75dee3a, cbdf7caa)
+
+      setTimeout(() => this.selected = this.value, 100);
+    },
+
+    onResize() {
+      const width = this.$el && this.$el.parentElement ? this.$el.parentElement.clientWidth : window.innerWidth;
+      this.maxButtons = Math.floor((width - 96) / 42);
+    },
+
+    next(e) {
+      e.preventDefault();
+      this.$emit('input', this.value + 1);
+      this.$emit('next');
+    },
+
+    previous(e) {
+      e.preventDefault();
+      this.$emit('input', this.value - 1);
+      this.$emit('previous');
+    },
+
+    range(from, to) {
+      const range = [];
+      from = from > 0 ? from : 1;
+
+      for (let i = from; i <= to; i++) {
+        range.push(i);
+      }
+
+      return range;
+    },
+
+    genIcon(h, icon, disabled, fn, label) {
+      return h('li', [h('button', {
+        staticClass: 'v-pagination__navigation',
+        class: {
+          'v-pagination__navigation--disabled': disabled
+        },
+        attrs: {
+          disabled,
+          type: 'button',
+          'aria-label': label
+        },
+        on: disabled ? {} : {
+          click: fn
+        }
+      }, [h(_VIcon__WEBPACK_IMPORTED_MODULE_1__[/* default */ "a"], [icon])])]);
+    },
+
+    genItem(h, i) {
+      const color = i === this.value && (this.color || 'primary');
+      const isCurrentPage = i === this.value;
+      const ariaLabel = isCurrentPage ? this.currentPageAriaLabel : this.pageAriaLabel;
+      return h('button', this.setBackgroundColor(color, {
+        staticClass: 'v-pagination__item',
+        class: {
+          'v-pagination__item--active': i === this.value
+        },
+        attrs: {
+          type: 'button',
+          'aria-current': isCurrentPage,
+          'aria-label': this.$vuetify.lang.t(ariaLabel, i)
+        },
+        on: {
+          click: () => this.$emit('input', i)
+        }
+      }), [i.toString()]);
+    },
+
+    genItems(h) {
+      return this.items.map((i, index) => {
+        return h('li', {
+          key: index
+        }, [isNaN(Number(i)) ? h('span', {
+          class: 'v-pagination__more'
+        }, [i.toString()]) : this.genItem(h, i)]);
+      });
+    },
+
+    genList(h, children) {
+      return h('ul', {
+        directives: [{
+          modifiers: {
+            quiet: true
+          },
+          name: 'resize',
+          value: this.onResize
+        }],
+        class: this.classes
+      }, children);
+    }
+
+  },
+
+  render(h) {
+    const children = [this.genIcon(h, this.$vuetify.rtl ? this.nextIcon : this.prevIcon, this.value <= 1, this.previous, this.$vuetify.lang.t(this.previousAriaLabel)), this.genItems(h), this.genIcon(h, this.$vuetify.rtl ? this.prevIcon : this.nextIcon, this.value >= this.length, this.next, this.$vuetify.lang.t(this.nextAriaLabel))];
+    return h('nav', {
+      attrs: {
+        role: 'navigation',
+        'aria-label': this.$vuetify.lang.t(this.wrapperAriaLabel)
+      }
+    }, [this.genList(h, children)]);
+  }
+
+}));
+
+/***/ }),
+
+/***/ 593:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(661);
+var content = __webpack_require__(663);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("19d60cab", content, true, context)
+  add("4db9601a", content, true, context)
 };
 
 /***/ }),
 
-/***/ 660:
+/***/ 662:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_61e85274_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(592);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_61e85274_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_61e85274_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_61e85274_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_61e85274_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_35a78e8c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(593);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_35a78e8c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_35a78e8c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_35a78e8c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_35a78e8c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
 
-/***/ 661:
+/***/ 663:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".Search[data-v-61e85274]{width:100%;display:flex;justify-content:center;align-items:center;background-color:#fbfbfb}.Search .container[data-v-61e85274]{width:80%;background-color:#fff;border-radius:.3rem;box-shadow:10px 10px 20px -9px rgba(0,0,0,.06);padding:0}.Search .container .header[data-v-61e85274]{width:100%}.Search .container .header .bar[data-v-61e85274]{background-color:#fddd1c;height:10px;border-radius:.3rem .3rem 0 0}.Search .container .header h2[data-v-61e85274]{font-size:20px;font-weight:500;color:#000;padding:1rem}.Search .container .header h2 i[data-v-61e85274]{color:#fddd1c;margin:0 .5rem}.Search .container .content[data-v-61e85274]{width:100%;padding:0 1rem}.Search .container .content .input[data-v-61e85274]{margin:1rem 0;display:flex;flex-direction:column}.Search .container .content .input .input-otp[data-v-61e85274],.Search .container .content .input .select[data-v-61e85274]{padding:.5rem 0}.Search .container .content .actions[data-v-61e85274]{width:100%;display:flex;justify-content:flex-end;align-items:center;padding:1rem}.Sim-Card[data-v-61e85274]{width:100%;background-color:#fbfbfb;display:flex;justify-content:center;align-items:center}.Sim-Card .container[data-v-61e85274]{width:80%;background-color:#fff;border-radius:.3rem;padding:0}.Sim-Card .container .header[data-v-61e85274]{width:100%}.Sim-Card .container .header .bar[data-v-61e85274]{width:100%;height:10px;border-radius:.3rem .3rem 0 0;background-color:#fddd1c}.Sim-Card .container .header .title[data-v-61e85274]{width:100%;padding:1rem}.Sim-Card .container .header .title h2[data-v-61e85274]{font-size:20px;font-weight:500;color:#000}.Sim-Card .container .content[data-v-61e85274]{width:100%;padding:0 5.5rem;text-align:center}.Sim-Card .container .content .pagination[data-v-61e85274]{padding:1rem 0}@media(max-width:768px){.Search[data-v-61e85274]{width:100%}.Search .container[data-v-61e85274]{width:100%;margin:1rem 0}.Sim-Card[data-v-61e85274]{width:100%}.Sim-Card .container[data-v-61e85274]{width:100%;margin:1rem 0}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".Search[data-v-35a78e8c]{width:100%;display:flex;justify-content:center;align-items:center;background-color:#fbfbfb}.Search .container[data-v-35a78e8c]{width:80%;background-color:#fff;border-radius:.3rem;box-shadow:10px 10px 20px -9px rgba(0,0,0,.06);padding:0}.Search .container .header[data-v-35a78e8c]{width:100%}.Search .container .header .bar[data-v-35a78e8c]{background-color:#fddd1c;height:10px;border-radius:.3rem .3rem 0 0}.Search .container .header h2[data-v-35a78e8c]{font-size:20px;font-weight:500;color:#000;padding:1rem}.Search .container .header h2 i[data-v-35a78e8c]{color:#fddd1c;margin:0 .5rem}.Search .container .content[data-v-35a78e8c]{width:100%;padding:0 1rem}.Search .container .content .input[data-v-35a78e8c]{margin:1rem 0;display:flex;flex-direction:column}.Search .container .content .input .input-otp[data-v-35a78e8c],.Search .container .content .input .select[data-v-35a78e8c]{padding:.5rem 0}.Search .container .content .actions[data-v-35a78e8c]{width:100%;display:flex;justify-content:flex-end;align-items:center;padding:1rem}.Sim-Card[data-v-35a78e8c]{width:100%;background-color:#fbfbfb;display:flex;justify-content:center;align-items:center}.Sim-Card .container[data-v-35a78e8c]{width:80%;background-color:#fff;border-radius:.3rem;padding:0}.Sim-Card .container .header[data-v-35a78e8c]{width:100%}.Sim-Card .container .header .bar[data-v-35a78e8c]{width:100%;height:10px;border-radius:.3rem .3rem 0 0;background-color:#fddd1c}.Sim-Card .container .header .title[data-v-35a78e8c]{width:100%;padding:1rem}.Sim-Card .container .header .title h2[data-v-35a78e8c]{font-size:20px;font-weight:500;color:#000}.Sim-Card .container .content[data-v-35a78e8c]{width:100%;padding:0 5.5rem;text-align:center}.Sim-Card .container .content .pagination[data-v-35a78e8c]{padding:1rem 0}@media(max-width:768px){.Search[data-v-35a78e8c]{width:100%}.Search .container[data-v-35a78e8c]{width:100%;margin:1rem 0}.Sim-Card[data-v-35a78e8c]{width:100%}.Sim-Card .container[data-v-35a78e8c]{width:100%;margin:1rem 0}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
 
 /***/ }),
 
-/***/ 723:
+/***/ 726:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/new-number/sim.vue?vue&type=template&id=61e85274&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"new-number"}},[_vm._ssrNode("<div class=\"carousel\" data-v-61e85274>","</div>",[_c('Carousel')],1),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"Search\" data-v-61e85274>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-61e85274>","</div>",[_vm._ssrNode("<div class=\"search-card\" data-v-61e85274>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-61e85274><div class=\"bar\" data-v-61e85274></div> <h2 data-v-61e85274><i class=\"fad fa-print-search\" data-v-61e85274></i>"+_vm._ssrEscape(_vm._s(_vm.$t('SimCard.title'))+"\n          ")+"</h2></div> "),_vm._ssrNode("<div class=\"content\" data-v-61e85274>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12"}},[_c('div',{staticClass:"input"},[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"8","lg":"8","xl":"8"}},[_c('span',{staticClass:"my-3"},[_vm._v(_vm._s(_vm.$t('SimCard.enterNumber')))]),_vm._v(" "),_c('div',{staticClass:"input-otp"},[_c('v-otp-input',{ref:"otpInput",attrs:{"input-classes":"otp-input","separator":"","num-inputs":8,"should-auto-focus":true,"is-input-num":true,"required":"","type":"number"},on:{"on-change":_vm.handleOnChange,"on-complete":_vm.handleOnComplete}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('span',{staticClass:"my-3"},[_vm._v(_vm._s(_vm.$t('SimCard.type')))]),_vm._v(" "),_c('div',{staticClass:"select"},[_c('v-select',{attrs:{"items":_vm.$t('SimCard.typeNumber'),"label":_vm.$t('SimCard.type'),"outlined":"","dense":""},model:{value:(_vm.selectItem),callback:function ($$v) {_vm.selectItem=$$v},expression:"selectItem"}})],1)])],1)],1),_vm._v(" "),_c('div',{staticClass:"actions"},[_c('div',{staticClass:"buttons"},[_c('v-btn',{staticClass:"mx-2",attrs:{"text":"","color":"success"},on:{"click":_vm.reset}},[_vm._v("\n                    "+_vm._s(_vm.$t('SimCard.reset'))+"\n                  ")]),_vm._v(" "),_c('v-btn',{attrs:{"color":"success"},on:{"click":_vm.SearchNumber}},[_c('v-icon',[_vm._v("fas fa-search")])],1)],1)])])],1)],1)],2)])]),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"Sim-Card\" data-v-61e85274>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-61e85274>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-61e85274>","</div>",[_vm._ssrNode("<div class=\"bar\" data-v-61e85274></div> "),_vm._ssrNode("<div class=\"title\" data-v-61e85274>","</div>",[_vm._ssrNode("<h2 data-v-61e85274>"+_vm._ssrEscape(_vm._s(_vm.$t('SimCard.simAll')))+"</h2> "),_c('Tab',{directives:[{name:"show",rawName:"v-show",value:(_vm.hidden == false),expression:"hidden == false"}],attrs:{"tabs":_vm.$t('SimCard.typeNumber')}})],2)],2),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"content\" data-v-61e85274>","</div>",[_c('v-row',_vm._l((_vm.historyList),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"12","sm":"6","md":"4","xl":"4","lg":"4"}},[_c('SIM',{attrs:{"TodoList":item,"type":_vm.selectItem}})],1)}),1),_vm._ssrNode(" "),_c('Empty',{directives:[{name:"show",rawName:"v-show",value:(_vm.empty == true),expression:"empty == true"}]}),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"progress\""+(_vm._ssrStyle(null,null, { display: (_vm.progress == true) ? '' : 'none' }))+" data-v-61e85274>","</div>",[_c('v-progress-circular',{attrs:{"size":50,"value":20,"color":"yellow","indeterminate":""}})],1),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"pagination\""+(_vm._ssrStyle(null,null, { display: (_vm.listCount > 6) ? '' : 'none' }))+" data-v-61e85274>","</div>",[_c('v-pagination',{attrs:{"length":_vm.pages,"circle":""},on:{"input":_vm.Updatepage},model:{value:(_vm.page),callback:function ($$v) {_vm.page=$$v},expression:"page"}})],1)],2)],2)])],2)}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/new-number/sim.vue?vue&type=template&id=35a78e8c&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"new-number"}},[_vm._ssrNode("<div class=\"carousel\" data-v-35a78e8c>","</div>",[_c('Carousel')],1),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"Search\" data-v-35a78e8c>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-35a78e8c>","</div>",[_vm._ssrNode("<div class=\"search-card\" data-v-35a78e8c>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-35a78e8c><div class=\"bar\" data-v-35a78e8c></div> <h2 data-v-35a78e8c><i class=\"fad fa-print-search\" data-v-35a78e8c></i>"+_vm._ssrEscape(_vm._s(_vm.$t('SimCard.title'))+"\n          ")+"</h2></div> "),_vm._ssrNode("<div class=\"content\" data-v-35a78e8c>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12"}},[_c('div',{staticClass:"input"},[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"8","lg":"8","xl":"8"}},[_c('span',{staticClass:"my-3"},[_vm._v(_vm._s(_vm.$t('SimCard.enterNumber')))]),_vm._v(" "),_c('div',{staticClass:"input-otp"},[_c('v-otp-input',{ref:"otpInput",attrs:{"input-classes":"otp-input","separator":"","num-inputs":8,"should-auto-focus":true,"is-input-num":true,"required":"","type":"number"},on:{"on-change":_vm.handleOnChange,"on-complete":_vm.handleOnComplete}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('span',{staticClass:"my-3"},[_vm._v(_vm._s(_vm.$t('SimCard.type')))]),_vm._v(" "),_c('div',{staticClass:"select"},[_c('v-select',{attrs:{"items":_vm.$t('SimCard.typeNumber'),"label":_vm.$t('SimCard.type'),"outlined":"","dense":""},model:{value:(_vm.selectItem),callback:function ($$v) {_vm.selectItem=$$v},expression:"selectItem"}})],1)])],1)],1),_vm._v(" "),_c('div',{staticClass:"actions"},[_c('div',{staticClass:"buttons"},[_c('v-btn',{staticClass:"mx-2",attrs:{"text":"","color":"success"},on:{"click":_vm.reset}},[_vm._v("\n                    "+_vm._s(_vm.$t('SimCard.reset'))+"\n                  ")]),_vm._v(" "),_c('v-btn',{attrs:{"color":"success"},on:{"click":_vm.SearchNumber}},[_c('v-icon',[_vm._v("fas fa-search")])],1)],1)])])],1)],1)],2)])]),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"Sim-Card\" data-v-35a78e8c>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-35a78e8c>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-35a78e8c>","</div>",[_vm._ssrNode("<div class=\"bar\" data-v-35a78e8c></div> "),_vm._ssrNode("<div class=\"title\" data-v-35a78e8c>","</div>",[_vm._ssrNode("<h2 data-v-35a78e8c>"+_vm._ssrEscape(_vm._s(_vm.$t('SimCard.simAll')))+"</h2> "),_c('Tab',{directives:[{name:"show",rawName:"v-show",value:(_vm.hidden == false),expression:"hidden == false"}],attrs:{"tabs":_vm.$t('SimCard.typeNumber')}})],2)],2),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"content\" data-v-35a78e8c>","</div>",[_c('v-row',_vm._l((_vm.historyList),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"12","sm":"6","md":"4","xl":"4","lg":"4"}},[_c('SIM',{attrs:{"TodoList":item,"type":_vm.selectItem}})],1)}),1),_vm._ssrNode(" "),_c('Empty',{directives:[{name:"show",rawName:"v-show",value:(_vm.empty == true),expression:"empty == true"}]}),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"progress\""+(_vm._ssrStyle(null,null, { display: (_vm.progress == true) ? '' : 'none' }))+" data-v-35a78e8c>","</div>",[_c('v-progress-circular',{attrs:{"size":50,"value":20,"color":"yellow","indeterminate":""}})],1),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"pagination\""+(_vm._ssrStyle(null,null, { display: (_vm.listCount > 6) ? '' : 'none' }))+" data-v-35a78e8c>","</div>",[_c('v-pagination',{attrs:{"length":_vm.pages,"circle":""},on:{"input":_vm.Updatepage},model:{value:(_vm.page),callback:function ($$v) {_vm.page=$$v},expression:"page"}})],1)],2)],2)])],2)}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/new-number/sim.vue?vue&type=template&id=61e85274&scoped=true&
+// CONCATENATED MODULE: ./pages/new-number/sim.vue?vue&type=template&id=35a78e8c&scoped=true&
 
 // EXTERNAL MODULE: ./components/mainCarousel.vue + 4 modules
 var mainCarousel = __webpack_require__(497);
@@ -15563,7 +15564,7 @@ var simcard = __webpack_require__(537);
       page: 1,
       empty: false,
       listCount: 0,
-      pageSize: 9,
+      pageSize: 1000,
       progress: false,
       historyList: []
     };
@@ -15587,56 +15588,52 @@ var simcard = __webpack_require__(537);
       this.numbers = value;
     },
 
-    handleClearInput() {
-      this.$refs.otpInput.clearInput();
-    },
-
     async SearchNumber() {
-      this.hidden = true;
-      this.progress = true;
+      if (this.numbers && this.selectItem) {
+        this.hidden = true;
+        this.progress = true;
 
-      if (this.selectItem == 'ເບີທຳມະດາ' || this.selectItem == 'General SIM') {
-        await this.$axios.post('search-phone_number', {
-          searchPhoneNumber: this.numbers
-        }).then(res => {
-          if (res.status == 200) {
-            if (res.data.data == '') {
-              this.empty = true;
-            } else {
-              this.DataNumbers = res.data.data;
-              this.initPage();
-              this.Updatepage(this.page);
-              this.empty = false;
+        if (this.selectItem == 'ເບີທຳມະດາ' || this.selectItem == 'General SIM') {
+          await this.$axios.post('search-phone_number', {
+            searchPhoneNumber: this.numbers
+          }).then(res => {
+            if (res.status == 200) {
+              if (res.data.data == '') {
+                this.empty = true;
+              } else {
+                this.DataNumbers = res.data.data;
+                this.initPage();
+                this.Updatepage(this.page);
+                this.empty = false;
+              }
             }
-          }
 
-          this.progress = false;
-        }).catch(error => {
-          this.hidden = false;
-          this.progress = false;
-          console.log(error);
-        });
-      } else if (this.selectItem == 'ເບີງາມ' || this.selectItem == 'Nice SIM') {
-        await this.$axios.post('search-nice-phone_number', {
-          searchPhoneNumber: this.numbers
-        }).then(res => {
-          if (res.status == 200) {
-            if (res.data.data == '') {
-              this.empty = true;
-            } else {
-              this.DataNumbers = res.data.data;
-              this.initPage();
-              this.Updatepage(this.page);
-              this.empty = false;
+            this.progress = false;
+          }).catch(error => {
+            this.hidden = false;
+            this.progress = false;
+          });
+        } else if (this.selectItem == 'ເບີງາມ' || this.selectItem == 'Nice SIM') {
+          await this.$axios.post('search-nice-phone_number', {
+            searchPhoneNumber: this.numbers
+          }).then(res => {
+            if (res.status == 200) {
+              if (res.data.data == '') {
+                this.empty = true;
+              } else {
+                this.DataNumbers = res.data.data;
+                this.initPage();
+                this.Updatepage(this.page);
+                this.empty = false;
+              }
             }
-          }
 
-          this.progress = false;
-        }).catch(error => {
-          this.hidden = false;
-          this.progress = false;
-          console.log(error);
-        });
+            this.progress = false;
+          }).catch(error => {
+            this.hidden = false;
+            this.progress = false;
+          });
+        }
       }
     },
 
@@ -15682,7 +15679,7 @@ var VCol = __webpack_require__(443);
 var VIcon = __webpack_require__(114);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VPagination/VPagination.js
-var VPagination = __webpack_require__(556);
+var VPagination = __webpack_require__(557);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VProgressCircular/VProgressCircular.js
 var VProgressCircular = __webpack_require__(119);
@@ -15691,7 +15688,7 @@ var VProgressCircular = __webpack_require__(119);
 var VRow = __webpack_require__(444);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSelect/VSelect.js + 3 modules
-var VSelect = __webpack_require__(569);
+var VSelect = __webpack_require__(554);
 
 // CONCATENATED MODULE: ./pages/new-number/sim.vue
 
@@ -15699,7 +15696,7 @@ var VSelect = __webpack_require__(569);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(660)
+  var style0 = __webpack_require__(662)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -15712,7 +15709,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "61e85274",
+  "35a78e8c",
   "445435c4"
   
 )

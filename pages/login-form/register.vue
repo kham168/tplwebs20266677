@@ -148,6 +148,7 @@ export default {
         if(this.data){
           this.$store.dispatch('register/userRegister',this.data).then((res)=>{
                if(res){
+                 this.isOpenDialog = true;
                  this.success(this.$t('Notific.success'))
                  this.$store.commit('SET_OTP_POPUP')
                }
@@ -155,9 +156,9 @@ export default {
           }).catch((error)=>{
             this.btnLoading=false;
             if(error.response.status == 400){
-               this.$store.commit('SET_OTP_POPUP')
+               this.error(this.$t('Notific.already'))
             } else if (error.response.status == 422){
-              this.error(this.$t('Notific.already'))
+              this.error(this.$t('Notific.422'))
             } else if(error.response.status == 408){
               this.error(this.$t('Notific.Otperror'))
             }

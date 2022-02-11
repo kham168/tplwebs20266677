@@ -234,6 +234,7 @@
     "Otperror":"Your phone number is blocked!!",
     "500":"An error occurred. Please try again",
     "already":"Sorry...Your phone number is already",
+    "422":"Data is invalid. please check again",
     "loggin":{
       "404":"User not found please register account",
       "401":"Phone or Password is is not correct",
@@ -242,7 +243,9 @@
     "packageRegis":{
       "422":"Your phone number is invalid. please check again",
       "200":"You have successfully registered the package.",
-      "401":"Data package not found"
+      "401":"Data package not found",
+      "400":"Sorry...Your balance is not enough. Please try again",
+      "408":"Sorry...Something went wrong with package register"
     },
     "refill":{
       "422":"Data is invalid. please check again",

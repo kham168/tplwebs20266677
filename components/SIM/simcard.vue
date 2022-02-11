@@ -99,8 +99,8 @@ export default {
     width: 100%;
     background-color: $primary-color;
     text-align: center;
-    font-size: 14px;
-    font-weight: 300;
+    font-size: 18px;
+    font-weight: 500;
     color: $white;
     border-radius: 0 1rem 0 0.8rem;
     margin-top: 0.2rem;

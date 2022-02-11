@@ -8,7 +8,7 @@
         <div class="content">
           <v-row>
             <v-col cols="12">
-              <v-select
+              <!-- <v-select
                 :items="National"
                 item-text="name"
                 item-value="id"
@@ -17,7 +17,17 @@
                 outlined
                 required
                 @change="getDataCountry($event)"
-              ></v-select>
+              ></v-select> -->
+              <v-combobox
+                :label="$t('CallAbroad.National')"
+                outlined
+                small-chips
+                :items="National"
+                item-text="name"
+                item-value="id"
+                v-model="SelectNat"
+                @change="getDataCountry($event)"
+              ></v-combobox>
             </v-col>
             <v-col cols="12" xs="12" sm="12" md="6" xl="6" lg="6">
               <div class="image">
@@ -34,7 +44,7 @@
                     <i class="fas fa-flag"></i>
                   </div>
                   <div class="message">
-                    <h3 v-if="DataCountry.name">{{DataCountry.name}}</h3>
+                    <h3 v-if="DataCountry.name">{{ DataCountry.name }}</h3>
                     <h3 v-else>....</h3>
                     <span>{{ $t('CallAbroad.dataNation.country') }}</span>
                   </div>
@@ -44,7 +54,7 @@
                     <i class="fab fa-centercode"></i>
                   </div>
                   <div class="message">
-                    <h3 v-if="DataCountry.code">{{DataCountry.code}}</h3>
+                    <h3 v-if="DataCountry.code">{{ DataCountry.code }}</h3>
                     <h3 v-else>....</h3>
                     <span>{{ $t('CallAbroad.dataNation.countryCode') }}</span>
                   </div>
@@ -54,8 +64,8 @@
                     <i class="fas fa-phone-alt"></i>
                   </div>
                   <div class="message">
-                    <h3 v-if="DataCountry.price">{{DataCountry.price}}</h3>
-                     <h3 v-else>....</h3>
+                    <h3 v-if="DataCountry.price">{{ DataCountry.price }}</h3>
+                    <h3 v-else>....</h3>
                     <span>{{ $t('CallAbroad.dataNation.Callprice') }}</span>
                   </div>
                 </div>
@@ -64,7 +74,7 @@
                     <i class="fas fa-location"></i>
                   </div>
                   <div class="message">
-                    <h3 v-if="DataCountry.zone">{{DataCountry.zone}}</h3>
+                    <h3 v-if="DataCountry.zone">{{ DataCountry.zone }}</h3>
                     <h3 v-else>....</h3>
                     <span>{{ $t('CallAbroad.dataNation.zone') }}</span>
                   </div>
@@ -122,7 +132,7 @@ export default {
   data() {
     return {
       National: [],
-      DataCountry:{},
+      DataCountry: {},
       SelectNat: null,
     }
   },
@@ -131,15 +141,15 @@ export default {
 
   methods: {
     async fetchDataCall() {
-     await this.$axios
+      await this.$axios
         .get('internationCalls')
         .then((res) => {
           if (res.status == 200) {
             const data = res.data.data
             if (this.$store.getters.locale == 'en') {
               for (const i in data) {
-                this.National.push( {
-                  id:data[i].id,
+                this.National.push({
+                  id: data[i].id,
                   name: data[i].countryName_en,
                   code: data[i].code,
                   zone: data[i].Zones.zoneName_en,
@@ -148,8 +158,8 @@ export default {
               }
             } else {
               for (const i in data) {
-                this.National.push( {
-                  id:data[i].id,
+                this.National.push({
+                  id: data[i].id,
                   name: data[i].countryName_la,
                   code: data[i].code,
                   zone: data[i].Zones.zoneName_la,
@@ -163,10 +173,10 @@ export default {
           console.log(error)
         })
     },
-    getDataCountry(e){
-     const data = this.National.filter((item)=>(item.id == e))
-     this.DataCountry = data[0]
-    }
+    getDataCountry(e) {
+      const data = this.National.filter((item) => item.id == e.id)
+      this.DataCountry = data[0]
+    },
   },
   created() {
     this.fetchDataCall()

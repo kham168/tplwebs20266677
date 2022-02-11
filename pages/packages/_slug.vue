@@ -179,11 +179,16 @@ export default {
           this.btnSending = false
         })
         .catch((error) => {
+          console.log(error.response.status);
           this.btnSending = false
           if(error.response.status == 422){
              this.warning(this.$t('Notific.packageRegis.422'))
           }else if(error.response.status == 500){
-             this.error(this.$t('Notific.500'))
+             this.error(this.$t('Notific.packageRegis.500'))
+          }else if(error.response.status == 400){
+            this.error(this.$t('Notific.packageRegis.400'))
+          }else if(error.response.status == 408){
+            this.error(this.$t('Notific.packageRegis.408'))
           }
         })
     },

@@ -95,7 +95,7 @@ export default {
     },
     // Count for input OTP
     CountDown() {
-      if (this.Items) {
+      if (this.Items.password != '') {
         if (this.timer > 0) {
           this.onDisable = false
           this.DisableButton = true

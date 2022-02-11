@@ -1006,7 +1006,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 472:
+/***/ 469:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2445,12 +2445,13 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 569:
+/***/ 554:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 
-// UNUSED EXPORTS: defaultMenuProps
+// EXPORTS
+__webpack_require__.d(__webpack_exports__, "b", function() { return /* binding */ defaultMenuProps; });
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/esnext.array.last-item.js
 var esnext_array_last_item = __webpack_require__(521);
@@ -2892,7 +2893,7 @@ var mixins = __webpack_require__(2);
 var VInput = __webpack_require__(451);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VTextField/VTextField.js + 5 modules
-var VTextField_VTextField = __webpack_require__(472);
+var VTextField_VTextField = __webpack_require__(469);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/comparable/index.js
 var comparable = __webpack_require__(496);
@@ -3743,13 +3744,13 @@ const baseMixins = Object(mixins["a" /* default */])(VTextField_VTextField["a" /
 
 /***/ }),
 
-/***/ 575:
+/***/ 576:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(623);
+var content = __webpack_require__(625);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -3761,40 +3762,40 @@ module.exports.__inject__ = function (context) {
 
 /***/ }),
 
-/***/ 619:
+/***/ 621:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/Customer.6382b47.svg";
 
 /***/ }),
 
-/***/ 620:
+/***/ 622:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/social.7390adb.svg";
 
 /***/ }),
 
-/***/ 621:
+/***/ 623:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/chat.a6f5397.svg";
 
 /***/ }),
 
-/***/ 622:
+/***/ 624:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_e219b77c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(575);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_e219b77c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(576);
 /* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_e219b77c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_e219b77c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
 /* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_e219b77c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_e219b77c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
 
-/***/ 623:
+/***/ 625:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -3808,13 +3809,13 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 624:
+/***/ 626:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(625);
+var content = __webpack_require__(627);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -3822,7 +3823,7 @@ __webpack_require__(5).default("5c8fbe94", content, true)
 
 /***/ }),
 
-/***/ 625:
+/***/ 627:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -3836,7 +3837,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 703:
+/***/ 707:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3844,7 +3845,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 __webpack_require__.r(__webpack_exports__);
 
 // CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/help/index.vue?vue&type=template&id=e219b77c&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"help-conter"}},[_vm._ssrNode("<div class=\"hero\" data-v-e219b77c><div class=\"content\" data-v-e219b77c><h1 data-v-e219b77c>"+_vm._ssrEscape(_vm._s(_vm.$t('Help.title')))+"</h1> <p data-v-e219b77c>"+_vm._ssrEscape(_vm._s(_vm.$t('Help.subtitle')))+"</p></div></div> "),_vm._ssrNode("<section class=\"help-conter\" data-v-e219b77c>","</section>",[_c('v-row',{attrs:{"justify":"center"}},[_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"contact-form"},[_c('v-row',[_c('v-col',{attrs:{"cols":"6"}},[_c('h3',[_vm._v("TPLUS Call Center")]),_vm._v(" "),_c('p',[_vm._v("\n                "+_vm._s(_vm.$t('Help.contact.callcenter'))+"\n              ")]),_vm._v(" "),_c('v-btn',{attrs:{"href":"tel://+123","color":"success"}},[_vm._v(_vm._s(_vm.$t('Help.contact.button')))])],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"6"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(619),"alt":"help"}})],1)])],1)],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"contact-form"},[_c('v-row',[_c('v-col',{attrs:{"cols":"6"}},[_c('h3',[_vm._v("Social Media")]),_vm._v(" "),_c('p',[_vm._v("\n                "+_vm._s(_vm.$t('Help.contact.social'))+"\n              ")]),_vm._v(" "),_c('v-btn',{staticClass:"mx-1",attrs:{"fab":"","small":"","href":"https://www.facebook.com/TPLUSLAO","target":"_blank"}},[_c('v-icon',[_vm._v("fab fa-facebook-f")])],1),_vm._v(" "),_c('v-btn',{staticClass:"mx-1",attrs:{"fab":"","small":""}},[_c('v-icon',[_vm._v("fab fa-youtube")])],1),_vm._v(" "),_c('v-btn',{staticClass:"mx-1",attrs:{"fab":"","small":""}},[_c('v-icon',[_vm._v("fab fa-instagram")])],1),_vm._v(" "),_c('v-btn',{staticClass:"mx-1",attrs:{"fab":"","small":""}},[_c('v-icon',[_vm._v("fab fa-whatsapp")])],1)],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"6"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(620),"alt":"help"}})],1)])],1)],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"8","xl":"8","lg":"8"}},[_c('h2',{staticClass:"text-center my-5",staticStyle:{"font-weight":"500"}},[_vm._v(_vm._s(_vm.$t('Help.contact.chatTitle')))]),_vm._v(" "),_c('div',{staticClass:"contact-form"},[_c('v-row',[_c('v-col',{attrs:{"cols":"6"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(621),"alt":"help"}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"6"}},[_c('h3',[_vm._v("Chat Online")]),_vm._v(" "),_c('p',[_vm._v("\n                "+_vm._s(_vm.$t('Help.contact.onlineChat'))+"\n              ")]),_vm._v(" "),_c('v-btn',{attrs:{"color":"success"},on:{"click":_vm.OpenChat}},[_vm._v("\n                "+_vm._s(_vm.$t('Help.contact.chatbutton'))+"\n              ")])],1)],1)],1)])],1)],1),_vm._ssrNode(" <div class=\"header\" data-v-e219b77c><h3 data-v-e219b77c>"+_vm._ssrEscape(_vm._s(_vm.$t('Help.contactForm.title')))+"</h3></div> "),_vm._ssrNode("<section class=\"form\" data-v-e219b77c>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-e219b77c>","</div>",[_c('v-form',{ref:"form",attrs:{"lazy-validation":""},model:{value:(_vm.valid),callback:function ($$v) {_vm.valid=$$v},expression:"valid"}},[_c('v-text-field',{attrs:{"label":_vm.$t('Help.contactForm.name'),"outlined":"","required":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))]},model:{value:(_vm.DataContact.name),callback:function ($$v) {_vm.$set(_vm.DataContact, "name", $$v)},expression:"DataContact.name"}}),_vm._v(" "),_c('v-text-field',{attrs:{"label":_vm.$t('Help.contactForm.email'),"outlined":"","required":"","rules":[
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"help-conter"}},[_vm._ssrNode("<div class=\"hero\" data-v-e219b77c><div class=\"content\" data-v-e219b77c><h1 data-v-e219b77c>"+_vm._ssrEscape(_vm._s(_vm.$t('Help.title')))+"</h1> <p data-v-e219b77c>"+_vm._ssrEscape(_vm._s(_vm.$t('Help.subtitle')))+"</p></div></div> "),_vm._ssrNode("<section class=\"help-conter\" data-v-e219b77c>","</section>",[_c('v-row',{attrs:{"justify":"center"}},[_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"contact-form"},[_c('v-row',[_c('v-col',{attrs:{"cols":"6"}},[_c('h3',[_vm._v("TPLUS Call Center")]),_vm._v(" "),_c('p',[_vm._v("\n                "+_vm._s(_vm.$t('Help.contact.callcenter'))+"\n              ")]),_vm._v(" "),_c('v-btn',{attrs:{"href":"tel://+123","color":"success"}},[_vm._v(_vm._s(_vm.$t('Help.contact.button')))])],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"6"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(621),"alt":"help"}})],1)])],1)],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"contact-form"},[_c('v-row',[_c('v-col',{attrs:{"cols":"6"}},[_c('h3',[_vm._v("Social Media")]),_vm._v(" "),_c('p',[_vm._v("\n                "+_vm._s(_vm.$t('Help.contact.social'))+"\n              ")]),_vm._v(" "),_c('v-btn',{staticClass:"mx-1",attrs:{"fab":"","small":"","href":"https://www.facebook.com/TPLUSLAO","target":"_blank"}},[_c('v-icon',[_vm._v("fab fa-facebook-f")])],1),_vm._v(" "),_c('v-btn',{staticClass:"mx-1",attrs:{"fab":"","small":""}},[_c('v-icon',[_vm._v("fab fa-youtube")])],1),_vm._v(" "),_c('v-btn',{staticClass:"mx-1",attrs:{"fab":"","small":""}},[_c('v-icon',[_vm._v("fab fa-instagram")])],1),_vm._v(" "),_c('v-btn',{staticClass:"mx-1",attrs:{"fab":"","small":""}},[_c('v-icon',[_vm._v("fab fa-whatsapp")])],1)],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"6"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(622),"alt":"help"}})],1)])],1)],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"8","xl":"8","lg":"8"}},[_c('h2',{staticClass:"text-center my-5",staticStyle:{"font-weight":"500"}},[_vm._v(_vm._s(_vm.$t('Help.contact.chatTitle')))]),_vm._v(" "),_c('div',{staticClass:"contact-form"},[_c('v-row',[_c('v-col',{attrs:{"cols":"6"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(623),"alt":"help"}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"6"}},[_c('h3',[_vm._v("Chat Online")]),_vm._v(" "),_c('p',[_vm._v("\n                "+_vm._s(_vm.$t('Help.contact.onlineChat'))+"\n              ")]),_vm._v(" "),_c('v-btn',{attrs:{"color":"success"},on:{"click":_vm.OpenChat}},[_vm._v("\n                "+_vm._s(_vm.$t('Help.contact.chatbutton'))+"\n              ")])],1)],1)],1)])],1)],1),_vm._ssrNode(" <div class=\"header\" data-v-e219b77c><h3 data-v-e219b77c>"+_vm._ssrEscape(_vm._s(_vm.$t('Help.contactForm.title')))+"</h3></div> "),_vm._ssrNode("<section class=\"form\" data-v-e219b77c>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-e219b77c>","</div>",[_c('v-form',{ref:"form",attrs:{"lazy-validation":""},model:{value:(_vm.valid),callback:function ($$v) {_vm.valid=$$v},expression:"valid"}},[_c('v-text-field',{attrs:{"label":_vm.$t('Help.contactForm.name'),"outlined":"","required":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))]},model:{value:(_vm.DataContact.name),callback:function ($$v) {_vm.$set(_vm.DataContact, "name", $$v)},expression:"DataContact.name"}}),_vm._v(" "),_c('v-text-field',{attrs:{"label":_vm.$t('Help.contactForm.email'),"outlined":"","required":"","rules":[
             _vm.$validator.simpleValid(_vm.$t('Validator.require')),
             _vm.$validator.emailValid(_vm.$t('Validator.email')) ]},model:{value:(_vm.DataContact.email),callback:function ($$v) {_vm.$set(_vm.DataContact, "email", $$v)},expression:"DataContact.email"}}),_vm._v(" "),_c('v-select',{attrs:{"items":_vm.titles,"item-text":"title","label":_vm.$t('Help.contactForm.topping'),"outlined":"","required":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))]},model:{value:(_vm.DataContact.title),callback:function ($$v) {_vm.$set(_vm.DataContact, "title", $$v)},expression:"DataContact.title"}}),_vm._v(" "),_c('v-textarea',{attrs:{"outlined":"","label":_vm.$t('Help.contactForm.description'),"required":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))]},model:{value:(_vm.DataContact.description),callback:function ($$v) {_vm.$set(_vm.DataContact, "description", $$v)},expression:"DataContact.description"}})],1),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"action\" data-v-e219b77c>","</div>",[_c('v-btn',{attrs:{"disabled":!_vm.valid,"loading":_vm.btnSending,"color":"success"},on:{"click":function($event){$event.preventDefault();return _vm.SubmitContact.apply(null, arguments)}}},[_vm._v(_vm._s(_vm.$t('Help.contactForm.button')))])],1)],2)])],2)}
 var staticRenderFns = []
@@ -4183,13 +4184,13 @@ var VImg = __webpack_require__(87);
 var VRow = __webpack_require__(444);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSelect/VSelect.js + 3 modules
-var VSelect = __webpack_require__(569);
+var VSelect = __webpack_require__(554);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VTextField/VTextField.js + 5 modules
-var VTextField = __webpack_require__(472);
+var VTextField = __webpack_require__(469);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/src/components/VTextarea/VTextarea.sass
-var VTextarea = __webpack_require__(624);
+var VTextarea = __webpack_require__(626);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/util/mixins.js
 var mixins = __webpack_require__(2);
@@ -4304,7 +4305,7 @@ const baseMixins = Object(mixins["a" /* default */])(VTextField["a" /* default *
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(622)
+  var style0 = __webpack_require__(624)
 if (style0.__inject__) style0.__inject__(context)
 
 }
