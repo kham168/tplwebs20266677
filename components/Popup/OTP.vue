@@ -160,8 +160,8 @@ export default {
           .dispatch('register/userRegister', this.Items)
           .then((res) => {
             if (res) {
-              this.success(this.$t('Notific.success'))
-              this.$store.commit('SET_OTP_POPUP')
+              // this.success(this.$t('Notific.success'))
+              // this.$store.commit('SET_OTP_POPUP')
               this.timer = 60
               this.enableTimer = true
             }
