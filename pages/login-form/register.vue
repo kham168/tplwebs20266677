@@ -33,12 +33,15 @@
         </div>
         <div class="card-content">
           <v-row>
-            <v-col cols="12" xs="12" md="6" xl="6" lg="6"> 
-                <v-img :src="require('@/assets/images/sapiensgirl.svg')" alt="register-img"></v-img>
+            <v-col cols="12" xs="12" md="6" xl="6" lg="6">
+              <v-img
+                :src="require('@/assets/images/sapiensgirl.svg')"
+                alt="register-img"
+              ></v-img>
             </v-col>
             <v-col cols="12" xs="12" md="6" xl="6" lg="6">
               <div class="form">
-                <h2>{{$t('Register.title')}}</h2>
+                <h2>{{ $t('Register.title') }}</h2>
                 <v-form v-model="valid" ref="form" lazy-validation>
                   <v-text-field
                     :label="$t('Register.name')"
@@ -48,7 +51,7 @@
                     :rules="[$validator.simpleValid($t('Validator.require'))]"
                     hint=""
                   ></v-text-field>
-                   <v-text-field
+                  <v-text-field
                     :label="$t('Register.surname')"
                     v-model="data.surname"
                     outlined
@@ -72,15 +75,23 @@
                     v-model="data.password"
                     outlined
                     required
-                    :rules="[$validator.simpleValid($t('Validator.require')),$validator.passwordValid($t('Validator.password')),$validator.maxLength($t('Validator.maxLength'))]"
-                     hint=""
+                    :rules="[
+                      $validator.simpleValid($t('Validator.require')),
+                      $validator.passwordValid($t('Validator.password')),
+                      $validator.maxLength($t('Validator.maxLength')),
+                    ]"
+                    hint=""
                     :append-icon="show ? 'fas fa-eye-slash' : 'fas fa-eye'"
                     :type="show ? 'password' : 'text'"
                     @click:append="show = !show"
                   ></v-text-field>
                   <div class="actions">
-                    <v-btn width="100%" :loading="btnLoading" :disabled="!valid" @click="submitForm"
-                      >{{$t('Register.button')}}</v-btn
+                    <v-btn
+                      width="100%"
+                      :loading="btnLoading"
+                      :disabled="!valid"
+                      @click="submitForm"
+                      >{{ $t('Register.button') }}</v-btn
                     >
                   </div>
                 </v-form>
@@ -89,21 +100,23 @@
           </v-row>
         </div>
         <div class="card-footer">
-          <nuxt-link :to="({name:'login-form-login'})" class="back">{{$t('Register.back')}}</nuxt-link>
+          <nuxt-link :to="{ name: 'login-form-login' }" class="back">{{
+            $t('Register.back')
+          }}</nuxt-link>
         </div>
       </div>
     </div>
-    <OTP :Items="data"/>
+    <OTP :Items="data" :enableTimer="enableTimer" />
   </div>
 </template>
 
 <script>
-import { mapGetters, mapMutations,mapActions } from 'vuex'
-import OTP from "@/components/Popup/OTP.vue"
+import { mapGetters, mapMutations, mapActions } from 'vuex'
+import OTP from '@/components/Popup/OTP.vue'
 export default {
   name: 'Register',
-  components:{
-  OTP,
+  components: {
+    OTP,
   },
   layout: 'default',
   data() {
@@ -111,14 +124,15 @@ export default {
       selectedItem: 'LA',
       show: true,
       valid: true,
-      btnLoading:false,
+      btnLoading: false,
+      enableTimer: false,
       // *******Variables****** *
-      data:{
-        name:'',
-        surname:'',
-        tel:null,
-        password:''
-      }
+      data: {
+        name: '',
+        surname: '',
+        tel: null,
+        password: '',
+      },
     }
   },
 
@@ -131,9 +145,9 @@ export default {
   methods: {
     ...mapMutations(['SET_LANG']),
     ...mapActions({
-      success:'modal/setSuccess',
-      warning:'modal/setWarning',
-      error:'modal/setError'
+      success: 'modal/setSuccess',
+      warning: 'modal/setWarning',
+      error: 'modal/setError',
     }),
     switchLocales(value) {
       this.SET_LANG(value)
@@ -143,29 +157,30 @@ export default {
 
     submitForm() {
       this.$refs.form.validate()
-      this.btnLoading=true;
-      if(this.$refs.form.validate()===true){
-        if(this.data){
-          this.$store.dispatch('register/userRegister',this.data).then((res)=>{
-               if(res){
-                 this.isOpenDialog = true;
-                 this.success(this.$t('Notific.success'))
-                 this.$store.commit('SET_OTP_POPUP')
-               }
-                this.btnLoading=false;
-          }).catch((error)=>{
-            this.btnLoading=false;
-            if(error.response.status == 400){
-               this.error(this.$t('Notific.already'))
-            } else if (error.response.status == 422){
-              this.error(this.$t('Notific.422'))
-            } else if(error.response.status == 408){
-              this.error(this.$t('Notific.Otperror'))
-            }
-            else{
-             this.error(this.$t('Notific.error'))
-            }
-          })
+      this.btnLoading = true
+      if (this.$refs.form.validate() === true) {
+        if (this.data) {
+          this.$store
+            .dispatch('register/userRegister', this.data)
+            .then((res) => {
+              if (res) {
+                this.enableTimer = true
+                this.$store.commit('SET_OTP_POPUP')
+              }
+              this.btnLoading = false
+            })
+            .catch((error) => {
+              this.btnLoading = false
+              if (error.response.status == 400) {
+                this.error(this.$t('Notific.already'))
+              } else if (error.response.status == 422) {
+                this.error(this.$t('Notific.422'))
+              } else if (error.response.status == 408) {
+                this.error(this.$t('Notific.Otperror'))
+              } else {
+                this.error(this.$t('Notific.error'))
+              }
+            })
         }
       }
     },
@@ -243,18 +258,15 @@ export default {
   }
 }
 
-
-
 // ***************************** Mobile device *****************************
-@media (max-width:768px) {
-  
-  .register-container{
-    width:100%;
+@media (max-width: 768px) {
+  .register-container {
+    width: 100%;
     display: inline-block;
     padding: 0;
     height: fit-content;
 
-    .card-register{
+    .card-register {
       width: 100%;
     }
   }

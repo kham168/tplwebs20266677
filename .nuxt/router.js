@@ -17,6 +17,7 @@ const _038d18a4 = () => interopDefault(import('..\\pages\\refill.vue' /* webpack
 const _042e0114 = () => interopDefault(import('..\\pages\\refill\\index.vue' /* webpackChunkName: "pages/refill/index" */))
 const _ff389c46 = () => interopDefault(import('..\\pages\\refill\\refill-by-card.vue' /* webpackChunkName: "pages/refill/refill-by-card" */))
 const _55f9b3ce = () => interopDefault(import('..\\pages\\refill\\transfer.vue' /* webpackChunkName: "pages/refill/transfer" */))
+const _b79ae9de = () => interopDefault(import('..\\pages\\roaming\\index.vue' /* webpackChunkName: "pages/roaming/index" */))
 const _02f91262 = () => interopDefault(import('..\\pages\\search\\index.vue' /* webpackChunkName: "pages/search/index" */))
 const _3ce23828 = () => interopDefault(import('..\\pages\\login-form\\forgetpassword.vue' /* webpackChunkName: "pages/login-form/forgetpassword" */))
 const _c7fe9b0e = () => interopDefault(import('..\\pages\\login-form\\login.vue' /* webpackChunkName: "pages/login-form/login" */))
@@ -99,6 +100,10 @@ export const routerOptions = {
       component: _55f9b3ce,
       name: "refill-transfer"
     }]
+  }, {
+    path: "/roaming",
+    component: _b79ae9de,
+    name: "roaming"
   }, {
     path: "/search",
     component: _02f91262,

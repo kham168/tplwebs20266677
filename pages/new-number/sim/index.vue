@@ -1,7 +1,7 @@
 <template>
   <div id="SIM-Normal">
     <div class="text-center">
-      <v-row>
+      <v-row class="mt-5">
         <v-col
           v-for="(item, i) in historyList"
           :key="i"

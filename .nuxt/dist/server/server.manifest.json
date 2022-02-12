@@ -47,6 +47,7 @@
     "pages/refill/index.js": "pages/refill/index.js",
     "pages/refill/refill-by-card.js": "pages/refill/refill-by-card.js",
     "pages/refill/transfer.js": "pages/refill/transfer.js",
+    "pages/roaming/index.js": "pages/roaming/index.js",
     "pages/search/index.js": "pages/search/index.js",
     "pages/tplus/about-us.js": "pages/tplus/about-us.js",
     "server.js": "server.js"
@@ -98,6 +99,7 @@
     "pages/refill/index.js": "pages/refill/index.js.map",
     "pages/refill/refill-by-card.js": "pages/refill/refill-by-card.js.map",
     "pages/refill/transfer.js": "pages/refill/transfer.js.map",
+    "pages/roaming/index.js": "pages/roaming/index.js.map",
     "pages/search/index.js": "pages/search/index.js.map",
     "pages/tplus/about-us.js": "pages/tplus/about-us.js.map",
     "server.js": "server.js.map"

@@ -43,7 +43,7 @@ module.exports =
 /******/
 /******/ 		// "0" is the signal for "already loaded"
 /******/ 		if(installedChunks[chunkId] !== 0) {
-/******/ 			var chunk = require("./" + ({"1":"components/cards-activity","2":"components/cards-card-menu","3":"components/cards-job","4":"components/cards-news-card","5":"components/cards-package","6":"components/chat-button-chat","7":"components/data-empty","8":"components/io-socket-status","9":"components/loading","10":"components/main-carousel","11":"components/popup-o-t-p","12":"components/popup-social-sharing","13":"components/s-i-m-simcard","14":"components/sections-normal-section","15":"components/sections-package-section","16":"components/sections-simple-table","17":"components/tab","18":"pages/FindJobs/_apply","19":"pages/FindJobs/index","20":"pages/activity/_activity","21":"pages/activity/index","22":"pages/call-abroad/index","23":"pages/help/index","24":"pages/index","25":"pages/index/index","26":"pages/index/postpaid","27":"pages/index/simnet","28":"pages/login-form/forgetpassword","29":"pages/login-form/login","30":"pages/login-form/register","31":"pages/login-form/resetpassword","32":"pages/new-number/buy-sim","33":"pages/new-number/sim","34":"pages/new-number/sim/excusive","35":"pages/new-number/sim/index","36":"pages/news/_newsID","37":"pages/news/index","38":"pages/packages/_slug","39":"pages/packages/index","40":"pages/packages/index/index","41":"pages/packages/index/postpaid","42":"pages/packages/index/simnet","43":"pages/refill","44":"pages/refill/index","45":"pages/refill/refill-by-card","46":"pages/refill/transfer","47":"pages/search/index","48":"pages/tplus/about-us"}[chunkId]||chunkId) + ".js");
+/******/ 			var chunk = require("./" + ({"1":"components/cards-activity","2":"components/cards-card-menu","3":"components/cards-job","4":"components/cards-news-card","5":"components/cards-package","6":"components/chat-button-chat","7":"components/data-empty","8":"components/io-socket-status","9":"components/loading","10":"components/main-carousel","11":"components/popup-o-t-p","12":"components/popup-social-sharing","13":"components/s-i-m-simcard","14":"components/sections-normal-section","15":"components/sections-package-section","16":"components/sections-simple-table","17":"components/tab","18":"pages/FindJobs/_apply","19":"pages/FindJobs/index","20":"pages/activity/_activity","21":"pages/activity/index","22":"pages/call-abroad/index","23":"pages/help/index","24":"pages/index","25":"pages/index/index","26":"pages/index/postpaid","27":"pages/index/simnet","28":"pages/login-form/forgetpassword","29":"pages/login-form/login","30":"pages/login-form/register","31":"pages/login-form/resetpassword","32":"pages/new-number/buy-sim","33":"pages/new-number/sim","34":"pages/new-number/sim/excusive","35":"pages/new-number/sim/index","36":"pages/news/_newsID","37":"pages/news/index","38":"pages/packages/_slug","39":"pages/packages/index","40":"pages/packages/index/index","41":"pages/packages/index/postpaid","42":"pages/packages/index/simnet","43":"pages/refill","44":"pages/refill/index","45":"pages/refill/refill-by-card","46":"pages/refill/transfer","47":"pages/roaming/index","48":"pages/search/index","49":"pages/tplus/about-us"}[chunkId]||chunkId) + ".js");
 /******/ 			var moreModules = chunk.modules, chunkIds = chunk.ids;
 /******/ 			for(var moduleId in moreModules) {
 /******/ 				modules[moduleId] = moreModules[moduleId];
@@ -17930,7 +17930,7 @@ module.exports = function (key, value) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var DESCRIPTORS = __webpack_require__(57);
-var definePropertyModule = __webpack_require__(130);
+var definePropertyModule = __webpack_require__(129);
 var createPropertyDescriptor = __webpack_require__(152);
 
 module.exports = DESCRIPTORS ? function (object, key, value) {
@@ -20632,7 +20632,7 @@ var click_outside = __webpack_require__(48);
 var resize = __webpack_require__(69);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/touch/index.js
-var touch = __webpack_require__(129);
+var touch = __webpack_require__(130);
 
 // CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VNavigationDrawer/VNavigationDrawer.js
 // Styles
@@ -27076,6 +27076,35 @@ const Proxyable = factory();
 
 /***/ }),
 /* 129 */
+/***/ (function(module, exports, __webpack_require__) {
+
+var global = __webpack_require__(7);
+var DESCRIPTORS = __webpack_require__(57);
+var IE8_DOM_DEFINE = __webpack_require__(162);
+var anObject = __webpack_require__(11);
+var toPropertyKey = __webpack_require__(155);
+
+var TypeError = global.TypeError;
+// eslint-disable-next-line es/no-object-defineproperty -- safe
+var $defineProperty = Object.defineProperty;
+
+// `Object.defineProperty` method
+// https://tc39.es/ecma262/#sec-object.defineproperty
+exports.f = DESCRIPTORS ? $defineProperty : function defineProperty(O, P, Attributes) {
+  anObject(O);
+  P = toPropertyKey(P);
+  anObject(Attributes);
+  if (IE8_DOM_DEFINE) try {
+    return $defineProperty(O, P, Attributes);
+  } catch (error) { /* empty */ }
+  if ('get' in Attributes || 'set' in Attributes) throw TypeError('Accessors not supported');
+  if ('value' in Attributes) O[P] = Attributes.value;
+  return O;
+};
+
+
+/***/ }),
+/* 130 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -27184,35 +27213,6 @@ const Touch = {
   unbind
 };
 /* harmony default export */ __webpack_exports__["a"] = (Touch);
-
-/***/ }),
-/* 130 */
-/***/ (function(module, exports, __webpack_require__) {
-
-var global = __webpack_require__(7);
-var DESCRIPTORS = __webpack_require__(57);
-var IE8_DOM_DEFINE = __webpack_require__(162);
-var anObject = __webpack_require__(11);
-var toPropertyKey = __webpack_require__(155);
-
-var TypeError = global.TypeError;
-// eslint-disable-next-line es/no-object-defineproperty -- safe
-var $defineProperty = Object.defineProperty;
-
-// `Object.defineProperty` method
-// https://tc39.es/ecma262/#sec-object.defineproperty
-exports.f = DESCRIPTORS ? $defineProperty : function defineProperty(O, P, Attributes) {
-  anObject(O);
-  P = toPropertyKey(P);
-  anObject(Attributes);
-  if (IE8_DOM_DEFINE) try {
-    return $defineProperty(O, P, Attributes);
-  } catch (error) { /* empty */ }
-  if ('get' in Attributes || 'set' in Attributes) throw TypeError('Accessors not supported');
-  if ('value' in Attributes) O[P] = Attributes.value;
-  return O;
-};
-
 
 /***/ }),
 /* 131 */
@@ -40755,7 +40755,7 @@ module.exports = {
 var hasOwn = __webpack_require__(39);
 var ownKeys = __webpack_require__(300);
 var getOwnPropertyDescriptorModule = __webpack_require__(151);
-var definePropertyModule = __webpack_require__(130);
+var definePropertyModule = __webpack_require__(129);
 
 module.exports = function (target, source) {
   var keys = ownKeys(source);
@@ -49972,67 +49972,69 @@ function shouldScrollToTop(route) {
 
 
 
-const _0c3ce69b = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/index */ 21).then(__webpack_require__.bind(null, 709)));
+const _0c3ce69b = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/index */ 21).then(__webpack_require__.bind(null, 713)));
 
-const _50686c8c = () => interopDefault(__webpack_require__.e(/* import() | pages/call-abroad/index */ 22).then(__webpack_require__.bind(null, 706)));
+const _50686c8c = () => interopDefault(__webpack_require__.e(/* import() | pages/call-abroad/index */ 22).then(__webpack_require__.bind(null, 714)));
 
-const _de11084a = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/index */ 19).then(__webpack_require__.bind(null, 710)));
+const _de11084a = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/index */ 19).then(__webpack_require__.bind(null, 715)));
 
-const _e98231ae = () => interopDefault(__webpack_require__.e(/* import() | pages/help/index */ 23).then(__webpack_require__.bind(null, 707)));
+const _e98231ae = () => interopDefault(__webpack_require__.e(/* import() | pages/help/index */ 23).then(__webpack_require__.bind(null, 711)));
 
-const _05ccc752 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/index */ 37).then(__webpack_require__.bind(null, 711)));
+const _05ccc752 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/index */ 37).then(__webpack_require__.bind(null, 716)));
 
-const _a5436406 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index */ 39).then(__webpack_require__.bind(null, 712)));
+const _a5436406 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index */ 39).then(__webpack_require__.bind(null, 717)));
 
-const _d9868036 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/index */ 40).then(__webpack_require__.bind(null, 713)));
+const _d9868036 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/index */ 40).then(__webpack_require__.bind(null, 718)));
 
-const _292df4a9 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/postpaid */ 41).then(__webpack_require__.bind(null, 714)));
+const _292df4a9 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/postpaid */ 41).then(__webpack_require__.bind(null, 719)));
 
-const _3f986a3a = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/simnet */ 42).then(__webpack_require__.bind(null, 715)));
+const _3f986a3a = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/simnet */ 42).then(__webpack_require__.bind(null, 720)));
 
-const _038d18a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill */ 43).then(__webpack_require__.bind(null, 716)));
+const _038d18a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill */ 43).then(__webpack_require__.bind(null, 721)));
 
-const _042e0114 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/index */ 44).then(__webpack_require__.bind(null, 717)));
+const _042e0114 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/index */ 44).then(__webpack_require__.bind(null, 722)));
 
-const _ff389c46 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/refill-by-card */ 45).then(__webpack_require__.bind(null, 718)));
+const _ff389c46 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/refill-by-card */ 45).then(__webpack_require__.bind(null, 723)));
 
-const _55f9b3ce = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/transfer */ 46).then(__webpack_require__.bind(null, 719)));
+const _55f9b3ce = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/transfer */ 46).then(__webpack_require__.bind(null, 724)));
 
-const _02f91262 = () => interopDefault(__webpack_require__.e(/* import() | pages/search/index */ 47).then(__webpack_require__.bind(null, 720)));
+const _b79ae9de = () => interopDefault(__webpack_require__.e(/* import() | pages/roaming/index */ 47).then(__webpack_require__.bind(null, 725)));
 
-const _3ce23828 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/forgetpassword */ 28).then(__webpack_require__.bind(null, 721)));
+const _02f91262 = () => interopDefault(__webpack_require__.e(/* import() | pages/search/index */ 48).then(__webpack_require__.bind(null, 726)));
 
-const _c7fe9b0e = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/login */ 29).then(__webpack_require__.bind(null, 722)));
+const _3ce23828 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/forgetpassword */ 28).then(__webpack_require__.bind(null, 727)));
 
-const _191bb07a = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/register */ 30).then(__webpack_require__.bind(null, 723)));
+const _c7fe9b0e = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/login */ 29).then(__webpack_require__.bind(null, 728)));
 
-const _ccee890c = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/resetpassword */ 31).then(__webpack_require__.bind(null, 724)));
+const _191bb07a = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/register */ 30).then(__webpack_require__.bind(null, 729)));
 
-const _8581ac1c = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/buy-sim */ 32).then(__webpack_require__.bind(null, 725)));
+const _ccee890c = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/resetpassword */ 31).then(__webpack_require__.bind(null, 730)));
 
-const _30956339 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim */ 33).then(__webpack_require__.bind(null, 726)));
+const _8581ac1c = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/buy-sim */ 32).then(__webpack_require__.bind(null, 731)));
 
-const _259a8f29 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/index */ 35).then(__webpack_require__.bind(null, 727)));
+const _30956339 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim */ 33).then(__webpack_require__.bind(null, 732)));
 
-const _2810b1e3 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/excusive */ 34).then(__webpack_require__.bind(null, 728)));
+const _259a8f29 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/index */ 35).then(__webpack_require__.bind(null, 733)));
 
-const _7ce8b1a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/about-us */ 48).then(__webpack_require__.bind(null, 729)));
+const _2810b1e3 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/excusive */ 34).then(__webpack_require__.bind(null, 734)));
 
-const _1d4433b7 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/_activity */ 20).then(__webpack_require__.bind(null, 730)));
+const _7ce8b1a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/about-us */ 49).then(__webpack_require__.bind(null, 735)));
 
-const _e0cec394 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/_apply */ 18).then(__webpack_require__.bind(null, 708)));
+const _1d4433b7 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/_activity */ 20).then(__webpack_require__.bind(null, 736)));
 
-const _51019f12 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/_newsID */ 36).then(__webpack_require__.bind(null, 731)));
+const _e0cec394 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/_apply */ 18).then(__webpack_require__.bind(null, 712)));
 
-const _a8b0a696 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/_slug */ 38).then(__webpack_require__.bind(null, 732)));
+const _51019f12 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/_newsID */ 36).then(__webpack_require__.bind(null, 737)));
 
-const _d5f166ec = () => interopDefault(__webpack_require__.e(/* import() | pages/index */ 24).then(__webpack_require__.bind(null, 733)));
+const _a8b0a696 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/_slug */ 38).then(__webpack_require__.bind(null, 738)));
 
-const _3fc08e90 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/index */ 25).then(__webpack_require__.bind(null, 734)));
+const _d5f166ec = () => interopDefault(__webpack_require__.e(/* import() | pages/index */ 24).then(__webpack_require__.bind(null, 739)));
 
-const _ebb03214 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/postpaid */ 26).then(__webpack_require__.bind(null, 735)));
+const _3fc08e90 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/index */ 25).then(__webpack_require__.bind(null, 740)));
 
-const _2fafec70 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/simnet */ 27).then(__webpack_require__.bind(null, 736)));
+const _ebb03214 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/postpaid */ 26).then(__webpack_require__.bind(null, 741)));
+
+const _2fafec70 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/simnet */ 27).then(__webpack_require__.bind(null, 742)));
 
 const emptyFn = () => {};
 
@@ -50095,6 +50097,10 @@ const routerOptions = {
       component: _55f9b3ce,
       name: "refill-transfer"
     }]
+  }, {
+    path: "/roaming",
+    component: _b79ae9de,
+    name: "roaming"
   }, {
     path: "/search",
     component: _02f91262,
@@ -51351,29 +51357,29 @@ function mergeProperty(storeModule, moduleData, property) {
   }
 }
 // CONCATENATED MODULE: ./.nuxt/components/index.js
-const IoSocketStatus = () => __webpack_require__.e(/* import() | components/io-socket-status */ 8).then(__webpack_require__.bind(null, 705)).then(c => wrapFunctional(c.default || c));
-const DataEmpty = () => __webpack_require__.e(/* import() | components/data-empty */ 7).then(__webpack_require__.bind(null, 468)).then(c => wrapFunctional(c.default || c));
+const IoSocketStatus = () => __webpack_require__.e(/* import() | components/io-socket-status */ 8).then(__webpack_require__.bind(null, 710)).then(c => wrapFunctional(c.default || c));
+const DataEmpty = () => __webpack_require__.e(/* import() | components/data-empty */ 7).then(__webpack_require__.bind(null, 469)).then(c => wrapFunctional(c.default || c));
 const components_Footer = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 122)).then(c => wrapFunctional(c.default || c));
-const Loading = () => __webpack_require__.e(/* import() | components/loading */ 9).then(__webpack_require__.bind(null, 447)).then(c => wrapFunctional(c.default || c));
-const MainCarousel = () => __webpack_require__.e(/* import() | components/main-carousel */ 10).then(__webpack_require__.bind(null, 497)).then(c => wrapFunctional(c.default || c));
+const Loading = () => __webpack_require__.e(/* import() | components/loading */ 9).then(__webpack_require__.bind(null, 448)).then(c => wrapFunctional(c.default || c));
+const MainCarousel = () => __webpack_require__.e(/* import() | components/main-carousel */ 10).then(__webpack_require__.bind(null, 498)).then(c => wrapFunctional(c.default || c));
 const Menubar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 121)).then(c => wrapFunctional(c.default || c));
 const components_Navbar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 120)).then(c => wrapFunctional(c.default || c));
-const Tab = () => __webpack_require__.e(/* import() | components/tab */ 17).then(__webpack_require__.bind(null, 489)).then(c => wrapFunctional(c.default || c));
+const Tab = () => __webpack_require__.e(/* import() | components/tab */ 17).then(__webpack_require__.bind(null, 490)).then(c => wrapFunctional(c.default || c));
 const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 510)).then(c => wrapFunctional(c.default || c));
-const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 606)).then(c => wrapFunctional(c.default || c));
-const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 3).then(__webpack_require__.bind(null, 605)).then(c => wrapFunctional(c.default || c));
-const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 4).then(__webpack_require__.bind(null, 536)).then(c => wrapFunctional(c.default || c));
-const CardsPackage = () => __webpack_require__.e(/* import() | components/cards-package */ 5).then(__webpack_require__.bind(null, 495)).then(c => wrapFunctional(c.default || c));
-const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 607)).then(c => wrapFunctional(c.default || c));
+const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 608)).then(c => wrapFunctional(c.default || c));
+const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 3).then(__webpack_require__.bind(null, 607)).then(c => wrapFunctional(c.default || c));
+const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 4).then(__webpack_require__.bind(null, 537)).then(c => wrapFunctional(c.default || c));
+const CardsPackage = () => __webpack_require__.e(/* import() | components/cards-package */ 5).then(__webpack_require__.bind(null, 497)).then(c => wrapFunctional(c.default || c));
+const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 609)).then(c => wrapFunctional(c.default || c));
 const ChatChatroom = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 201)).then(c => wrapFunctional(c.default || c));
 const NotificationModal = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 86)).then(c => wrapFunctional(c.default || c));
 const PopupOpenImage = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 200)).then(c => wrapFunctional(c.default || c));
-const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 11).then(__webpack_require__.bind(null, 558)).then(c => wrapFunctional(c.default || c));
-const PopupSocialSharing = () => __webpack_require__.e(/* import() | components/popup-social-sharing */ 12).then(__webpack_require__.bind(null, 559)).then(c => wrapFunctional(c.default || c));
-const SectionsNormalSection = () => __webpack_require__.e(/* import() | components/sections-normal-section */ 14).then(__webpack_require__.bind(null, 609)).then(c => wrapFunctional(c.default || c));
-const SectionsPackageSection = () => __webpack_require__.e(/* import() | components/sections-package-section */ 15).then(__webpack_require__.bind(null, 608)).then(c => wrapFunctional(c.default || c));
-const SectionsSimpleTable = () => __webpack_require__.e(/* import() | components/sections-simple-table */ 16).then(__webpack_require__.bind(null, 520)).then(c => wrapFunctional(c.default || c));
-const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 13).then(__webpack_require__.bind(null, 537)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
+const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 11).then(__webpack_require__.bind(null, 559)).then(c => wrapFunctional(c.default || c));
+const PopupSocialSharing = () => __webpack_require__.e(/* import() | components/popup-social-sharing */ 12).then(__webpack_require__.bind(null, 560)).then(c => wrapFunctional(c.default || c));
+const SectionsNormalSection = () => __webpack_require__.e(/* import() | components/sections-normal-section */ 14).then(__webpack_require__.bind(null, 611)).then(c => wrapFunctional(c.default || c));
+const SectionsPackageSection = () => __webpack_require__.e(/* import() | components/sections-package-section */ 15).then(__webpack_require__.bind(null, 610)).then(c => wrapFunctional(c.default || c));
+const SectionsSimpleTable = () => __webpack_require__.e(/* import() | components/sections-simple-table */ 16).then(__webpack_require__.bind(null, 530)).then(c => wrapFunctional(c.default || c));
+const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 13).then(__webpack_require__.bind(null, 538)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
 
 function wrapFunctional(options) {
   if (!options || !options.functional) {
@@ -53319,6 +53325,10 @@ async function createApp(ssrContext, config = {}) {
       },
       "meta": [{
         "charset": "utf-8"
+      }, {
+        "hid": "og:image",
+        "property": "og:image",
+        "content": "\u002FWhite-tplus-logo.png"
       }, {
         "name": "viewport",
         "content": "width=device-width, initial-scale=1"

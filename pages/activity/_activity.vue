@@ -12,7 +12,7 @@
             v-for="(img, i) in image"
             :key="i"
             :src="img.image"
-            alt="package-poster"
+            :alt="Data.title"
           ></v-img>
         </div>
 

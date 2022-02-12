@@ -64,7 +64,9 @@
                     <i class="fas fa-phone-alt"></i>
                   </div>
                   <div class="message">
-                    <h3 v-if="DataCountry.price">{{ DataCountry.price }}</h3>
+                    <h3 v-if="DataCountry.price">
+                      {{ FormatMoney(DataCountry.price) }}
+                    </h3>
                     <h3 v-else>....</h3>
                     <span>{{ $t('CallAbroad.dataNation.Callprice') }}</span>
                   </div>
@@ -174,8 +176,18 @@ export default {
         })
     },
     getDataCountry(e) {
-      const data = this.National.filter((item) => item.id == e.id)
-      this.DataCountry = data[0]
+      if (e) {
+        const data = this.National.filter((item) => item.id == e.id)
+        this.DataCountry = data[0]
+      }
+    },
+    FormatMoney(amount) {
+      var formatter = new Intl.NumberFormat('la-LA', {
+        style: 'currency',
+        currency: 'LAK',
+      })
+
+      return formatter.format(amount)
     },
   },
   created() {

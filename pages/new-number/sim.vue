@@ -325,7 +325,7 @@ export default {
 
     .content {
       width: 100%;
-      padding: 0 5.5rem;
+      padding: 0 20px;
       text-align: center;
 
       .pagination {

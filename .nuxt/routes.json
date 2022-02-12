@@ -93,6 +93,13 @@
     "_name": "_038d18a4"
   },
   {
+    "name": "roaming",
+    "path": "/roaming",
+    "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\roaming\\\\index.vue",
+    "chunkName": "pages/roaming/index",
+    "_name": "_b79ae9de"
+  },
+  {
     "name": "search",
     "path": "/search",
     "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\search\\\\index.vue",

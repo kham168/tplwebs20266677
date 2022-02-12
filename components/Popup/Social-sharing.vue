@@ -60,12 +60,11 @@ export default {
   },
 
   mounted() {
-    this.url = window.location.href
+    this.url = document.URL
   },
   methods: {
-    async copyUrl() {
-      const url = window.location.href
-      await navigator.clipboard.writeText(url)
+     copyUrl() {
+      window.prompt('Copy URL to clipboard: Ctrl+C ,Enter',this.url)
     },
   },
 }

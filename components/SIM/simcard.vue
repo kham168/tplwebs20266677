@@ -61,6 +61,7 @@ export default {
   height: fit-content;
   border: 2px solid $primary-color;
   border-radius: 1rem;
+  position: relative;
 
   .header {
     width: 100%;
@@ -90,13 +91,16 @@ export default {
   }
   .card-body {
     width: 100%;
-    padding: 0.4rem 1rem;
-    font-size: 16px;
+    height: 100px;
+    text-align: center;
+    padding: 10px 0 0 0;
+    font-size: 18px;
     font-weight: 500;
   }
 
   .footer {
-    width: 100%;
+    width: 70%;
+    padding: 3px 0;
     background-color: $primary-color;
     text-align: center;
     font-size: 18px;
@@ -104,6 +108,8 @@ export default {
     color: $white;
     border-radius: 0 1rem 0 0.8rem;
     margin-top: 0.2rem;
+    position: absolute;
+    bottom: 0;
   }
 
   .sim-icon {

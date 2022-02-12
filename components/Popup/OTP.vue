@@ -3,7 +3,7 @@
     <div class="container">
       <!-- $store.state.OptPopup -->
       <v-dialog
-        v-model="$store.state.OptPopup"
+        v-model="$store.state.OptPopup "
         max-width="600px"
         persistent
         dialog-transition
@@ -60,7 +60,7 @@
 import { mapActions } from 'vuex'
 export default {
   name: 'Otp',
-  props: ['Items'],
+  props: ['Items', 'enableTimer'],
   data() {
     return {
       dialog: true,
@@ -75,10 +75,31 @@ export default {
     }
   },
 
-  mounted() {
-    this.CountDown()
+  mounted() {},
+  watch: {
+    enableTimer(value) {
+      if (value) {
+        setTimeout(() => {
+          this.timer--
+        }, 1000)
+      }
+    },
+    timer: {
+      handler(value) {
+        if (value > 0 && this.enableTimer) {
+          this.onDisable = false
+          this.DisableButton = true
+          setTimeout(() => {
+            this.timer--
+          }, 1000)
+        } else if (value <= 0) {
+          this.onDisable = true
+          this.DisableButton = false
+        }
+      },
+      immediate: true,
+    },
   },
-  watch: {},
   computed: {},
   methods: {
     ...mapActions({
@@ -92,23 +113,6 @@ export default {
     handleOnComplete(value) {
       this.data.otp = value
       this.data.tel = this.Items.tel
-    },
-    // Count for input OTP
-    CountDown() {
-      if (this.Items.password != '') {
-        if (this.timer > 0) {
-          this.onDisable = false
-          this.DisableButton = true
-          setTimeout(() => {
-            this.timer -= 1
-            this.CountDown()
-          }, 1000)
-        } else {
-          this.timer = 0
-          this.onDisable = true
-          this.DisableButton = false
-        }
-      }
     },
     // submit
     SubmitOTP() {
@@ -159,7 +163,7 @@ export default {
               this.success(this.$t('Notific.success'))
               this.$store.commit('SET_OTP_POPUP')
               this.timer = 60
-              this.CountDown()
+              this.enableTimer = true
             }
             this.btnLoading = false
           })
@@ -167,7 +171,7 @@ export default {
             this.btnLoading = false
             if (error.response.status == 400) {
               this.timer = 60
-              this.CountDown()
+              this.enableTimer = true
             } else if (error.response.status == 408) {
               this.DisableButton = true
               this.error(this.$t('Notific.Otperror'))
@@ -195,7 +199,6 @@ export default {
     display: flex;
     justify-content: flex-start;
     align-items: center;
-
     .fa-times-circle {
       color: $primary-color;
     }

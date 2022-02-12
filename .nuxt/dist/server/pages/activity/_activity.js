@@ -1,7 +1,7 @@
 exports.ids = [20,9,10,12];
 exports.modules = {
 
-/***/ 447:
+/***/ 448:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -9455,7 +9455,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(492);
+var content = __webpack_require__(493);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -9467,14 +9467,14 @@ module.exports.__inject__ = function (context) {
 
 /***/ }),
 
-/***/ 490:
+/***/ 491:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/banner-lazy.4bf47d4.png";
 
 /***/ }),
 
-/***/ 491:
+/***/ 492:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -9486,7 +9486,7 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ 492:
+/***/ 493:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -9500,7 +9500,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 497:
+/***/ 498:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -9508,7 +9508,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 __webpack_require__.r(__webpack_exports__);
 
 // CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/mainCarousel.vue?vue&type=template&id=112a66ab&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Main-Carousel"}},[_c('swiper',{staticClass:"swiper",attrs:{"options":_vm.swiperOption}},[_vm._l((_vm.Banners),function(item,i){return _c('swiper-slide',{key:i},[_c('a',{attrs:{"href":item.link,"target":"_blank"}},[_c('div',{staticClass:"banner"},[_c('v-img',{attrs:{"src":item.image,"alt":item.banName,"lazy-src":__webpack_require__(490)}})],1)])])}),_vm._v(" "),_c('div',{staticClass:"swiper-pagination",attrs:{"slot":"pagination"},slot:"pagination"})],2)],1)}
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Main-Carousel"}},[_c('swiper',{staticClass:"swiper",attrs:{"options":_vm.swiperOption}},[_vm._l((_vm.Banners),function(item,i){return _c('swiper-slide',{key:i},[_c('a',{attrs:{"href":item.link,"target":"_blank"}},[_c('div',{staticClass:"banner"},[_c('v-img',{attrs:{"src":item.image,"alt":item.banName,"lazy-src":__webpack_require__(491)}})],1)])])}),_vm._v(" "),_c('div',{staticClass:"swiper-pagination",attrs:{"slot":"pagination"},slot:"pagination"})],2)],1)}
 var staticRenderFns = []
 
 
@@ -9616,7 +9616,7 @@ var VImg = __webpack_require__(87);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(491)
+  var style0 = __webpack_require__(492)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -9644,63 +9644,63 @@ installComponents_default()(component, {VImg: VImg["a" /* default */]})
 
 /***/ }),
 
-/***/ 519:
+/***/ 529:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(550);
+var content = __webpack_require__(552);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("7733344a", content, true, context)
+  add("526fbc5a", content, true, context)
 };
 
 /***/ }),
 
-/***/ 549:
+/***/ 551:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Social_sharing_vue_vue_type_style_index_0_id_0a9a279b_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(519);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Social_sharing_vue_vue_type_style_index_0_id_0a9a279b_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Social_sharing_vue_vue_type_style_index_0_id_0a9a279b_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Social_sharing_vue_vue_type_style_index_0_id_0a9a279b_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Social_sharing_vue_vue_type_style_index_0_id_0a9a279b_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Social_sharing_vue_vue_type_style_index_0_id_82bc4ba6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(529);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Social_sharing_vue_vue_type_style_index_0_id_82bc4ba6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Social_sharing_vue_vue_type_style_index_0_id_82bc4ba6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Social_sharing_vue_vue_type_style_index_0_id_82bc4ba6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Social_sharing_vue_vue_type_style_index_0_id_82bc4ba6_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
 
-/***/ 550:
+/***/ 552:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".social-sharing-card[data-v-0a9a279b]{width:100%;height:200px;background-color:#fff;border-radius:.3rem}.social-sharing-card .bar[data-v-0a9a279b]{width:100%;height:10px;border-radius:.3rem .3rem 0 0;background-color:#fddd1c}.social-sharing-card .header[data-v-0a9a279b]{width:100%;text-align:right;padding:.5rem}.social-sharing-card .header i[data-v-0a9a279b]{color:#fddd1c}.social-sharing-card .content .container[data-v-0a9a279b]{width:100%;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;grid-gap:2rem;gap:2rem}.social-sharing-card .content .container i[data-v-0a9a279b]{font-size:24px;font-weight:400;color:#fff}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".social-sharing-card[data-v-82bc4ba6]{width:100%;height:200px;background-color:#fff;border-radius:.3rem}.social-sharing-card .bar[data-v-82bc4ba6]{width:100%;height:10px;border-radius:.3rem .3rem 0 0;background-color:#fddd1c}.social-sharing-card .header[data-v-82bc4ba6]{width:100%;text-align:right;padding:.5rem}.social-sharing-card .header i[data-v-82bc4ba6]{color:#fddd1c}.social-sharing-card .content .container[data-v-82bc4ba6]{width:100%;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;grid-gap:2rem;gap:2rem}.social-sharing-card .content .container i[data-v-82bc4ba6]{font-size:24px;font-weight:400;color:#fff}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
 
 /***/ }),
 
-/***/ 559:
+/***/ 560:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Popup/Social-sharing.vue?vue&type=template&id=0a9a279b&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Social-Sharing"}},[_vm._ssrNode("<div class=\"container\" data-v-0a9a279b>","</div>",[_c('v-dialog',{attrs:{"max-width":"600px","persistent":"","dialog-transition":""},model:{value:(_vm.$store.state.socialShare),callback:function ($$v) {_vm.$set(_vm.$store.state, "socialShare", $$v)},expression:"$store.state.socialShare"}},[[_c('div',{staticClass:"social-sharing-card"},[_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"header"},[_c('v-btn',{attrs:{"color":"success","icon":""},on:{"click":function($event){return _vm.$store.commit('SET_SHARE')}}},[_c('i',{staticClass:"far fa-times-circle"})])],1),_vm._v(" "),_c('div',{staticClass:"content"},[_c('div',{staticClass:"container"},[_c('v-btn',{attrs:{"color":"success","fab":""},on:{"click":_vm.copyUrl}},[_c('i',{staticClass:"far fa-clone"})]),_vm._v(" "),_vm._l((_vm.socials),function(social){return _c('ShareNetwork',{key:social.name,attrs:{"network":social.name,"url":_vm.url,"title":_vm.title,"description":"title","quote":_vm.$t('Social-Sharing.quote'),"hashtags":"TPLUSLAOS"}},[_c('v-btn',{attrs:{"color":"success","fab":""}},[_c('i',{class:social.icon})])],1)})],2)])])]],2)],1)])}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Popup/Social-sharing.vue?vue&type=template&id=82bc4ba6&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Social-Sharing"}},[_vm._ssrNode("<div class=\"container\" data-v-82bc4ba6>","</div>",[_c('v-dialog',{attrs:{"max-width":"600px","persistent":"","dialog-transition":""},model:{value:(_vm.$store.state.socialShare),callback:function ($$v) {_vm.$set(_vm.$store.state, "socialShare", $$v)},expression:"$store.state.socialShare"}},[[_c('div',{staticClass:"social-sharing-card"},[_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"header"},[_c('v-btn',{attrs:{"color":"success","icon":""},on:{"click":function($event){return _vm.$store.commit('SET_SHARE')}}},[_c('i',{staticClass:"far fa-times-circle"})])],1),_vm._v(" "),_c('div',{staticClass:"content"},[_c('div',{staticClass:"container"},[_c('v-btn',{attrs:{"color":"success","fab":""},on:{"click":_vm.copyUrl}},[_c('i',{staticClass:"far fa-clone"})]),_vm._v(" "),_vm._l((_vm.socials),function(social){return _c('ShareNetwork',{key:social.name,attrs:{"network":social.name,"url":_vm.url,"title":_vm.title,"description":"title","quote":_vm.$t('Social-Sharing.quote'),"hashtags":"TPLUSLAOS"}},[_c('v-btn',{attrs:{"color":"success","fab":""}},[_c('i',{class:social.icon})])],1)})],2)])])]],2)],1)])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./components/Popup/Social-sharing.vue?vue&type=template&id=0a9a279b&scoped=true&
+// CONCATENATED MODULE: ./components/Popup/Social-sharing.vue?vue&type=template&id=82bc4ba6&scoped=true&
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Popup/Social-sharing.vue?vue&type=script&lang=js&
 //
@@ -9770,13 +9770,12 @@ var staticRenderFns = []
   },
 
   mounted() {
-    this.url = window.location.href;
+    this.url = document.URL;
   },
 
   methods: {
-    async copyUrl() {
-      const url = window.location.href;
-      await navigator.clipboard.writeText(url);
+    copyUrl() {
+      window.prompt('Copy URL to clipboard: Ctrl+C ,Enter', this.url);
     }
 
   }
@@ -9802,7 +9801,7 @@ var VDialog = __webpack_require__(445);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(549)
+  var style0 = __webpack_require__(551)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -9815,7 +9814,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "0a9a279b",
+  "82bc4ba6",
   "7dccc627"
   
 )
@@ -9831,72 +9830,72 @@ installComponents_default()(component, {VBtn: VBtn["a" /* default */],VDialog: V
 
 /***/ }),
 
-/***/ 597:
+/***/ 599:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(682);
+var content = __webpack_require__(687);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("2564cc6e", content, true, context)
+  add("0053c819", content, true, context)
 };
 
 /***/ }),
 
-/***/ 681:
+/***/ 686:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_activity_vue_vue_type_style_index_0_id_3e92a79e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(597);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_activity_vue_vue_type_style_index_0_id_3e92a79e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_activity_vue_vue_type_style_index_0_id_3e92a79e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_activity_vue_vue_type_style_index_0_id_3e92a79e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_activity_vue_vue_type_style_index_0_id_3e92a79e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_activity_vue_vue_type_style_index_0_id_531cf0be_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(599);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_activity_vue_vue_type_style_index_0_id_531cf0be_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_activity_vue_vue_type_style_index_0_id_531cf0be_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_activity_vue_vue_type_style_index_0_id_531cf0be_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_activity_vue_vue_type_style_index_0_id_531cf0be_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
 
-/***/ 682:
+/***/ 687:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".activity[data-v-3e92a79e]{width:100%;display:flex;justify-content:center;align-items:center}.activity .container[data-v-3e92a79e]{width:800px;background-color:#fff}.activity .container .image[data-v-3e92a79e]{width:100%;overflow:hidden;-o-object-fit:cover;object-fit:cover;border-radius:.3rem}.activity .container .title[data-v-3e92a79e]{width:100%;padding:10px 5px}.activity .container .title h3[data-v-3e92a79e]{font-size:18px;font-weight:500;letter-spacing:1.5px;color:#000}.activity .container .description[data-v-3e92a79e]{width:100%;padding:0 5px}.activity .container .description .subtitle[data-v-3e92a79e]{padding:1rem 0;font-size:16px;color:#000}.activity .container .description .content[data-v-3e92a79e]{font-size:14px;font-weight:500;color:#4f4f4f}.text-center[data-v-3e92a79e]{width:100%;height:300px;display:flex;justify-content:center;align-items:center}@media(max-width:768px){.activity[data-v-3e92a79e]{margin:1rem 0}.activity[data-v-3e92a79e],.activity .container[data-v-3e92a79e]{width:100%}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".activity[data-v-531cf0be]{width:100%;display:flex;justify-content:center;align-items:center}.activity .container[data-v-531cf0be]{width:800px;background-color:#fff}.activity .container .image[data-v-531cf0be]{width:100%;overflow:hidden;-o-object-fit:cover;object-fit:cover;border-radius:.3rem}.activity .container .title[data-v-531cf0be]{width:100%;padding:10px 5px}.activity .container .title h3[data-v-531cf0be]{font-size:18px;font-weight:500;letter-spacing:1.5px;color:#000}.activity .container .description[data-v-531cf0be]{width:100%;padding:0 5px}.activity .container .description .subtitle[data-v-531cf0be]{padding:1rem 0;font-size:16px;color:#000}.activity .container .description .content[data-v-531cf0be]{font-size:14px;font-weight:500;color:#4f4f4f}.text-center[data-v-531cf0be]{width:100%;height:300px;display:flex;justify-content:center;align-items:center}@media(max-width:768px){.activity[data-v-531cf0be]{margin:1rem 0}.activity[data-v-531cf0be],.activity .container[data-v-531cf0be]{width:100%}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
 
 /***/ }),
 
-/***/ 730:
+/***/ 736:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/activity/_activity.vue?vue&type=template&id=3e92a79e&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Activity-Item"}},[_vm._ssrNode("<div class=\"carousel\" data-v-3e92a79e>","</div>",[_c('Carousel')],1),_vm._ssrNode(" "),(_vm.empty)?_vm._ssrNode("<section class=\"activity\" data-v-3e92a79e>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-3e92a79e>","</div>",[_vm._ssrNode("<div class=\"image\" data-v-3e92a79e>","</div>",_vm._l((_vm.image),function(img,i){return _c('v-img',{key:i,attrs:{"src":img.image,"alt":"package-poster"}})}),1),_vm._ssrNode(" <div class=\"title\" data-v-3e92a79e><h3 data-v-3e92a79e>"+_vm._ssrEscape(_vm._s(_vm.Data.title))+"</h3></div> <div class=\"description\" data-v-3e92a79e><div class=\"subtitle\" data-v-3e92a79e><h3 data-v-3e92a79e>"+_vm._ssrEscape(_vm._s(_vm.$t('Activity.description')))+"</h3></div> <div class=\"content\" data-v-3e92a79e>"+(_vm._s(_vm.Data.description))+"</div></div> "),_vm._ssrNode("<div class=\"d-flex justify-space-between mx-1\" data-v-3e92a79e>","</div>",[_vm._ssrNode("<span data-v-3e92a79e>"+_vm._ssrEscape(_vm._s(_vm.$t('Activity.endDate'))+":\n          "+_vm._s(_vm.$moment(_vm.endDate).format('DD/MM/YYYY'))+"\n        ")+"</span> "),_c('v-btn',{attrs:{"small":"","rounded":"","color":"success"},on:{"click":function($event){return _vm.$store.commit('SET_SHARE')}}},[_vm._v("\n          share\n          "),_c('v-icon',{staticClass:"ml-2",attrs:{"x-small":""}},[_vm._v("fas fa-share")])],1)],2)],2)]):_c('Loading'),_vm._ssrNode(" "),_c('SocialShare',{attrs:{"title":_vm.Data.title}})],2)}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/activity/_activity.vue?vue&type=template&id=531cf0be&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Activity-Item"}},[_vm._ssrNode("<div class=\"carousel\" data-v-531cf0be>","</div>",[_c('Carousel')],1),_vm._ssrNode(" "),(_vm.empty)?_vm._ssrNode("<section class=\"activity\" data-v-531cf0be>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-531cf0be>","</div>",[_vm._ssrNode("<div class=\"image\" data-v-531cf0be>","</div>",_vm._l((_vm.image),function(img,i){return _c('v-img',{key:i,attrs:{"src":img.image,"alt":_vm.Data.title}})}),1),_vm._ssrNode(" <div class=\"title\" data-v-531cf0be><h3 data-v-531cf0be>"+_vm._ssrEscape(_vm._s(_vm.Data.title))+"</h3></div> <div class=\"description\" data-v-531cf0be><div class=\"subtitle\" data-v-531cf0be><h3 data-v-531cf0be>"+_vm._ssrEscape(_vm._s(_vm.$t('Activity.description')))+"</h3></div> <div class=\"content\" data-v-531cf0be>"+(_vm._s(_vm.Data.description))+"</div></div> "),_vm._ssrNode("<div class=\"d-flex justify-space-between mx-1\" data-v-531cf0be>","</div>",[_vm._ssrNode("<span data-v-531cf0be>"+_vm._ssrEscape(_vm._s(_vm.$t('Activity.endDate'))+":\n          "+_vm._s(_vm.$moment(_vm.endDate).format('DD/MM/YYYY'))+"\n        ")+"</span> "),_c('v-btn',{attrs:{"small":"","rounded":"","color":"success"},on:{"click":function($event){return _vm.$store.commit('SET_SHARE')}}},[_vm._v("\n          share\n          "),_c('v-icon',{staticClass:"ml-2",attrs:{"x-small":""}},[_vm._v("fas fa-share")])],1)],2)],2)]):_c('Loading'),_vm._ssrNode(" "),_c('SocialShare',{attrs:{"title":_vm.Data.title}})],2)}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/activity/_activity.vue?vue&type=template&id=3e92a79e&scoped=true&
+// CONCATENATED MODULE: ./pages/activity/_activity.vue?vue&type=template&id=531cf0be&scoped=true&
 
 // EXTERNAL MODULE: ./components/mainCarousel.vue + 4 modules
-var mainCarousel = __webpack_require__(497);
+var mainCarousel = __webpack_require__(498);
 
 // EXTERNAL MODULE: ./components/Loading.vue + 4 modules
-var Loading = __webpack_require__(447);
+var Loading = __webpack_require__(448);
 
 // EXTERNAL MODULE: ./components/Popup/Social-sharing.vue + 4 modules
-var Social_sharing = __webpack_require__(559);
+var Social_sharing = __webpack_require__(560);
 
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.common.js
 var vuex_common = __webpack_require__(22);
@@ -10037,7 +10036,7 @@ var VImg = __webpack_require__(87);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(681)
+  var style0 = __webpack_require__(686)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -10050,7 +10049,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "3e92a79e",
+  "531cf0be",
   "0231e414"
   
 )
@@ -10058,7 +10057,7 @@ var component = Object(componentNormalizer["a" /* default */])(
 /* harmony default export */ var _activity = __webpack_exports__["default"] = (component.exports);
 
 /* nuxt-component-imports */
-installComponents_default()(component, {Loading: __webpack_require__(447).default})
+installComponents_default()(component, {Loading: __webpack_require__(448).default})
 
 
 /* vuetify-loader */
