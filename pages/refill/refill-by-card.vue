@@ -96,6 +96,12 @@ export default {
              this.error(this.$t('Notific.500'));
            }else if(error.response.status == 401){
              this.$router.push({name:'login-form-login'})
+           }else if(error.response.status == 408){
+             this.error(this.$t('Notific.500'));
+           }else if(error.response.status == 400){
+             this.error(error.response.data.error.message)
+           }else{
+             this.error(this.$t('Notific.500'));
            }
         })
     },

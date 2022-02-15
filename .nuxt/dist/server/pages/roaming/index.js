@@ -5,7 +5,7 @@ exports.modules = {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _VSubheader__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(433);
+/* harmony import */ var _VSubheader__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(432);
 
 
 /* harmony default export */ __webpack_exports__["a"] = (_VSubheader__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"]);
@@ -23,11 +23,11 @@ exports.modules = {
 
 /***/ }),
 
-/***/ 434:
+/***/ 433:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _VDivider__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(432);
+/* harmony import */ var _VDivider__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(431);
 
 
 /* harmony default export */ __webpack_exports__["a"] = (_VDivider__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"]);
@@ -305,7 +305,7 @@ const baseMixins = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_5__[/* default *
 
 /***/ }),
 
-/***/ 449:
+/***/ 448:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -411,7 +411,7 @@ var VInput = __webpack_require__(455);
 var VIcon = __webpack_require__(42);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VLabel/index.js + 1 modules
-var VLabel = __webpack_require__(449);
+var VLabel = __webpack_require__(448);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/src/components/VMessages/VMessages.sass
 var VMessages = __webpack_require__(459);
@@ -1068,7 +1068,7 @@ var mixins = __webpack_require__(2);
 
 /* harmony default export */ var components_VCounter = (VCounter_VCounter);
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VLabel/index.js + 1 modules
-var VLabel = __webpack_require__(449);
+var VLabel = __webpack_require__(448);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/intersectable/index.js
 var intersectable = __webpack_require__(452);
@@ -1081,7 +1081,7 @@ var vue_runtime_common_default = /*#__PURE__*/__webpack_require__.n(vue_runtime_
 var VProgressLinear = __webpack_require__(461);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/transitions/index.js + 2 modules
-var transitions = __webpack_require__(70);
+var transitions = __webpack_require__(69);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/intersect/index.js
 var intersect = __webpack_require__(68);
@@ -1398,7 +1398,7 @@ const baseMixins = Object(mixins["a" /* default */])(colorable["a" /* default */
 var validatable = __webpack_require__(447);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/resize/index.js
-var resize = __webpack_require__(69);
+var resize = __webpack_require__(70);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/ripple/index.js
 var ripple = __webpack_require__(43);
@@ -1936,14 +1936,14 @@ const dirtyTypes = ['color', 'file', 'time', 'date', 'datetime-local', 'week', '
 
 /***/ }),
 
-/***/ 479:
+/***/ 477:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _src_components_VChip_VChip_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(482);
+/* harmony import */ var _src_components_VChip_VChip_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(480);
 /* harmony import */ var _src_components_VChip_VChip_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VChip_VChip_sass__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(2);
-/* harmony import */ var _transitions__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(70);
+/* harmony import */ var _transitions__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(69);
 /* harmony import */ var _VIcon__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(42);
 /* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(10);
 /* harmony import */ var _mixins_groupable__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(72);
@@ -2127,13 +2127,13 @@ const dirtyTypes = ['color', 'file', 'time', 'date', 'datetime-local', 'week', '
 
 /***/ }),
 
-/***/ 482:
+/***/ 480:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(483);
+var content = __webpack_require__(481);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -2141,7 +2141,7 @@ __webpack_require__(5).default("197fcea4", content, true)
 
 /***/ }),
 
-/***/ 483:
+/***/ 481:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -2176,24 +2176,24 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 494:
+/***/ 489:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _VChip__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(479);
+/* harmony import */ var _VChip__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(477);
 
 
 /* harmony default export */ __webpack_exports__["a"] = (_VChip__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"]);
 
 /***/ }),
 
-/***/ 511:
+/***/ 502:
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 var DESCRIPTORS = __webpack_require__(57);
-var addToUnscopables = __webpack_require__(512);
+var addToUnscopables = __webpack_require__(503);
 var toObject = __webpack_require__(203);
 var lengthOfArrayLike = __webpack_require__(133);
 var defineProperty = __webpack_require__(129).f;
@@ -2221,11 +2221,11 @@ if (DESCRIPTORS && !('lastItem' in [])) {
 
 /***/ }),
 
-/***/ 512:
+/***/ 503:
 /***/ (function(module, exports, __webpack_require__) {
 
 var wellKnownSymbol = __webpack_require__(45);
-var create = __webpack_require__(513);
+var create = __webpack_require__(504);
 var definePropertyModule = __webpack_require__(129);
 
 var UNSCOPABLES = wellKnownSymbol('unscopables');
@@ -2248,15 +2248,15 @@ module.exports = function (key) {
 
 /***/ }),
 
-/***/ 513:
+/***/ 504:
 /***/ (function(module, exports, __webpack_require__) {
 
 /* global ActiveXObject -- old IE, WSH */
 var anObject = __webpack_require__(11);
-var defineProperties = __webpack_require__(514);
+var defineProperties = __webpack_require__(505);
 var enumBugKeys = __webpack_require__(202);
 var hiddenKeys = __webpack_require__(132);
-var html = __webpack_require__(516);
+var html = __webpack_require__(507);
 var documentCreateElement = __webpack_require__(204);
 var sharedKey = __webpack_require__(205);
 
@@ -2337,14 +2337,14 @@ module.exports = Object.create || function create(O, Properties) {
 
 /***/ }),
 
-/***/ 514:
+/***/ 505:
 /***/ (function(module, exports, __webpack_require__) {
 
 var DESCRIPTORS = __webpack_require__(57);
 var definePropertyModule = __webpack_require__(129);
 var anObject = __webpack_require__(11);
 var toIndexedObject = __webpack_require__(94);
-var objectKeys = __webpack_require__(515);
+var objectKeys = __webpack_require__(506);
 
 // `Object.defineProperties` method
 // https://tc39.es/ecma262/#sec-object.defineproperties
@@ -2363,7 +2363,7 @@ module.exports = DESCRIPTORS ? Object.defineProperties : function defineProperti
 
 /***/ }),
 
-/***/ 515:
+/***/ 506:
 /***/ (function(module, exports, __webpack_require__) {
 
 var internalObjectKeys = __webpack_require__(206);
@@ -2379,7 +2379,7 @@ module.exports = Object.keys || function keys(O) {
 
 /***/ }),
 
-/***/ 516:
+/***/ 507:
 /***/ (function(module, exports, __webpack_require__) {
 
 var getBuiltIn = __webpack_require__(37);
@@ -2389,13 +2389,13 @@ module.exports = getBuiltIn('document', 'documentElement');
 
 /***/ }),
 
-/***/ 517:
+/***/ 508:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(518);
+var content = __webpack_require__(509);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -2403,7 +2403,7 @@ __webpack_require__(5).default("3f1da7f4", content, true)
 
 /***/ }),
 
-/***/ 518:
+/***/ 509:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -2417,13 +2417,13 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 519:
+/***/ 510:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(520);
+var content = __webpack_require__(511);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -2431,7 +2431,7 @@ __webpack_require__(5).default("5c37caa6", content, true)
 
 /***/ }),
 
-/***/ 520:
+/***/ 511:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -2445,7 +2445,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 531:
+/***/ 520:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2454,7 +2454,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 __webpack_require__.d(__webpack_exports__, "b", function() { return /* binding */ defaultMenuProps; });
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/esnext.array.last-item.js
-var esnext_array_last_item = __webpack_require__(511);
+var esnext_array_last_item = __webpack_require__(502);
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/esnext.map.delete-all.js
 var esnext_map_delete_all = __webpack_require__(131);
@@ -2499,16 +2499,16 @@ var esnext_map_update = __webpack_require__(145);
 var VTextField = __webpack_require__(453);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/src/components/VSelect/VSelect.sass
-var VSelect = __webpack_require__(517);
+var VSelect = __webpack_require__(508);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VChip/index.js
-var VChip = __webpack_require__(494);
+var VChip = __webpack_require__(489);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VMenu/index.js
 var VMenu = __webpack_require__(429);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/src/components/VCheckbox/VSimpleCheckbox.sass
-var VSimpleCheckbox = __webpack_require__(519);
+var VSimpleCheckbox = __webpack_require__(510);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/ripple/index.js
 var directives_ripple = __webpack_require__(43);
@@ -2622,7 +2622,7 @@ var helpers = __webpack_require__(0);
 
 }));
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VDivider/index.js
-var VDivider = __webpack_require__(434);
+var VDivider = __webpack_require__(433);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSubheader/index.js
 var VSubheader = __webpack_require__(428);
@@ -3744,13 +3744,13 @@ const baseMixins = Object(mixins["a" /* default */])(VTextField_VTextField["a" /
 
 /***/ }),
 
-/***/ 539:
+/***/ 528:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(562);
+var content = __webpack_require__(540);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -3758,7 +3758,7 @@ __webpack_require__(5).default("50788f08", content, true)
 
 /***/ }),
 
-/***/ 562:
+/***/ 540:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -3772,70 +3772,48 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 588:
+/***/ 565:
 /***/ (function(module, exports, __webpack_require__) {
 
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__(649);
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
-// add CSS to SSR context
-var add = __webpack_require__(5).default
-module.exports.__inject__ = function (context) {
-  add("0c71f950", content, true, context)
-};
+module.exports = __webpack_require__.p + "img/travel.9eda520.png";
 
 /***/ }),
 
-/***/ 648:
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_99222e32_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(588);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_99222e32_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_99222e32_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_99222e32_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_99222e32_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
-
-
-/***/ }),
-
-/***/ 649:
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
-var ___CSS_LOADER_GET_URL_IMPORT___ = __webpack_require__(93);
-var ___CSS_LOADER_URL_IMPORT_0___ = __webpack_require__(650);
-var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
-var ___CSS_LOADER_URL_REPLACEMENT_0___ = ___CSS_LOADER_GET_URL_IMPORT___(___CSS_LOADER_URL_IMPORT_0___);
-// Module
-___CSS_LOADER_EXPORT___.push([module.i, ".hero[data-v-99222e32]{display:block;box-sizing:border-box;height:300px;background-image:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ");background-position:50%;background-size:cover}.hero .content[data-v-99222e32]{padding:100px 0 100px 20px;text-align:center}.hero .content h1[data-v-99222e32]{font-size:40px;color:#444141}.section-layout[data-v-99222e32]{width:100%}.section-layout .section-header[data-v-99222e32]{width:100%;display:flex;justify-content:center;align-items:center}.section-layout .section-header .search-country[data-v-99222e32]{width:80%}", ""]);
-// Exports
-module.exports = ___CSS_LOADER_EXPORT___;
-
-
-/***/ }),
-
-/***/ 650:
+/***/ 566:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/roaming-out.19833c9.jpg";
 
 /***/ }),
 
-/***/ 707:
+/***/ 591:
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__(653);
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+// add CSS to SSR context
+var add = __webpack_require__(5).default
+module.exports.__inject__ = function (context) {
+  add("9720b528", content, true, context)
+};
+
+/***/ }),
+
+/***/ 617:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 
 // EXTERNAL MODULE: ./node_modules/vuetify/src/components/VAutocomplete/VAutocomplete.sass
-var VAutocomplete = __webpack_require__(539);
+var VAutocomplete = __webpack_require__(528);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSelect/VSelect.js + 3 modules
-var VSelect = __webpack_require__(531);
+var VSelect = __webpack_require__(520);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VTextField/VTextField.js + 5 modules
 var VTextField = __webpack_require__(468);
@@ -4483,21 +4461,228 @@ const defaultMenuProps = { ...VSelect["b" /* defaultMenuProps */],
 
 /***/ }),
 
-/***/ 725:
+/***/ 652:
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_78d76fa3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(591);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_78d76fa3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_78d76fa3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_78d76fa3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_78d76fa3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+
+
+/***/ }),
+
+/***/ 653:
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
+var ___CSS_LOADER_GET_URL_IMPORT___ = __webpack_require__(93);
+var ___CSS_LOADER_URL_IMPORT_0___ = __webpack_require__(566);
+var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
+var ___CSS_LOADER_URL_REPLACEMENT_0___ = ___CSS_LOADER_GET_URL_IMPORT___(___CSS_LOADER_URL_IMPORT_0___);
+// Module
+___CSS_LOADER_EXPORT___.push([module.i, ".hero[data-v-78d76fa3]{display:block;box-sizing:border-box;height:300px;background-image:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ");background-position:50%;background-size:cover}.hero .content[data-v-78d76fa3]{padding:100px 0 100px 20px;text-align:center}.hero .content h1[data-v-78d76fa3]{font-size:40px;color:#444141;font-weight:500}.section-layout[data-v-78d76fa3]{width:100%}.section-layout .section-header[data-v-78d76fa3]{width:100%;display:flex;justify-content:center;align-items:center;background-color:#fbfbfb;border-radius:5px}.section-layout .section-header .search-country[data-v-78d76fa3]{width:80%}.section-layout .section-header .search-country h1[data-v-78d76fa3]{text-align:center;padding:20px 0;font-size:30px;font-weight:500;text-transform:uppercase}.section-layout .section-body[data-v-78d76fa3]{width:100%;margin:20px 0}.section-layout .section-body .section-header .header[data-v-78d76fa3]{width:100%;padding:10px 20px;display:flex;justify-content:space-between;align-items:center}.section-layout .section-body .content[data-v-78d76fa3]{padding:20px 0;width:100%}.section-layout .section-body .content .display-card[data-v-78d76fa3]{width:100%;background-color:#fbfbfb;border-radius:3px 3px 0 0;overflow:hidden;box-shadow:0 8px 24px rgba(228,229,231,.2)}.section-layout .section-body .content .display-card .header[data-v-78d76fa3]{text-align:center;background-color:#fddd1c;padding:10px}.section-layout .section-body .content .display-card .header h2[data-v-78d76fa3]{font-size:24px;color:#000;font-weight:500}.section-layout .section-body .content .display-card .content-card[data-v-78d76fa3]{background-color:#fbfbfb;width:100%;display:flex;flex-direction:row;justify-content:center}.section-layout .section-body .content .display-card .content-card .section-01[data-v-78d76fa3],.section-layout .section-body .content .display-card .content-card .section-02[data-v-78d76fa3]{width:100%}.section-layout .section-body .content .display-card .content-card .section-01 .title[data-v-78d76fa3],.section-layout .section-body .content .display-card .content-card .section-02 .title[data-v-78d76fa3]{text-align:center;background-color:#4f4f4f;padding:10px}.section-layout .section-body .content .display-card .content-card .section-01 .title h3[data-v-78d76fa3],.section-layout .section-body .content .display-card .content-card .section-02 .title h3[data-v-78d76fa3]{font-size:18px;font-weight:500;color:#fff}.section-layout .section-body .content .display-card .content-card .section-01 .detail[data-v-78d76fa3],.section-layout .section-body .content .display-card .content-card .section-02 .detail[data-v-78d76fa3]{width:100%;text-align:center;padding:20px 0}.section-layout .section-body .content .display-card .content-card .section-01 .detail h1[data-v-78d76fa3],.section-layout .section-body .content .display-card .content-card .section-02 .detail h1[data-v-78d76fa3]{font-size:30px;font-weight:500;color:#fddd1c}.section-layout .section-body .content .display-card .content-card .section-01 .detail span[data-v-78d76fa3],.section-layout .section-body .content .display-card .content-card .section-02 .detail span[data-v-78d76fa3]{font-size:12px;color:#4f4f4f}.section-layout .section-body .content .display-card .content-card .bar[data-v-78d76fa3]{display:inline-block;background-color:#fddd1c;border:1px solid #fddd1c;height:160px}.section-layout .default[data-v-78d76fa3]{width:100%;display:flex;justify-content:center;align-items:center;flex-direction:column}.section-layout .default .image[data-v-78d76fa3]{width:350px;overflow:hidden;-o-object-fit:contain;object-fit:contain}.section-layout .default h3[data-v-78d76fa3]{font-weight:300}@media(max-width:912px){.hero .content h1[data-v-78d76fa3]{font-size:30px;font-weight:500}.section-layout .section-header .search-country[data-v-78d76fa3]{width:100%}.section-layout .section-header .search-country h1[data-v-78d76fa3]{font-size:25px;text-align:left}.section-layout .section-body .section-header .header[data-v-78d76fa3]{padding:10px 0;flex-direction:column;grid-gap:20px;gap:20px}.section-layout .section-body .content .display-card .content-card[data-v-78d76fa3]{flex-direction:column}.section-layout .section-body .content .display-card .content-card .bar[data-v-78d76fa3]{display:none}}", ""]);
+// Exports
+module.exports = ___CSS_LOADER_EXPORT___;
+
+
+/***/ }),
+
+/***/ 729:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/roaming/index.vue?vue&type=template&id=99222e32&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Roaming"}},[_vm._ssrNode("<div class=\"hero\" data-v-99222e32><div class=\"content\" data-v-99222e32><h1 data-v-99222e32>ບໍລິການ Roaming ນອກປະເທດ</h1></div></div> "),_vm._ssrNode("<section class=\"section-layout\" data-v-99222e32>","</section>",[_vm._ssrNode("<div class=\"section-header\" data-v-99222e32>","</div>",[_vm._ssrNode("<div class=\"search-country\" data-v-99222e32>","</div>",[_c('v-form',[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('label',{attrs:{"for":"Country"}},[_vm._v("ເລືອກປະເທດ")]),_vm._v(" "),_c('v-combobox',{attrs:{"outlined":"","small-chips":""}})],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('label',{attrs:{"for":"Country"}},[_vm._v("ເລືອກປະເພດເບີ")]),_vm._v(" "),_c('v-select',{attrs:{"items":_vm.items,"outlined":""},model:{value:(_vm.value),callback:function ($$v) {_vm.value=$$v},expression:"value"}})],1),_vm._v(" "),_c('v-col',{staticClass:"d-flex align-center",attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('v-btn',{staticClass:"search",attrs:{"large":"","color":"success"}},[_vm._v("Search")])],1)],1)],1)],1)])])],2)}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/roaming/index.vue?vue&type=template&id=78d76fa3&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Roaming"}},[_vm._ssrNode("<div class=\"hero\" data-v-78d76fa3><div class=\"content\" data-v-78d76fa3><h1 data-v-78d76fa3>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.header')))+"</h1></div></div> "),_vm._ssrNode("<section class=\"section-layout\" data-v-78d76fa3>","</section>",[_vm._ssrNode("<div class=\"section-header\" data-v-78d76fa3>","</div>",[_vm._ssrNode("<div class=\"search-country\" data-v-78d76fa3>","</div>",[_vm._ssrNode("<h1 data-v-78d76fa3>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.service')))+"</h1> "),_c('v-form',{ref:"form",attrs:{"lazy-validation":""},model:{value:(_vm.validate),callback:function ($$v) {_vm.validate=$$v},expression:"validate"}},[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"5","xl":"5","lg":"5"}},[_c('label',{attrs:{"for":"Country"}},[_vm._v(_vm._s(_vm.$t('Roaming.country')))]),_vm._v(" "),_c('v-combobox',{attrs:{"items":_vm.Country,"outlined":"","small-chips":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))]},model:{value:(_vm.CountrySelected),callback:function ($$v) {_vm.CountrySelected=$$v},expression:"CountrySelected"}})],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"5","xl":"5","lg":"5"}},[_c('label',{attrs:{"for":"Country"}},[_vm._v(_vm._s(_vm.$t('Roaming.type')))]),_vm._v(" "),_c('v-select',{attrs:{"items":_vm.$t('Roaming.typeOfsim'),"outlined":"","required":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))]},model:{value:(_vm.typeOfsim),callback:function ($$v) {_vm.typeOfsim=$$v},expression:"typeOfsim"}})],1),_vm._v(" "),_c('v-col',{staticClass:"d-flex align-center",attrs:{"cols":"12","sm":"12","md":"2","xl":"2","lg":"2"}},[_c('v-btn',{staticClass:"search",attrs:{"disabled":!_vm.validate,"large":"","color":"success"},on:{"click":_vm.onCheckService}},[_vm._v("Search")])],1)],1)],1)],2)]),_vm._ssrNode(" "),(Object.keys(_vm.DataRoaming).length === 0)?_vm._ssrNode("<div class=\"default\" data-v-78d76fa3>","</div>",[_vm._ssrNode("<div class=\"image\" data-v-78d76fa3>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(565),"alt":"travel"}})],1),_vm._ssrNode(" <h3 data-v-78d76fa3>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.service')))+"</h3>")],2):_vm._ssrNode("<div class=\"section-body\" data-v-78d76fa3>","</div>",[_vm._ssrNode("<div class=\"section-header\" data-v-78d76fa3>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-78d76fa3>","</div>",[_vm._ssrNode("<h2 data-v-78d76fa3>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.title')))+"</h2> "),_vm._ssrNode("<div class=\"network d-flex\" data-v-78d76fa3>","</div>",[_vm._ssrNode("<div class=\"mx-3\" data-v-78d76fa3>","</div>",[_vm._ssrNode("<label for=\"Country\" data-v-78d76fa3>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.select_network')))+"</label> "),_c('v-combobox',{attrs:{"items":_vm.NetWorks,"outlined":"","small-chips":""},on:{"change":_vm.OnChangeNework},model:{value:(_vm.NetworkSelected),callback:function ($$v) {_vm.NetworkSelected=$$v},expression:"NetworkSelected"}})],2),_vm._ssrNode(" "),_vm._ssrNode("<div data-v-78d76fa3>","</div>",[_vm._ssrNode("<label for=\"Country\" data-v-78d76fa3>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.select_net_code')))+"</label> "),_c('v-combobox',{attrs:{"items":_vm.NetWorkCode,"outlined":"","small-chips":""},on:{"change":_vm.onSubmit},model:{value:(_vm.NetworkSelectedCode),callback:function ($$v) {_vm.NetworkSelectedCode=$$v},expression:"NetworkSelectedCode"}})],2)],2)],2)]),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"content\" data-v-78d76fa3>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"8","xl":"8","lg":"8"}},[_c('div',{staticClass:"display-card"},[_c('div',{staticClass:"header"},[_c('h2',[_vm._v(_vm._s(_vm.$t('Roaming.call')))])]),_vm._v(" "),_c('div',{staticClass:"content-card"},[_c('div',{staticClass:"section-01"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.domestic_call')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Domestic))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.call_back_laos')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Call_Back_Laos))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.international_call')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.International_Call))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.receive_call')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Receive_Call))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])])])])]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"display-card"},[_c('div',{staticClass:"header"},[_c('h2',[_vm._v(_vm._s(_vm.$t('Roaming.more')))])]),_vm._v(" "),_c('div',{staticClass:"content-card"},[_c('div',{staticClass:"section-01"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.sms')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Send_SMS))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/SMS")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.internet')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.GPRSperMB))]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/MB")])])])])])])],1)],1)],2)],2)],2)}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/roaming/index.vue?vue&type=template&id=99222e32&scoped=true&
+// CONCATENATED MODULE: ./pages/roaming/index.vue?vue&type=template&id=78d76fa3&scoped=true&
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/roaming/index.vue?vue&type=script&lang=js&
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 //
 //
 //
@@ -4538,12 +4723,2633 @@ var staticRenderFns = []
   layout: 'public',
 
   data() {
-    return {};
+    return {
+      validate: false,
+      Country: [],
+      NetWorks: [],
+      NetWorkCode: [],
+      NetworkSelectedCode: null,
+      NetworkSelected: null,
+      CountrySelected: null,
+      typeOfsim: null,
+      DataRoaming: {},
+      DataOutBoundRoaming: {
+        Postpaid: [{
+          Country: 'USA',
+          Operators: 'Cingular',
+          PLMN: 'USACG',
+          Domestic: 1300,
+          Call_Back_Laos: 1300,
+          International_Call: 1300,
+          Receive_Call: 1300,
+          Send_SMS: 4000,
+          GPRSperMB: 1300,
+          Currency: 'LAK'
+        }, {
+          Country: 'AUSTRALIA',
+          Operators: 'Telstra',
+          PLMN: 'AUSTA',
+          Domestic: 21500,
+          Call_Back_Laos: 64000,
+          International_Call: 'AA14',
+          Receive_Call: 21500,
+          Send_SMS: 98000,
+          GPRSperMB: 261000,
+          Currency: 'LAK'
+        }, {
+          Country: 'AUSTRALIA',
+          Operators: 'Optus',
+          PLMN: 'AUSOP',
+          Domestic: 19500,
+          Call_Back_Laos: 62500,
+          International_Call: 'AA14',
+          Receive_Call: 13000,
+          Send_SMS: 95000,
+          GPRSperMB: 204000,
+          Currency: 'LAK'
+        }, {
+          Country: 'AUSTRALIA',
+          Operators: 'Vodafone',
+          PLMN: 'AUSVF',
+          Domestic: 18500,
+          Call_Back_Laos: 59100,
+          International_Call: 'AA14',
+          Receive_Call: 18500,
+          Send_SMS: 95000,
+          GPRSperMB: 199000,
+          Currency: 'LAK'
+        }, {
+          Country: 'AUSTRIA',
+          Operators: 'H3G',
+          PLMN: 'AUTHU',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'BELGIUM',
+          Operators: 'Base',
+          PLMN: 'BELKO',
+          Domestic: 8500,
+          Call_Back_Laos: 41500,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 50000,
+          GPRSperMB: 166000,
+          Currency: 'LAK'
+        }, {
+          Country: 'BELGIUM',
+          Operators: 'Mobistar',
+          PLMN: 'BELMO',
+          Domestic: 15000,
+          Call_Back_Laos: 47500,
+          International_Call: 'AA14',
+          Receive_Call: 10000,
+          Send_SMS: 85000,
+          GPRSperMB: 42500,
+          Currency: 'LAK'
+        }, {
+          Country: 'BELGIUM',
+          Operators: 'Proximus',
+          PLMN: 'BELTB',
+          Domestic: 16500,
+          Call_Back_Laos: 66500,
+          International_Call: 'AA14',
+          Receive_Call: 16500,
+          Send_SMS: 178000,
+          GPRSperMB: 229000,
+          Currency: 'LAK'
+        }, {
+          Country: 'BRUNEI',
+          Operators: 'BMobile',
+          PLMN: 'BRNBR',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'BULGARIA',
+          Operators: 'Mobitel',
+          PLMN: 'BGR01',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'BULGARIA',
+          Operators: 'GloBul',
+          PLMN: 'BGRCM',
+          Domestic: 1500,
+          Call_Back_Laos: 1500,
+          International_Call: 3500,
+          Receive_Call: 0,
+          Send_SMS: 400,
+          GPRSperMB: 50,
+          Currency: 'LAK'
+        }, {
+          Country: 'CAMBODIA',
+          Operators: 'CamGSM Mobitel',
+          PLMN: 'KHMGM',
+          Domestic: 6400,
+          Call_Back_Laos: 20000,
+          International_Call: 'AA14',
+          Receive_Call: 6500,
+          Send_SMS: 91000,
+          GPRSperMB: 152500,
+          Currency: 'LAK'
+        }, {
+          Country: 'CAMBODIA',
+          Operators: 'CamShin',
+          PLMN: 'KHMSH',
+          Domestic: 15500,
+          Call_Back_Laos: 6700,
+          International_Call: 'AA14',
+          Receive_Call: 3500,
+          Send_SMS: 73000,
+          GPRSperMB: 234000,
+          Currency: 'LAK'
+        }, {
+          Country: 'CAMBODIA',
+          Operators: 'Smart',
+          PLMN: 'KHMSM',
+          Domestic: 92000,
+          Call_Back_Laos: 366000,
+          International_Call: 366000,
+          Receive_Call: 0,
+          Send_SMS: 37000,
+          GPRSperMB: 1600,
+          Currency: 'LAK'
+        }, {
+          Country: 'CANADA',
+          Operators: 'Rogers',
+          PLMN: 'CANRW',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'CHINA',
+          Operators: 'China Mobile',
+          PLMN: 'CHNCT',
+          Domestic: 1500,
+          Call_Back_Laos: 1900,
+          International_Call: 7199.81606448,
+          Receive_Call: 1500,
+          Send_SMS: 17500,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'CHINA',
+          Operators: 'China Mobile',
+          PLMN: 'CHNCM',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'China',
+          Operators: 'China Mobile',
+          PLMN: 'CHNTD',
+          Domestic: 1500,
+          Call_Back_Laos: 1900,
+          International_Call: 7199.81606448,
+          Receive_Call: 1500,
+          Send_SMS: 17500,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'CHINA',
+          Operators: 'China Unicom',
+          PLMN: 'CHNCU',
+          Domestic: 51000,
+          Call_Back_Laos: 126000,
+          International_Call: 252000,
+          Receive_Call: 51000,
+          Send_SMS: 11000,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'CZECH',
+          Operators: 'Eurotel',
+          PLMN: 'CZEET',
+          Domestic: 900,
+          Call_Back_Laos: 71000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 8500,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'CZECH',
+          Operators: 'T-Mobile',
+          PLMN: 'CZERM',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'DENMARK',
+          Operators: 'TeliaSonera',
+          PLMN: 'DNKIA',
+          Domestic: 9600,
+          Call_Back_Laos: 37000,
+          International_Call: 'AA14',
+          Receive_Call: 8400,
+          Send_SMS: 106000,
+          GPRSperMB: 77800,
+          Currency: 'LAK'
+        }, {
+          Country: 'FINLAND',
+          Operators: 'DNA',
+          PLMN: 'FIN2G',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'FINLAND',
+          Operators: 'DNA',
+          PLMN: 'FINTA',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'FINLAND',
+          Operators: 'Elisa',
+          PLMN: 'FINRL',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'FINLAND',
+          Operators: 'TeliaSonera',
+          PLMN: 'FINTF',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'FRANCE',
+          Operators: 'Orange',
+          PLMN: 'FRAF1',
+          Domestic: 14500,
+          Call_Back_Laos: 74500,
+          International_Call: 'AA14',
+          Receive_Call: 8300,
+          Send_SMS: 99000,
+          GPRSperMB: 166000,
+          Currency: 'LAK'
+        }, {
+          Country: 'FRANCE',
+          Operators: 'SFR',
+          PLMN: 'FRAF2',
+          Domestic: 12000,
+          Call_Back_Laos: 36500,
+          International_Call: 'AA14',
+          Receive_Call: 7300,
+          Send_SMS: 95000,
+          GPRSperMB: 172000,
+          Currency: 'LAK'
+        }, {
+          Country: 'FRANCE',
+          Operators: 'Bouygues Telecom',
+          PLMN: 'FRAF3',
+          Domestic: 4200,
+          Call_Back_Laos: 4200,
+          International_Call: 11000,
+          Receive_Call: 0,
+          Send_SMS: 800,
+          GPRSperMB: 800,
+          Currency: 'LAK'
+        }, {
+          Country: 'GERMANY',
+          Operators: 'T-Mobile',
+          PLMN: 'DEUD1',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'GERMANY',
+          Operators: 'E-plus',
+          PLMN: 'DEUE1',
+          Domestic: 16500,
+          Call_Back_Laos: 33000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 71000,
+          GPRSperMB: 170000,
+          Currency: 'LAK'
+        }, {
+          Country: 'GREECE',
+          Operators: 'Cosmote',
+          PLMN: 'GRCCO',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'HONGKONG',
+          Operators: 'CSL',
+          PLMN: 'HKGTC',
+          Domestic: 1500,
+          Call_Back_Laos: 2500,
+          International_Call: 7500,
+          Receive_Call: 650,
+          Send_SMS: 1200,
+          GPRSperMB: 650,
+          Currency: 'LAK'
+        }, {
+          Country: 'HONGKONG',
+          Operators: 'CSL',
+          PLMN: 'HKGNW',
+          Domestic: 1500,
+          Call_Back_Laos: 2500,
+          International_Call: 7500,
+          Receive_Call: 650,
+          Send_SMS: 1200,
+          GPRSperMB: 650,
+          Currency: 'LAK'
+        }, {
+          Country: 'HONGKONG',
+          Operators: 'Hutchison',
+          PLMN: 'HKGH3',
+          Domestic: 1600,
+          Call_Back_Laos: 3100,
+          International_Call: 9100,
+          Receive_Call: 800,
+          Send_SMS: 37000,
+          GPRSperMB: 100,
+          Currency: 'LAK'
+        }, {
+          Country: 'HONGKONG',
+          Operators: 'Hutchison',
+          PLMN: 'HKGHT',
+          Domestic: 4500,
+          Call_Back_Laos: 18500,
+          International_Call: 'AA14',
+          Receive_Call: 4500,
+          Send_SMS: 139000,
+          GPRSperMB: 199000,
+          Currency: 'LAK'
+        }, {
+          Country: 'HONGKONG',
+          Operators: 'Smartone vodafone',
+          PLMN: 'HKGSM',
+          Domestic: 1000,
+          Call_Back_Laos: 8000,
+          International_Call: 10000,
+          Receive_Call: 1000,
+          Send_SMS: 1000,
+          GPRSperMB: 1000,
+          Currency: 'LAK'
+        }, {
+          Country: 'HUNGARY',
+          Operators: 'Westel',
+          PLMN: 'HUNH2',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDEH',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDA1',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDBI',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDBO',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'IND07',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDEK',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDEU',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDIB',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDID',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDIH',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDIR',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDIU',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDJH',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDSK',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDSP',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDA2',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDA3',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDA4',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDA5',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDA6',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDA7',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDA8',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDA9',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDAT',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'BPL',
+          PLMN: 'INDB1',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDBL',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Essar',
+          PLMN: 'INDE1',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDJB',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDMP',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDMT',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDSC',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDIM',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDIT',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDONESIA',
+          Operators: 'XL',
+          PLMN: 'IDNEX',
+          Domestic: 7200,
+          Call_Back_Laos: 29000,
+          International_Call: 'AA14',
+          Receive_Call: 3400,
+          Send_SMS: 33000,
+          GPRSperMB: 86000,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDONESIA',
+          Operators: 'TelKomsel',
+          PLMN: 'IDNTS',
+          Domestic: 411000,
+          Call_Back_Laos: 411000,
+          International_Call: 411000,
+          Receive_Call: 82500,
+          Send_SMS: 16500,
+          GPRSperMB: 800,
+          Currency: 'LAK'
+        }, {
+          Country: 'IRELAND',
+          Operators: 'Meteor',
+          PLMN: 'IRLME',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'ISRAEL',
+          Operators: 'Pelephone',
+          PLMN: 'ISRPL',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'ISRAEL',
+          Operators: 'Cellcom',
+          PLMN: 'ISRCL',
+          Domestic: 16500,
+          Call_Back_Laos: 55500,
+          International_Call: 'AA14',
+          Receive_Call: 16500,
+          Send_SMS: 277000,
+          GPRSperMB: 2200,
+          Currency: 'LAK'
+        }, {
+          Country: 'ITALY',
+          Operators: 'Telecom',
+          PLMN: 'ITASI',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'ITALY',
+          Operators: 'H3G',
+          PLMN: 'ITAH3',
+          Domestic: 1500,
+          Call_Back_Laos: 1500,
+          International_Call: 1500,
+          Receive_Call: 0,
+          Send_SMS: 1000,
+          GPRSperMB: 200,
+          Currency: 'LAK'
+        }, {
+          Country: 'ITALY',
+          Operators: 'Wind',
+          PLMN: 'ITAWI',
+          Domestic: 1500,
+          Call_Back_Laos: 1500,
+          International_Call: 1500,
+          Receive_Call: 0,
+          Send_SMS: 1000,
+          GPRSperMB: 200,
+          Currency: 'LAK'
+        }, {
+          Country: 'IVORY COAST',
+          Operators: 'Orange',
+          PLMN: 'CIV03',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'JAPAN',
+          Operators: 'Softbank',
+          PLMN: 'JPNJP',
+          Domestic: 16600,
+          Call_Back_Laos: 33000,
+          International_Call: 'AA14',
+          Receive_Call: 17000,
+          Send_SMS: 100500,
+          GPRSperMB: 216000,
+          Currency: 'LAK'
+        }, {
+          Country: 'LIECHTENSTEIN',
+          Operators: 'Tango',
+          PLMN: 'LIETG',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'LUXEMBOURG',
+          Operators: 'Tango',
+          PLMN: 'LUXTG',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'MACAU',
+          Operators: 'CTM',
+          PLMN: 'MACCT',
+          Domestic: 5400,
+          Call_Back_Laos: 30000,
+          International_Call: 'AA14',
+          Receive_Call: 5400,
+          Send_SMS: 52000,
+          GPRSperMB: 213000,
+          Currency: 'LAK'
+        }, {
+          Country: 'MACAU',
+          Operators: 'Hutchison',
+          PLMN: 'MACHT',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'MALAYSIA',
+          Operators: 'Celcom',
+          PLMN: 'MYSCC',
+          Domestic: 3700,
+          Call_Back_Laos: 44000,
+          International_Call: 'AA14',
+          Receive_Call: 3700,
+          Send_SMS: 100000,
+          GPRSperMB: 150000,
+          Currency: 'LAK'
+        }, {
+          Country: 'MALAYSIA',
+          Operators: 'U Mobile',
+          PLMN: 'MYSMI',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'MALAYSIA',
+          Operators: 'Maxis',
+          PLMN: 'MYSBC',
+          Domestic: 3700,
+          Call_Back_Laos: 33000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 100000,
+          GPRSperMB: 11500,
+          Currency: 'LAK'
+        }, {
+          Country: 'MALAYSIA',
+          Operators: 'DiGi',
+          PLMN: 'MYSMT',
+          Domestic: 1500,
+          Call_Back_Laos: 1500,
+          International_Call: 3500,
+          Receive_Call: 0,
+          Send_SMS: 400,
+          GPRSperMB: 50,
+          Currency: 'LAK'
+        }, {
+          Country: 'MALTA',
+          Operators: 'GoMobile',
+          PLMN: 'MLTGO',
+          Domestic: 600000,
+          Call_Back_Laos: 597000,
+          International_Call: 597000,
+          Receive_Call: 0,
+          Send_SMS: 40000,
+          GPRSperMB: 16600,
+          Currency: 'LAK'
+        }, {
+          Country: 'MONGOLIA',
+          Operators: 'Mobicom',
+          PLMN: 'MNGMC',
+          Domestic: 9500,
+          Call_Back_Laos: 50000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 91000,
+          GPRSperMB: 312000,
+          Currency: 'LAK'
+        }, {
+          Country: 'NETHERLANDS',
+          Operators: 'Vodafone',
+          PLMN: 'NLDLT',
+          Domestic: 10000,
+          Call_Back_Laos: 46500,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 16000,
+          GPRSperMB: 166000,
+          Currency: 'LAK'
+        }, {
+          Country: 'NORWAY',
+          Operators: 'Netcom',
+          PLMN: 'NORNC',
+          Domestic: 1300,
+          Call_Back_Laos: 23500,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 66000,
+          GPRSperMB: 100500,
+          Currency: 'LAK'
+        }, {
+          Country: 'PHILIPPINES',
+          Operators: 'Smart',
+          PLMN: 'PHLSR',
+          Domestic: 3900,
+          Call_Back_Laos: 30500,
+          International_Call: 'AA14',
+          Receive_Call: 3900,
+          Send_SMS: 91000,
+          GPRSperMB: 160000,
+          Currency: 'LAK'
+        }, {
+          Country: 'PHILIPPINES',
+          Operators: 'Digitel',
+          PLMN: 'PHLDG',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'PHILIPPINES',
+          Operators: 'GlobeTelecom',
+          PLMN: 'PHLGT',
+          Domestic: 4300,
+          Call_Back_Laos: 30000,
+          International_Call: 'AA14',
+          Receive_Call: 4300,
+          Send_SMS: 84000,
+          GPRSperMB: 187000,
+          Currency: 'LAK'
+        }, {
+          Country: 'ROMANIA',
+          Operators: 'Orange',
+          PLMN: 'ROMMR',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'RUSSIA',
+          Operators: 'VimpelCom (Beeline)',
+          PLMN: 'RUSBD',
+          Domestic: 7500,
+          Call_Back_Laos: 7500,
+          International_Call: 7500,
+          Receive_Call: 0,
+          Send_SMS: 650,
+          GPRSperMB: 150,
+          Currency: 'LAK'
+        }, {
+          Country: 'RUSSIA',
+          Operators: 'Tele2',
+          PLMN: 'RUST2',
+          Domestic: 147000,
+          Call_Back_Laos: 147000,
+          International_Call: 147000,
+          Receive_Call: 0,
+          Send_SMS: 11000,
+          GPRSperMB: 200,
+          Currency: 'LAK'
+        }, {
+          Country: 'SAUDI ARABIA',
+          Operators: 'Etihad',
+          PLMN: 'SAUET',
+          Domestic: 14500,
+          Call_Back_Laos: 56500,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 155000,
+          GPRSperMB: 25000,
+          Currency: 'LAK'
+        }, {
+          Country: 'SINGAPORE',
+          Operators: 'M1',
+          PLMN: 'SGPM1',
+          Domestic: 7100,
+          Call_Back_Laos: 21000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 99000,
+          GPRSperMB: 140000,
+          Currency: 'LAK'
+        }, {
+          Country: 'SINGAPORE',
+          Operators: 'Singtel',
+          PLMN: 'SGPML',
+          Domestic: 7100,
+          Call_Back_Laos: 30000,
+          International_Call: 'AA14',
+          Receive_Call: 7100,
+          Send_SMS: 100000,
+          GPRSperMB: 113000,
+          Currency: 'LAK'
+        }, {
+          Country: 'SINGAPORE',
+          Operators: 'StarHub',
+          PLMN: 'SGPSH',
+          Domestic: 6700,
+          Call_Back_Laos: 21000,
+          International_Call: 'AA14',
+          Receive_Call: 6600,
+          Send_SMS: 92000,
+          GPRSperMB: 113000,
+          Currency: 'LAK'
+        }, {
+          Country: 'SINGAPORE',
+          Operators: 'Singtel',
+          PLMN: 'SGPST',
+          Domestic: 8700,
+          Call_Back_Laos: 8700,
+          International_Call: 8700,
+          Receive_Call: 800,
+          Send_SMS: 17500,
+          GPRSperMB: 1100,
+          Currency: 'LAK'
+        }, {
+          Country: 'SLOVAKIA',
+          Operators: 'Orange',
+          PLMN: 'SVKGT',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'SPAIN',
+          Operators: 'Orange',
+          PLMN: 'ESPRT',
+          Domestic: 14000,
+          Call_Back_Laos: 61000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 8000,
+          GPRSperMB: 3500,
+          Currency: 'LAK'
+        }, {
+          Country: 'SPAIN',
+          Operators: 'TME',
+          PLMN: 'ESPTE',
+          Domestic: 8300,
+          Call_Back_Laos: 41500,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 119000,
+          GPRSperMB: 109000,
+          Currency: 'LAK'
+        }, {
+          Country: 'SPAIN',
+          Operators: 'Vodafone',
+          PLMN: 'ESPAT',
+          Domestic: 3400,
+          Call_Back_Laos: 68500,
+          International_Call: 'AA14',
+          Receive_Call: 2300,
+          Send_SMS: 8000,
+          GPRSperMB: 166000,
+          Currency: 'LAK'
+        }, {
+          Country: 'SRI LANKA',
+          Operators: 'Tigo',
+          PLMN: 'LKACT',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'SRI LANKA',
+          Operators: 'MTN',
+          PLMN: 'LKADG',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'SWEDEN',
+          Operators: 'Telenor',
+          PLMN: 'SWEEP',
+          Domestic: 1500,
+          Call_Back_Laos: 1500,
+          International_Call: 3500,
+          Receive_Call: 0,
+          Send_SMS: 400,
+          GPRSperMB: 50,
+          Currency: 'LAK'
+        }, {
+          Country: 'SWEDEN',
+          Operators: 'Tele2',
+          PLMN: 'SWEIQ',
+          Domestic: 210000,
+          Call_Back_Laos: 209000,
+          International_Call: 209000,
+          Receive_Call: 0,
+          Send_SMS: 16000,
+          GPRSperMB: 500,
+          Currency: 'LAK'
+        }, {
+          Country: 'SWEDEN',
+          Operators: 'TeliaSonera',
+          PLMN: 'SWETR',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'SWITZERLAND',
+          Operators: 'Orange',
+          PLMN: 'CHEOR',
+          Domestic: 19500,
+          Call_Back_Laos: 66000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 113000,
+          GPRSperMB: 13500,
+          Currency: 'LAK'
+        }, {
+          Country: 'SWITZERLAND',
+          Operators: 'swisscom',
+          PLMN: 'CHEC1',
+          Domestic: 15000,
+          Call_Back_Laos: 61000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 127000,
+          GPRSperMB: 229000,
+          Currency: 'LAK'
+        }, {
+          Country: 'TAIWAN',
+          Operators: 'Chungwa',
+          PLMN: 'TWNLD',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'TAIWAN',
+          Operators: 'TCC',
+          PLMN: 'TWNPC',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'TANZANIA',
+          Operators: 'Tigo',
+          PLMN: 'TZAMB',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'THAILAND',
+          Operators: 'AWN',
+          PLMN: 'THAWN',
+          Domestic: 1800,
+          Call_Back_Laos: 1800,
+          International_Call: 10000,
+          Receive_Call: 500,
+          Send_SMS: 400,
+          GPRSperMB: 50,
+          Currency: 'LAK'
+        }, {
+          Country: 'THAILAND',
+          Operators: 'DTAC',
+          PLMN: 'THADT',
+          Domestic: 1500,
+          Call_Back_Laos: 1500,
+          International_Call: 3500,
+          Receive_Call: 0,
+          Send_SMS: 400,
+          GPRSperMB: 50,
+          Currency: 'LAK'
+        }, {
+          Country: 'TURKEY',
+          Operators: 'Turkcell',
+          PLMN: 'TURTC',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'TURKEY',
+          Operators: 'Vodafone',
+          PLMN: 'TURTS',
+          Domestic: 11000,
+          Call_Back_Laos: 58500,
+          International_Call: 'AA14',
+          Receive_Call: 8300,
+          Send_SMS: 99000,
+          GPRSperMB: 15000,
+          Currency: 'LAK'
+        }, {
+          Country: 'UK',
+          Operators: 'H3G',
+          PLMN: 'GBRHU',
+          Domestic: 2300,
+          Call_Back_Laos: 2300,
+          International_Call: 2300,
+          Receive_Call: 0,
+          Send_SMS: 18000,
+          GPRSperMB: 100,
+          Currency: 'LAK'
+        }, {
+          Country: 'UNITED ARAB EMIRATES',
+          Operators: 'Etisalat',
+          PLMN: 'ARETC',
+          Domestic: 1400,
+          Call_Back_Laos: 1400,
+          International_Call: 134000,
+          Receive_Call: 0,
+          Send_SMS: 500,
+          GPRSperMB: 500,
+          Currency: 'LAK'
+        }, {
+          Country: 'UK',
+          Operators: 'Vodafone',
+          PLMN: 'GBRVF',
+          Domestic: 4100,
+          Call_Back_Laos: 4200,
+          International_Call: 4200,
+          Receive_Call: 0,
+          Send_SMS: 8000,
+          GPRSperMB: 400,
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USAW0',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USA27',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USA31',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'Cinbell',
+          PLMN: 'USACB',
+          Domestic: 11000,
+          Call_Back_Laos: 53500,
+          International_Call: 'AA14',
+          Receive_Call: 11000,
+          Send_SMS: 109000,
+          GPRSperMB: 156000,
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USA16',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USAW1',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USAW2',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USAW3',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USAW4',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USAW5',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USAW6',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'UZBEKISTAN',
+          Operators: 'TM Ucell',
+          PLMN: 'UZB05',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'VIETNAM',
+          Operators: 'Vinaphone',
+          PLMN: 'VNMVI',
+          Domestic: 5400,
+          Call_Back_Laos: 23000,
+          International_Call: 'AA14',
+          Receive_Call: 5400,
+          Send_SMS: 73000,
+          GPRSperMB: 141000,
+          Currency: 'LAK'
+        }, {
+          Country: 'VIETNAM',
+          Operators: 'VMS Mobifone',
+          PLMN: 'VNMMO',
+          Domestic: 5400,
+          Call_Back_Laos: 23000,
+          International_Call: 'AA14',
+          Receive_Call: 5400,
+          Send_SMS: 73000,
+          GPRSperMB: 141000,
+          Currency: 'LAK'
+        }, {
+          Country: 'VIETNAM',
+          Operators: 'Viettel',
+          PLMN: 'VNMVT',
+          Domestic: 3900,
+          Call_Back_Laos: 15500,
+          International_Call: 15500,
+          Receive_Call: 2300,
+          Send_SMS: 55000,
+          GPRSperMB: 15500,
+          Currency: 'LAK'
+        }, {
+          Country: 'CAMBODIA',
+          Operators: 'Viettel ( Metfone)',
+          PLMN: 'KHMVC',
+          Domestic: 92000,
+          Call_Back_Laos: 91500,
+          International_Call: 456500,
+          Receive_Call: 0,
+          Send_SMS: 18500,
+          GPRSperMB: 3100,
+          Currency: 'LAK'
+        }, {
+          Country: 'VIETNAM',
+          Operators: 'Gtel',
+          PLMN: 'VNMBL',
+          Domestic: 83500,
+          Call_Back_Laos: 415500,
+          International_Call: 415500,
+          Receive_Call: 91500,
+          Send_SMS: 34000,
+          GPRSperMB: 2800,
+          Currency: 'LAK'
+        }, {
+          Country: 'NETHERLANDS',
+          Operators: 'KPN',
+          PLMN: 'NLDPT',
+          Domestic: 10000,
+          Call_Back_Laos: 41500,
+          International_Call: 'AA14',
+          Receive_Call: 10000,
+          Send_SMS: 8000,
+          GPRSperMB: 166000,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Idea',
+          PLMN: 'INDIK',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Idea',
+          PLMN: 'INDIW',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Idea',
+          PLMN: 'INDIO',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'SAUDI ARABIA',
+          Operators: 'ZIAN',
+          PLMN: 'SAUZN',
+          Domestic: 2000,
+          Call_Back_Laos: 2000,
+          International_Call: 7700,
+          Receive_Call: 0,
+          Send_SMS: 18500,
+          GPRSperMB: 1100,
+          Currency: 'LAK'
+        }, {
+          Country: 'GREECE',
+          Operators: 'WIND Hellas',
+          PLMN: 'GRCSH',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'GREECE',
+          Operators: 'WIND Hellas',
+          PLMN: 'GRCQT',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'EGYPT',
+          Operators: 'Mobinil',
+          PLMN: 'EGYAR',
+          Domestic: 300000,
+          Call_Back_Laos: 300000,
+          International_Call: 300000,
+          Receive_Call: 0,
+          Send_SMS: 8000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'NORWAY',
+          Operators: 'Mobile Norway',
+          PLMN: 'NORNN',
+          Domestic: 195000,
+          Call_Back_Laos: 191000,
+          International_Call: 191000,
+          Receive_Call: 0,
+          Send_SMS: 15000,
+          GPRSperMB: 500,
+          Currency: 'LAK'
+        }, {
+          Country: 'AUSTRIA',
+          Operators: 'A1 Telekom AG',
+          PLMN: 'AUTPT',
+          Domestic: 9800,
+          Call_Back_Laos: 43000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 115000,
+          GPRSperMB: 116500,
+          Currency: 'LAK'
+        }, {
+          Country: 'AUSTRIA',
+          Operators: 'Orange ',
+          PLMN: 'AUTCA',
+          Domestic: 150000,
+          Call_Back_Laos: 150000,
+          International_Call: 150000,
+          Receive_Call: 0,
+          Send_SMS: 20000,
+          GPRSperMB: 700,
+          Currency: 'LAK'
+        }, {
+          Country: 'Croatia',
+          Operators: 'Vipnet',
+          PLMN: 'HRVVI',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'Belarus',
+          Operators: 'MTS, Belarus',
+          PLMN: 'BLR02',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'Uzbekistan',
+          Operators: 'Unitel',
+          PLMN: 'UZBDU',
+          Domestic: 7500,
+          Call_Back_Laos: 7500,
+          International_Call: 7500,
+          Receive_Call: 0,
+          Send_SMS: 650,
+          GPRSperMB: 150,
+          Currency: 'LAK'
+        }, {
+          Country: 'Bangladesh',
+          Operators: 'Orascom',
+          PLMN: 'BGDBL',
+          Domestic: 7500,
+          Call_Back_Laos: 7500,
+          International_Call: 7500,
+          Receive_Call: 0,
+          Send_SMS: 650,
+          GPRSperMB: 150,
+          Currency: 'LAK'
+        }, {
+          Country: 'Liechtenstein',
+          Operators: 'MobiKom ',
+          PLMN: 'LIEMK',
+          Domestic: 14000,
+          Call_Back_Laos: 38500,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 9100,
+          GPRSperMB: 157000,
+          Currency: 'LAK'
+        }, {
+          Country: 'Estonia',
+          Operators: 'EMT',
+          PLMN: 'ESTEM',
+          Domestic: 1700,
+          Call_Back_Laos: 30000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 8000,
+          GPRSperMB: 66300.39,
+          Currency: 'LAK'
+        }, {
+          Country: 'Poland',
+          Operators: 'PTK ',
+          PLMN: 'POL03',
+          Domestic: 4100,
+          Call_Back_Laos: 28000,
+          International_Call: 'AA14',
+          Receive_Call: 4100,
+          Send_SMS: 44000,
+          GPRSperMB: 16500,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Airtel',
+          PLMN: 'INDH1',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'South africa',
+          Operators: 'Vodacom',
+          PLMN: 'ZAFVC',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'SOUTH KOREA',
+          Operators: 'KT',
+          PLMN: 'KORKF',
+          Domestic: 1200,
+          Call_Back_Laos: 1200,
+          International_Call: 1200,
+          Receive_Call: 0,
+          Send_SMS: 150,
+          GPRSperMB: 70,
+          Currency: 'LAK'
+        }, {
+          Country: 'CANADA',
+          Operators: 'Telus',
+          PLMN: 'CANTS',
+          Domestic: 183000,
+          Call_Back_Laos: 183000,
+          International_Call: 183000,
+          Receive_Call: 0,
+          Send_SMS: 11000,
+          GPRSperMB: 100,
+          Currency: 'LAK'
+        }, {
+          Country: 'South africa',
+          Operators: 'MTN',
+          PLMN: 'ZAFMN',
+          Domestic: 6000,
+          Call_Back_Laos: 19600,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 72000,
+          GPRSperMB: 42000,
+          Currency: 'LAK'
+        }, {
+          Country: 'Qatar',
+          Operators: 'Vodafone',
+          PLMN: 'QATB1',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'CANADA',
+          Operators: 'Bell',
+          PLMN: 'CANBM',
+          Domestic: 183000,
+          Call_Back_Laos: 183000,
+          International_Call: 183000,
+          Receive_Call: 0,
+          Send_SMS: 11000,
+          GPRSperMB: 800,
+          Currency: 'LAK'
+        }, {
+          Country: 'Ghana',
+          Operators: 'Vodafone',
+          PLMN: 'GHAGT',
+          Domestic: 6000,
+          Call_Back_Laos: 12000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 40000,
+          GPRSperMB: 124600.31999999999,
+          Currency: 'LAK'
+        }, {
+          Country: 'New Zealand',
+          Operators: 'Vodafone',
+          PLMN: 'NZLBS',
+          Domestic: 3700,
+          Call_Back_Laos: 3700,
+          International_Call: 3700,
+          Receive_Call: 0,
+          Send_SMS: 7000,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'GREECE',
+          Operators: 'Vodafone',
+          PLMN: 'GRCPF',
+          Domestic: 6700,
+          Call_Back_Laos: 27500,
+          International_Call: 'AA14',
+          Receive_Call: 16000,
+          Send_SMS: 99000,
+          GPRSperMB: 166000,
+          Currency: 'LAK'
+        }, {
+          Country: 'MALTA',
+          Operators: 'Vodafone',
+          PLMN: 'MLTTL',
+          Domestic: 1700,
+          Call_Back_Laos: 50000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 83500,
+          GPRSperMB: 141000,
+          Currency: 'LAK'
+        }, {
+          Country: 'ROMANIA',
+          Operators: 'Vodafone',
+          PLMN: 'ROMMF',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Essar',
+          PLMN: 'INDBM',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'Czech',
+          Operators: 'Vodafone',
+          PLMN: 'CZECM',
+          Domestic: 900,
+          Call_Back_Laos: 71000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 8500,
+          GPRSperMB: 135500,
+          Currency: 'LAK'
+        }, {
+          Country: 'PAKISTAN',
+          Operators: 'Mobilink',
+          PLMN: 'PAKMK',
+          Domestic: 7500,
+          Call_Back_Laos: 7500,
+          International_Call: 7500,
+          Receive_Call: 0,
+          Send_SMS: 650,
+          GPRSperMB: 150,
+          Currency: 'LAK'
+        }, {
+          Country: 'New Zealand',
+          Operators: '2degrees',
+          PLMN: 'NZLNH',
+          Domestic: 1000,
+          Call_Back_Laos: 1000,
+          International_Call: 4000,
+          Receive_Call: 0,
+          Send_SMS: 100,
+          GPRSperMB: 50,
+          Currency: 'LAK'
+        }, {
+          Country: 'EGYPT',
+          Operators: 'Etisalat',
+          PLMN: 'EGYEM',
+          Domestic: 259000,
+          Call_Back_Laos: 259000,
+          International_Call: 259000,
+          Receive_Call: 0,
+          Send_SMS: 12000,
+          GPRSperMB: 700,
+          Currency: 'LAK'
+        }, {
+          Country: 'SOUTH KOREA',
+          Operators: 'SK Telecom',
+          PLMN: 'KORSK',
+          Domestic: 1500,
+          Call_Back_Laos: 2500,
+          International_Call: 4000,
+          Receive_Call: 0,
+          Send_SMS: 150,
+          GPRSperMB: 100,
+          Currency: 'LAK'
+        }, {
+          Country: 'Macedonia',
+          Operators: 'Vip Operator',
+          PLMN: 'MKDNO',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'AT&T Mobility LLC',
+          PLMN: 'BMU01',
+          Domestic: 1300,
+          Call_Back_Laos: 1300,
+          International_Call: 1300,
+          Receive_Call: 1300,
+          Send_SMS: 4000,
+          GPRSperMB: 1300,
+          Currency: 'LAK'
+        }, {
+          Country: 'ALGERIA',
+          Operators: 'Djezzy',
+          PLMN: 'DZAOT',
+          Domestic: 5000,
+          Call_Back_Laos: 33500,
+          International_Call: 'AA14',
+          Receive_Call: 12000,
+          Send_SMS: 119000,
+          GPRSperMB: 132500,
+          Currency: 'LAK'
+        }, {
+          Country: 'KAZAKHSTAN',
+          Operators: 'KaR-Tel',
+          PLMN: 'KAZKT',
+          Domestic: 7500,
+          Call_Back_Laos: 7500,
+          International_Call: 7500,
+          Receive_Call: 0,
+          Send_SMS: 650,
+          GPRSperMB: 150,
+          Currency: 'LAK'
+        }, {
+          Country: 'THAILAND',
+          Operators: 'True Move H',
+          PLMN: 'THACA',
+          Domestic: 1200,
+          Call_Back_Laos: 1800,
+          International_Call: 4860,
+          Receive_Call: 70,
+          Send_SMS: 150,
+          GPRSperMB: 70,
+          Currency: 'LAK'
+        }, {
+          Country: 'Tunisie',
+          Operators: 'Orange',
+          PLMN: 'TUNOR',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'TUNISIA',
+          Operators: 'Orange',
+          PLMN: 'TUNOR',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'UKRAINE',
+          Operators: 'Ukrainian Radio Systems',
+          PLMN: 'UKRKS',
+          Domestic: 7500,
+          Call_Back_Laos: 7500,
+          International_Call: 7500,
+          Receive_Call: 0,
+          Send_SMS: 650,
+          GPRSperMB: 150,
+          Currency: 'LAK'
+        }, {
+          Country: 'Jersey',
+          Operators: 'JT',
+          PLMN: 'GBRJT',
+          Domestic: 3900,
+          Call_Back_Laos: 3900,
+          International_Call: 3900,
+          Receive_Call: 0,
+          Send_SMS: 21000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'USA',
+          Operators: 'T-Mobile',
+          PLMN: 'USASC',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'Kyrgyzstan',
+          Operators: 'Sky Mobile',
+          PLMN: 'KGZ01',
+          Domestic: 7500,
+          Call_Back_Laos: 7500,
+          International_Call: 7500,
+          Receive_Call: 0,
+          Send_SMS: 650,
+          GPRSperMB: 150,
+          Currency: 'LAK'
+        }, {
+          Country: 'Luxembourg',
+          Operators: 'Post Telecom',
+          PLMN: 'LUXPT',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'CANADA',
+          Operators: 'VIDEOTRON G.P',
+          PLMN: 'CANVT',
+          Domestic: 7700,
+          Call_Back_Laos: 7700,
+          International_Call: 7700,
+          Receive_Call: 7700,
+          Send_SMS: 37000,
+          GPRSperMB: 7700,
+          Currency: 'LAK'
+        }, {
+          Country: 'Myanmar',
+          Operators: 'Ooredoo',
+          PLMN: 'MMROM',
+          Domestic: 550000,
+          Call_Back_Laos: 548000,
+          International_Call: 912600,
+          Receive_Call: 0,
+          Send_SMS: 37000,
+          GPRSperMB: 2200,
+          Currency: 'LAK'
+        }, {
+          Country: 'Croatia',
+          Operators: 'Croatian telecom ',
+          PLMN: 'HRVCN',
+          Domestic: 2800,
+          Call_Back_Laos: 2800,
+          International_Call: 2800,
+          Receive_Call: 0,
+          Send_SMS: 350,
+          GPRSperMB: 300,
+          Currency: 'LAK'
+        }, {
+          Country: 'Myanmar',
+          Operators: 'Telenor',
+          PLMN: 'MMRTN',
+          Domestic: 1500,
+          Call_Back_Laos: 1500,
+          International_Call: 3500,
+          Receive_Call: 0,
+          Send_SMS: 400,
+          GPRSperMB: 50,
+          Currency: 'LAK'
+        }, {
+          Country: 'Armenia',
+          Operators: 'Armentel',
+          PLMN: 'ARM01',
+          Domestic: 7500,
+          Call_Back_Laos: 7500,
+          International_Call: 7500,
+          Receive_Call: 0,
+          Send_SMS: 650,
+          GPRSperMB: 150,
+          Currency: 'LAK'
+        }, {
+          Country: 'CANADA',
+          Operators: 'SaskTel ',
+          PLMN: 'CANST',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'Tajikistan',
+          Operators: 'Tacom',
+          PLMN: 'TJK91',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'Germany',
+          Operators: 'Vodafone',
+          PLMN: 'DEUD2',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }, {
+          Country: 'Mozambique',
+          Operators: 'Vodacom',
+          PLMN: 'MOZVC',
+          Domestic: 'AA14',
+          Call_Back_Laos: 'AA14',
+          International_Call: 'AA14',
+          Receive_Call: 'AA14',
+          Send_SMS: 'AA14',
+          GPRSperMB: 'AA14',
+          Currency: 'LAK'
+        }],
+        Prepaid: [{
+          Country: 'USA',
+          Operators: 'Cingular',
+          PLMN: 'USACG',
+          Domestic: 1300,
+          Call_Back_Laos: 1300,
+          International_Call: 1300,
+          Receive_Call: 1300,
+          Send_SMS: 4000,
+          GPRSperMB: 1300,
+          Currency: 'LAK'
+        }, {
+          Country: 'CAMBODIA',
+          Operators: 'CamGSM Mobitel',
+          PLMN: 'KHMGM',
+          Domestic: 6400,
+          Call_Back_Laos: 20000,
+          International_Call: 'AA14',
+          Receive_Call: 6500,
+          Send_SMS: 91000,
+          GPRSperMB: 152500,
+          Currency: 'LAK'
+        }, {
+          Country: 'CAMBODIA',
+          Operators: 'KHMSM - TMIC, Kingdom of Cambodia',
+          PLMN: 'KHMSM',
+          Domestic: 92000,
+          Call_Back_Laos: 366000,
+          International_Call: 366000,
+          Receive_Call: 0,
+          Send_SMS: 37000,
+          GPRSperMB: 1600,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDEH',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'IND07',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDEK',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDEU',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDIB',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDID',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDIU',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDSK',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDSP',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'IDEA',
+          PLMN: 'INDIT',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'MALAYSIA',
+          Operators: 'Maxis',
+          PLMN: 'MYSBC',
+          Domestic: 3700,
+          Call_Back_Laos: 33000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 100000,
+          GPRSperMB: 11500,
+          Currency: 'LAK'
+        }, {
+          Country: 'MALTA',
+          Operators: 'GoMobile',
+          PLMN: 'MLTGO',
+          Domestic: 600000,
+          Call_Back_Laos: 597000,
+          International_Call: 597000,
+          Receive_Call: 0,
+          Send_SMS: 40000,
+          GPRSperMB: 16600,
+          Currency: 'LAK'
+        }, {
+          Country: 'RUSSIA',
+          Operators: 'VimpelCom (Beeline)',
+          PLMN: 'RUSBD',
+          Domestic: 7500,
+          Call_Back_Laos: 7500,
+          International_Call: 7500,
+          Receive_Call: 0,
+          Send_SMS: 650,
+          GPRSperMB: 150,
+          Currency: 'LAK'
+        }, {
+          Country: 'SAUDI ARABIA',
+          Operators: 'Etihad',
+          PLMN: 'SAUET',
+          Domestic: 14500,
+          Call_Back_Laos: 56500,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 155000,
+          GPRSperMB: 25000,
+          Currency: 'LAK'
+        }, {
+          Country: 'SWITZERLAND',
+          Operators: 'swisscom',
+          PLMN: 'CHEC1',
+          Domestic: 15000,
+          Call_Back_Laos: 61000,
+          International_Call: 'AA14',
+          Receive_Call: 0,
+          Send_SMS: 127000,
+          GPRSperMB: 229000,
+          Currency: 'LAK'
+        }, {
+          Country: 'THAILAND',
+          Operators: 'DTAC',
+          PLMN: 'THADT',
+          Domestic: 1500,
+          Call_Back_Laos: 1500,
+          International_Call: 3500,
+          Receive_Call: 0,
+          Send_SMS: 400,
+          GPRSperMB: 50,
+          Currency: 'LAK'
+        }, {
+          Country: 'VIETNAM',
+          Operators: 'Gtel',
+          PLMN: 'VNMBL',
+          Domestic: 83500,
+          Call_Back_Laos: 415500,
+          International_Call: 415500,
+          Receive_Call: 91500,
+          Send_SMS: 34000,
+          GPRSperMB: 2800,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Idea',
+          PLMN: 'INDIK',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Idea',
+          PLMN: 'INDIW',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'INDIA',
+          Operators: 'Idea',
+          PLMN: 'INDIO',
+          Domestic: 4400,
+          Call_Back_Laos: 4400,
+          International_Call: 4400,
+          Receive_Call: 300,
+          Send_SMS: 7000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'EGYPT',
+          Operators: 'Mobinil',
+          PLMN: 'EGYAR',
+          Domestic: 300000,
+          Call_Back_Laos: 300000,
+          International_Call: 300000,
+          Receive_Call: 0,
+          Send_SMS: 8000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }, {
+          Country: 'CANADA',
+          Operators: 'Telus',
+          PLMN: 'CANTS',
+          Domestic: 183000,
+          Call_Back_Laos: 183000,
+          International_Call: 183000,
+          Receive_Call: 0,
+          Send_SMS: 11000,
+          GPRSperMB: 100,
+          Currency: 'LAK'
+        }, {
+          Country: 'CANADA',
+          Operators: 'Bell',
+          PLMN: 'CANBM',
+          Domestic: 183000,
+          Call_Back_Laos: 183000,
+          International_Call: 183000,
+          Receive_Call: 0,
+          Send_SMS: 11000,
+          GPRSperMB: 800,
+          Currency: 'LAK'
+        }, {
+          Country: 'EGYPT',
+          Operators: 'Etisalat',
+          PLMN: 'EGYEM',
+          Domestic: 259000,
+          Call_Back_Laos: 259000,
+          International_Call: 259000,
+          Receive_Call: 0,
+          Send_SMS: 12000,
+          GPRSperMB: 700,
+          Currency: 'LAK'
+        }, {
+          Country: 'SOUTH KOREA',
+          Operators: 'SK Telecom',
+          PLMN: 'KORSK',
+          Domestic: 1500,
+          Call_Back_Laos: 2500,
+          International_Call: 4000,
+          Receive_Call: 0,
+          Send_SMS: 150,
+          GPRSperMB: 100,
+          Currency: 'LAK'
+        }, {
+          Country: 'Jersey',
+          Operators: 'JT',
+          PLMN: 'GBRJT',
+          Domestic: 3900,
+          Call_Back_Laos: 3900,
+          International_Call: 3900,
+          Receive_Call: 0,
+          Send_SMS: 21000,
+          GPRSperMB: 900,
+          Currency: 'LAK'
+        }]
+      }
+    };
   },
 
-  mounted() {},
+  created() {
+    this.getCountry();
+  },
 
-  methods: {}
+  computed: {},
+  methods: {
+    getCountry() {
+      for (const value of this.DataOutBoundRoaming.Postpaid) {
+        if (this.Country.indexOf(value.Country) === -1) {
+          this.Country.push(value.Country);
+        }
+      }
+    },
+
+    onCheckService() {
+      this.NetWorks = [];
+      this.NetWorkCode = [];
+      this.NetworkSelected = null;
+      this.NetworkSelectedCode = null;
+      this.DataRoaming = {};
+
+      if (this.$refs.form.validate()) {
+        if (String(this.typeOfsim).valueOf() == 'ເບີລາຍເດືອນ' || String(this.typeOfsim).valueOf() == 'Postpaid SIM') {
+          if (this.CountrySelected) {
+            for (const value of this.DataOutBoundRoaming.Postpaid) {
+              if (String(value.Country).valueOf() == String(this.CountrySelected).valueOf()) {
+                this.NetWorks.push(value.Operators);
+                this.NetworkSelected = this.NetWorks[0];
+                this.OnChangeNework();
+              }
+            }
+          }
+        } else if (String(this.typeOfsim).valueOf() == 'ເບີຕື່ມເງິນ' || String(this.typeOfsim).valueOf() == 'Prepaid SIM') {
+          if (this.CountrySelected) {
+            for (const value of this.DataOutBoundRoaming.Prepaid) {
+              if (String(value.Country).valueOf() == String(this.CountrySelected).valueOf()) {
+                this.NetWorks.push(value.Operators);
+                this.NetworkSelected = this.NetWorks[0];
+                this.OnChangeNework();
+              }
+            }
+          }
+        }
+      }
+    },
+
+    OnChangeNework() {
+      this.NetWorkCode = [];
+
+      if (this.NetworkSelected) {
+        if (String(this.typeOfsim).valueOf() == 'ເບີລາຍເດືອນ' || String(this.typeOfsim).valueOf() == 'Postpaid SIM') {
+          for (const value of this.DataOutBoundRoaming.Postpaid) {
+            if (String(value.Operators).valueOf() == String(this.NetworkSelected).valueOf()) {
+              this.NetWorkCode.push(value.PLMN);
+              this.NetworkSelectedCode = this.NetWorkCode[0];
+              this.onSubmit();
+            }
+          }
+        } else if (String(this.typeOfsim).valueOf() == 'ເບີຕື່ມເງິນ' || String(this.typeOfsim).valueOf() == 'Prepaid SIM') {
+          for (const value of this.DataOutBoundRoaming.Prepaid) {
+            if (String(value.Operators).valueOf() == String(this.NetworkSelected).valueOf()) {
+              this.NetWorkCode.push(value.PLMN);
+              this.NetworkSelectedCode = this.NetWorkCode[0];
+              this.onSubmit();
+            }
+          }
+        }
+      }
+    },
+
+    onSubmit() {
+      this.DataRoaming = {};
+
+      if (String(this.typeOfsim).valueOf() == 'ເບີລາຍເດືອນ' || String(this.typeOfsim).valueOf() == 'Postpaid SIM') {
+        for (const value of this.DataOutBoundRoaming.Postpaid) {
+          if (String(value.PLMN).valueOf() == String(this.NetworkSelectedCode).valueOf()) {
+            this.DataRoaming = value;
+          }
+        }
+      } else if (String(this.typeOfsim).valueOf() == 'ເບີຕື່ມເງິນ' || String(this.typeOfsim).valueOf() == 'Prepaid SIM') {
+        for (const value of this.DataOutBoundRoaming.Prepaid) {
+          if (String(value.PLMN).valueOf() == String(this.NetworkSelectedCode).valueOf()) {
+            this.DataRoaming = value;
+          }
+        }
+      }
+    },
+
+    FormatMoney(amount) {
+      var formatter = new Intl.NumberFormat('la-LA', {
+        style: 'currency',
+        currency: 'LAK'
+      });
+
+      if (typeof amount == 'number') {
+        return formatter.format(amount);
+      } else {
+        return amount;
+      }
+    }
+
+  }
 });
 // CONCATENATED MODULE: ./pages/roaming/index.vue?vue&type=script&lang=js&
  /* harmony default export */ var pages_roamingvue_type_script_lang_js_ = (roamingvue_type_script_lang_js_); 
@@ -4555,22 +7361,25 @@ var installComponents = __webpack_require__(9);
 var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(430);
+var VBtn = __webpack_require__(434);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VCol.js
 var VCol = __webpack_require__(443);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VCombobox/VCombobox.js + 1 modules
-var VCombobox = __webpack_require__(707);
+var VCombobox = __webpack_require__(617);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VForm/VForm.js
 var VForm = __webpack_require__(446);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VImg/VImg.js + 2 modules
+var VImg = __webpack_require__(87);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VRow.js
 var VRow = __webpack_require__(444);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSelect/VSelect.js + 3 modules
-var VSelect = __webpack_require__(531);
+var VSelect = __webpack_require__(520);
 
 // CONCATENATED MODULE: ./pages/roaming/index.vue
 
@@ -4578,7 +7387,7 @@ var VSelect = __webpack_require__(531);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(648)
+  var style0 = __webpack_require__(652)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -4591,7 +7400,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "99222e32",
+  "78d76fa3",
   "22963928"
   
 )
@@ -4606,7 +7415,8 @@ var component = Object(componentNormalizer["a" /* default */])(
 
 
 
-installComponents_default()(component, {VBtn: VBtn["a" /* default */],VCol: VCol["a" /* default */],VCombobox: VCombobox["a" /* default */],VForm: VForm["a" /* default */],VRow: VRow["a" /* default */],VSelect: VSelect["a" /* default */]})
+
+installComponents_default()(component, {VBtn: VBtn["a" /* default */],VCol: VCol["a" /* default */],VCombobox: VCombobox["a" /* default */],VForm: VForm["a" /* default */],VImg: VImg["a" /* default */],VRow: VRow["a" /* default */],VSelect: VSelect["a" /* default */]})
 
 
 /***/ })

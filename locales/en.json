@@ -17,15 +17,24 @@
         "subheader": [
           {
             "text": "Prepaid Package",
-            "mymenu": [{ "menu": "Recommended packages", "to": "packages-index" }]
+            "mymenu": [
+              { "menu": "Recommended packages", "to": "packages-index" }
+            ]
           },
           {
             "text": "Postpaid Package",
-            "mymenu": [{ "menu": "Recommended packages", "to": "packages-index-postpaid" }]
+            "mymenu": [
+              {
+                "menu": "Recommended packages",
+                "to": "packages-index-postpaid"
+              }
+            ]
           },
           {
             "text": "Sim Net Package",
-            "mymenu": [{ "menu": "Sim net packages", "to": "packages-index-simnet" }]
+            "mymenu": [
+              { "menu": "Sim net packages", "to": "packages-index-simnet" }
+            ]
           }
         ]
       },
@@ -71,6 +80,11 @@
             "text": "Add-On Services",
             "mymenu": [
               { "menu": "International Service", "to": "call-abroad" },
+              { "menu": "Roaming international Service", "to": "roaming" },
+              {
+                "menu": "Roaming in laos Service",
+                "to": "roaming-roaming-in-laos"
+              },
               {
                 "menu": "Play Games",
                 "href": "https://www.codashop.com/lo-la/",
@@ -107,45 +121,45 @@
     "logout": "Logout"
   },
   "Packages": {
-    "category":"Package Categories",
+    "category": "Package Categories",
     "Tab": [
       { "text": "Prepaid Packages", "to": "index" },
       { "text": "Postpaid Packages", "to": "index-postpaid" },
       { "text": "Sim Net Packages", "to": "index-simnet" }
     ],
-    "all-packages":{
-      "tab":[
-        {"text":"Prepaid Packages","to":"packages-index"},
-        {"text":"Postpaid Packages","to":"packages-index-postpaid"},
-        {"text":"Sim Net Packages","to":"packages-index-simnet"}
+    "all-packages": {
+      "tab": [
+        { "text": "Prepaid Packages", "to": "packages-index" },
+        { "text": "Postpaid Packages", "to": "packages-index-postpaid" },
+        { "text": "Sim Net Packages", "to": "packages-index-simnet" }
       ],
-      "table":{
-        "search":"Search...",
-        "headers":[
-           {
-             "text":"No",
-             "value":"No",
-             "sortable":false
-           },
-           {
-            "text":"Package Name",
-            "value":"title",
-            "sortable":true
+      "table": {
+        "search": "Search...",
+        "headers": [
+          {
+            "text": "No",
+            "value": "No",
+            "sortable": false
           },
           {
-            "text":"Date of Use",
-            "value":"day",
-            "sortable":true
+            "text": "Package Name",
+            "value": "title",
+            "sortable": true
           },
           {
-            "text":"Price (LAK)",
-            "value":"price",
-            "sortable":true
+            "text": "Date of Use",
+            "value": "day",
+            "sortable": true
           },
           {
-            "text":"Register Package",
-            "value":"register",
-            "sortable":false
+            "text": "Price (LAK)",
+            "value": "price",
+            "sortable": true
+          },
+          {
+            "text": "Register Package",
+            "value": "register",
+            "sortable": false
           }
         ]
       }
@@ -194,7 +208,7 @@
   "Footer": {
     "slogan": "Teen People Like Us",
     "download": "Download apps",
-    "tpus-queue":"TPlus Queue Download",
+    "tpus-queue": "TPLUS Queue Download",
     "policy": "Privacy Policy",
     "contact": "Contact us",
     "footerMenu": [
@@ -221,7 +235,7 @@
     "email": "Email must be valid",
     "password": "Password must contain at least lowercase letter, one number, a special character and one uppercase letter",
     "allowPolicy": "You must agree to continue",
-    "maxLength":"Password must be at least 8 characters long."
+    "maxLength": "Password must be at least 8 characters long."
   },
   "Notific": {
     "success": "Completed",
@@ -231,28 +245,28 @@
     "logout": "You have successfully logged out",
     "preorderSucc": "Booking completed",
     "preorderErr": "Booking not completed",
-    "Otperror":"Your phone number is blocked!!",
-    "500":"An error occurred. Please try again",
-    "already":"Sorry...Your phone number is already",
-    "422":"Data is invalid. please check again",
-    "loggin":{
-      "404":"User not found please register account",
-      "401":"Phone or Password is is not correct",
-      "422":"Your phone number is invalid. please check again"
+    "Otperror": "Your phone number is blocked!!",
+    "500": "An error occurred. Please try again",
+    "already": "Sorry...Your phone number is already",
+    "422": "Data is invalid. please check again",
+    "loggin": {
+      "404": "User not found please register account",
+      "401": "Phone or Password is is not correct",
+      "422": "Your phone number is invalid. please check again"
     },
-    "packageRegis":{
-      "422":"Your phone number is invalid. please check again",
-      "200":"You have successfully registered the package.",
-      "401":"Data package not found",
-      "400":"Sorry...Your balance is not enough. Please try again",
-      "408":"Sorry...Something went wrong with package register"
+    "packageRegis": {
+      "422": "Your phone number is invalid. please check again",
+      "200": "You have successfully registered the package.",
+      "401": "Data package not found",
+      "400": "Sorry...Your balance is not enough. Please try again",
+      "408": "Sorry...Something went wrong with package register"
     },
-    "refill":{
-      "422":"Data is invalid. please check again",
-      "200":"You have successfully refill balance"
+    "refill": {
+      "422": "Data is invalid. please check again",
+      "200": "You have successfully refill balance"
     },
-    "transfer":{
-      "200":"You have successfully transfer balance"
+    "transfer": {
+      "200": "You have successfully transfer balance"
     }
   },
   "More": {
@@ -419,5 +433,41 @@
   "OTP": {
     "title": "The code will be sent via SMS via phone number.",
     "confirm": "Confirm"
+  },
+  "Roaming": {
+    "typeOfsim": ["Postpaid SIM", "Prepaid SIM"],
+    "header": "International roaming service",
+    "service": "check service of fee",
+    "country": "Select Country",
+    "type": "Select type of SIM",
+    "title": "Package for TPlus customers",
+    "select_network": "Select Network",
+    "select_net_code": "Select Network Code",
+    "call": "Call",
+    "domestic_call": "Domestic Call",
+    "call_back_laos": "Call Back Laos",
+    "international_call": "International Call",
+    "receive_call": "Receive Call",
+    "more":"More",
+    "sms":"SMS",
+    "internet":"Internet"
+  },
+  "Roaming_inLaos":{
+    "header": "Roaming in laos Service",
+    "service": "check service of fee",
+    "country": "Select Country",
+    "type": "Select type of SIM",
+    "title": "Package for TPlus customers",
+    "select_network": "Select Network",
+    "select_net_code": "Select Network Code",
+    "call": "Call",
+    "domestic_call": "Domestic Call",
+    "call_back_laos": "Call Back Laos",
+    "international_call": "International Call",
+    "receive_call": "Receive Call",
+    "more":"More",
+    "sms":"SMS",
+    "internet":"Internet",
+    "call_back_home":"Call Back Home"
   }
 }

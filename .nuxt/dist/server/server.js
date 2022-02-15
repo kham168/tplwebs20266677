@@ -43,7 +43,7 @@ module.exports =
 /******/
 /******/ 		// "0" is the signal for "already loaded"
 /******/ 		if(installedChunks[chunkId] !== 0) {
-/******/ 			var chunk = require("./" + ({"1":"components/cards-activity","2":"components/cards-card-menu","3":"components/cards-job","4":"components/cards-news-card","5":"components/cards-package","6":"components/chat-button-chat","7":"components/data-empty","8":"components/io-socket-status","9":"components/loading","10":"components/main-carousel","11":"components/popup-o-t-p","12":"components/popup-social-sharing","13":"components/s-i-m-simcard","14":"components/sections-normal-section","15":"components/sections-package-section","16":"components/sections-simple-table","17":"components/tab","18":"pages/FindJobs/_apply","19":"pages/FindJobs/index","20":"pages/activity/_activity","21":"pages/activity/index","22":"pages/call-abroad/index","23":"pages/help/index","24":"pages/index","25":"pages/index/index","26":"pages/index/postpaid","27":"pages/index/simnet","28":"pages/login-form/forgetpassword","29":"pages/login-form/login","30":"pages/login-form/register","31":"pages/login-form/resetpassword","32":"pages/new-number/buy-sim","33":"pages/new-number/sim","34":"pages/new-number/sim/excusive","35":"pages/new-number/sim/index","36":"pages/news/_newsID","37":"pages/news/index","38":"pages/packages/_slug","39":"pages/packages/index","40":"pages/packages/index/index","41":"pages/packages/index/postpaid","42":"pages/packages/index/simnet","43":"pages/refill","44":"pages/refill/index","45":"pages/refill/refill-by-card","46":"pages/refill/transfer","47":"pages/roaming/index","48":"pages/search/index","49":"pages/tplus/about-us"}[chunkId]||chunkId) + ".js");
+/******/ 			var chunk = require("./" + ({"1":"components/cards-activity","2":"components/cards-card-menu","3":"components/cards-job","4":"components/cards-news-card","5":"components/cards-package","6":"components/chat-button-chat","7":"components/data-empty","8":"components/io-socket-status","9":"components/loading","10":"components/main-carousel","11":"components/popup-o-t-p","12":"components/popup-social-sharing","13":"components/s-i-m-simcard","14":"components/sections-normal-section","15":"components/sections-package-section","16":"components/sections-simple-table","17":"components/tab","18":"pages/FindJobs/_apply","19":"pages/FindJobs/index","20":"pages/activity/_activity","21":"pages/activity/index","22":"pages/call-abroad/index","23":"pages/help/index","24":"pages/index","25":"pages/index/index","26":"pages/index/postpaid","27":"pages/index/simnet","28":"pages/login-form/forgetpassword","29":"pages/login-form/login","30":"pages/login-form/register","31":"pages/login-form/resetpassword","32":"pages/new-number/buy-sim","33":"pages/new-number/sim","34":"pages/new-number/sim/excusive","35":"pages/new-number/sim/index","36":"pages/news/_newsID","37":"pages/news/index","38":"pages/packages/_slug","39":"pages/packages/index","40":"pages/packages/index/index","41":"pages/packages/index/postpaid","42":"pages/packages/index/simnet","43":"pages/refill","44":"pages/refill/index","45":"pages/refill/refill-by-card","46":"pages/refill/transfer","47":"pages/roaming/index","48":"pages/roaming/roaming-in-laos","49":"pages/search/index","50":"pages/tplus/about-us"}[chunkId]||chunkId) + ".js");
 /******/ 			var moreModules = chunk.modules, chunkIds = chunk.ids;
 /******/ 			for(var moduleId in moreModules) {
 /******/ 				modules[moduleId] = moreModules[moduleId];
@@ -14774,44 +14774,6 @@ const Intersect = {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* unused harmony export Resize */
-function inserted(el, binding) {
-  const callback = binding.value;
-  const options = binding.options || {
-    passive: true
-  };
-  window.addEventListener('resize', callback, options);
-  el._onResize = {
-    callback,
-    options
-  };
-
-  if (!binding.modifiers || !binding.modifiers.quiet) {
-    callback();
-  }
-}
-
-function unbind(el) {
-  if (!el._onResize) return;
-  const {
-    callback,
-    options
-  } = el._onResize;
-  window.removeEventListener('resize', callback, options);
-  delete el._onResize;
-}
-
-const Resize = {
-  inserted,
-  unbind
-};
-/* harmony default export */ __webpack_exports__["a"] = (Resize);
-
-/***/ }),
-/* 70 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
 
 // EXPORTS
 __webpack_require__.d(__webpack_exports__, "c", function() { return /* binding */ VFabTransition; });
@@ -15080,6 +15042,44 @@ const VExpandXTransition = createJavascriptTransition('expand-x-transition', exp
     VExpandXTransition
   }
 });
+
+/***/ }),
+/* 70 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* unused harmony export Resize */
+function inserted(el, binding) {
+  const callback = binding.value;
+  const options = binding.options || {
+    passive: true
+  };
+  window.addEventListener('resize', callback, options);
+  el._onResize = {
+    callback,
+    options
+  };
+
+  if (!binding.modifiers || !binding.modifiers.quiet) {
+    callback();
+  }
+}
+
+function unbind(el) {
+  if (!el._onResize) return;
+  const {
+    callback,
+    options
+  } = el._onResize;
+  window.removeEventListener('resize', callback, options);
+  delete el._onResize;
+}
+
+const Resize = {
+  inserted,
+  unbind
+};
+/* harmony default export */ __webpack_exports__["a"] = (Resize);
 
 /***/ }),
 /* 71 */
@@ -19172,7 +19172,7 @@ const VIcon = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"
 /* harmony import */ var _mixins_toggleable__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(12);
 /* harmony import */ var _mixins_registrable__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(44);
 /* harmony import */ var _directives_ripple__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(43);
-/* harmony import */ var _transitions__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(70);
+/* harmony import */ var _transitions__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(69);
 /* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(2);
 /* harmony import */ var _util_helpers__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(0);
 // Styles
@@ -20578,10 +20578,10 @@ const baseMixins = Object(mixins["a" /* default */])(VToolbar_VToolbar, scrollab
 var VAvatar = __webpack_require__(113);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(430);
+var VBtn = __webpack_require__(434);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VDivider/VDivider.js
-var VDivider = __webpack_require__(432);
+var VDivider = __webpack_require__(431);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VIcon/VIcon.js
 var VIcon = __webpack_require__(114);
@@ -20629,7 +20629,7 @@ var themeable = __webpack_require__(6);
 var click_outside = __webpack_require__(48);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/resize/index.js
-var resize = __webpack_require__(69);
+var resize = __webpack_require__(70);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/touch/index.js
 var touch = __webpack_require__(130);
@@ -21046,7 +21046,7 @@ var _grid = __webpack_require__(348);
 
 /* harmony default export */ var VSpacer = (Object(helpers["h" /* createSimpleFunctional */])('spacer', 'div', 'v-spacer'));
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSubheader/VSubheader.js
-var VSubheader = __webpack_require__(433);
+var VSubheader = __webpack_require__(432);
 
 // CONCATENATED MODULE: ./components/Navbar.vue
 
@@ -21486,7 +21486,7 @@ var installComponents_default = /*#__PURE__*/__webpack_require__.n(installCompon
 var VAvatar = __webpack_require__(113);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(430);
+var VBtn = __webpack_require__(434);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VCol.js
 var VCol = __webpack_require__(443);
@@ -38436,7 +38436,7 @@ var installComponents = __webpack_require__(9);
 var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(430);
+var VBtn = __webpack_require__(434);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VDialog/VDialog.js
 var VDialog = __webpack_require__(445);
@@ -38519,10 +38519,10 @@ var installComponents_default = /*#__PURE__*/__webpack_require__.n(installCompon
 var VAvatar = __webpack_require__(113);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(430);
+var VBtn = __webpack_require__(434);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/transitions/index.js + 2 modules
-var transitions = __webpack_require__(70);
+var transitions = __webpack_require__(69);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VForm/VForm.js
 var VForm = __webpack_require__(446);
@@ -49127,13 +49127,13 @@ module.exports = JSON.parse("{\"version\":\"2021e\",\"zones\":[\"Africa/Abidjan|
 /* 423 */
 /***/ (function(module) {
 
-module.exports = JSON.parse("{\"Home\":{\"home\":\"Home\",\"contact\":\"Contact us\",\"about\":\"About us\"},\"Menubar\":{\"nav-menu\":{\"sign in\":\"SIGN IN\",\"translate\":\"Translate\",\"new-activity\":\"News\",\"bussiness\":\"About us\"},\"Packages\":[{\"header\":\"Packages\",\"subheader\":[{\"text\":\"Prepaid Package\",\"mymenu\":[{\"menu\":\"Recommended packages\",\"to\":\"packages-index\"}]},{\"text\":\"Postpaid Package\",\"mymenu\":[{\"menu\":\"Recommended packages\",\"to\":\"packages-index-postpaid\"}]},{\"text\":\"Sim Net Package\",\"mymenu\":[{\"menu\":\"Sim net packages\",\"to\":\"packages-index-simnet\"}]}]},{\"header\":\"Products\",\"subheader\":[{\"text\":\"Hardware\",\"mymenu\":[{\"menu\":\"Phone Number\",\"to\":\"new-number-sim\"},{\"menu\":\"Nice number\",\"to\":\"new-number-sim\"}]},{\"text\":\"TPlus Apps\",\"mymenu\":[{\"menu\":\"Ez-Load\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US\",\"target\":\"_blank\"},{\"menu\":\"MY TPLUS\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US\",\"target\":\"_blank\"}]}]},{\"header\":\"Services\",\"subheader\":[{\"text\":\"Services\",\"mymenu\":[{\"menu\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"menu\":\"Prepaid Phone number\",\"to\":\"new-number-sim\"},{\"menu\":\"Balance Transfer\",\"to\":\"refill-transfer\"}]},{\"text\":\"Add-On Services\",\"mymenu\":[{\"menu\":\"International Service\",\"to\":\"call-abroad\"},{\"menu\":\"Play Games\",\"href\":\"https://www.codashop.com/lo-la/\",\"target\":\"_blank\"}]}]}]},\"MainMenu\":[{\"text\":\"Refill balance\",\"icon\":\"fas fa-phone-alt\",\"to\":\"refill-refill-by-card\"},{\"text\":\"SIM\",\"icon\":\"fas fa-sim-card\",\"to\":\"new-number-sim\"},{\"text\":\"Packages\",\"icon\":\"fas fa-gift\",\"to\":\"packages-index\"},{\"text\":\"Play Games\",\"icon\":\"fas fa-gamepad-alt\",\"href\":\"https://www.codashop.com/lo-la/\"},{\"text\":\"Promotion\",\"icon\":\"far fa-calendar-star\",\"to\":\"activity\"}],\"AboutMe\":{\"title\":\"About me\",\"mymenu\":[{\"icon\":\"fas fa-info-circle\",\"text\":\"Help\",\"to\":\"help\"}],\"logout\":\"Logout\"},\"Packages\":{\"category\":\"Package Categories\",\"Tab\":[{\"text\":\"Prepaid Packages\",\"to\":\"index\"},{\"text\":\"Postpaid Packages\",\"to\":\"index-postpaid\"},{\"text\":\"Sim Net Packages\",\"to\":\"index-simnet\"}],\"all-packages\":{\"tab\":[{\"text\":\"Prepaid Packages\",\"to\":\"packages-index\"},{\"text\":\"Postpaid Packages\",\"to\":\"packages-index-postpaid\"},{\"text\":\"Sim Net Packages\",\"to\":\"packages-index-simnet\"}],\"table\":{\"search\":\"Search...\",\"headers\":[{\"text\":\"No\",\"value\":\"No\",\"sortable\":false},{\"text\":\"Package Name\",\"value\":\"title\",\"sortable\":true},{\"text\":\"Date of Use\",\"value\":\"day\",\"sortable\":true},{\"text\":\"Price (LAK)\",\"value\":\"price\",\"sortable\":true},{\"text\":\"Register Package\",\"value\":\"register\",\"sortable\":false}]}}},\"Login\":{\"title\":\"Welcome to TPLUS\",\"phone\":\"Phone Number\",\"password\":\"Password\",\"button\":\"Login\",\"forgetPass\":\"Forgot Password\",\"registerhere\":\"Register here\",\"require\":\"Enter your registered phone number.\",\"note\":\"* Note: You will receive an OTP verification code via SMS.\",\"cancel\":\"Cancel\",\"submit\":\"Submit\",\"reset\":\"Reset your New Password\",\"otp\":\"OTP Code\"},\"Register\":{\"title\":\"Register\",\"name\":\"Name\",\"surname\":\"Surname\",\"password\":\"Password\",\"button\":\"Register\",\"back\":\"Back\"},\"Refill\":{\"tab\":[{\"text\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Transfer balance\",\"to\":\"refill-transfer\"}],\"content\":{\"title\":\"Fill Amount\",\"enterAmount\":\"Enter Number\",\"amount\":\"Enter amount\",\"codeNumber\":\"Enter your number code\",\"policy\":\"I accept the terms and conditions.\",\"button\":\"Submit\",\"history\":\"History of fill\",\"transferAmount\":\"Enter Amount\",\"phoneend\":\"Phone number end\",\"transfer\":\"Transfer\"}},\"Footer\":{\"slogan\":\"Teen People Like Us\",\"download\":\"Download apps\",\"tpus-queue\":\"TPlus Queue Download\",\"policy\":\"Privacy Policy\",\"contact\":\"Contact us\",\"footerMenu\":[{\"title\":\"Services\",\"menu\":[{\"text\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Packages\",\"to\":\"packages-index\"},{\"text\":\"New Number\",\"to\":\"new-number-sim\"},{\"text\":\"International Service\",\"to\":\"call-abroad\"}]},{\"title\":\"About us\",\"menu\":[{\"text\":\"History\",\"to\":\"tplus-about-us\"},{\"text\":\"Product\",\"to\":\"new-number-sim\"}]}]},\"Validator\":{\"require\":\"Please enter information\",\"email\":\"Email must be valid\",\"password\":\"Password must contain at least lowercase letter, one number, a special character and one uppercase letter\",\"allowPolicy\":\"You must agree to continue\",\"maxLength\":\"Password must be at least 8 characters long.\"},\"Notific\":{\"422\":\"Data is invalid. please check again\",\"500\":\"An error occurred. Please try again\",\"success\":\"Completed\",\"warning\":\"Please check again\",\"error\":\"Not completed\",\"logged\":\"You have successfully logged in\",\"logout\":\"You have successfully logged out\",\"preorderSucc\":\"Booking completed\",\"preorderErr\":\"Booking not completed\",\"Otperror\":\"Your phone number is blocked!!\",\"already\":\"Sorry...Your phone number is already\",\"loggin\":{\"401\":\"Phone or Password is is not correct\",\"404\":\"User not found please register account\",\"422\":\"Your phone number is invalid. please check again\"},\"packageRegis\":{\"200\":\"You have successfully registered the package.\",\"400\":\"Sorry...Your balance is not enough. Please try again\",\"401\":\"Data package not found\",\"408\":\"Sorry...Something went wrong with package register\",\"422\":\"Your phone number is invalid. please check again\"},\"refill\":{\"200\":\"You have successfully refill balance\",\"422\":\"Data is invalid. please check again\"},\"transfer\":{\"200\":\"You have successfully transfer balance\"}},\"More\":{\"more\":\"Show all\"},\"Main\":{\"package\":{\"title\":\"Recommended Packages\"},\"simcard\":{\"title\":\"SIM Card \"},\"activity\":{\"title\":\"Activities for you\"},\"promotion\":\"Promotion exculsive\"},\"CallAbroad\":{\"title\":\"Call to National service\",\"National\":\"Select Conntry\",\"dataNation\":{\"country\":\"Country name\",\"countryCode\":\"Country Code\",\"Callprice\":\"Price per minute\",\"zone\":\"Zone number\"},\"howto\":\"How to call to National country easy\"},\"Subscribe\":{\"back\":\"Back\",\"content\":{\"name\":\"Package Name\",\"register\":\"Package Code\",\"capacity\":\"Data\",\"date\":\"Date\",\"price\":\"Package Price\",\"onlineRegister\":\"Register package online\",\"note\":\"*Note: You will receive a confirmation SMS once the package is completed.\",\"button\":\"Register\"}},\"Search\":{\"search\":\"Search...\"},\"News\":{\"title\":\"News for you\",\"Postdate\":\"Post date\"},\"SimCard\":{\"title\":\"Search new number\",\"enterNumber\":\"specify the desired numbers\",\"type\":\"Type Of number\",\"reset\":\"Reset\",\"simAll\":\"All SIM Cards\",\"simCard\":\"Phone Number\",\"buySIM\":{\"title\":\"Enter information to booking a SIM card.\",\"number\":\"Your Booking number\",\"name\":\"Your name\",\"submit\":\"Submit\",\"cancel\":\"Cancel\"},\"typeNumber\":[{\"text\":\"General SIM\",\"to\":\"new-number-sim\"},{\"text\":\"Nice SIM\",\"to\":\"new-number-sim-excusive\"}]},\"Apply\":{\"title\":\"Job application form\",\"form\":{\"name\":\"Name\",\"surname\":\"Last name\",\"phone\":\"Tel\",\"email\":\"Email\",\"position\":\"Position\",\"file\":\"Upload files (Resume/CV)\",\"cancel\":\"Cancel\",\"apply\":\"Apply\"}},\"Help\":{\"title\":\"TPLUS  Welcome to help you\",\"subtitle\":\"Contacts and Problems\",\"contact\":{\"callcenter\":\"Contact Center call 123 for 24 hours\",\"button\":\"Call now\",\"social\":\"Can you contact to TPLUS to Social Media\",\"chatTitle\":\"Inquire about TPLUS online\",\"onlineChat\":\"can ask questions with chat by TPlus team for 24 hours a day\",\"chatbutton\":\"Chat now\",\"faq\":\"Find questions by yourself (FAQ)\",\"locationTitle\":\"TPLUS Address (Head office)\",\"location\":\"Saysettha Rd, Nongbone, Saysettha, Vientiane, Laos\"},\"contactForm\":{\"title\":\"More Infomation contact\",\"name\":\"Name\",\"email\":\"Email\",\"topping\":\"Title\",\"description\":\"Description\",\"button\":\"Submit\"}},\"Activity\":{\"description\":\"Descriptions\",\"endDate\":\"End Date\"},\"About-Us\":{\"title\":\"About Us\",\"subtitle\":\"TPLUS Digital Sole Co, Ltd \",\"background\":{\"title\":\"TPLUS Profiles \",\"subtitle\":\"Background\",\"paragraph1\":\"TPLUS Digital Sole Co, Ltd formerly known as VimpelcomLao Co, Ltd. officially on July, 13, 2019 announced as TPLUS Digital Co, Ltd is one of the world’s largest integrated telecommunications services operators providing voice and data services through a range of traditional and broadband mobile and fixed technologies and TPLUS Digital Co, Ltd 100 % is owned by the Telecommunication Public Company \",\"paragraph2\":\"TPLUS has been developed and remains an important part of VimpelCom’s board Management expansion strategy or a leading international provider of telecommunications completed its acquisition of Millicom Laos Co., Ltd (CELLULAR S.A) at Sweden and The Company started as a contract with the Government of Lao PDR on August 9, 1999. In period of 2002, the company was named Millicom Laos Co., Ltd. We have created a fundamentally constructed base to prepare the capital of financial, which has the integrity of which is to be provided for the purpose of privatization, Equipment for networking, including business plans related to trade and marketing meanwhile, there is a survey of social needs in the Laos PDR about the value of using the phone with the system GSM 900-1.800 MHZ. \",\"paragraph3\":\"In 2002, the Government of Lao PDR had an agreement approving the company to have a contract with Millicom Lao Co., Ltd and The Investment Agreement between the Government of Lao PDR and Millicom Laos Co., Ltd. of Sweden, dated 23 January 2002 at Vientiane Capital 20 years investment plan. 2011, Vimpelcom (Beeline) has businesses in Laos, replacing Millicom Laos Co., Ltd, which includes many services such as: Mobile communication, internet fiber, wireless internet, Postpaid and act… \",\"paragraph4\":\"Beeline, a Russian mark was established in 1992 and headquartered base in Russia. VimpelcomLao Co, Ltd is one of the world's leading providers of mobile phone communications, basic phone, constant telecommunication and communications technology in Russia., Italy, Ukraine, Kazakhstan, Uzbekistan, Tajikistan, Armenia, Georgia, Kyrgyzstan, Laos, Algeria, Bangladesh and Pakistan. The Global Compact Operation, which covers a total of 782 million people. VimpelcomLao offers network services under the name as: Beeline\",\"paragraph5\":\"March 31, 2012, VimpelcomLao has a total of 205 million registered mobile phone in worldwide. In addition, VimpelcomLao conducts stock trading on the New York Stock Exchange under the sign VIP...\",\"paragraph6\":\"On October 27, 2017, the Government of the Lao PDR acquired 100% of all shares holder in VimpelcomLao Co., Ltd. Later, all shares were transferred to the Lao Telecommunication Public Company on 16 January 2019 and changed the company name from VimpelComLao to be TPLUS Digital Co., Ltd then changed to be TPLUS Digital Sole Co., Ltd on 10 September 2020 nowadays.\"},\"sumerize\":{\"title\":\"Briefing information of TPLUS Digital Sole Co., Limited \",\"section1\":{\"title\":\"Company name \",\"name\":\"Name: TPLUS Digital Sole Co., Ltd \"},\"section2\":{\"title\":\"Location\",\"road\":\"Head office: 23 Singha Rd, Village: Nongbone, District: Saysettha \",\"tel\":\"Tel: +856(0)20 7780 0700 \",\"post-box\":\"P.O Box 4693, Vientiane Capital, LAOS PDR \"},\"section3\":{\"title\":\"Business Model \",\"p1\":\"A limited company, and Lao Telecommunication \",\"p2\":\"Public Company holding share of 100% \"},\"section4\":{\"title\":\"Actual staffs \",\"lao-employee\":\"Permanent: 172 Persons\",\"contract-employee\":\"Service Provider: 92 Persons \",\"all\":\"Total: 264 Persons \"}},\"goal\":{\"title\":\"Purpose of establishing Company \",\"point1\":\"1) To support the economic and social development of the state, the economy of the country will gradually improve by step. \",\"point2\":\"2) To support to meet the demands of the domestic market, the increasing number of telecom and has become increasingly competitive. \",\"point3\":\"3) To facilitate communication in all groups of people. \",\"point4\":\"4) To expansion the network of TPLUS Digital Sole Companies Limited \",\"point5\":\"5) To be created the job, provides a stable career for people and earn money for better life. \"},\"bussiness-structure\":{\"title\":\"Organizational structure\"},\"mission\":{\"title\":\"Tasks and responsibilities of each department \",\"paragraph\":\"TPLUS Digital Sole Company Limited is the big Company and accepted in Telecommunications therefore, the task of duty must clearly distinguish tasks and responsibilities to allocate the function of the task properly based on the capacity of the personnel, then work according to the knowledge that has been learned. It also makes the company work within system and without any problems, each department has its role, but it has been linked to all sections.\"}},\"Social-Sharing\":{\"quote\":\"TPlus Teen People Like Us\"},\"OTP\":{\"title\":\"The code will be sent via SMS via phone number.\",\"confirm\":\"Confirm\"}}");
+module.exports = JSON.parse("{\"Home\":{\"home\":\"Home\",\"contact\":\"Contact us\",\"about\":\"About us\"},\"Menubar\":{\"nav-menu\":{\"sign in\":\"SIGN IN\",\"translate\":\"Translate\",\"new-activity\":\"News\",\"bussiness\":\"About us\"},\"Packages\":[{\"header\":\"Packages\",\"subheader\":[{\"text\":\"Prepaid Package\",\"mymenu\":[{\"menu\":\"Recommended packages\",\"to\":\"packages-index\"}]},{\"text\":\"Postpaid Package\",\"mymenu\":[{\"menu\":\"Recommended packages\",\"to\":\"packages-index-postpaid\"}]},{\"text\":\"Sim Net Package\",\"mymenu\":[{\"menu\":\"Sim net packages\",\"to\":\"packages-index-simnet\"}]}]},{\"header\":\"Products\",\"subheader\":[{\"text\":\"Hardware\",\"mymenu\":[{\"menu\":\"Phone Number\",\"to\":\"new-number-sim\"},{\"menu\":\"Nice number\",\"to\":\"new-number-sim\"}]},{\"text\":\"TPlus Apps\",\"mymenu\":[{\"menu\":\"Ez-Load\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US\",\"target\":\"_blank\"},{\"menu\":\"MY TPLUS\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US\",\"target\":\"_blank\"}]}]},{\"header\":\"Services\",\"subheader\":[{\"text\":\"Services\",\"mymenu\":[{\"menu\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"menu\":\"Prepaid Phone number\",\"to\":\"new-number-sim\"},{\"menu\":\"Balance Transfer\",\"to\":\"refill-transfer\"}]},{\"text\":\"Add-On Services\",\"mymenu\":[{\"menu\":\"International Service\",\"to\":\"call-abroad\"},{\"menu\":\"Roaming international Service\",\"to\":\"roaming\"},{\"menu\":\"Roaming in laos Service\",\"to\":\"roaming-roaming-in-laos\"},{\"menu\":\"Play Games\",\"href\":\"https://www.codashop.com/lo-la/\",\"target\":\"_blank\"}]}]}]},\"MainMenu\":[{\"text\":\"Refill balance\",\"icon\":\"fas fa-phone-alt\",\"to\":\"refill-refill-by-card\"},{\"text\":\"SIM\",\"icon\":\"fas fa-sim-card\",\"to\":\"new-number-sim\"},{\"text\":\"Packages\",\"icon\":\"fas fa-gift\",\"to\":\"packages-index\"},{\"text\":\"Play Games\",\"icon\":\"fas fa-gamepad-alt\",\"href\":\"https://www.codashop.com/lo-la/\"},{\"text\":\"Promotion\",\"icon\":\"far fa-calendar-star\",\"to\":\"activity\"}],\"AboutMe\":{\"title\":\"About me\",\"mymenu\":[{\"icon\":\"fas fa-info-circle\",\"text\":\"Help\",\"to\":\"help\"}],\"logout\":\"Logout\"},\"Packages\":{\"category\":\"Package Categories\",\"Tab\":[{\"text\":\"Prepaid Packages\",\"to\":\"index\"},{\"text\":\"Postpaid Packages\",\"to\":\"index-postpaid\"},{\"text\":\"Sim Net Packages\",\"to\":\"index-simnet\"}],\"all-packages\":{\"tab\":[{\"text\":\"Prepaid Packages\",\"to\":\"packages-index\"},{\"text\":\"Postpaid Packages\",\"to\":\"packages-index-postpaid\"},{\"text\":\"Sim Net Packages\",\"to\":\"packages-index-simnet\"}],\"table\":{\"search\":\"Search...\",\"headers\":[{\"text\":\"No\",\"value\":\"No\",\"sortable\":false},{\"text\":\"Package Name\",\"value\":\"title\",\"sortable\":true},{\"text\":\"Date of Use\",\"value\":\"day\",\"sortable\":true},{\"text\":\"Price (LAK)\",\"value\":\"price\",\"sortable\":true},{\"text\":\"Register Package\",\"value\":\"register\",\"sortable\":false}]}}},\"Login\":{\"title\":\"Welcome to TPLUS\",\"phone\":\"Phone Number\",\"password\":\"Password\",\"button\":\"Login\",\"forgetPass\":\"Forgot Password\",\"registerhere\":\"Register here\",\"require\":\"Enter your registered phone number.\",\"note\":\"* Note: You will receive an OTP verification code via SMS.\",\"cancel\":\"Cancel\",\"submit\":\"Submit\",\"reset\":\"Reset your New Password\",\"otp\":\"OTP Code\"},\"Register\":{\"title\":\"Register\",\"name\":\"Name\",\"surname\":\"Surname\",\"password\":\"Password\",\"button\":\"Register\",\"back\":\"Back\"},\"Refill\":{\"tab\":[{\"text\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Transfer balance\",\"to\":\"refill-transfer\"}],\"content\":{\"title\":\"Fill Amount\",\"enterAmount\":\"Enter Number\",\"amount\":\"Enter amount\",\"codeNumber\":\"Enter your number code\",\"policy\":\"I accept the terms and conditions.\",\"button\":\"Submit\",\"history\":\"History of fill\",\"transferAmount\":\"Enter Amount\",\"phoneend\":\"Phone number end\",\"transfer\":\"Transfer\"}},\"Footer\":{\"slogan\":\"Teen People Like Us\",\"download\":\"Download apps\",\"tpus-queue\":\"TPLUS Queue Download\",\"policy\":\"Privacy Policy\",\"contact\":\"Contact us\",\"footerMenu\":[{\"title\":\"Services\",\"menu\":[{\"text\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Packages\",\"to\":\"packages-index\"},{\"text\":\"New Number\",\"to\":\"new-number-sim\"},{\"text\":\"International Service\",\"to\":\"call-abroad\"}]},{\"title\":\"About us\",\"menu\":[{\"text\":\"History\",\"to\":\"tplus-about-us\"},{\"text\":\"Product\",\"to\":\"new-number-sim\"}]}]},\"Validator\":{\"require\":\"Please enter information\",\"email\":\"Email must be valid\",\"password\":\"Password must contain at least lowercase letter, one number, a special character and one uppercase letter\",\"allowPolicy\":\"You must agree to continue\",\"maxLength\":\"Password must be at least 8 characters long.\"},\"Notific\":{\"422\":\"Data is invalid. please check again\",\"500\":\"An error occurred. Please try again\",\"success\":\"Completed\",\"warning\":\"Please check again\",\"error\":\"Not completed\",\"logged\":\"You have successfully logged in\",\"logout\":\"You have successfully logged out\",\"preorderSucc\":\"Booking completed\",\"preorderErr\":\"Booking not completed\",\"Otperror\":\"Your phone number is blocked!!\",\"already\":\"Sorry...Your phone number is already\",\"loggin\":{\"401\":\"Phone or Password is is not correct\",\"404\":\"User not found please register account\",\"422\":\"Your phone number is invalid. please check again\"},\"packageRegis\":{\"200\":\"You have successfully registered the package.\",\"400\":\"Sorry...Your balance is not enough. Please try again\",\"401\":\"Data package not found\",\"408\":\"Sorry...Something went wrong with package register\",\"422\":\"Your phone number is invalid. please check again\"},\"refill\":{\"200\":\"You have successfully refill balance\",\"422\":\"Data is invalid. please check again\"},\"transfer\":{\"200\":\"You have successfully transfer balance\"}},\"More\":{\"more\":\"Show all\"},\"Main\":{\"package\":{\"title\":\"Recommended Packages\"},\"simcard\":{\"title\":\"SIM Card \"},\"activity\":{\"title\":\"Activities for you\"},\"promotion\":\"Promotion exculsive\"},\"CallAbroad\":{\"title\":\"Call to National service\",\"National\":\"Select Conntry\",\"dataNation\":{\"country\":\"Country name\",\"countryCode\":\"Country Code\",\"Callprice\":\"Price per minute\",\"zone\":\"Zone number\"},\"howto\":\"How to call to National country easy\"},\"Subscribe\":{\"back\":\"Back\",\"content\":{\"name\":\"Package Name\",\"register\":\"Package Code\",\"capacity\":\"Data\",\"date\":\"Date\",\"price\":\"Package Price\",\"onlineRegister\":\"Register package online\",\"note\":\"*Note: You will receive a confirmation SMS once the package is completed.\",\"button\":\"Register\"}},\"Search\":{\"search\":\"Search...\"},\"News\":{\"title\":\"News for you\",\"Postdate\":\"Post date\"},\"SimCard\":{\"title\":\"Search new number\",\"enterNumber\":\"specify the desired numbers\",\"type\":\"Type Of number\",\"reset\":\"Reset\",\"simAll\":\"All SIM Cards\",\"simCard\":\"Phone Number\",\"buySIM\":{\"title\":\"Enter information to booking a SIM card.\",\"number\":\"Your Booking number\",\"name\":\"Your name\",\"submit\":\"Submit\",\"cancel\":\"Cancel\"},\"typeNumber\":[{\"text\":\"General SIM\",\"to\":\"new-number-sim\"},{\"text\":\"Nice SIM\",\"to\":\"new-number-sim-excusive\"}]},\"Apply\":{\"title\":\"Job application form\",\"form\":{\"name\":\"Name\",\"surname\":\"Last name\",\"phone\":\"Tel\",\"email\":\"Email\",\"position\":\"Position\",\"file\":\"Upload files (Resume/CV)\",\"cancel\":\"Cancel\",\"apply\":\"Apply\"}},\"Help\":{\"title\":\"TPLUS  Welcome to help you\",\"subtitle\":\"Contacts and Problems\",\"contact\":{\"callcenter\":\"Contact Center call 123 for 24 hours\",\"button\":\"Call now\",\"social\":\"Can you contact to TPLUS to Social Media\",\"chatTitle\":\"Inquire about TPLUS online\",\"onlineChat\":\"can ask questions with chat by TPlus team for 24 hours a day\",\"chatbutton\":\"Chat now\",\"faq\":\"Find questions by yourself (FAQ)\",\"locationTitle\":\"TPLUS Address (Head office)\",\"location\":\"Saysettha Rd, Nongbone, Saysettha, Vientiane, Laos\"},\"contactForm\":{\"title\":\"More Infomation contact\",\"name\":\"Name\",\"email\":\"Email\",\"topping\":\"Title\",\"description\":\"Description\",\"button\":\"Submit\"}},\"Activity\":{\"description\":\"Descriptions\",\"endDate\":\"End Date\"},\"About-Us\":{\"title\":\"About Us\",\"subtitle\":\"TPLUS Digital Sole Co, Ltd \",\"background\":{\"title\":\"TPLUS Profiles \",\"subtitle\":\"Background\",\"paragraph1\":\"TPLUS Digital Sole Co, Ltd formerly known as VimpelcomLao Co, Ltd. officially on July, 13, 2019 announced as TPLUS Digital Co, Ltd is one of the world’s largest integrated telecommunications services operators providing voice and data services through a range of traditional and broadband mobile and fixed technologies and TPLUS Digital Co, Ltd 100 % is owned by the Telecommunication Public Company \",\"paragraph2\":\"TPLUS has been developed and remains an important part of VimpelCom’s board Management expansion strategy or a leading international provider of telecommunications completed its acquisition of Millicom Laos Co., Ltd (CELLULAR S.A) at Sweden and The Company started as a contract with the Government of Lao PDR on August 9, 1999. In period of 2002, the company was named Millicom Laos Co., Ltd. We have created a fundamentally constructed base to prepare the capital of financial, which has the integrity of which is to be provided for the purpose of privatization, Equipment for networking, including business plans related to trade and marketing meanwhile, there is a survey of social needs in the Laos PDR about the value of using the phone with the system GSM 900-1.800 MHZ. \",\"paragraph3\":\"In 2002, the Government of Lao PDR had an agreement approving the company to have a contract with Millicom Lao Co., Ltd and The Investment Agreement between the Government of Lao PDR and Millicom Laos Co., Ltd. of Sweden, dated 23 January 2002 at Vientiane Capital 20 years investment plan. 2011, Vimpelcom (Beeline) has businesses in Laos, replacing Millicom Laos Co., Ltd, which includes many services such as: Mobile communication, internet fiber, wireless internet, Postpaid and act… \",\"paragraph4\":\"Beeline, a Russian mark was established in 1992 and headquartered base in Russia. VimpelcomLao Co, Ltd is one of the world's leading providers of mobile phone communications, basic phone, constant telecommunication and communications technology in Russia., Italy, Ukraine, Kazakhstan, Uzbekistan, Tajikistan, Armenia, Georgia, Kyrgyzstan, Laos, Algeria, Bangladesh and Pakistan. The Global Compact Operation, which covers a total of 782 million people. VimpelcomLao offers network services under the name as: Beeline\",\"paragraph5\":\"March 31, 2012, VimpelcomLao has a total of 205 million registered mobile phone in worldwide. In addition, VimpelcomLao conducts stock trading on the New York Stock Exchange under the sign VIP...\",\"paragraph6\":\"On October 27, 2017, the Government of the Lao PDR acquired 100% of all shares holder in VimpelcomLao Co., Ltd. Later, all shares were transferred to the Lao Telecommunication Public Company on 16 January 2019 and changed the company name from VimpelComLao to be TPLUS Digital Co., Ltd then changed to be TPLUS Digital Sole Co., Ltd on 10 September 2020 nowadays.\"},\"sumerize\":{\"title\":\"Briefing information of TPLUS Digital Sole Co., Limited \",\"section1\":{\"title\":\"Company name \",\"name\":\"Name: TPLUS Digital Sole Co., Ltd \"},\"section2\":{\"title\":\"Location\",\"road\":\"Head office: 23 Singha Rd, Village: Nongbone, District: Saysettha \",\"tel\":\"Tel: +856(0)20 7780 0700 \",\"post-box\":\"P.O Box 4693, Vientiane Capital, LAOS PDR \"},\"section3\":{\"title\":\"Business Model \",\"p1\":\"A limited company, and Lao Telecommunication \",\"p2\":\"Public Company holding share of 100% \"},\"section4\":{\"title\":\"Actual staffs \",\"lao-employee\":\"Permanent: 172 Persons\",\"contract-employee\":\"Service Provider: 92 Persons \",\"all\":\"Total: 264 Persons \"}},\"goal\":{\"title\":\"Purpose of establishing Company \",\"point1\":\"1) To support the economic and social development of the state, the economy of the country will gradually improve by step. \",\"point2\":\"2) To support to meet the demands of the domestic market, the increasing number of telecom and has become increasingly competitive. \",\"point3\":\"3) To facilitate communication in all groups of people. \",\"point4\":\"4) To expansion the network of TPLUS Digital Sole Companies Limited \",\"point5\":\"5) To be created the job, provides a stable career for people and earn money for better life. \"},\"bussiness-structure\":{\"title\":\"Organizational structure\"},\"mission\":{\"title\":\"Tasks and responsibilities of each department \",\"paragraph\":\"TPLUS Digital Sole Company Limited is the big Company and accepted in Telecommunications therefore, the task of duty must clearly distinguish tasks and responsibilities to allocate the function of the task properly based on the capacity of the personnel, then work according to the knowledge that has been learned. It also makes the company work within system and without any problems, each department has its role, but it has been linked to all sections.\"}},\"Social-Sharing\":{\"quote\":\"TPlus Teen People Like Us\"},\"OTP\":{\"title\":\"The code will be sent via SMS via phone number.\",\"confirm\":\"Confirm\"},\"Roaming\":{\"typeOfsim\":[\"Postpaid SIM\",\"Prepaid SIM\"],\"header\":\"International roaming service\",\"service\":\"check service of fee\",\"country\":\"Select Country\",\"type\":\"Select type of SIM\",\"title\":\"Package for TPlus customers\",\"select_network\":\"Select Network\",\"select_net_code\":\"Select Network Code\",\"call\":\"Call\",\"domestic_call\":\"Domestic Call\",\"call_back_laos\":\"Call Back Laos\",\"international_call\":\"International Call\",\"receive_call\":\"Receive Call\",\"more\":\"More\",\"sms\":\"SMS\",\"internet\":\"Internet\"},\"Roaming_inLaos\":{\"header\":\"Roaming in laos Service\",\"service\":\"check service of fee\",\"country\":\"Select Country\",\"type\":\"Select type of SIM\",\"title\":\"Package for TPlus customers\",\"select_network\":\"Select Network\",\"select_net_code\":\"Select Network Code\",\"call\":\"Call\",\"domestic_call\":\"Domestic Call\",\"call_back_laos\":\"Call Back Laos\",\"international_call\":\"International Call\",\"receive_call\":\"Receive Call\",\"more\":\"More\",\"sms\":\"SMS\",\"internet\":\"Internet\",\"call_back_home\":\"Call Back Home\"}}");
 
 /***/ }),
 /* 424 */
 /***/ (function(module) {
 
-module.exports = JSON.parse("{\"Home\":{\"home\":\"ໜ້າຫຼັກ\",\"contact\":\"ຕິດຕໍ່ພວກເຮົາ\",\"about\":\"ກ່ຽວກັບພວກເຮົາ\"},\"Menubar\":{\"nav-menu\":{\"sign in\":\"ເຂົ້າສູ່ລະບົບ\",\"translate\":\"ເລືອກພາສາ\",\"new-activity\":\"ຂ່າວສານ\",\"bussiness\":\"ກ່ຽວກັບອົງກອນ\"},\"Packages\":[{\"header\":\"ແພັກເກັດ\",\"subheader\":[{\"text\":\"ແພັກເກັດເບີຕື່ມເງິນ\",\"mymenu\":[{\"menu\":\"ແພັກເກັດເບີຕື່ມເງິນ\",\"to\":\"packages-index\"}]},{\"text\":\"ແພັກເກັດເບີລາຍເດືອນ\",\"mymenu\":[{\"menu\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"packages-index-postpaid\"}]},{\"text\":\"ແພັກເກັດຊິມເນັດ\",\"mymenu\":[{\"menu\":\"ແພັກເກັດຊິມເນັດ\",\"to\":\"packages-index-simnet\"}]}]},{\"header\":\"ຜະລິດຕະພັນ\",\"subheader\":[{\"text\":\"ອຸປະກອນ\",\"mymenu\":[{\"menu\":\"ເບີທຳມະດາ\",\"to\":\"new-number-sim\"},{\"menu\":\"ເບີງາມ\",\"to\":\"new-number-sim\"}]},{\"text\":\"TPlus Apps\",\"mymenu\":[{\"menu\":\"Ez-Load\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US\",\"target\":\"_blank\"},{\"menu\":\"MY TPLUS\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US\",\"target\":\"_blank\"}]}]},{\"header\":\"ບໍລິການ\",\"subheader\":[{\"text\":\"ບໍລິການ\",\"mymenu\":[{\"menu\":\"ຕື່ມມູນຄ່າໂທ\",\"to\":\"refill-refill-by-card\"},{\"menu\":\"ເປີດເບີໃໝ່\",\"to\":\"new-number-sim\"},{\"menu\":\"ໂອນເງິນ\",\"to\":\"refill-transfer\"}]},{\"text\":\"ບໍລິການເສີມ\",\"mymenu\":[{\"menu\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"to\":\"call-abroad\"},{\"menu\":\"ຕື່ມເກມ\",\"href\":\"https://www.codashop.com/lo-la/\",\"target\":\"_blank\"}]}]}]},\"AboutMe\":{\"title\":\"ກ່ຽວກັບຂ້ອຍ\",\"mymenu\":[{\"icon\":\"fas fa-info-circle\",\"text\":\"ຊ່ວຍເຫຼືອ\",\"to\":\"help\"}],\"logout\":\"ອອກຈາກລະບົບ\"},\"MainMenu\":[{\"text\":\"ຕື່ມມູນຄ່າໂທ\",\"icon\":\"fas fa-phone-alt\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ເບີງາມ\",\"icon\":\"fas fa-sim-card\",\"to\":\"new-number-sim\"},{\"text\":\"ແພັກເກັດ\",\"icon\":\"fas fa-gift\",\"to\":\"packages-index\"},{\"text\":\"ຕື່ມເກມ\",\"icon\":\"fas fa-gamepad-alt\",\"href\":\"https://www.codashop.com/lo-la/\"},{\"text\":\"ໂປຣໂມຊັ້ນ\",\"icon\":\"far fa-calendar-star\",\"to\":\"activity\"}],\"Packages\":{\"category\":\"ໜວດໝູ່ແພັກເກັດ\",\"Tab\":[{\"text\":\"ແພັກເກັດຕື່ມເງິນ\",\"to\":\"index\"},{\"text\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"index-postpaid\"},{\"text\":\"ແພັກເກັດຊິມເນັດ\",\"to\":\"index-simnet\"}],\"all-packages\":{\"tab\":[{\"text\":\"ແພັກເກັດຕື່ມເງິນ\",\"to\":\"packages-index\"},{\"text\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"packages-index-postpaid\"},{\"text\":\"ແພັກເກັດຊິມເນັດ\",\"to\":\"packages-index-simnet\"}],\"table\":{\"search\":\"ຄົ້ນຫາ...\",\"headers\":[{\"text\":\"ລຳດັບ\",\"value\":\"No\",\"sortable\":false},{\"text\":\"ຊື່ແພັກເກັດ\",\"value\":\"title\",\"sortable\":true},{\"text\":\"ອາຍຸໃຊ້ງານ\",\"value\":\"day\",\"sortable\":true},{\"text\":\"ລາຄາ (LAK)\",\"value\":\"price\",\"sortable\":true},{\"text\":\"ນຳໃຊ້ແພັກເກັດ\",\"value\":\"register\",\"sortable\":false}]}}},\"Login\":{\"title\":\"TPLUS ຍິນດີຕ້ອນຮັບ\",\"phone\":\"ເບີໂທລະສັບ\",\"password\":\"ລະຫັດຜ່ານ\",\"button\":\"ເຂົ້າສູ່ລະບົບ\",\"forgetPass\":\"ຂ້ອຍລືມລະຫັດຜ່ານ\",\"registerhere\":\"ລົງທະບຽນທີ່ນີ້\",\"require\":\"ປ້ອນເບີໂທລະສັບຂອງທ່ານທີ່ໃຊ້ລົງທະບຽນ\",\"note\":\"*ໝາຍເຫດ: ທ່ານຈະໄດ້ຮັບລະຫັດ OTP ຢືນຢັນຜ່ານທາງ SMS \",\"cancel\":\"ຍົກເລີກ\",\"submit\":\"ສົ່ງ\",\"reset\":\"ຣີເຊັດລະຫັດຜ່ານໃໝ່\",\"otp\":\"ລະຫັດ OTP\"},\"Register\":{\"title\":\"ລົງທະບຽນ\",\"name\":\"ຊື່\",\"surname\":\"ນາມສະກຸນ\",\"password\":\"ລະຫັດຜ່ານ\",\"button\":\"ລົງທະບຽນ\",\"back\":\"ກັບຄືນ\"},\"Refill\":{\"tab\":[{\"text\":\"ຕື່ມມູນຄ່າໂທ\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ໂອນເງີນ\",\"to\":\"refill-transfer\"}],\"content\":{\"title\":\"ຈຳນວນທີ່ຕ້ອງການຕື່ມ\",\"enterAmount\":\"ລະບຸຈຳນວນ\",\"amount\":\"ປ້ອນຈຳນວນເງີນ\",\"policy\":\"ຂ້ອຍຍອມຮັບ ຂໍ້ຕົກລົງ ແລະ ເງືອນໄຂບໍລິການ\",\"button\":\"ຕື່ມມູນຄ່າໂທ\",\"history\":\"ປະຫວັດການເຕີມເງິນ\",\"codeNumber\":\"ລະຫັດບັດຕື່ມເງີນ\",\"transferAmount\":\"ຈຳນວນທີ່ຕ້ອງການໂອນ\",\"phoneend\":\"ໝາຍເລກໂທລະສັບປາຍທາງ\",\"transfer\":\"ໂອນເງີນ\"}},\"Footer\":{\"slogan\":\"TPLUS ທີ 1 ໃນໃຈໄວລຸ້ນ\",\"download\":\"ດາວໂຫຼດແອບ TPLUS\",\"tpus-queue\":\"ດາວໂຫຼດແອບທີພລັດຄິວ\",\"policy\":\"ນະໂຍບາຍຄວາມເປັນສ່ວນໂຕ\",\"contact\":\"ຕິດຕໍ່ພວກເຮົາ\",\"footerMenu\":[{\"title\":\"ບໍລິການ\",\"menu\":[{\"text\":\"ຕື່ມເງິນ\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ແພັກເກັດ\",\"to\":\"packages-index\"},{\"text\":\"ເປີດເບີໃໝ່\",\"to\":\"new-number-sim\"},{\"text\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"to\":\"call-abroad\"}]},{\"title\":\"ກ່ຽວກັບພວກເຮົາ\",\"menu\":[{\"text\":\"ຄວາມເປັນມາ\",\"to\":\"tplus-about-us\"},{\"text\":\"ຜະລິດຕະພັນ\",\"to\":\"new-number-sim\"}]}]},\"Validator\":{\"require\":\"ກະລຸນາປ້ອນຂໍ້ມູນ\",\"email\":\"ອີເມວຕ້ອງຖືກຕ້ອງ\",\"password\":\"ລະຫັດຜ່ານຕ້ອງມີຕົວພິມນ້ອຍຢ່າງໜ້ອຍໜຶ່ງຕົວເລກ, ຕົວອັກສອນພິເສດ ແລະ ຕົວອັກສອນຕົວພິມໃຫຍ່ໜຶ່ງຕົວ\",\"allowPolicy\":\"ທ່ານຕ້ອງຍອມຮັບຂໍ້ຕົກລົງຈື່ງສາມາດດຳເນີນການຕໍ່\",\"maxLength\":\"ຕ້ອງປ້ອນລະຫັດຜ່ານ 8 ຕົວອັກສອນຂື້ນໄປ\"},\"Notific\":{\"422\":\"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\",\"500\":\"ມີບາງຢ່າງຜິດພາດ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ\",\"success\":\"ສຳເລັດແລ້ວ\",\"warning\":\"ກະລຸນາກວດສອບຄືນໃໝ່\",\"error\":\"ບໍ່ສຳເລັດ\",\"logged\":\"ທ່ານເຂົ້າສູ່ລະບົບສຳເລັດ\",\"logout\":\"ທ່ານອອກຈາກລະບົບສຳເລັດ\",\"preorderSucc\":\"ສັ່ງຈອງສຳແລ້ວ\",\"preorderErr\":\"ສັ່ງຈອງບໍ່ສຳເລັດ\",\"Otperror\":\"ເບີຂອງທ່ານໄດ້ຖືກບລ໊ອກແລ້ວ !!\",\"already\":\"ຂໍອະໄພ...ເບີຂອງທ່ານໄດ້ຖືກລົງທະບຽນແລ້ວ\",\"loggin\":{\"401\":\"ເບີໂທ ຫຼື ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ\",\"404\":\"ບໍ່ພົບຜູ້ໃຊ້ນີ້ ກະລຸນາລົງທະບຽນເພື່ອເຂົ້າສູ່ລະບົບ\",\"422\":\"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"packageRegis\":{\"200\":\"ທ່ານລົງທະບຽນນຳໃຊ້ແພັກເກັດສຳເລັດແລ້ວ\",\"400\":\"ຂໍອະໄພ...ຍອດເງິນຂອງທ່ານບໍ່ພຽງພໍ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ\",\"401\":\"ບໍ່ມີຂໍ້ມູນແພັກເກັດ\",\"408\":\"ຂໍອະໄພ...ມີບາງຢ່າງຜິດພາດກັບການລົງທະບຽນແພັກເກດ\",\"422\":\"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"refill\":{\"200\":\"ທ່ານຕື່ມມູນຄ່າໂທສຳເລັດແລ້ວ\",\"422\":\"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"transfer\":{\"200\":\"ທ່ານໂອນເງິນສຳເລັດແລ້ວ\"}},\"More\":{\"more\":\"ສະແດງທັງໝົດ\"},\"Main\":{\"package\":{\"title\":\"ແພັດເກັດທີ່ໜ້າສົນໃຈ\"},\"simcard\":{\"title\":\"ຊິມກາດສຸດຄຸ້ມ\"},\"activity\":{\"title\":\"ກິດຈະກຳທີ່ໜ້າສົນໃຈ\"},\"promotion\":\"ໂປຣໂມຊັ້ນທີ່ໜ້າສົນໃຈ\"},\"CallAbroad\":{\"title\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"National\":\"ເລືອກປະເທດ\",\"dataNation\":{\"country\":\"ຊື່ປະເທດ\",\"countryCode\":\"ລະຫັດ\",\"Callprice\":\"ລາຄາ/ນາທີ\",\"zone\":\"ເຂດທີ\"},\"howto\":\"ວິທີໂທທາງໄກງ່າຍໆ ຈາກເບີ TPlus ດ້ວຍຕົນເອງ\"},\"Subscribe\":{\"back\":\"ກັບຄືນ\",\"content\":{\"name\":\"ຊື່ແພັກເກັດ\",\"register\":\"ລະຫັດແພັກເກັດ\",\"capacity\":\"ຄວາມຈຸ\",\"date\":\"ອາຍຸການໃຊ້ງານ\",\"price\":\"ລາຄາແພັກເກັດ\",\"onlineRegister\":\"ສະໝັກແພັກເກັດອອນລາຍ\",\"note\":\"*ໝາຍເຫດ: ທ່ານຈະໄດ້ຮັບ SMS ຢືນຢັນເມື່ອສະໝັກແພັກເກັດສຳເລັດ\",\"button\":\"ລົງທະບຽນ\"}},\"Search\":{\"search\":\"ຄົ້ນຫາ...\"},\"News\":{\"title\":\"ຂ່າວສານທີ່ໜ້າສົນໃຈ\",\"Postdate\":\"ໂພສດເມື່ອ\"},\"SimCard\":{\"title\":\"ຄົ້ນຫາເບີງາມ\",\"enterNumber\":\"ລະບຸຕົວເລກທີ່ຕ້ອງການ\",\"type\":\"ລັກສະນະເບີງາມ\",\"reset\":\"ຣີເຊັດ\",\"simAll\":\"ເບີງາມທັງໝົດ\",\"simCard\":\"ເບີໂທລະສັບ\",\"buySIM\":{\"title\":\"ປ້ອນຂໍ້ມູນຂອງທ່ານເພື່ອສັ່ງຈອງ SIM Card\",\"number\":\"ເບີທີ່ທ່ານສັ່ງຈອງ\",\"name\":\"ຊື່ຂອງທ່ານ\",\"submit\":\"ສັ່ງຈອງ\",\"cancel\":\"ຍົກເລີກ\"},\"typeNumber\":[{\"text\":\"ເບີທຳມະດາ\",\"to\":\"new-number-sim\"},{\"text\":\"ເບີງາມ\",\"to\":\"new-number-sim-excusive\"}]},\"Apply\":{\"title\":\"ແບບຟອມສະໝັກວຽກ\",\"form\":{\"name\":\"ຊື່\",\"surname\":\"ນາມສະກຸນ\",\"phone\":\"ເບີໂທລະສັບ\",\"email\":\"ອີເມວ\",\"position\":\"ຕຳແໜ່ງ\",\"file\":\"ອັບໂຫຼດໄຟ໌ (Resume/CV)\",\"cancel\":\"ຍົກເລີກ\",\"apply\":\"ສະໝັກ\"}},\"Help\":{\"title\":\"TPLUS  ຍິນດີຊ່ວຍທ່ານ\",\"subtitle\":\"ຊ່ອງທາງການຕິດຕໍ່ ແລະ ສອບຖາມບັນຫາ\",\"contact\":{\"callcenter\":\"ຕິດຕໍ່ໂທ *123# ແລ້ວໂທອອກ ສາມາດຕິດຕໍ່ສອບຖາມ Call Center ໄດ້ຕະຫຼອດ 24 ຊົ່ວໂມງ\",\"button\":\"ໂທເລີຍຕອນນີ້\",\"social\":\"ສາມາດຕິດຕໍ່ສອບຖາມ ການໃຫ້ບໍລິການຂອງ TPLUS ຜ່ານທາງ Social Media\",\"chatTitle\":\"ສອບຖາມບັນຫາກັບ TPLUS ແບບອອນລາຍ\",\"onlineChat\":\"ສາມາດສອບຖາມບັນຫາດ້ວຍການແຊັດ ກັບທີມງານຂອງພວກເຮົາ ທີ່ພ້ອມໃຫ້ ຄວາມຊ່ວຍເຫຼືອແກ່ລູກຄ້າ ຕະຫຼອດ 24 ຊົ່ວໂມງ\",\"chatbutton\":\"ແຊັດເລີຍຕອນນີ້\",\"faq\":\"ຊ່ອງທາງການຄົ້ນຫາຄຳຕອບດ້ວຍຕົນເອງ (FAQ)\",\"locationTitle\":\"ທີ່ຢູ່ TPLUS (ສຳນັກງານໃຫຍ່)\",\"location\":\"ຖະໜົນໄຊເສດຖາ ບ້ານໜອງບອນ ເມືອງໄຊເສດຖາ ນະຄອນຫຼວງວຽງຈັນເບີໂທ 2074443222\"},\"contactForm\":{\"title\":\"ສອບຖາມຂໍ້ມູນເພີ່ມເຕີມ\",\"name\":\"ຊື່\",\"email\":\"ອີເມວ\",\"topping\":\"ຫົວຂໍ້\",\"description\":\"ລາຍລະອຽດ\",\"button\":\"ສົ່ງ\"}},\"Activity\":{\"description\":\"ລາຍລະອຽດ\",\"endDate\":\"ໝົດເຂດວັນທີ\"},\"About-Us\":{\"title\":\"ກ່ຽວກັບພວກເຮົາ\",\"subtitle\":\"ບໍລິສັດ ທີພລັດ ດິຈິຕອນຈໍາກັດຜູ້ດຽວ\",\"background\":{\"title\":\"ສະພາບທົ່ວໄປຂອງບໍລິສັດ ທີພລັດດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\",\"subtitle\":\"ຄວາມເປັນມາຂອງບໍລິສັດ ທີພລັດ ດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\",\"paragraph1\":\"ບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດເດີມຊື່ວ່າ ບໍລິສັດວິມເປວຄອມລາວ ຈຳກັດໃນວັນທີ13 ກໍລະກົດ 2019 ໄດ້ປະກາດເປັນ ບໍລິສັດທີພລັດ ດີຈີຕອນຈໍາກັດ ຢ່າງເປັນທາງການແລະເປັນໜຶ່ງໃນບໍລິສັດຊັ້ນນຳໃນການໃຫ້ບໍລິການໂທລະຄົມ. ບໍລິສັດທີພລັດດີຈີຕອນແມ່ນບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ ມະຫາຊົນ ຖືຫຸ້ນ 100%\",\"paragraph2\":\"ທີພລັດດີຈີຕອນ ໄດ້ສືບທອດພື້ນຖານໂຄງລ່າງກຽ່ວກັບບັນດາວັດຖຸອົງປະກອບທາງດ້ານເທັກໂນໂລຊີ,ບັນດານັກວິຊາການ, ຄະນະບໍລິຫານງານທັງໝົດມາຈາກບໍລິສັດ ວິມເປວຄອມລາວຈຳກັດ ຫຼືອີກພື້ນຖານໜຶ່ງກໍ່ແມ່ນບໍລິສັດ MILLICOM INTERNATIONAL CELLULAR S.A. ຂອງປະເທດສະວີເດັນເຊິ່ງບໍລິສັດດັ່ງກ່າວໄດ້ເລີ່ມເຊັ່ນສັນຍາກັບລັດຖະບານແຫ່ງ ສປປ ລາວ ໃນວັນທີ 9 ສິງຫາ 1999. ຢູ່ໃນໄລຍະນີ້ຫາປີ 2002 ບໍໍລິສັດແມ່ນມີຊື່ວ່າ ມີລີຄອມລາວຈຳກັດ ແລະ ພວກເຮົາກໍ່ໄດ້ມີຄວາມອົດທົນພະຍາຍາມກໍ່ສ້າງພື້ນຖານໂຄງລ່າງເພື່ອກະກຽມທຶນຮອນປະຖົມປັດໃຈທີ່ເປັນທ່າແຮງໃນການກຽມພ້ອມເພື່ອບຸກເບີກຈິດໃຈ, ອຸປະກອນທີ່ຈະປຸກສ້າງບັນດາເຄືອຄ່າຍພ້ອມທັງບັນດາແຜນການປະຕິບັດງານກຽ່ວກັບວຽກງານດ້ານການຄ້າ ແລະການຕະຫຼາດພ້ອມກັນນີ້ກໍ່ໄດ້ມີການສຶກສາສຳຫຼວດຄົ້ນຄວ້າຫາຄວາມຮຽກຮ້ອງຕ້ອງການຂອງສັງຄົມຢູ່ໃນ ສປປ ລາວ ກ່ຽວກັບຄ່ານິຍົມໃນການນຳໃຊ້ໂທລະສັບທີ່ມີລະບົບ GSM 900-1.800 MHZ.\",\"paragraph3\":\"ມາເຖິງປີ 2002 ລັດຖະບານແຫ່ງ ສປປ ລາວ ໄດ້ມີຂໍ້ຕົກລົງອະນຸມັດໃຫ້ ບໍລິສັດ ມີລີຄອມລາວ ຈຳກັດ ເຊັນສັນຍາແມ່ ແລະ ສັນຍາຮວ່ມມືໃນການລົງທຶນ ລະຫວ່າງລັດຖະບານແຫ່ງ ສ.ປ.ປ ລາວ ແລະ ບໍລິສັດ ມີລີຄອມລາວ ອີນເຕີເນເຊີນນໍ ເຊວລູລາ ເອສເອ ຂອງປະເທດສະວີເດັນ ໃນວັນທີ 23 ມັງກອນ ປີ 2002, ທີ່ນະຄອນຫຼວງວຽງຈັນ ມີກຳນົົດໃນການລົງທຶນໄລຍະເວລາ 20ປີ, ການເຊັ່ນສັນຍາແມ່ນສັນຍາຮ່ວມທຶນກັບລັດຖະບານແຫ່ງ ສ.ປ.ປ ລາວ ແລ້ວມາຮອດປີ2011 ວິມເປວຄອມ (Beeline) ໄດ້ເຂົ້າມາເຮັດທຸລະກິດໃນປະເທດລາວເຊິ່ງເຂົ້າມາແທນທີ່ ບໍລິສັດ ມີລີຄອມ ລາວຈຳກັດ ລວມມີການບໍລິການຫຼາຍຢ່າງເຊັ່ນ: ດ້ານການສື່ສານດ້ວຍໂທລະສັບມືຖື, ອິນເຕີເນັດບ້ານ, ອິນເຕີເນັດໄຮ້ສາຍ, ເບີລາຍເດືອນ ແລະ ອື່ນໆ.\",\"paragraph4\":\"ສຳລັບບີລາຍ (Beeline) ແມ່ນເຄື່ອງໝາຍການຄ້າຂອງປະເທດລັດເຊຍໄດ້ສ້າງຂຶ້ນໃນປີ1992 ແລະມີສໍານັກງານໃຫຍ່ຢູ່ ປະເທດລັດເຊຍ. ວິມເປວຄອມ ແມ່ນໜຶ່ງໃນບໍລິສັດໃຫຍ່ໃນໂລກ ທີ່ໃຫ້ບໍລິການດ້ານການສື່ສານດ້ວຍໂທລະສັບມືຖື, ໂທລະສັບພື້ນຖານແບບດັ່ງເດີມ, ການສື່ສານໂທລະຄົມ ແລະ ເທັກໂນໂລຢີຄົງທີ່ໃນປະເທດລັດເຊຍ, ອີຕາລີ, ຢູເຄນ, ກາຊັກສະຖານ, ອຸເບກລິຖານ, ທາຈິກິດສະຖານ, ອາມາເນຍ, ຈໍເຈຍ, ເຄກິດຖານ, ລາວ, ອານຈີເລຍ, ບັງກະລາເທດ ແລະ ປາກິດສຖານ.ການດຳເນີນງານຂອງວິມເປວຄອມ ຄວບຄຸມທົ່ວໂລກເຊິ່ງກວມເອົາປະຊາກອນທັງໝົດ 782 ລ້ານຄົນ. ວິມເປວຄອມສະໜອງການບໍລິການເຄືອຂ່າຍພາຍໃຕ້ຊື່: Beeline\",\"paragraph5\":\"ໃນວັນທີ່ 31 ມີນາ 2012 ວິມເປວຄອມ ມີຕົວເລກການລົງທະບຽນນໍາໃຊ້ເຄຶອຄ່າຍມືຖືຂອງຕົນລວມກັນທັງໝົດທົ່ວໂລກຈຳນວນ 205 ລ້ານລາຍການ.ນອກຈາກນັ້ນວິມເປວຄອມດຳເນີນການຊື້-ຂາຍຮຸ້ນໃນຕະຫຼາດຫຼັກຊັບນິວຢອກພາຍໃຕ້ສັນຍາລັກ VIP .\",\"paragraph6\":\"ໃນວັນທີ 27 ຕຸລາ 2017 ລັດຖະບານ ສ.ປ.ປ ລາວ ໄດ້ຖຶຫຸ້ນ 100% ຂອງຫຸ້ນທັງໝົດໃນ ບໍລິສັດ ວິມເປວຄອມລາວ ຈໍາກັດ. ຕໍ່ມາ ຫຸ້ນທັງໝົດກໍ່ໄດ້ໂອນກໍາມະສິດໃຫ້ກັບບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ ມະຫາຊົນໃນວັນທີ 16 ມັງກອນ 2019 ແລະ ໄດ້ປ່ຽນຊື່ບໍລິສັດຈາກ ວິມເປວຄອມລາວ ມາເປັນ ທີພຣັດສດີຈີຕອນ ແລະ ປ່ຽນເປັນ ທີພລັດ ດີຈີຕອນ ຈໍາກັດຜູ້ດຽວ ໃນວັນທີ 10 ກັນຍາ 2020\"},\"sumerize\":{\"title\":\"ຂໍ້ມູນສະຫລຸບໂດຍຫຍໍ້ຂອງບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈໍາກັດຜູ້ດຽວ\",\"section1\":{\"title\":\"ຊື່ຂອງບໍລິສັດ\",\"name\":\"ຊື່ບໍລິສັດເປັນພາສາລາວ : ທີພລັດ ດິຈິຕອນ ຈໍາກັດຜູ້ດຽວ\"},\"section2\":{\"title\":\"ທີ່ຕັ້ງຂອງບໍລິສັດ\",\"road\":\"ຖະໜົນ 23 ສິງຫາ, ບ້ານ ໜອງບອນ, ເມືອງ ໄຊເສດຖາ\",\"tel\":\"ເບີໂທລະສັບ : +856(0)20 7780 0700\",\"post-box\":\"ຕູ້ ປ.ນ 4693, ນະຄອນຫຼວງວຽງຈັນ, ສ.ປ.ປລາວ.\"},\"section3\":{\"title\":\"ຮູບແບບຂອງທຸລະກິດ\",\"p1\":\"ເປັນ ບໍລິສັດ ຈໍາກັດຜູ້ດຽວ ເຊີ່ງບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ\",\"p2\":\"ມະຫາຊົນ ຖືຫຸ້ນ 100%\"},\"section4\":{\"title\":\"ຈໍານວນບຸກຄະລາກອນປະຈຸບັນ (ພະນັກງານທັງໝົດ)\",\"lao-employee\":\"ພະນັກງານທີ່ເປັນຄົນລາວ : 172 ຄົນ\",\"contract-employee\":\"ພະນັກງານສັນຍາຈ້າງ : 92 ຄົນ\",\"all\":\"ລວມທັງໝົດ : 264 ຄົນ\"}},\"goal\":{\"title\":\"ຈຸດປະສົງຂອງການສ້າງຕັ້ງບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ\",\"point1\":\"1) ເພື່ອເປັນການປະກອບສ່ວນເຂົ້າໃນການສ້າງສາພັດທະນາເສດຖະກິດ-ສັງຄົມໃຫ້ແກ່ລັດກໍ່ຄືການພັດທະນາເສດຖະກິດຂອງຊາດດີຂື້ນເທື່ອລະກ້າວ.\",\"point2\":\"2) ເພື່ອເປັນການຕອບສະໜອງຄວາມຮຽກຮ້ອງຕ້ອງການຂອງຕະຫລາດພາຍໃນທີ່ນັບມື້ນັບສູງຂື້ນໂດຍສະເພາະແມ່ນການຂະຫຍາຍຕົວທາງດ້ານໂທລະຄົມ-ມະນາຄົມທີ່ນັບມື້ນັບມີການແຂ່ງຂັນສູງຂື້ນ.\",\"point3\":\"3) ເພື່ອສ້າງຄວາມສະດວກສະບາຍໃນການສື່ສານໃຫ້ທຸກກຸ່ມຄົນ\",\"point4\":\"4) ເພື່ອເປັນການຂະຫຍາຍເຄືອຄ່າຍຂອງກຸ່ມ ບໍລິສັດ ທີພຣັດສ ໃຫ້ນັບມື້ນັບຫຼາຍຂຶ້ນ.\",\"point5\":\"5) ເພື່ອເປັນການສ້າງວຽກເຮັດງານທໍາໃຫ້ກັບປະຊາຊົນ, ປັນຍາຊົນໃຫ້ມີອາຊີບທີ່ໝັ້ນຄົງແລະ ມີລາຍຮັບເພື່ອເຮັດໃຫ້ຊີວິດການເປັນຢູ່ດີຂື້ນ.\"},\"bussiness-structure\":{\"title\":\"ໂຄງຮ່າງການຈັດຕັ້ງຂອງບໍລິສັດ ທີພລັດ ດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\"},\"mission\":{\"title\":\"ວຽກແລະຫນ້າທີ່ຮັບຜິດຊອບຂອງແຕ່ລະພະແນກໃນບໍລິສັດ ທີພລັດ ດີຈີຕອນຈຳກັດຜູ້ດຽວ\",\"paragraph\":\"ບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ ເປັນບໍລິສັດໜຶ່ງທີ່ຖືວ່າເປັນບໍລິສັດໃຫຍ່ ແລະ ເປັນທີ່ຍອມຮັບໃນເລື່ອງການໂທລະຄົມມະນາຄົມ, ສະນັ້ນການປະຕິບັດໜ້າທີ່ວຽກງານຈະຕ້ອງໄດ້ແບ່ງວຽກ ແລະ ໜ້າທີ່ຮັບຜິດຊອບໄວ້ຢ່າງຊັດເຈນເພື່ອຈັດສັນໜ້າທີ່ວຽກງານໃຫ້ຖືກຕ້ອງຕາມຄວາມສາມາດຂອງບຸກຄະລະກອນແລ້ວເຮັດວຽກຕາມຄວາມຮູ້ທີ່ໄດ້ສຶກສາມາ, ແລ້ວຍັງເຮັດໃຫ້ວຽກງານຂອງບໍລິສັດດຳເນີນໄປຕາມລະບົບ ແລະ ບໍ່ມີບັນນຫາຫຍັງ, ແຕ່ລະພະແນກໄດ້ມີພາລະບົດບາດຂອງໃຜມັນແຕ່ວ່າວຽກງານດັ່ງກ່າວໄດ້ມີການກ່ຽວຂ້ອງກັນໝົດທຸກສາຍງານ ສຳລັບບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ.\"}},\"Social-Sharing\":{\"quote\":\"ທີພລັດ ທີໜື່ງໃນໃຈໄວລຸ້ນ\"},\"OTP\":{\"title\":\"ລະຫັດຈະຖືກສົ່ງໄປທາງ SMS ຜ່ານເບີໂທ\",\"confirm\":\"ຢືນຢັນ\"}}");
+module.exports = JSON.parse("{\"Home\":{\"home\":\"ໜ້າຫຼັກ\",\"contact\":\"ຕິດຕໍ່ພວກເຮົາ\",\"about\":\"ກ່ຽວກັບພວກເຮົາ\"},\"Menubar\":{\"nav-menu\":{\"sign in\":\"ເຂົ້າສູ່ລະບົບ\",\"translate\":\"ເລືອກພາສາ\",\"new-activity\":\"ຂ່າວສານ\",\"bussiness\":\"ກ່ຽວກັບອົງກອນ\"},\"Packages\":[{\"header\":\"ແພັກເກັດ\",\"subheader\":[{\"text\":\"ແພັກເກັດເບີຕື່ມເງິນ\",\"mymenu\":[{\"menu\":\"ແພັກເກັດເບີຕື່ມເງິນ\",\"to\":\"packages-index\"}]},{\"text\":\"ແພັກເກັດເບີລາຍເດືອນ\",\"mymenu\":[{\"menu\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"packages-index-postpaid\"}]},{\"text\":\"ແພັກເກັດຊິມເນັດ\",\"mymenu\":[{\"menu\":\"ແພັກເກັດຊິມເນັດ\",\"to\":\"packages-index-simnet\"}]}]},{\"header\":\"ຜະລິດຕະພັນ\",\"subheader\":[{\"text\":\"ອຸປະກອນ\",\"mymenu\":[{\"menu\":\"ເບີທຳມະດາ\",\"to\":\"new-number-sim\"},{\"menu\":\"ເບີງາມ\",\"to\":\"new-number-sim\"}]},{\"text\":\"TPlus Apps\",\"mymenu\":[{\"menu\":\"Ez-Load\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US\",\"target\":\"_blank\"},{\"menu\":\"MY TPLUS\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US\",\"target\":\"_blank\"}]}]},{\"header\":\"ບໍລິການ\",\"subheader\":[{\"text\":\"ບໍລິການ\",\"mymenu\":[{\"menu\":\"ຕື່ມມູນຄ່າໂທ\",\"to\":\"refill-refill-by-card\"},{\"menu\":\"ເປີດເບີໃໝ່\",\"to\":\"new-number-sim\"},{\"menu\":\"ໂອນເງິນ\",\"to\":\"refill-transfer\"}]},{\"text\":\"ບໍລິການເສີມ\",\"mymenu\":[{\"menu\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"to\":\"call-abroad\"},{\"menu\":\"ບໍລິການ Roaming ຕ່າງປະເທດ\",\"to\":\"roaming\"},{\"menu\":\"ບໍລິການ Roaming ໃນປະເທດລາວ\",\"to\":\"roaming-roaming-in-laos\"},{\"menu\":\"ຕື່ມເກມ\",\"href\":\"https://www.codashop.com/lo-la/\",\"target\":\"_blank\"}]}]}]},\"AboutMe\":{\"title\":\"ກ່ຽວກັບຂ້ອຍ\",\"mymenu\":[{\"icon\":\"fas fa-info-circle\",\"text\":\"ຊ່ວຍເຫຼືອ\",\"to\":\"help\"}],\"logout\":\"ອອກຈາກລະບົບ\"},\"MainMenu\":[{\"text\":\"ຕື່ມມູນຄ່າໂທ\",\"icon\":\"fas fa-phone-alt\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ເບີງາມ\",\"icon\":\"fas fa-sim-card\",\"to\":\"new-number-sim\"},{\"text\":\"ແພັກເກັດ\",\"icon\":\"fas fa-gift\",\"to\":\"packages-index\"},{\"text\":\"ຕື່ມເກມ\",\"icon\":\"fas fa-gamepad-alt\",\"href\":\"https://www.codashop.com/lo-la/\"},{\"text\":\"ໂປຣໂມຊັ້ນ\",\"icon\":\"far fa-calendar-star\",\"to\":\"activity\"}],\"Packages\":{\"category\":\"ໜວດໝູ່ແພັກເກັດ\",\"Tab\":[{\"text\":\"ແພັກເກັດຕື່ມເງິນ\",\"to\":\"index\"},{\"text\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"index-postpaid\"},{\"text\":\"ແພັກເກັດຊິມເນັດ\",\"to\":\"index-simnet\"}],\"all-packages\":{\"tab\":[{\"text\":\"ແພັກເກັດຕື່ມເງິນ\",\"to\":\"packages-index\"},{\"text\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"packages-index-postpaid\"},{\"text\":\"ແພັກເກັດຊິມເນັດ\",\"to\":\"packages-index-simnet\"}],\"table\":{\"search\":\"ຄົ້ນຫາ...\",\"headers\":[{\"text\":\"ລຳດັບ\",\"value\":\"No\",\"sortable\":false},{\"text\":\"ຊື່ແພັກເກັດ\",\"value\":\"title\",\"sortable\":true},{\"text\":\"ອາຍຸໃຊ້ງານ\",\"value\":\"day\",\"sortable\":true},{\"text\":\"ລາຄາ (LAK)\",\"value\":\"price\",\"sortable\":true},{\"text\":\"ນຳໃຊ້ແພັກເກັດ\",\"value\":\"register\",\"sortable\":false}]}}},\"Login\":{\"title\":\"TPLUS ຍິນດີຕ້ອນຮັບ\",\"phone\":\"ເບີໂທລະສັບ\",\"password\":\"ລະຫັດຜ່ານ\",\"button\":\"ເຂົ້າສູ່ລະບົບ\",\"forgetPass\":\"ຂ້ອຍລືມລະຫັດຜ່ານ\",\"registerhere\":\"ລົງທະບຽນທີ່ນີ້\",\"require\":\"ປ້ອນເບີໂທລະສັບຂອງທ່ານທີ່ໃຊ້ລົງທະບຽນ\",\"note\":\"*ໝາຍເຫດ: ທ່ານຈະໄດ້ຮັບລະຫັດ OTP ຢືນຢັນຜ່ານທາງ SMS \",\"cancel\":\"ຍົກເລີກ\",\"submit\":\"ສົ່ງ\",\"reset\":\"ຣີເຊັດລະຫັດຜ່ານໃໝ່\",\"otp\":\"ລະຫັດ OTP\"},\"Register\":{\"title\":\"ລົງທະບຽນ\",\"name\":\"ຊື່\",\"surname\":\"ນາມສະກຸນ\",\"password\":\"ລະຫັດຜ່ານ\",\"button\":\"ລົງທະບຽນ\",\"back\":\"ກັບຄືນ\"},\"Refill\":{\"tab\":[{\"text\":\"ຕື່ມມູນຄ່າໂທ\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ໂອນເງີນ\",\"to\":\"refill-transfer\"}],\"content\":{\"title\":\"ຈຳນວນທີ່ຕ້ອງການຕື່ມ\",\"enterAmount\":\"ລະບຸຈຳນວນ\",\"amount\":\"ປ້ອນຈຳນວນເງີນ\",\"policy\":\"ຂ້ອຍຍອມຮັບ ຂໍ້ຕົກລົງ ແລະ ເງືອນໄຂບໍລິການ\",\"button\":\"ຕື່ມມູນຄ່າໂທ\",\"history\":\"ປະຫວັດການເຕີມເງິນ\",\"codeNumber\":\"ລະຫັດບັດຕື່ມເງີນ\",\"transferAmount\":\"ຈຳນວນທີ່ຕ້ອງການໂອນ\",\"phoneend\":\"ໝາຍເລກໂທລະສັບປາຍທາງ\",\"transfer\":\"ໂອນເງີນ\"}},\"Footer\":{\"slogan\":\"TPLUS ທີ 1 ໃນໃຈໄວລຸ້ນ\",\"download\":\"ດາວໂຫຼດແອບ TPLUS\",\"tpus-queue\":\"ດາວໂຫຼດແອບທີພລັດຄິວ\",\"policy\":\"ນະໂຍບາຍຄວາມເປັນສ່ວນໂຕ\",\"contact\":\"ຕິດຕໍ່ພວກເຮົາ\",\"footerMenu\":[{\"title\":\"ບໍລິການ\",\"menu\":[{\"text\":\"ຕື່ມເງິນ\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ແພັກເກັດ\",\"to\":\"packages-index\"},{\"text\":\"ເປີດເບີໃໝ່\",\"to\":\"new-number-sim\"},{\"text\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"to\":\"call-abroad\"}]},{\"title\":\"ກ່ຽວກັບພວກເຮົາ\",\"menu\":[{\"text\":\"ຄວາມເປັນມາ\",\"to\":\"tplus-about-us\"},{\"text\":\"ຜະລິດຕະພັນ\",\"to\":\"new-number-sim\"}]}]},\"Validator\":{\"require\":\"ກະລຸນາປ້ອນຂໍ້ມູນ\",\"email\":\"ອີເມວຕ້ອງຖືກຕ້ອງ\",\"password\":\"ລະຫັດຜ່ານຕ້ອງມີຕົວພິມນ້ອຍຢ່າງໜ້ອຍໜຶ່ງຕົວເລກ, ຕົວອັກສອນພິເສດ ແລະ ຕົວອັກສອນຕົວພິມໃຫຍ່ໜຶ່ງຕົວ\",\"allowPolicy\":\"ທ່ານຕ້ອງຍອມຮັບຂໍ້ຕົກລົງຈື່ງສາມາດດຳເນີນການຕໍ່\",\"maxLength\":\"ຕ້ອງປ້ອນລະຫັດຜ່ານ 8 ຕົວອັກສອນຂື້ນໄປ\"},\"Notific\":{\"422\":\"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\",\"500\":\"ມີບາງຢ່າງຜິດພາດ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ\",\"success\":\"ສຳເລັດແລ້ວ\",\"warning\":\"ກະລຸນາກວດສອບຄືນໃໝ່\",\"error\":\"ບໍ່ສຳເລັດ\",\"logged\":\"ທ່ານເຂົ້າສູ່ລະບົບສຳເລັດ\",\"logout\":\"ທ່ານອອກຈາກລະບົບສຳເລັດ\",\"preorderSucc\":\"ສັ່ງຈອງສຳແລ້ວ\",\"preorderErr\":\"ສັ່ງຈອງບໍ່ສຳເລັດ\",\"Otperror\":\"ເບີຂອງທ່ານໄດ້ຖືກບລ໊ອກແລ້ວ !!\",\"already\":\"ຂໍອະໄພ...ເບີຂອງທ່ານໄດ້ຖືກລົງທະບຽນແລ້ວ\",\"loggin\":{\"401\":\"ເບີໂທ ຫຼື ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ\",\"404\":\"ບໍ່ພົບຜູ້ໃຊ້ນີ້ ກະລຸນາລົງທະບຽນເພື່ອເຂົ້າສູ່ລະບົບ\",\"422\":\"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"packageRegis\":{\"200\":\"ທ່ານລົງທະບຽນນຳໃຊ້ແພັກເກັດສຳເລັດແລ້ວ\",\"400\":\"ຂໍອະໄພ...ຍອດເງິນຂອງທ່ານບໍ່ພຽງພໍ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ\",\"401\":\"ບໍ່ມີຂໍ້ມູນແພັກເກັດ\",\"408\":\"ຂໍອະໄພ...ມີບາງຢ່າງຜິດພາດກັບການລົງທະບຽນແພັກເກດ\",\"422\":\"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"refill\":{\"200\":\"ທ່ານຕື່ມມູນຄ່າໂທສຳເລັດແລ້ວ\",\"422\":\"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"transfer\":{\"200\":\"ທ່ານໂອນເງິນສຳເລັດແລ້ວ\"}},\"More\":{\"more\":\"ສະແດງທັງໝົດ\"},\"Main\":{\"package\":{\"title\":\"ແພັດເກັດທີ່ໜ້າສົນໃຈ\"},\"simcard\":{\"title\":\"ຊິມກາດສຸດຄຸ້ມ\"},\"activity\":{\"title\":\"ກິດຈະກຳທີ່ໜ້າສົນໃຈ\"},\"promotion\":\"ໂປຣໂມຊັ້ນທີ່ໜ້າສົນໃຈ\"},\"CallAbroad\":{\"title\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"National\":\"ເລືອກປະເທດ\",\"dataNation\":{\"country\":\"ຊື່ປະເທດ\",\"countryCode\":\"ລະຫັດ\",\"Callprice\":\"ລາຄາ/ນາທີ\",\"zone\":\"ເຂດທີ\"},\"howto\":\"ວິທີໂທທາງໄກງ່າຍໆ ຈາກເບີ TPlus ດ້ວຍຕົນເອງ\"},\"Subscribe\":{\"back\":\"ກັບຄືນ\",\"content\":{\"name\":\"ຊື່ແພັກເກັດ\",\"register\":\"ລະຫັດແພັກເກັດ\",\"capacity\":\"ຄວາມຈຸ\",\"date\":\"ອາຍຸການໃຊ້ງານ\",\"price\":\"ລາຄາແພັກເກັດ\",\"onlineRegister\":\"ສະໝັກແພັກເກັດອອນລາຍ\",\"note\":\"*ໝາຍເຫດ: ທ່ານຈະໄດ້ຮັບ SMS ຢືນຢັນເມື່ອສະໝັກແພັກເກັດສຳເລັດ\",\"button\":\"ລົງທະບຽນ\"}},\"Search\":{\"search\":\"ຄົ້ນຫາ...\"},\"News\":{\"title\":\"ຂ່າວສານທີ່ໜ້າສົນໃຈ\",\"Postdate\":\"ໂພສດເມື່ອ\"},\"SimCard\":{\"title\":\"ຄົ້ນຫາເບີງາມ\",\"enterNumber\":\"ລະບຸຕົວເລກທີ່ຕ້ອງການ\",\"type\":\"ລັກສະນະເບີງາມ\",\"reset\":\"ຣີເຊັດ\",\"simAll\":\"ເບີງາມທັງໝົດ\",\"simCard\":\"ເບີໂທລະສັບ\",\"buySIM\":{\"title\":\"ປ້ອນຂໍ້ມູນຂອງທ່ານເພື່ອສັ່ງຈອງ SIM Card\",\"number\":\"ເບີທີ່ທ່ານສັ່ງຈອງ\",\"name\":\"ຊື່ຂອງທ່ານ\",\"submit\":\"ສັ່ງຈອງ\",\"cancel\":\"ຍົກເລີກ\"},\"typeNumber\":[{\"text\":\"ເບີທຳມະດາ\",\"to\":\"new-number-sim\"},{\"text\":\"ເບີງາມ\",\"to\":\"new-number-sim-excusive\"}]},\"Apply\":{\"title\":\"ແບບຟອມສະໝັກວຽກ\",\"form\":{\"name\":\"ຊື່\",\"surname\":\"ນາມສະກຸນ\",\"phone\":\"ເບີໂທລະສັບ\",\"email\":\"ອີເມວ\",\"position\":\"ຕຳແໜ່ງ\",\"file\":\"ອັບໂຫຼດໄຟ໌ (Resume/CV)\",\"cancel\":\"ຍົກເລີກ\",\"apply\":\"ສະໝັກ\"}},\"Help\":{\"title\":\"TPLUS  ຍິນດີຊ່ວຍທ່ານ\",\"subtitle\":\"ຊ່ອງທາງການຕິດຕໍ່ ແລະ ສອບຖາມບັນຫາ\",\"contact\":{\"callcenter\":\"ຕິດຕໍ່ໂທ *123# ແລ້ວໂທອອກ ສາມາດຕິດຕໍ່ສອບຖາມ Call Center ໄດ້ຕະຫຼອດ 24 ຊົ່ວໂມງ\",\"button\":\"ໂທເລີຍຕອນນີ້\",\"social\":\"ສາມາດຕິດຕໍ່ສອບຖາມ ການໃຫ້ບໍລິການຂອງ TPLUS ຜ່ານທາງ Social Media\",\"chatTitle\":\"ສອບຖາມບັນຫາກັບ TPLUS ແບບອອນລາຍ\",\"onlineChat\":\"ສາມາດສອບຖາມບັນຫາດ້ວຍການແຊັດ ກັບທີມງານຂອງພວກເຮົາ ທີ່ພ້ອມໃຫ້ ຄວາມຊ່ວຍເຫຼືອແກ່ລູກຄ້າ ຕະຫຼອດ 24 ຊົ່ວໂມງ\",\"chatbutton\":\"ແຊັດເລີຍຕອນນີ້\",\"faq\":\"ຊ່ອງທາງການຄົ້ນຫາຄຳຕອບດ້ວຍຕົນເອງ (FAQ)\",\"locationTitle\":\"ທີ່ຢູ່ TPLUS (ສຳນັກງານໃຫຍ່)\",\"location\":\"ຖະໜົນໄຊເສດຖາ ບ້ານໜອງບອນ ເມືອງໄຊເສດຖາ ນະຄອນຫຼວງວຽງຈັນເບີໂທ 2074443222\"},\"contactForm\":{\"title\":\"ສອບຖາມຂໍ້ມູນເພີ່ມເຕີມ\",\"name\":\"ຊື່\",\"email\":\"ອີເມວ\",\"topping\":\"ຫົວຂໍ້\",\"description\":\"ລາຍລະອຽດ\",\"button\":\"ສົ່ງ\"}},\"Activity\":{\"description\":\"ລາຍລະອຽດ\",\"endDate\":\"ໝົດເຂດວັນທີ\"},\"About-Us\":{\"title\":\"ກ່ຽວກັບພວກເຮົາ\",\"subtitle\":\"ບໍລິສັດ ທີພລັດ ດິຈິຕອນຈໍາກັດຜູ້ດຽວ\",\"background\":{\"title\":\"ສະພາບທົ່ວໄປຂອງບໍລິສັດ ທີພລັດດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\",\"subtitle\":\"ຄວາມເປັນມາຂອງບໍລິສັດ ທີພລັດ ດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\",\"paragraph1\":\"ບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດເດີມຊື່ວ່າ ບໍລິສັດວິມເປວຄອມລາວ ຈຳກັດໃນວັນທີ13 ກໍລະກົດ 2019 ໄດ້ປະກາດເປັນ ບໍລິສັດທີພລັດ ດີຈີຕອນຈໍາກັດ ຢ່າງເປັນທາງການແລະເປັນໜຶ່ງໃນບໍລິສັດຊັ້ນນຳໃນການໃຫ້ບໍລິການໂທລະຄົມ. ບໍລິສັດທີພລັດດີຈີຕອນແມ່ນບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ ມະຫາຊົນ ຖືຫຸ້ນ 100%\",\"paragraph2\":\"ທີພລັດດີຈີຕອນ ໄດ້ສືບທອດພື້ນຖານໂຄງລ່າງກຽ່ວກັບບັນດາວັດຖຸອົງປະກອບທາງດ້ານເທັກໂນໂລຊີ,ບັນດານັກວິຊາການ, ຄະນະບໍລິຫານງານທັງໝົດມາຈາກບໍລິສັດ ວິມເປວຄອມລາວຈຳກັດ ຫຼືອີກພື້ນຖານໜຶ່ງກໍ່ແມ່ນບໍລິສັດ MILLICOM INTERNATIONAL CELLULAR S.A. ຂອງປະເທດສະວີເດັນເຊິ່ງບໍລິສັດດັ່ງກ່າວໄດ້ເລີ່ມເຊັ່ນສັນຍາກັບລັດຖະບານແຫ່ງ ສປປ ລາວ ໃນວັນທີ 9 ສິງຫາ 1999. ຢູ່ໃນໄລຍະນີ້ຫາປີ 2002 ບໍໍລິສັດແມ່ນມີຊື່ວ່າ ມີລີຄອມລາວຈຳກັດ ແລະ ພວກເຮົາກໍ່ໄດ້ມີຄວາມອົດທົນພະຍາຍາມກໍ່ສ້າງພື້ນຖານໂຄງລ່າງເພື່ອກະກຽມທຶນຮອນປະຖົມປັດໃຈທີ່ເປັນທ່າແຮງໃນການກຽມພ້ອມເພື່ອບຸກເບີກຈິດໃຈ, ອຸປະກອນທີ່ຈະປຸກສ້າງບັນດາເຄືອຄ່າຍພ້ອມທັງບັນດາແຜນການປະຕິບັດງານກຽ່ວກັບວຽກງານດ້ານການຄ້າ ແລະການຕະຫຼາດພ້ອມກັນນີ້ກໍ່ໄດ້ມີການສຶກສາສຳຫຼວດຄົ້ນຄວ້າຫາຄວາມຮຽກຮ້ອງຕ້ອງການຂອງສັງຄົມຢູ່ໃນ ສປປ ລາວ ກ່ຽວກັບຄ່ານິຍົມໃນການນຳໃຊ້ໂທລະສັບທີ່ມີລະບົບ GSM 900-1.800 MHZ.\",\"paragraph3\":\"ມາເຖິງປີ 2002 ລັດຖະບານແຫ່ງ ສປປ ລາວ ໄດ້ມີຂໍ້ຕົກລົງອະນຸມັດໃຫ້ ບໍລິສັດ ມີລີຄອມລາວ ຈຳກັດ ເຊັນສັນຍາແມ່ ແລະ ສັນຍາຮວ່ມມືໃນການລົງທຶນ ລະຫວ່າງລັດຖະບານແຫ່ງ ສ.ປ.ປ ລາວ ແລະ ບໍລິສັດ ມີລີຄອມລາວ ອີນເຕີເນເຊີນນໍ ເຊວລູລາ ເອສເອ ຂອງປະເທດສະວີເດັນ ໃນວັນທີ 23 ມັງກອນ ປີ 2002, ທີ່ນະຄອນຫຼວງວຽງຈັນ ມີກຳນົົດໃນການລົງທຶນໄລຍະເວລາ 20ປີ, ການເຊັ່ນສັນຍາແມ່ນສັນຍາຮ່ວມທຶນກັບລັດຖະບານແຫ່ງ ສ.ປ.ປ ລາວ ແລ້ວມາຮອດປີ2011 ວິມເປວຄອມ (Beeline) ໄດ້ເຂົ້າມາເຮັດທຸລະກິດໃນປະເທດລາວເຊິ່ງເຂົ້າມາແທນທີ່ ບໍລິສັດ ມີລີຄອມ ລາວຈຳກັດ ລວມມີການບໍລິການຫຼາຍຢ່າງເຊັ່ນ: ດ້ານການສື່ສານດ້ວຍໂທລະສັບມືຖື, ອິນເຕີເນັດບ້ານ, ອິນເຕີເນັດໄຮ້ສາຍ, ເບີລາຍເດືອນ ແລະ ອື່ນໆ.\",\"paragraph4\":\"ສຳລັບບີລາຍ (Beeline) ແມ່ນເຄື່ອງໝາຍການຄ້າຂອງປະເທດລັດເຊຍໄດ້ສ້າງຂຶ້ນໃນປີ1992 ແລະມີສໍານັກງານໃຫຍ່ຢູ່ ປະເທດລັດເຊຍ. ວິມເປວຄອມ ແມ່ນໜຶ່ງໃນບໍລິສັດໃຫຍ່ໃນໂລກ ທີ່ໃຫ້ບໍລິການດ້ານການສື່ສານດ້ວຍໂທລະສັບມືຖື, ໂທລະສັບພື້ນຖານແບບດັ່ງເດີມ, ການສື່ສານໂທລະຄົມ ແລະ ເທັກໂນໂລຢີຄົງທີ່ໃນປະເທດລັດເຊຍ, ອີຕາລີ, ຢູເຄນ, ກາຊັກສະຖານ, ອຸເບກລິຖານ, ທາຈິກິດສະຖານ, ອາມາເນຍ, ຈໍເຈຍ, ເຄກິດຖານ, ລາວ, ອານຈີເລຍ, ບັງກະລາເທດ ແລະ ປາກິດສຖານ.ການດຳເນີນງານຂອງວິມເປວຄອມ ຄວບຄຸມທົ່ວໂລກເຊິ່ງກວມເອົາປະຊາກອນທັງໝົດ 782 ລ້ານຄົນ. ວິມເປວຄອມສະໜອງການບໍລິການເຄືອຂ່າຍພາຍໃຕ້ຊື່: Beeline\",\"paragraph5\":\"ໃນວັນທີ່ 31 ມີນາ 2012 ວິມເປວຄອມ ມີຕົວເລກການລົງທະບຽນນໍາໃຊ້ເຄຶອຄ່າຍມືຖືຂອງຕົນລວມກັນທັງໝົດທົ່ວໂລກຈຳນວນ 205 ລ້ານລາຍການ.ນອກຈາກນັ້ນວິມເປວຄອມດຳເນີນການຊື້-ຂາຍຮຸ້ນໃນຕະຫຼາດຫຼັກຊັບນິວຢອກພາຍໃຕ້ສັນຍາລັກ VIP .\",\"paragraph6\":\"ໃນວັນທີ 27 ຕຸລາ 2017 ລັດຖະບານ ສ.ປ.ປ ລາວ ໄດ້ຖຶຫຸ້ນ 100% ຂອງຫຸ້ນທັງໝົດໃນ ບໍລິສັດ ວິມເປວຄອມລາວ ຈໍາກັດ. ຕໍ່ມາ ຫຸ້ນທັງໝົດກໍ່ໄດ້ໂອນກໍາມະສິດໃຫ້ກັບບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ ມະຫາຊົນໃນວັນທີ 16 ມັງກອນ 2019 ແລະ ໄດ້ປ່ຽນຊື່ບໍລິສັດຈາກ ວິມເປວຄອມລາວ ມາເປັນ ທີພຣັດສດີຈີຕອນ ແລະ ປ່ຽນເປັນ ທີພລັດ ດີຈີຕອນ ຈໍາກັດຜູ້ດຽວ ໃນວັນທີ 10 ກັນຍາ 2020\"},\"sumerize\":{\"title\":\"ຂໍ້ມູນສະຫລຸບໂດຍຫຍໍ້ຂອງບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈໍາກັດຜູ້ດຽວ\",\"section1\":{\"title\":\"ຊື່ຂອງບໍລິສັດ\",\"name\":\"ຊື່ບໍລິສັດເປັນພາສາລາວ : ທີພລັດ ດິຈິຕອນ ຈໍາກັດຜູ້ດຽວ\"},\"section2\":{\"title\":\"ທີ່ຕັ້ງຂອງບໍລິສັດ\",\"road\":\"ຖະໜົນ 23 ສິງຫາ, ບ້ານ ໜອງບອນ, ເມືອງ ໄຊເສດຖາ\",\"tel\":\"ເບີໂທລະສັບ : +856(0)20 7780 0700\",\"post-box\":\"ຕູ້ ປ.ນ 4693, ນະຄອນຫຼວງວຽງຈັນ, ສ.ປ.ປລາວ.\"},\"section3\":{\"title\":\"ຮູບແບບຂອງທຸລະກິດ\",\"p1\":\"ເປັນ ບໍລິສັດ ຈໍາກັດຜູ້ດຽວ ເຊີ່ງບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ\",\"p2\":\"ມະຫາຊົນ ຖືຫຸ້ນ 100%\"},\"section4\":{\"title\":\"ຈໍານວນບຸກຄະລາກອນປະຈຸບັນ (ພະນັກງານທັງໝົດ)\",\"lao-employee\":\"ພະນັກງານທີ່ເປັນຄົນລາວ : 172 ຄົນ\",\"contract-employee\":\"ພະນັກງານສັນຍາຈ້າງ : 92 ຄົນ\",\"all\":\"ລວມທັງໝົດ : 264 ຄົນ\"}},\"goal\":{\"title\":\"ຈຸດປະສົງຂອງການສ້າງຕັ້ງບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ\",\"point1\":\"1) ເພື່ອເປັນການປະກອບສ່ວນເຂົ້າໃນການສ້າງສາພັດທະນາເສດຖະກິດ-ສັງຄົມໃຫ້ແກ່ລັດກໍ່ຄືການພັດທະນາເສດຖະກິດຂອງຊາດດີຂື້ນເທື່ອລະກ້າວ.\",\"point2\":\"2) ເພື່ອເປັນການຕອບສະໜອງຄວາມຮຽກຮ້ອງຕ້ອງການຂອງຕະຫລາດພາຍໃນທີ່ນັບມື້ນັບສູງຂື້ນໂດຍສະເພາະແມ່ນການຂະຫຍາຍຕົວທາງດ້ານໂທລະຄົມ-ມະນາຄົມທີ່ນັບມື້ນັບມີການແຂ່ງຂັນສູງຂື້ນ.\",\"point3\":\"3) ເພື່ອສ້າງຄວາມສະດວກສະບາຍໃນການສື່ສານໃຫ້ທຸກກຸ່ມຄົນ\",\"point4\":\"4) ເພື່ອເປັນການຂະຫຍາຍເຄືອຄ່າຍຂອງກຸ່ມ ບໍລິສັດ ທີພຣັດສ ໃຫ້ນັບມື້ນັບຫຼາຍຂຶ້ນ.\",\"point5\":\"5) ເພື່ອເປັນການສ້າງວຽກເຮັດງານທໍາໃຫ້ກັບປະຊາຊົນ, ປັນຍາຊົນໃຫ້ມີອາຊີບທີ່ໝັ້ນຄົງແລະ ມີລາຍຮັບເພື່ອເຮັດໃຫ້ຊີວິດການເປັນຢູ່ດີຂື້ນ.\"},\"bussiness-structure\":{\"title\":\"ໂຄງຮ່າງການຈັດຕັ້ງຂອງບໍລິສັດ ທີພລັດ ດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\"},\"mission\":{\"title\":\"ວຽກແລະຫນ້າທີ່ຮັບຜິດຊອບຂອງແຕ່ລະພະແນກໃນບໍລິສັດ ທີພລັດ ດີຈີຕອນຈຳກັດຜູ້ດຽວ\",\"paragraph\":\"ບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ ເປັນບໍລິສັດໜຶ່ງທີ່ຖືວ່າເປັນບໍລິສັດໃຫຍ່ ແລະ ເປັນທີ່ຍອມຮັບໃນເລື່ອງການໂທລະຄົມມະນາຄົມ, ສະນັ້ນການປະຕິບັດໜ້າທີ່ວຽກງານຈະຕ້ອງໄດ້ແບ່ງວຽກ ແລະ ໜ້າທີ່ຮັບຜິດຊອບໄວ້ຢ່າງຊັດເຈນເພື່ອຈັດສັນໜ້າທີ່ວຽກງານໃຫ້ຖືກຕ້ອງຕາມຄວາມສາມາດຂອງບຸກຄະລະກອນແລ້ວເຮັດວຽກຕາມຄວາມຮູ້ທີ່ໄດ້ສຶກສາມາ, ແລ້ວຍັງເຮັດໃຫ້ວຽກງານຂອງບໍລິສັດດຳເນີນໄປຕາມລະບົບ ແລະ ບໍ່ມີບັນນຫາຫຍັງ, ແຕ່ລະພະແນກໄດ້ມີພາລະບົດບາດຂອງໃຜມັນແຕ່ວ່າວຽກງານດັ່ງກ່າວໄດ້ມີການກ່ຽວຂ້ອງກັນໝົດທຸກສາຍງານ ສຳລັບບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ.\"}},\"Social-Sharing\":{\"quote\":\"ທີພລັດ ທີໜື່ງໃນໃຈໄວລຸ້ນ\"},\"OTP\":{\"title\":\"ລະຫັດຈະຖືກສົ່ງໄປທາງ SMS ຜ່ານເບີໂທ\",\"confirm\":\"ຢືນຢັນ\"},\"Roaming\":{\"typeOfsim\":[\"ເບີລາຍເດືອນ\",\"ເບີຕື່ມເງິນ\"],\"header\":\"ບໍລິການ Roaming ນອກປະເທດ\",\"service\":\"ກວດສອບຄ່າບໍລິການ\",\"country\":\"ເລືອກປະເທດ\",\"type\":\"ເລືອກປະເພດເບີ\",\"title\":\"ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ\",\"select_network\":\"ເລືອກເຄືອຂ່າຍ\",\"select_net_code\":\"ເລືອກລະຫັດເຄືອຂ່າຍ\",\"call\":\"ໂທ\",\"domestic_call\":\"ໂທພາຍໃນປະເທດ\",\"call_back_laos\":\"ໂທກັບປະເທດລາວ\",\"international_call\":\"ໂທໄປຕ່າງປະເທດ\",\"receive_call\":\"ຮັບສາຍ\",\"more\":\"ອຶ່ນໆ\",\"sms\":\"ຂໍ້ຄວາມ\",\"internet\":\"ອິນເຕີເນັດ\"},\"Roaming_inLaos\":{\"header\":\"ບໍລິການ Roaming ໃນປະເທດລາວ\",\"service\":\"ກວດສອບຄ່າບໍລິການ\",\"country\":\"ເລືອກປະເທດ\",\"type\":\"ເລືອກປະເພດເບີ\",\"title\":\"ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ\",\"select_network\":\"ເລືອກເຄືອຂ່າຍ\",\"select_net_code\":\"ເລືອກລະຫັດເຄືອຂ່າຍ\",\"call\":\"ໂທ\",\"domestic_call\":\"ໂທພາຍໃນປະເທດ\",\"call_back_laos\":\"ໂທກັບປະເທດລາວ\",\"international_call\":\"ໂທໄປຕ່າງປະເທດ\",\"receive_call\":\"ຮັບສາຍ\",\"more\":\"ອຶ່ນໆ\",\"sms\":\"ຂໍ້ຄວາມ\",\"internet\":\"ອິນເຕີເນັດ\",\"call_back_home\":\"ໂທກັບປະເທດ\"}}");
 
 /***/ }),
 /* 425 */
@@ -49972,69 +49972,71 @@ function shouldScrollToTop(route) {
 
 
 
-const _0c3ce69b = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/index */ 21).then(__webpack_require__.bind(null, 713)));
+const _0c3ce69b = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/index */ 21).then(__webpack_require__.bind(null, 717)));
 
-const _50686c8c = () => interopDefault(__webpack_require__.e(/* import() | pages/call-abroad/index */ 22).then(__webpack_require__.bind(null, 714)));
+const _50686c8c = () => interopDefault(__webpack_require__.e(/* import() | pages/call-abroad/index */ 22).then(__webpack_require__.bind(null, 718)));
 
-const _de11084a = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/index */ 19).then(__webpack_require__.bind(null, 715)));
+const _de11084a = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/index */ 19).then(__webpack_require__.bind(null, 719)));
 
-const _e98231ae = () => interopDefault(__webpack_require__.e(/* import() | pages/help/index */ 23).then(__webpack_require__.bind(null, 711)));
+const _e98231ae = () => interopDefault(__webpack_require__.e(/* import() | pages/help/index */ 23).then(__webpack_require__.bind(null, 715)));
 
-const _05ccc752 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/index */ 37).then(__webpack_require__.bind(null, 716)));
+const _05ccc752 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/index */ 37).then(__webpack_require__.bind(null, 720)));
 
-const _a5436406 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index */ 39).then(__webpack_require__.bind(null, 717)));
+const _a5436406 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index */ 39).then(__webpack_require__.bind(null, 721)));
 
-const _d9868036 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/index */ 40).then(__webpack_require__.bind(null, 718)));
+const _d9868036 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/index */ 40).then(__webpack_require__.bind(null, 722)));
 
-const _292df4a9 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/postpaid */ 41).then(__webpack_require__.bind(null, 719)));
+const _292df4a9 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/postpaid */ 41).then(__webpack_require__.bind(null, 723)));
 
-const _3f986a3a = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/simnet */ 42).then(__webpack_require__.bind(null, 720)));
+const _3f986a3a = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/simnet */ 42).then(__webpack_require__.bind(null, 724)));
 
-const _038d18a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill */ 43).then(__webpack_require__.bind(null, 721)));
+const _038d18a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill */ 43).then(__webpack_require__.bind(null, 725)));
 
-const _042e0114 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/index */ 44).then(__webpack_require__.bind(null, 722)));
+const _042e0114 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/index */ 44).then(__webpack_require__.bind(null, 726)));
 
-const _ff389c46 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/refill-by-card */ 45).then(__webpack_require__.bind(null, 723)));
+const _ff389c46 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/refill-by-card */ 45).then(__webpack_require__.bind(null, 727)));
 
-const _55f9b3ce = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/transfer */ 46).then(__webpack_require__.bind(null, 724)));
+const _55f9b3ce = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/transfer */ 46).then(__webpack_require__.bind(null, 728)));
 
-const _b79ae9de = () => interopDefault(__webpack_require__.e(/* import() | pages/roaming/index */ 47).then(__webpack_require__.bind(null, 725)));
+const _b79ae9de = () => interopDefault(__webpack_require__.e(/* import() | pages/roaming/index */ 47).then(__webpack_require__.bind(null, 729)));
 
-const _02f91262 = () => interopDefault(__webpack_require__.e(/* import() | pages/search/index */ 48).then(__webpack_require__.bind(null, 726)));
+const _02f91262 = () => interopDefault(__webpack_require__.e(/* import() | pages/search/index */ 49).then(__webpack_require__.bind(null, 730)));
 
-const _3ce23828 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/forgetpassword */ 28).then(__webpack_require__.bind(null, 727)));
+const _3ce23828 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/forgetpassword */ 28).then(__webpack_require__.bind(null, 731)));
 
-const _c7fe9b0e = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/login */ 29).then(__webpack_require__.bind(null, 728)));
+const _c7fe9b0e = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/login */ 29).then(__webpack_require__.bind(null, 732)));
 
-const _191bb07a = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/register */ 30).then(__webpack_require__.bind(null, 729)));
+const _191bb07a = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/register */ 30).then(__webpack_require__.bind(null, 733)));
 
-const _ccee890c = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/resetpassword */ 31).then(__webpack_require__.bind(null, 730)));
+const _ccee890c = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/resetpassword */ 31).then(__webpack_require__.bind(null, 734)));
 
-const _8581ac1c = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/buy-sim */ 32).then(__webpack_require__.bind(null, 731)));
+const _8581ac1c = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/buy-sim */ 32).then(__webpack_require__.bind(null, 735)));
 
-const _30956339 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim */ 33).then(__webpack_require__.bind(null, 732)));
+const _30956339 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim */ 33).then(__webpack_require__.bind(null, 736)));
 
-const _259a8f29 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/index */ 35).then(__webpack_require__.bind(null, 733)));
+const _259a8f29 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/index */ 35).then(__webpack_require__.bind(null, 737)));
 
-const _2810b1e3 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/excusive */ 34).then(__webpack_require__.bind(null, 734)));
+const _2810b1e3 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/excusive */ 34).then(__webpack_require__.bind(null, 738)));
 
-const _7ce8b1a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/about-us */ 49).then(__webpack_require__.bind(null, 735)));
+const _7583d7e8 = () => interopDefault(__webpack_require__.e(/* import() | pages/roaming/roaming-in-laos */ 48).then(__webpack_require__.bind(null, 739)));
 
-const _1d4433b7 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/_activity */ 20).then(__webpack_require__.bind(null, 736)));
+const _7ce8b1a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/about-us */ 50).then(__webpack_require__.bind(null, 740)));
 
-const _e0cec394 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/_apply */ 18).then(__webpack_require__.bind(null, 712)));
+const _1d4433b7 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/_activity */ 20).then(__webpack_require__.bind(null, 741)));
 
-const _51019f12 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/_newsID */ 36).then(__webpack_require__.bind(null, 737)));
+const _e0cec394 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/_apply */ 18).then(__webpack_require__.bind(null, 716)));
 
-const _a8b0a696 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/_slug */ 38).then(__webpack_require__.bind(null, 738)));
+const _51019f12 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/_newsID */ 36).then(__webpack_require__.bind(null, 742)));
 
-const _d5f166ec = () => interopDefault(__webpack_require__.e(/* import() | pages/index */ 24).then(__webpack_require__.bind(null, 739)));
+const _a8b0a696 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/_slug */ 38).then(__webpack_require__.bind(null, 743)));
 
-const _3fc08e90 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/index */ 25).then(__webpack_require__.bind(null, 740)));
+const _d5f166ec = () => interopDefault(__webpack_require__.e(/* import() | pages/index */ 24).then(__webpack_require__.bind(null, 744)));
 
-const _ebb03214 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/postpaid */ 26).then(__webpack_require__.bind(null, 741)));
+const _3fc08e90 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/index */ 25).then(__webpack_require__.bind(null, 745)));
 
-const _2fafec70 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/simnet */ 27).then(__webpack_require__.bind(null, 742)));
+const _ebb03214 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/postpaid */ 26).then(__webpack_require__.bind(null, 746)));
+
+const _2fafec70 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/simnet */ 27).then(__webpack_require__.bind(null, 747)));
 
 const emptyFn = () => {};
 
@@ -50137,6 +50139,10 @@ const routerOptions = {
       component: _2810b1e3,
       name: "new-number-sim-excusive"
     }]
+  }, {
+    path: "/roaming/roaming-in-laos",
+    component: _7583d7e8,
+    name: "roaming-roaming-in-laos"
   }, {
     path: "/tplus/about-us",
     component: _7ce8b1a4,
@@ -51357,29 +51363,29 @@ function mergeProperty(storeModule, moduleData, property) {
   }
 }
 // CONCATENATED MODULE: ./.nuxt/components/index.js
-const IoSocketStatus = () => __webpack_require__.e(/* import() | components/io-socket-status */ 8).then(__webpack_require__.bind(null, 710)).then(c => wrapFunctional(c.default || c));
+const IoSocketStatus = () => __webpack_require__.e(/* import() | components/io-socket-status */ 8).then(__webpack_require__.bind(null, 714)).then(c => wrapFunctional(c.default || c));
 const DataEmpty = () => __webpack_require__.e(/* import() | components/data-empty */ 7).then(__webpack_require__.bind(null, 469)).then(c => wrapFunctional(c.default || c));
 const components_Footer = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 122)).then(c => wrapFunctional(c.default || c));
-const Loading = () => __webpack_require__.e(/* import() | components/loading */ 9).then(__webpack_require__.bind(null, 448)).then(c => wrapFunctional(c.default || c));
+const Loading = () => __webpack_require__.e(/* import() | components/loading */ 9).then(__webpack_require__.bind(null, 449)).then(c => wrapFunctional(c.default || c));
 const MainCarousel = () => __webpack_require__.e(/* import() | components/main-carousel */ 10).then(__webpack_require__.bind(null, 498)).then(c => wrapFunctional(c.default || c));
 const Menubar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 121)).then(c => wrapFunctional(c.default || c));
 const components_Navbar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 120)).then(c => wrapFunctional(c.default || c));
-const Tab = () => __webpack_require__.e(/* import() | components/tab */ 17).then(__webpack_require__.bind(null, 490)).then(c => wrapFunctional(c.default || c));
-const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 510)).then(c => wrapFunctional(c.default || c));
-const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 608)).then(c => wrapFunctional(c.default || c));
-const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 3).then(__webpack_require__.bind(null, 607)).then(c => wrapFunctional(c.default || c));
-const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 4).then(__webpack_require__.bind(null, 537)).then(c => wrapFunctional(c.default || c));
+const Tab = () => __webpack_require__.e(/* import() | components/tab */ 17).then(__webpack_require__.bind(null, 491)).then(c => wrapFunctional(c.default || c));
+const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 521)).then(c => wrapFunctional(c.default || c));
+const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 612)).then(c => wrapFunctional(c.default || c));
+const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 3).then(__webpack_require__.bind(null, 611)).then(c => wrapFunctional(c.default || c));
+const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 4).then(__webpack_require__.bind(null, 538)).then(c => wrapFunctional(c.default || c));
 const CardsPackage = () => __webpack_require__.e(/* import() | components/cards-package */ 5).then(__webpack_require__.bind(null, 497)).then(c => wrapFunctional(c.default || c));
-const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 609)).then(c => wrapFunctional(c.default || c));
+const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 613)).then(c => wrapFunctional(c.default || c));
 const ChatChatroom = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 201)).then(c => wrapFunctional(c.default || c));
 const NotificationModal = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 86)).then(c => wrapFunctional(c.default || c));
 const PopupOpenImage = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 200)).then(c => wrapFunctional(c.default || c));
-const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 11).then(__webpack_require__.bind(null, 559)).then(c => wrapFunctional(c.default || c));
-const PopupSocialSharing = () => __webpack_require__.e(/* import() | components/popup-social-sharing */ 12).then(__webpack_require__.bind(null, 560)).then(c => wrapFunctional(c.default || c));
-const SectionsNormalSection = () => __webpack_require__.e(/* import() | components/sections-normal-section */ 14).then(__webpack_require__.bind(null, 611)).then(c => wrapFunctional(c.default || c));
-const SectionsPackageSection = () => __webpack_require__.e(/* import() | components/sections-package-section */ 15).then(__webpack_require__.bind(null, 610)).then(c => wrapFunctional(c.default || c));
-const SectionsSimpleTable = () => __webpack_require__.e(/* import() | components/sections-simple-table */ 16).then(__webpack_require__.bind(null, 530)).then(c => wrapFunctional(c.default || c));
-const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 13).then(__webpack_require__.bind(null, 538)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
+const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 11).then(__webpack_require__.bind(null, 560)).then(c => wrapFunctional(c.default || c));
+const PopupSocialSharing = () => __webpack_require__.e(/* import() | components/popup-social-sharing */ 12).then(__webpack_require__.bind(null, 561)).then(c => wrapFunctional(c.default || c));
+const SectionsNormalSection = () => __webpack_require__.e(/* import() | components/sections-normal-section */ 14).then(__webpack_require__.bind(null, 615)).then(c => wrapFunctional(c.default || c));
+const SectionsPackageSection = () => __webpack_require__.e(/* import() | components/sections-package-section */ 15).then(__webpack_require__.bind(null, 614)).then(c => wrapFunctional(c.default || c));
+const SectionsSimpleTable = () => __webpack_require__.e(/* import() | components/sections-simple-table */ 16).then(__webpack_require__.bind(null, 532)).then(c => wrapFunctional(c.default || c));
+const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 13).then(__webpack_require__.bind(null, 539)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
 
 function wrapFunctional(options) {
   if (!options || !options.functional) {
@@ -53186,7 +53192,7 @@ vue_runtime_common_default.a.component("v-otp-input", vueOtpInput_common_default
 /* harmony default export */ var plugins_axios = (function ({
   $axios,
   store
-}) {
+}, context) {
   $axios.interceptors.request.use(config => {
     config.params = config.params || {};
     config.params['lang'] = store.getters.locale;
@@ -53203,9 +53209,12 @@ vue_runtime_common_default.a.component("v-otp-input", vueOtpInput_common_default
   $axios.interceptors.response.use(config => {
     return config;
   }, async function (error) {
-    if (error.response.status === 401 && store.getters['user/getToken']) {
-      const response = await store.commit['user/RefreshToken'];
-      return response;
+    if (error.response.status === 401) {
+      //   const response = await store.commit['user/RefreshToken']
+      //    return response
+      context.router.push({
+        name: 'login-form-login'
+      });
     }
 
     return Promise.reject(error);
@@ -53954,7 +53963,90 @@ const createNext = ssrContext => opts => {
 /***/ }),
 /* 428 */,
 /* 429 */,
-/* 430 */
+/* 430 */,
+/* 431 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var _src_components_VDivider_VDivider_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(340);
+/* harmony import */ var _src_components_VDivider_VDivider_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VDivider_VDivider_sass__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6);
+// Styles
+ // Mixins
+
+
+/* harmony default export */ __webpack_exports__["a"] = (_mixins_themeable__WEBPACK_IMPORTED_MODULE_1__[/* default */ "a"].extend({
+  name: 'v-divider',
+  props: {
+    inset: Boolean,
+    vertical: Boolean
+  },
+
+  render(h) {
+    // WAI-ARIA attributes
+    let orientation;
+
+    if (!this.$attrs.role || this.$attrs.role === 'separator') {
+      orientation = this.vertical ? 'vertical' : 'horizontal';
+    }
+
+    return h('hr', {
+      class: {
+        'v-divider': true,
+        'v-divider--inset': this.inset,
+        'v-divider--vertical': this.vertical,
+        ...this.themeClasses
+      },
+      attrs: {
+        role: 'separator',
+        'aria-orientation': orientation,
+        ...this.$attrs
+      },
+      on: this.$listeners
+    });
+  }
+
+}));
+
+/***/ }),
+/* 432 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var _src_components_VSubheader_VSubheader_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(350);
+/* harmony import */ var _src_components_VSubheader_VSubheader_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VSubheader_VSubheader_sass__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6);
+/* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2);
+// Styles
+ // Mixins
+
+
+
+/* harmony default export */ __webpack_exports__["a"] = (Object(_util_mixins__WEBPACK_IMPORTED_MODULE_2__[/* default */ "a"])(_mixins_themeable__WEBPACK_IMPORTED_MODULE_1__[/* default */ "a"]
+/* @vue/component */
+).extend({
+  name: 'v-subheader',
+  props: {
+    inset: Boolean
+  },
+
+  render(h) {
+    return h('div', {
+      staticClass: 'v-subheader',
+      class: {
+        'v-subheader--inset': this.inset,
+        ...this.themeClasses
+      },
+      attrs: this.$attrs,
+      on: this.$listeners
+    }, this.$slots.default);
+  }
+
+}));
+
+/***/ }),
+/* 433 */,
+/* 434 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -54174,89 +54266,6 @@ const baseMixins = Object(mixins["a" /* default */])(components_VSheet, routable
 }));
 
 /***/ }),
-/* 431 */,
-/* 432 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony import */ var _src_components_VDivider_VDivider_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(340);
-/* harmony import */ var _src_components_VDivider_VDivider_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VDivider_VDivider_sass__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6);
-// Styles
- // Mixins
-
-
-/* harmony default export */ __webpack_exports__["a"] = (_mixins_themeable__WEBPACK_IMPORTED_MODULE_1__[/* default */ "a"].extend({
-  name: 'v-divider',
-  props: {
-    inset: Boolean,
-    vertical: Boolean
-  },
-
-  render(h) {
-    // WAI-ARIA attributes
-    let orientation;
-
-    if (!this.$attrs.role || this.$attrs.role === 'separator') {
-      orientation = this.vertical ? 'vertical' : 'horizontal';
-    }
-
-    return h('hr', {
-      class: {
-        'v-divider': true,
-        'v-divider--inset': this.inset,
-        'v-divider--vertical': this.vertical,
-        ...this.themeClasses
-      },
-      attrs: {
-        role: 'separator',
-        'aria-orientation': orientation,
-        ...this.$attrs
-      },
-      on: this.$listeners
-    });
-  }
-
-}));
-
-/***/ }),
-/* 433 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony import */ var _src_components_VSubheader_VSubheader_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(350);
-/* harmony import */ var _src_components_VSubheader_VSubheader_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VSubheader_VSubheader_sass__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(6);
-/* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2);
-// Styles
- // Mixins
-
-
-
-/* harmony default export */ __webpack_exports__["a"] = (Object(_util_mixins__WEBPACK_IMPORTED_MODULE_2__[/* default */ "a"])(_mixins_themeable__WEBPACK_IMPORTED_MODULE_1__[/* default */ "a"]
-/* @vue/component */
-).extend({
-  name: 'v-subheader',
-  props: {
-    inset: Boolean
-  },
-
-  render(h) {
-    return h('div', {
-      staticClass: 'v-subheader',
-      class: {
-        'v-subheader--inset': this.inset,
-        ...this.themeClasses
-      },
-      attrs: this.$attrs,
-      on: this.$listeners
-    }, this.$slots.default);
-  }
-
-}));
-
-/***/ }),
-/* 434 */,
 /* 435 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -54692,7 +54701,7 @@ var themeable = __webpack_require__(6);
 var click_outside = __webpack_require__(48);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/resize/index.js
-var resize = __webpack_require__(69);
+var resize = __webpack_require__(70);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/util/console.js
 var console = __webpack_require__(3);

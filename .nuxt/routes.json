@@ -164,6 +164,13 @@
     "_name": "_30956339"
   },
   {
+    "name": "roaming-roaming-in-laos",
+    "path": "/roaming/roaming-in-laos",
+    "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\roaming\\\\roaming-in-laos.vue",
+    "chunkName": "pages/roaming/roaming-in-laos",
+    "_name": "_7583d7e8"
+  },
+  {
     "name": "tplus-about-us",
     "path": "/tplus/about-us",
     "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\tplus\\\\about-us.vue",

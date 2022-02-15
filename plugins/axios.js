@@ -1,5 +1,5 @@
 
-export default function({$axios,store}){
+export default function({$axios,store},context){
 
     $axios.interceptors.request.use((config) => {
         config.params = config.params || {};
@@ -19,9 +19,10 @@ export default function({$axios,store}){
         return config
     },
     async function (error){
-        if(error.response.status === 401 && store.getters['user/getToken']){
-           const response = await store.commit['user/RefreshToken']
-           return response
+        if(error.response.status === 401){
+        //   const response = await store.commit['user/RefreshToken']
+        //    return response
+        context.router.push({name:'login-form-login'})
         }
 
         return Promise.reject(error)

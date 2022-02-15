@@ -71,6 +71,8 @@
             "text": "ບໍລິການເສີມ",
             "mymenu": [
               { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ", "to": "call-abroad" },
+              { "menu": "ບໍລິການ Roaming ຕ່າງປະເທດ", "to": "roaming" },
+              { "menu": "ບໍລິການ Roaming ໃນປະເທດລາວ", "to": "roaming-roaming-in-laos" },
               {
                 "menu": "ຕື່ມເກມ",
                 "href": "https://www.codashop.com/lo-la/",
@@ -417,5 +419,43 @@
   "OTP": {
     "title": "ລະຫັດຈະຖືກສົ່ງໄປທາງ SMS ຜ່ານເບີໂທ",
     "confirm": "ຢືນຢັນ"
+  },
+  "Roaming":{
+    "typeOfsim":[
+      "ເບີລາຍເດືອນ","ເບີຕື່ມເງິນ"
+    ],
+    "header":"ບໍລິການ Roaming ນອກປະເທດ",
+    "service":"ກວດສອບຄ່າບໍລິການ",
+    "country":"ເລືອກປະເທດ",
+    "type":"ເລືອກປະເພດເບີ",
+    "title":"ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ",
+    "select_network":"ເລືອກເຄືອຂ່າຍ",
+    "select_net_code":"ເລືອກລະຫັດເຄືອຂ່າຍ",
+    "call":"ໂທ",
+    "domestic_call":"ໂທພາຍໃນປະເທດ",
+    "call_back_laos":"ໂທກັບປະເທດລາວ",
+    "international_call": "ໂທໄປຕ່າງປະເທດ",
+    "receive_call": "ຮັບສາຍ",
+    "more":"ອຶ່ນໆ",
+    "sms":"ຂໍ້ຄວາມ",
+    "internet":"ອິນເຕີເນັດ"
+  },
+  "Roaming_inLaos":{
+    "header":"ບໍລິການ Roaming ໃນປະເທດລາວ",
+    "service":"ກວດສອບຄ່າບໍລິການ",
+    "country":"ເລືອກປະເທດ",
+    "type":"ເລືອກປະເພດເບີ",
+    "title":"ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ",
+    "select_network":"ເລືອກເຄືອຂ່າຍ",
+    "select_net_code":"ເລືອກລະຫັດເຄືອຂ່າຍ",
+    "call":"ໂທ",
+    "domestic_call":"ໂທພາຍໃນປະເທດ",
+    "call_back_laos":"ໂທກັບປະເທດລາວ",
+    "international_call": "ໂທໄປຕ່າງປະເທດ",
+    "receive_call": "ຮັບສາຍ",
+    "more":"ອຶ່ນໆ",
+    "sms":"ຂໍ້ຄວາມ",
+    "internet":"ອິນເຕີເນັດ",
+    "call_back_home":"ໂທກັບປະເທດ"
   }
 }

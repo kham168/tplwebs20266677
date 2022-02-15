@@ -48,6 +48,7 @@
     "pages/refill/refill-by-card.js": "pages/refill/refill-by-card.js",
     "pages/refill/transfer.js": "pages/refill/transfer.js",
     "pages/roaming/index.js": "pages/roaming/index.js",
+    "pages/roaming/roaming-in-laos.js": "pages/roaming/roaming-in-laos.js",
     "pages/search/index.js": "pages/search/index.js",
     "pages/tplus/about-us.js": "pages/tplus/about-us.js",
     "server.js": "server.js"
@@ -100,6 +101,7 @@
     "pages/refill/refill-by-card.js": "pages/refill/refill-by-card.js.map",
     "pages/refill/transfer.js": "pages/refill/transfer.js.map",
     "pages/roaming/index.js": "pages/roaming/index.js.map",
+    "pages/roaming/roaming-in-laos.js": "pages/roaming/roaming-in-laos.js.map",
     "pages/search/index.js": "pages/search/index.js.map",
     "pages/tplus/about-us.js": "pages/tplus/about-us.js.map",
     "server.js": "server.js.map"

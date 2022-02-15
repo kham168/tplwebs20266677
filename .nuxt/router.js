@@ -27,6 +27,7 @@ const _8581ac1c = () => interopDefault(import('..\\pages\\new-number\\buy-sim.vu
 const _30956339 = () => interopDefault(import('..\\pages\\new-number\\sim.vue' /* webpackChunkName: "pages/new-number/sim" */))
 const _259a8f29 = () => interopDefault(import('..\\pages\\new-number\\sim\\index.vue' /* webpackChunkName: "pages/new-number/sim/index" */))
 const _2810b1e3 = () => interopDefault(import('..\\pages\\new-number\\sim\\excusive.vue' /* webpackChunkName: "pages/new-number/sim/excusive" */))
+const _7583d7e8 = () => interopDefault(import('..\\pages\\roaming\\roaming-in-laos.vue' /* webpackChunkName: "pages/roaming/roaming-in-laos" */))
 const _7ce8b1a4 = () => interopDefault(import('..\\pages\\tplus\\about-us.vue' /* webpackChunkName: "pages/tplus/about-us" */))
 const _1d4433b7 = () => interopDefault(import('..\\pages\\activity\\_activity.vue' /* webpackChunkName: "pages/activity/_activity" */))
 const _e0cec394 = () => interopDefault(import('..\\pages\\FindJobs\\_apply.vue' /* webpackChunkName: "pages/FindJobs/_apply" */))
@@ -140,6 +141,10 @@ export const routerOptions = {
       component: _2810b1e3,
       name: "new-number-sim-excusive"
     }]
+  }, {
+    path: "/roaming/roaming-in-laos",
+    component: _7583d7e8,
+    name: "roaming-roaming-in-laos"
   }, {
     path: "/tplus/about-us",
     component: _7ce8b1a4,
