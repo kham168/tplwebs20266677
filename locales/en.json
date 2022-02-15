@@ -79,10 +79,10 @@
           {
             "text": "Add-On Services",
             "mymenu": [
-              { "menu": "International Service", "to": "call-abroad" },
-              { "menu": "Roaming international Service", "to": "roaming" },
+              { "menu": "International Call", "to": "call-abroad" },
+              { "menu": "Roaming Abroad", "to": "roaming" },
               {
-                "menu": "Roaming in laos Service",
+                "menu": "Roaming in Laos",
                 "to": "roaming-roaming-in-laos"
               },
               {

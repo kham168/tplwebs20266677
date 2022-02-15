@@ -3785,7 +3785,7 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("2d08865a", content, true, context)
+  add("7aeb1fcb", content, true, context)
 };
 
 /***/ }),
@@ -4466,9 +4466,9 @@ module.exports = __webpack_require__.p + "img/CallAbroad.7cd0a36.svg";
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_56b2791d_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(578);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_56b2791d_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_56b2791d_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_56b2791d_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_56b2791d_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_7a4cbf4e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(578);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_7a4cbf4e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_7a4cbf4e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_7a4cbf4e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_7a4cbf4e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -4480,7 +4480,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".calls-abroad[data-v-56b2791d]{width:100%;padding:1rem 0;display:flex;flex-direction:column;justify-content:center;align-items:center}.calls-abroad .title[data-v-56b2791d]{width:100%;padding:1rem 0;text-align:center}.calls-abroad .content[data-v-56b2791d]{width:70%;padding:2rem 0}.calls-abroad .content .image[data-v-56b2791d]{width:100%;height:100%;-o-object-fit:cover;object-fit:cover}.calls-abroad .content .description[data-v-56b2791d]{padding:2rem 1rem;display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;grid-gap:3rem;gap:3rem}.calls-abroad .content .description .listItems[data-v-56b2791d]{display:flex;flex-direction:row;align-items:center;grid-gap:1rem;gap:1rem;margin-top:1rem}.calls-abroad .content .description .listItems .icon[data-v-56b2791d]{width:3rem;height:3rem;border-radius:50%;background-color:#fddd1c;display:flex;justify-content:center;align-items:center}.calls-abroad .content .description .listItems .icon i[data-v-56b2791d]{color:#fff;font-size:18px;font-weight:600}.calls-abroad .content .description .listItems .message h3[data-v-56b2791d]{font-size:18px;font-weight:600}.calls-abroad .content .description .listItems .message span[data-v-56b2791d]{font-size:14px}.how-to-call-abroad[data-v-56b2791d]{width:100%;padding:1rem 0;margin:30px 0}.how-to-call-abroad .title[data-v-56b2791d]{width:100%;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;grid-gap:2rem;gap:2rem}.how-to-call-abroad .image-call-abroad[data-v-56b2791d]{width:100%;margin:2rem 0}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".calls-abroad[data-v-7a4cbf4e]{width:100%;padding:1rem 0;display:flex;flex-direction:column;justify-content:center;align-items:center}.calls-abroad .title[data-v-7a4cbf4e]{width:100%;padding:1rem 0;text-align:center}.calls-abroad .content[data-v-7a4cbf4e]{width:70%;padding:2rem 0}.calls-abroad .content .image[data-v-7a4cbf4e]{width:100%;height:100%;-o-object-fit:cover;object-fit:cover}.calls-abroad .content .description[data-v-7a4cbf4e]{padding:2rem 1rem;display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;grid-gap:3rem;gap:3rem}.calls-abroad .content .description .listItems[data-v-7a4cbf4e]{display:flex;flex-direction:row;align-items:center;grid-gap:1rem;gap:1rem;margin-top:1rem}.calls-abroad .content .description .listItems .icon[data-v-7a4cbf4e]{width:3rem;height:3rem;border-radius:50%;background-color:#fddd1c;display:flex;justify-content:center;align-items:center}.calls-abroad .content .description .listItems .icon i[data-v-7a4cbf4e]{color:#fff;font-size:18px;font-weight:600}.calls-abroad .content .description .listItems .message h3[data-v-7a4cbf4e]{font-size:18px;font-weight:600}.calls-abroad .content .description .listItems .message span[data-v-7a4cbf4e]{font-size:14px}.how-to-call-abroad[data-v-7a4cbf4e]{width:100%;padding:1rem 0;margin:30px 0}.how-to-call-abroad .title[data-v-7a4cbf4e]{width:100%;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;grid-gap:2rem;gap:2rem}.how-to-call-abroad .image-call-abroad[data-v-7a4cbf4e]{width:100%;margin:2rem 0}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -4494,12 +4494,12 @@ module.exports = ___CSS_LOADER_EXPORT___;
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/call-abroad/index.vue?vue&type=template&id=56b2791d&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Calls-Abroad"}},[_vm._ssrNode("<section class=\"call-abroad-container\" data-v-56b2791d>","</section>",[_vm._ssrNode("<div class=\"calls-abroad\" data-v-56b2791d>","</div>",[_vm._ssrNode("<div class=\"title\" data-v-56b2791d><h3 data-v-56b2791d>"+_vm._ssrEscape(_vm._s(_vm.$t('CallAbroad.title')))+"</h3></div> "),_vm._ssrNode("<div class=\"content\" data-v-56b2791d>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12"}},[_c('v-combobox',{attrs:{"label":_vm.$t('CallAbroad.National'),"outlined":"","small-chips":"","items":_vm.National,"item-text":"name","item-value":"id"},on:{"change":function($event){return _vm.getDataCountry($event)}},model:{value:(_vm.SelectNat),callback:function ($$v) {_vm.SelectNat=$$v},expression:"SelectNat"}})],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(620),"alt":"Call-abroad"}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"description"},[_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-flag"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.name)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.name))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.country')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fab fa-centercode"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.code)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.code))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.countryCode')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-phone-alt"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.price)?_c('h3',[_vm._v("\n                    "+_vm._s(_vm.FormatMoney(_vm.DataCountry.price))+"\n                  ")]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.Callprice')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-location"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.zone)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.zone))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.zone')))])])])])])],1)],1)],2),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"how-to-call-abroad\" data-v-56b2791d>","</div>",[_vm._ssrNode("<div class=\"title\" data-v-56b2791d><h2 data-v-56b2791d>"+_vm._ssrEscape(_vm._s(_vm.$t('CallAbroad.howto')))+"</h2></div> "),_vm._ssrNode("<div class=\"image-call-abroad\" data-v-56b2791d>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(621),"alt":"call-abroad"}})],1)],2)],2)])}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/call-abroad/index.vue?vue&type=template&id=7a4cbf4e&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Calls-Abroad"}},[_vm._ssrNode("<section class=\"call-abroad-container\" data-v-7a4cbf4e>","</section>",[_vm._ssrNode("<div class=\"calls-abroad\" data-v-7a4cbf4e>","</div>",[_vm._ssrNode("<div class=\"title\" data-v-7a4cbf4e><h3 data-v-7a4cbf4e>"+_vm._ssrEscape(_vm._s(_vm.$t('CallAbroad.title')))+"</h3></div> "),_vm._ssrNode("<div class=\"content\" data-v-7a4cbf4e>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12"}},[_c('v-combobox',{attrs:{"label":_vm.$t('CallAbroad.National'),"outlined":"","small-chips":"","items":_vm.National,"item-text":"name","item-value":"id"},on:{"change":function($event){return _vm.getDataCountry($event)}},model:{value:(_vm.SelectNat),callback:function ($$v) {_vm.SelectNat=$$v},expression:"SelectNat"}})],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(620),"alt":"Call-abroad"}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"description"},[_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-flag"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.name)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.name))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.country')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fab fa-centercode"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.code)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.code))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.countryCode')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-phone-alt"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.price)?_c('h3',[_vm._v("\n                    "+_vm._s(_vm.FormatMoney(_vm.DataCountry.price))+" LAK\n                  ")]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.Callprice')))])])]),_vm._v(" "),_c('div',{staticClass:"listItems"},[_c('div',{staticClass:"icon"},[_c('i',{staticClass:"fas fa-location"})]),_vm._v(" "),_c('div',{staticClass:"message"},[(_vm.DataCountry.zone)?_c('h3',[_vm._v(_vm._s(_vm.DataCountry.zone))]):_c('h3',[_vm._v("....")]),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.$t('CallAbroad.dataNation.zone')))])])])])])],1)],1)],2),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"how-to-call-abroad\" data-v-7a4cbf4e>","</div>",[_vm._ssrNode("<div class=\"title\" data-v-7a4cbf4e><h2 data-v-7a4cbf4e>"+_vm._ssrEscape(_vm._s(_vm.$t('CallAbroad.howto')))+"</h2></div> "),_vm._ssrNode("<div class=\"image-call-abroad\" data-v-7a4cbf4e>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(621),"alt":"call-abroad"}})],1)],2)],2)])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/call-abroad/index.vue?vue&type=template&id=56b2791d&scoped=true&
+// CONCATENATED MODULE: ./pages/call-abroad/index.vue?vue&type=template&id=7a4cbf4e&scoped=true&
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/call-abroad/index.vue?vue&type=script&lang=js&
 //
@@ -4650,10 +4650,11 @@ var staticRenderFns = []
       await this.$axios.get('internationCalls').then(res => {
         if (res.status == 200) {
           const data = res.data.data;
+          let arr = [];
 
           if (this.$store.getters.locale == 'en') {
             for (const i in data) {
-              this.National.push({
+              arr.push({
                 id: data[i].id,
                 name: data[i].countryName_en,
                 code: data[i].code,
@@ -4663,7 +4664,7 @@ var staticRenderFns = []
             }
           } else {
             for (const i in data) {
-              this.National.push({
+              arr.push({
                 id: data[i].id,
                 name: data[i].countryName_la,
                 code: data[i].code,
@@ -4672,6 +4673,8 @@ var staticRenderFns = []
               });
             }
           }
+
+          this.National = arr.sort((a, b) => a.name > b.name ? 1 : -1);
         }
       }).catch(error => {
         console.log(error);
@@ -4685,12 +4688,13 @@ var staticRenderFns = []
       }
     },
 
-    FormatMoney(amount) {
-      var formatter = new Intl.NumberFormat('la-LA', {
-        style: 'currency',
-        currency: 'LAK'
-      });
-      return formatter.format(amount);
+    FormatMoney(value) {
+      // var formatter = new Intl.NumberFormat('la-LA', {
+      //   style: 'currency',
+      //   currency: 'LAK',
+      // })
+      let val = (value / 1).toFixed(0).replace(',', '.');
+      return val.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ","); // return formatter.format(amount)
     }
 
   },
@@ -4740,7 +4744,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "56b2791d",
+  "7a4cbf4e",
   "0160b123"
   
 )

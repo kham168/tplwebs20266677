@@ -65,7 +65,7 @@
                   </div>
                   <div class="message">
                     <h3 v-if="DataCountry.price">
-                      {{ FormatMoney(DataCountry.price) }}
+                      {{ FormatMoney(DataCountry.price)}} LAK
                     </h3>
                     <h3 v-else>....</h3>
                     <span>{{ $t('CallAbroad.dataNation.Callprice') }}</span>
@@ -148,9 +148,10 @@ export default {
         .then((res) => {
           if (res.status == 200) {
             const data = res.data.data
+            let arr =[]
             if (this.$store.getters.locale == 'en') {
               for (const i in data) {
-                this.National.push({
+                arr.push({
                   id: data[i].id,
                   name: data[i].countryName_en,
                   code: data[i].code,
@@ -160,7 +161,7 @@ export default {
               }
             } else {
               for (const i in data) {
-                this.National.push({
+                arr.push({
                   id: data[i].id,
                   name: data[i].countryName_la,
                   code: data[i].code,
@@ -169,6 +170,7 @@ export default {
                 })
               }
             }
+            this.National = arr.sort((a, b) => a.name > b.name ? 1 : -1)
           }
         })
         .catch((error) => {
@@ -181,13 +183,15 @@ export default {
         this.DataCountry = data[0]
       }
     },
-    FormatMoney(amount) {
-      var formatter = new Intl.NumberFormat('la-LA', {
-        style: 'currency',
-        currency: 'LAK',
-      })
+    FormatMoney(value) {
+      // var formatter = new Intl.NumberFormat('la-LA', {
+      //   style: 'currency',
+      //   currency: 'LAK',
+      // })
+      let val = (value/1).toFixed(0).replace(',', '.')
+        return val.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",")
 
-      return formatter.format(amount)
+      // return formatter.format(amount)
     },
   },
   created() {
