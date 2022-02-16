@@ -2,13 +2,14 @@
   <div id="Roaming">
     <div class="hero">
       <div class="content">
-        <h1>{{ $t('Roaming.header') }}</h1>
+        <!-- <h1>{{ $t('Roaming.header') }}</h1> -->
       </div>
     </div>
     <section class="section-layout">
       <div class="section-header">
         <div class="search-country">
-          <h1>{{ $t('Roaming.service') }}</h1>
+            <h1>{{ $t('Roaming.header') }}</h1>
+          <!-- <h2>{{ $t('Roaming.service') }}</h2> -->
           <v-form ref="form" lazy-validation v-model="validate">
             <v-row>
               <v-col cols="12" sm="12" md="5" xl="5" lg="5">
@@ -3119,7 +3120,7 @@ export default {
     text-align: center;
     h1 {
       font-size: 40px;
-      color: rgb(68, 65, 65);
+      color: rgb(255, 255, 255);
       font-weight: 500;
     }
   }

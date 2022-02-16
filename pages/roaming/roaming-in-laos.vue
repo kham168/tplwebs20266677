@@ -2,13 +2,14 @@
   <div id="Roaming">
     <div class="hero">
       <div class="content">
-        <h1>{{ $t('Roaming_inLaos.header') }}</h1>
+        <!-- <h1>{{ $t('Roaming_inLaos.header') }}</h1> -->
       </div>
     </div>
     <section class="section-layout">
       <div class="section-header">
         <div class="search-country">
-          <h1>{{ $t('Roaming.service') }}</h1>
+          <h1>{{ $t('Roaming_inLaos.header') }}</h1>
+          <!-- <h1>{{ $t('Roaming.service') }}</h1> -->
           <v-form ref="form" lazy-validation v-model="validate">
             <v-row>
               <v-col cols="12" sm="12" md="10" xl="10" lg="10">
@@ -2315,11 +2316,10 @@ export default {
 .hero {
   display: block;
   box-sizing: border-box;
-  height: 300px;
+  height: 350px;
   background-image: url('@/assets/images/roaming-out.jpeg');
   background-position: center;
   background-size: cover;
-
   .content {
     padding: 100px 0;
     padding-left: 20px;
