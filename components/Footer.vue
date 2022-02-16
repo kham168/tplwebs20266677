@@ -38,14 +38,14 @@
                     <v-icon size="15">fab fa-instagram</v-icon>
                   </v-btn>
                 </div>
-                <h3>{{$t('Footer.tpus-queue')}}</h3>
+                <!-- <h3>{{$t('Footer.tpus-queue')}}</h3>
                 <div class="content">
                   <div class="image-qrcode">
                     <a href="https://queue.tplus.la:7888/?" target="_blank">
                        <v-img :src="require('@/assets/images/tplus-queue.jpeg')"></v-img>
                     </a>
                   </div>
-                </div>
+                </div> -->
               </div>
             </v-col>
             <v-col cols="12" lg="6" xl="6" md="6" sm="12">
@@ -133,7 +133,16 @@
                     <v-img :src="require('@/assets/images/my-tplus.jpeg')"></v-img>
                   </div>
                 </div>
+                <h3>{{$t('Footer.tpus-queue')}}</h3>
+                <div class="content">
+                  <div class="image-qrcode">
+                    <a href="https://queue.tplus.la:7888/?" target="_blank">
+                       <v-img :src="require('@/assets/images/tplus-queue.jpeg')"></v-img>
+                    </a>
+                  </div>
+                </div>
               </div>
+              
             </v-col>
           </v-row>
           <div class="bottom-content">
@@ -324,12 +333,13 @@ export default {
         justify-content: center;
         align-items: center;
         .image-qrcode{
-          width: 80px;
-          height: 80px;
+          width: 70px;
+          height: 70px;
           border-radius: 2px;
         }
       }
     }
+
 
     .bottom-content {
       width: 100%;
@@ -383,7 +393,7 @@ export default {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 912px) {
   .footer-container {
     .footer-content {
       width: 100%;

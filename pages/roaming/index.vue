@@ -2976,11 +2976,13 @@ export default {
   computed: {},
   methods: {
     getCountry() {
+      const arr =[]
       for (const value of this.DataOutBoundRoaming.Postpaid) {
-        if (this.Country.indexOf(value.Country) === -1) {
-          this.Country.push(value.Country)
+        if (arr.indexOf(value.Country) === -1) {
+          arr.push(value.Country)
         }
       }
+      this.Country = arr.sort()
     },
     onCheckService() {
       this.NetWorks = []
@@ -3106,7 +3108,7 @@ export default {
 .hero {
   display: block;
   box-sizing: border-box;
-  height: 300px;
+  height: 350px;
   background-image: url('@/assets/images/roaming-out.jpg');
   background-position: center;
   background-size: cover;

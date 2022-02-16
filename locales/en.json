@@ -208,7 +208,7 @@
   "Footer": {
     "slogan": "Teen People Like Us",
     "download": "Download apps",
-    "tpus-queue": "TPLUS Queue Download",
+    "tpus-queue": "TPLUS Queue ",
     "policy": "Privacy Policy",
     "contact": "Contact us",
     "footerMenu": [
@@ -285,7 +285,7 @@
     "promotion": "Promotion exculsive"
   },
   "CallAbroad": {
-    "title": "Call to National service",
+    "title": "International Call",
     "National": "Select Conntry",
     "dataNation": {
       "country": "Country name",
@@ -436,7 +436,7 @@
   },
   "Roaming": {
     "typeOfsim": ["Postpaid SIM", "Prepaid SIM"],
-    "header": "International roaming service",
+    "header": "Roaming Abroad Service",
     "service": "check service of fee",
     "country": "Select Country",
     "type": "Select type of SIM",

@@ -2238,11 +2238,13 @@ export default {
   computed: {},
   methods: {
     getCountry() {
+      const arr =[]
       for (const value of this.DataOutBoundRoaming) {
-        if (this.Country.indexOf(value.Country) === -1) {
-          this.Country.push(value.Country)
+        if (arr.indexOf(value.Country) === -1) {
+          arr.push(value.Country)
         }
       }
+      this.Country = arr.sort();
     },
     onCheckService() {
       this.NetWorks = []
