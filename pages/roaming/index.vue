@@ -3109,7 +3109,7 @@ export default {
   display: block;
   box-sizing: border-box;
   height: 350px;
-  background-image: url('@/assets/images/roaming-out.jpg');
+  background-image: url('@/assets/images/roaming-out.jpeg');
   background-position: center;
   background-size: cover;
 
