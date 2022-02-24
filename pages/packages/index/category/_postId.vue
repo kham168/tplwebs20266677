@@ -37,7 +37,7 @@ export default {
     async getPackages() {
       this.isLoading = true
       await this.$axios
-        .get(`packages-cate/2/category/${this.$route.params.postId}`)
+        .get(`packages-type/2/category/${this.$route.params.postId}`)
         .then((res) => {
           if (res) {
             const data = res.data.data
