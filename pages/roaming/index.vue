@@ -1,14 +1,12 @@
 <template>
   <div id="Roaming">
-    <div class="hero">
-      <div class="content">
-        <!-- <h1>{{ $t('Roaming.header') }}</h1> -->
-      </div>
+    <div class="banner">
+      <RoamingBanner/>
     </div>
     <section class="section-layout">
       <div class="section-header">
         <div class="search-country">
-            <h1>{{ $t('Roaming.header') }}</h1>
+          <h1>{{ $t('Roaming.header') }}</h1>
           <!-- <h2>{{ $t('Roaming.service') }}</h2> -->
           <v-form ref="form" lazy-validation v-model="validate">
             <v-row>
@@ -104,6 +102,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.Domestic }}</h1>
+                      <p v-if="DataRoaming.Domestic == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/minute</span>
                     </div>
                   </div>
@@ -114,6 +115,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.Call_Back_Laos }}</h1>
+                      <p v-if="DataRoaming.Call_Back_Laos == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/minute</span>
                     </div>
                   </div>
@@ -124,6 +128,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.International_Call }}</h1>
+                      <p v-if="DataRoaming.International_Call == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/minute</span>
                     </div>
                   </div>
@@ -134,6 +141,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.Receive_Call }}</h1>
+                       <p v-if="DataRoaming.Receive_Call == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/minute</span>
                     </div>
                   </div>
@@ -152,6 +162,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.Send_SMS }}</h1>
+                      <p v-if="DataRoaming.Send_SMS == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/SMS</span>
                     </div>
                   </div>
@@ -162,6 +175,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.GPRSperMB }}</h1>
+                      <p v-if="DataRoaming.GPRSperMB == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/MB</span>
                     </div>
                   </div>
@@ -213,9 +229,11 @@
 </template>
 
 <script>
+import RoamingBanner from "@/components/roaming-banner.vue"
 export default {
   name: 'TplusNuxtProjectIndex',
   layout: 'public',
+  components: { RoamingBanner },
   data() {
     return {
       validate: false,
@@ -2977,7 +2995,7 @@ export default {
   computed: {},
   methods: {
     getCountry() {
-      const arr =[]
+      const arr = []
       for (const value of this.DataOutBoundRoaming.Postpaid) {
         if (arr.indexOf(value.Country) === -1) {
           arr.push(value.Country)
@@ -3106,26 +3124,6 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-.hero {
-  display: block;
-  box-sizing: border-box;
-  height: 350px;
-  background-image: url('@/assets/images/roaming-out.jpeg');
-  background-position: center;
-  background-size: cover;
-
-  .content {
-    padding: 100px 0;
-    padding-left: 20px;
-    text-align: center;
-    h1 {
-      font-size: 40px;
-      color: rgb(255, 255, 255);
-      font-weight: 500;
-    }
-  }
-}
-
 .section-layout {
   width: 100%;
   .section-header {
@@ -3206,6 +3204,11 @@ export default {
                 font-size: 30px;
                 font-weight: 500;
                 color: $primary-color;
+              }
+              p {
+                font-size: 12px;
+                color: $gray-dark;
+                font-weight: 300;
               }
               span {
                 font-size: 12px;

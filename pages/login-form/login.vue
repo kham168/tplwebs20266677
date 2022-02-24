@@ -27,7 +27,14 @@
                   link
                   @click="switchLocales(locale.value)"
                 >
-                  <v-list-item-title>{{ locale.name }}</v-list-item-title>
+                  <v-list-item-title>
+                    <div class="language-items">
+                      <div class="image-flag">
+                        <v-img :src="locale.flag"></v-img>
+                      </div>
+                      <span>{{ locale.name }}</span>
+                    </div>
+                  </v-list-item-title>
                 </v-list-item>
               </v-list>
             </v-menu>
@@ -48,7 +55,9 @@
                 <div class="form-title">
                   <h2>{{ $t('Login.title') }}</h2>
                 </div>
-                 <h5 class="show-error">{{$store.getters['user/ShowMsgErrors']}}</h5>
+                <h5 class="show-error">
+                  {{ $store.getters['user/ShowMsgErrors'] }}
+                </h5>
                 <v-form ref="form" v-model="valid" lazy-validation>
                   <v-text-field
                     v-model="loginData.phone"
@@ -83,12 +92,17 @@
                     >
                   </div>
                   <div class="sub-menu">
-                    <nuxt-link :to="{name:'login-form-forgetpassword'}" class="forget-password">
+                    <nuxt-link
+                      :to="{ name: 'login-form-forgetpassword' }"
+                      class="forget-password"
+                    >
                       {{ $t('Login.forgetPass') }}</nuxt-link
                     >
-                    <nuxt-link :to="{name:'login-form-register'}" class="register">{{
-                      $t('Login.registerhere')
-                    }}</nuxt-link>
+                    <nuxt-link
+                      :to="{ name: 'login-form-register' }"
+                      class="register"
+                      >{{ $t('Login.registerhere') }}</nuxt-link
+                    >
                   </div>
                 </v-form>
               </div>
@@ -130,9 +144,9 @@ export default {
       CustomerLogin: 'user/LoginUser',
     }),
     ...mapActions({
-      success:'modal/setSuccess',
-       warning:'modal/setWarning',
-       error:'modal/setError'
+      success: 'modal/setSuccess',
+      warning: 'modal/setWarning',
+      error: 'modal/setError',
     }),
     switchLocales(value) {
       this.SET_LANG(value)
@@ -152,14 +166,13 @@ export default {
         })
         .catch((error) => {
           this.btnLoading = false
-          if(error.response.status == 404){
+          if (error.response.status == 404) {
             this.error(this.$t('Notific.loggin.404'))
-          }else if(error.response.status == 401){
+          } else if (error.response.status == 401) {
             this.warning(this.$t('Notific.loggin.401'))
-          }else{
-             this.error(this.$t('Notific.500'))
+          } else {
+            this.error(this.$t('Notific.500'))
           }
-         
         })
     },
   },
@@ -233,7 +246,7 @@ export default {
         object-fit: cover;
       }
 
-      .show-error{
+      .show-error {
         font-size: 14px;
         font-weight: 500;
         text-align: center;

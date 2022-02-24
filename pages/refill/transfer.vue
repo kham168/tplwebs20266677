@@ -121,6 +121,7 @@ export default {
   align-items: center;
 
   .form {
+    padding-top: 20px;
     width: 60%;
   }
 }

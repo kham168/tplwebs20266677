@@ -7,7 +7,8 @@
       <Tab :tabs="$t('Packages.all-packages.tab')" v-if="$store.getters['user/isAuth'] == null"/>
       <div class="table" v-else>
          <Loading v-if="loading"/>
-         <SimpleTable :active="active" :DataPackages="DataPackages" v-else/>
+         <SimpleTable :active="active" :DataPackages="DataPackages" v-else v-show="DataPackages.length > 0"/>
+          <Empty v-show="DataPackages.length==0"/>
       </div>
     </section>
   </div>
@@ -18,13 +19,15 @@ import Carousel from '../../components/mainCarousel.vue'
 import Tab from '../../components/Tab.vue'
 import SimpleTable from '@/components/Sections/simple-table.vue'
 import Loading from '@/components/Loading.vue'
+import Empty from '../../components/DataEmpty.vue'
 export default {
   name: 'Packages',
   components: {
     Carousel,
     Tab,
     SimpleTable,
-    Loading
+    Loading,
+    Empty,
   },
   layout: 'public',
   data() {
@@ -55,7 +58,7 @@ export default {
       await this.$axios
         .get(api)
         .then((res) => {
-          if (res.status == 200) {
+          if (res) {
             const data = res.data.data.newPackages
             var obj = []
             if (data.length > 0) {

@@ -9,23 +9,17 @@
       "sign in": "ເຂົ້າສູ່ລະບົບ",
       "translate": "ເລືອກພາສາ",
       "new-activity": "ຂ່າວສານ",
-      "bussiness": "ກ່ຽວກັບອົງກອນ"
+      "bussiness": "ກ່ຽວກັບພວກເຮົາ"
     },
     "Packages": [
       {
         "header": "ແພັກເກັດ",
         "subheader": [
           {
-            "text": "ແພັກເກັດເບີຕື່ມເງິນ",
             "mymenu": [{ "menu": "ແພັກເກັດເບີຕື່ມເງິນ", "to": "packages-index" }]
           },
           {
-            "text": "ແພັກເກັດເບີລາຍເດືອນ",
             "mymenu": [{ "menu": "ແພັກເກັດລາຍເດືອນ", "to": "packages-index-postpaid" }]
-          },
-          {
-            "text": "ແພັກເກັດຊິມເນັດ",
-            "mymenu": [{ "menu": "ແພັກເກັດຊິມເນັດ", "to": "packages-index-simnet" }]
           }
         ]
       },
@@ -33,17 +27,15 @@
         "header": "ຜະລິດຕະພັນ",
         "subheader": [
           {
-            "text": "ອຸປະກອນ",
             "mymenu": [
               { "menu": "ເບີທຳມະດາ", "to": "new-number-sim" },
               { "menu": "ເບີງາມ", "to": "new-number-sim" }
             ]
           },
           {
-            "text": "TPlus Apps",
             "mymenu": [
               {
-                "menu": "Ez-Load",
+                "menu": "My Ez-Load",
                 "href": "https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US",
                 "target": "_blank"
               },
@@ -110,26 +102,24 @@
     "category": "ໜວດໝູ່ແພັກເກັດ",
     "Tab": [
       { "text": "ແພັກເກັດຕື່ມເງິນ", "to": "index" },
-      { "text": "ແພັກເກັດລາຍເດືອນ", "to": "index-postpaid" },
-      { "text": "ແພັກເກັດຊິມເນັດ", "to": "index-simnet" }
+      { "text": "ແພັກເກັດລາຍເດືອນ", "to": "index-postpaid" }
     ],
     "all-packages":{
       "tab":[
         {"text":"ແພັກເກັດຕື່ມເງິນ","to":"packages-index"},
-        {"text":"ແພັກເກັດລາຍເດືອນ","to":"packages-index-postpaid"},
-        {"text":"ແພັກເກັດຊິມເນັດ","to":"packages-index-simnet"}
+        {"text":"ແພັກເກັດລາຍເດືອນ","to":"packages-index-postpaid"}
       ],
       "table":{
         "search":"ຄົ້ນຫາ...",
         "headers":[
            {
-             "text":"ລຳດັບ",
-             "value":"No",
+             "text":"ຊື່ແພັກເກັດ",
+             "value":"title",
              "sortable":false
            },
            {
-            "text":"ຊື່ແພັກເກັດ",
-            "value":"title",
+            "text":"ຄວາມຈຸ",
+            "value":"capacity",
             "sortable":true
           },
           {
@@ -210,7 +200,7 @@
       {
         "title": "ກ່ຽວກັບພວກເຮົາ",
         "menu": [
-          { "text": "ຄວາມເປັນມາ", "to": "tplus-about-us" },
+          { "text": "ກ່ຽວກັບພວກເຮົາ", "to": "tplus-about-us" },
           { "text": "ຜະລິດຕະພັນ", "to": "new-number-sim" }
         ]
       }
@@ -438,7 +428,8 @@
     "receive_call": "ຮັບສາຍ",
     "more":"ອຶ່ນໆ",
     "sms":"ຂໍ້ຄວາມ",
-    "internet":"ອິນເຕີເນັດ"
+    "internet":"ອິນເຕີເນັດ",
+    "standard_rate":"ຄ່າບໍລິການມາດຕະຖານ"
   },
   "Roaming_inLaos":{
     "header":"ບໍລິການ Roaming ໃນປະເທດລາວ",
@@ -457,5 +448,8 @@
     "sms":"ຂໍ້ຄວາມ",
     "internet":"ອິນເຕີເນັດ",
     "call_back_home":"ໂທກັບປະເທດ"
+  },
+  "Empty":{
+    "message": "ບໍ່ມີຂໍ້ມູນ"
   }
 }

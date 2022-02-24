@@ -2,7 +2,10 @@
   <div id="Data-empty">
     <div class="table-empty">
       <div class="image">
-        <v-img :src="require('@/assets/images/empty.svg')" alt="empty"></v-img>
+        <v-img :src="require('@/assets/images/No.svg')" alt="empty"></v-img>
+      </div>
+      <div class="message">
+        <h3>{{$t('Empty.message')}}</h3>
       </div>
     </div>
   </div>
@@ -27,10 +30,9 @@ export default {
   width: 100%;
   height: 300px;
   display: flex;
+  flex-direction:column;
   justify-content: center;
   align-items: center;
-  border-radius: 0.2rem;
-  border: 2px solid $primary-color;
   margin: 1rem 0;
 
   .image {
@@ -38,6 +40,11 @@ export default {
     height: 200px;
     overflow: hidden;
     object-fit: cover;
+  }
+  .message{
+    padding: 20px 0;
+    font-size:16px;
+    font-weight: 300;
   }
 }
 </style>

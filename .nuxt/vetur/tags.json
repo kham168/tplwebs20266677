@@ -20,6 +20,9 @@
   "Navbar": {
     "description": "Auto imported from components/Navbar.vue"
   },
+  "RoamingBanner": {
+    "description": "Auto imported from components/roaming-banner.vue"
+  },
   "Tab": {
     "description": "Auto imported from components/Tab.vue"
   },

@@ -1,12 +1,11 @@
 <template>
   <div id="Package-card">
-    <router-link :to="{ name: 'packages-slug', params: { slug: listItem.slug } }">
+    <router-link
+      :to="{ name: 'packages-slug', params: { slug: listItem.slug } }"
+    >
       <div class="package-card transition">
         <div class="image-poster">
-          <v-img
-            :src="listItem.image"
-            alt="package-poster"
-          ></v-img>
+          <v-img :src="listItem.image" alt="package-poster"></v-img>
         </div>
         <div class="card-content">
           <div class="title">
@@ -32,9 +31,7 @@ export default {
     return {}
   },
 
-  mounted() {
-   
-  },
+  mounted() {},
 
   methods: {
     ...mapGetters({
@@ -59,14 +56,12 @@ export default {
   border-radius: 0.3rem;
   box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
   overflow: hidden;
-   
 
   .image-poster {
     width: 100%;
     height: 100%;
     overflow: hidden;
     object-fit: contain;
-
   }
   .title {
     width: 100%;
@@ -82,6 +77,11 @@ export default {
       font-weight: 500;
       line-height: 28px;
       color: $black;
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
   }
 

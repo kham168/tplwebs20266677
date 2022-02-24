@@ -11,17 +11,18 @@
             <div class="content">
               <div class="menu" v-for="(header, i) in item.subheader" :key="i">
                 <v-list dense flat>
-                  <v-list-item>
+                  <!-- <v-list-item>
                     <span class="text-title">
                       {{ header.text }}
                     </span>
-                  </v-list-item>
+                  </v-list-item> -->
                   <div class="" v-for="(item, i) in header.mymenu" :key="i">
                     <a
                       v-if="item.href"
                       link
                       :href="item.href"
                       :target="item.target"
+                      class="text-menu"
                     >
                       <v-list-item>
                         <v-list-item-title class="text-menu">
@@ -93,7 +94,7 @@ export default {
 
 .text-title {
   font-size: 16px;
-  font-weight: 300 !important;
+  font-weight: 500 !important;
   color: $primary-color;
 }
 
@@ -104,8 +105,9 @@ export default {
 }
 
 .v-list-item--dense .v-list-item__title, .v-list-item--dense .v-list-item__subtitle, .v-list--dense .v-list-item .v-list-item__title, .v-list--dense .v-list-item .v-list-item__subtitle {
-    font-size: 0.8125rem;
+    font-size: 16px !important;
     font-weight: 500;
     line-height: 2rem !important;
+    padding: 10px 0 !important;
 }
 </style>

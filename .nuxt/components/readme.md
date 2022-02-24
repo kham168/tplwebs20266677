@@ -13,6 +13,7 @@ You can directly use them in pages and other components without the need to impo
 - `<MainCarousel>` | `<main-carousel>` (components/mainCarousel.vue)
 - `<Menubar>` | `<menubar>` (components/Menubar.vue)
 - `<Navbar>` | `<navbar>` (components/Navbar.vue)
+- `<RoamingBanner>` | `<roaming-banner>` (components/roaming-banner.vue)
 - `<Tab>` | `<tab>` (components/Tab.vue)
 - `<CardsActivity>` | `<cards-activity>` (components/Cards/Activity.vue)
 - `<CardsCardMenu>` | `<cards-card-menu>` (components/Cards/CardMenu.vue)

@@ -3,8 +3,8 @@
     <div class="container">
       <v-dialog
         v-model="$store.state.zoomImage"
-        max-width="800px"
         persistent
+        fullscreen
         dialog-transition
       >
         <template>
@@ -12,7 +12,7 @@
             <!-- <div class="bar"></div> -->
             <div class="header">
               <v-btn
-                @click="$store.commit('SET_ZOOMIMAGE')"
+                @click="CloseImage"
                 color="success"
                 icon
               >
@@ -23,7 +23,7 @@
               <div class="container">
                 <div class="image">
                   <v-img
-                    :src="`${imageUrl}${image}`"
+                    :src="`${imageUrl}${$store.getters.getChatImage}`"
                     alt="zoom chat image"
                   ></v-img>
                 </div>
@@ -39,21 +39,25 @@
 <script>
 export default {
   name: 'Open-Image',
-  props: ['image'],
   data() {
     return {
-      imageUrl: 'http://172.28.26.82:7001/images/chat-questions/',
+       imageUrl: 'https://api.tplus.la/images/chat-questions/',
     }
   },
 
   mounted() {
-    this.url = window.location.href
+    
+  },
+  computed: {
+    Image() {
+      return this.$store.getters.getChatImage;
+    },
+  
   },
   methods: {
-    async copyUrl() {
-      const url = window.location.href
-      await navigator.clipboard.writeText(url)
-    },
+    CloseImage(){
+      this.$store.dispatch('ChatImageAction', '');
+    }
   },
 }
 </script>
@@ -61,7 +65,7 @@ export default {
 <style lang="scss" scoped>
 .social-sharing-card {
   width: 100%;
-  height: 100%;
+  height: fit-content;
   background-color: $white;
   border-radius: 0.3rem;
   z-index: 20005;
@@ -75,6 +79,7 @@ export default {
     width: 100%;
     text-align: right;
     padding: 0.5rem;
+    position: fixed;
 
     i {
       color: $primary-color;
@@ -89,8 +94,10 @@ export default {
     gap: 2rem;
 
     .image {
-      width: 100%;
-      height: 100%;
+      width: 500px;
+      height: 800px;
+      overflow: hidden;
+      object-fit: contain;
     }
 
     i {

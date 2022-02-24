@@ -112,7 +112,6 @@
         </div>
       </div>
     </v-fab-transition>
-    <OpenImage :image="watchImage" />
   </div>
 </template>
 
@@ -162,7 +161,7 @@ export default {
 
     WatchImage(image) {
       this.watchImage = image
-      this.$store.commit('SET_ZOOMIMAGE')
+      this.$store.dispatch('ChatImageAction', image);
     },
 
     scrollToBottom() {

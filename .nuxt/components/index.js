@@ -5,6 +5,7 @@ export const Loading = () => import('../..\\components\\Loading.vue' /* webpackC
 export const MainCarousel = () => import('../..\\components\\mainCarousel.vue' /* webpackChunkName: "components/main-carousel" */).then(c => wrapFunctional(c.default || c))
 export const Menubar = () => import('../..\\components\\Menubar.vue' /* webpackChunkName: "components/menubar" */).then(c => wrapFunctional(c.default || c))
 export const Navbar = () => import('../..\\components\\Navbar.vue' /* webpackChunkName: "components/navbar" */).then(c => wrapFunctional(c.default || c))
+export const RoamingBanner = () => import('../..\\components\\roaming-banner.vue' /* webpackChunkName: "components/roaming-banner" */).then(c => wrapFunctional(c.default || c))
 export const Tab = () => import('../..\\components\\Tab.vue' /* webpackChunkName: "components/tab" */).then(c => wrapFunctional(c.default || c))
 export const CardsActivity = () => import('../..\\components\\Cards\\Activity.vue' /* webpackChunkName: "components/cards-activity" */).then(c => wrapFunctional(c.default || c))
 export const CardsCardMenu = () => import('../..\\components\\Cards\\CardMenu.vue' /* webpackChunkName: "components/cards-card-menu" */).then(c => wrapFunctional(c.default || c))

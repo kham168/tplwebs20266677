@@ -26,7 +26,14 @@
                     link
                     @click="switchLocales(locale.value)"
                   >
-                    <v-list-item-title>{{ locale.name }}</v-list-item-title>
+                    <v-list-item-title>
+                      <div class="language-items">
+                        <div class="image-flag">
+                          <v-img :src="locale.flag"></v-img>
+                        </div>
+                        <span>{{ locale.name }}</span>
+                      </div>
+                    </v-list-item-title>
                   </v-list-item>
                 </v-list>
               </v-menu>
@@ -54,7 +61,11 @@
                   :label="$t('Login.password')"
                   outlined
                   required
-                  :rules="[$validator.simpleValid($t('Validator.require')),$validator.passwordValid($t('Validator.password')),$validator.maxLength($t('Validator.maxLength'))]"
+                  :rules="[
+                    $validator.simpleValid($t('Validator.require')),
+                    $validator.passwordValid($t('Validator.password')),
+                    $validator.maxLength($t('Validator.maxLength')),
+                  ]"
                   v-model="data.newpassword"
                   :append-icon="show ? 'fas fa-eye-slash' : 'fas fa-eye'"
                   :type="show ? 'password' : 'text'"
@@ -134,9 +145,9 @@ export default {
           })
           .then((res) => {
             if (res.status == 200) {
-              const data ={
+              const data = {
                 phone: this.data.tel,
-                password: this.data.newpassword
+                password: this.data.newpassword,
               }
               this.CustomerLogin(data)
                 .then(() => {

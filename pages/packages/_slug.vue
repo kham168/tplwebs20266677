@@ -15,7 +15,7 @@
             </v-col>
             <v-col cols="12" xs="12" sm="12" md="8" xl="8" lg="8">
               <div class="register-package">
-                <!-- <div class="package-detail">
+                <div class="package-detail">
                   <div class="icon">
                     <i class="fas fa-gift"></i>
                   </div>
@@ -23,7 +23,7 @@
                     <h4>{{ aPackage.title }}</h4>
                     <span>{{ $t('Subscribe.content.name') }}</span>
                   </div>
-                </div> -->
+                </div>
                 <div class="package-detail">
                   <div class="icon">
                    <i class="fas fa-tachometer-alt-average"></i>
@@ -131,18 +131,18 @@ export default {
             if (this.$store.getters.locale == 'en') {
               this.aPackage = {
                 title: data.NewPackageTrans[0].name,
-                price:data.NewPackageTrans[0].name.split('/')[0],
-                capacity:data.NewPackageTrans[0].name.split('/')[1],
-                date:data.NewPackageTrans[0].name.split('/')[2],
+                price:data.NewPackageTrans[0].detail.split('/')[0],
+                capacity:data.NewPackageTrans[0].detail.split('/')[1],
+                date:data.NewPackageTrans[0].detail.split('/')[2],
                 image: data.NewPackageTrans[0].image,
                 code: data.code,
               }
             } else {
               this.aPackage = {
                 title: data.name,
-                price:data.name.split('/')[0],
-                capacity:data.name.split('/')[1],
-                date:data.name.split('/')[2],
+                price:data.detail.split('/')[0],
+                capacity:data.detail.split('/')[1],
+                date:data.detail.split('/')[2],
                 image: data.image,
                 code: data.code,
               }

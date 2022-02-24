@@ -3,7 +3,7 @@
     <div class="hero">
       <div class="content">
         <h1>{{ $t('Help.title') }}</h1>
-        <p>{{ $t('Help.subtitle') }}</p>
+        <!-- <p>{{ $t('Help.subtitle') }}</p> -->
       </div>
     </div>
     <section class="help-conter">
@@ -307,8 +307,9 @@ export default {
 
     h1 {
       font-size: 36px;
-      font-weight: 800;
+      font-weight: 600;
       color: $white;
+      letter-spacing: 1px;
     }
     p {
       font-size: 24px;
@@ -338,7 +339,7 @@ export default {
       font-size: 14px;
       font-weight: 500;
       color: $gray-dark;
-      margin: 1rem 0;
+      margin-bottom: 20px;
       line-height: 2;
     }
     .image {
@@ -375,9 +376,11 @@ export default {
 }
 
 .form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   .container {
     width: 60%;
-
     .action {
       text-align: right;
     }

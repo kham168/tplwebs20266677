@@ -47,7 +47,7 @@ export default {
   data() {
     return {
       isLoading:true,
-      bg_image:null,
+      bg_image:'',
         DataPackages:[],
         swiperOption: {
            autoplay: {
@@ -91,7 +91,7 @@ export default {
    async fethchDataPackages(){
        this.isLoading = true;
        await this.$axios.get('home').then((res)=>{
-         if(res.status == 200){
+         if(res){
            const data = res.data.data[0].packages[0].prepaid
            this.bg_image = data.image
            this.getPackages(data.NewPackages)

@@ -1,5 +1,8 @@
 <template>
   <div id="Calls-Abroad">
+    <div class="banner">
+      <RoamingBanner/>
+    </div>
     <section class="call-abroad-container">
       <div class="calls-abroad">
         <div class="title">
@@ -128,9 +131,11 @@
 </template>
 
 <script>
+import RoamingBanner from "../../components/roaming-banner.vue"
 export default {
   name: 'Callabroad',
   layout: 'public',
+  components: { RoamingBanner },
   data() {
     return {
       National: [],

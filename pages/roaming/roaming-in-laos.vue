@@ -1,9 +1,7 @@
 <template>
   <div id="Roaming">
-    <div class="hero">
-      <div class="content">
-        <!-- <h1>{{ $t('Roaming_inLaos.header') }}</h1> -->
-      </div>
+    <div class="banner">
+      <RoamingBanner/>
     </div>
     <section class="section-layout">
       <div class="section-header">
@@ -104,6 +102,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.local_rate }}</h1>
+                       <p v-if="DataRoaming.local_rate == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/minute</span>
                     </div>
                   </div>
@@ -114,6 +115,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.home_rate }}</h1>
+                       <p v-if="DataRoaming.home_rate == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/minute</span>
                     </div>
                   </div>
@@ -124,6 +128,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.international_rate }}</h1>
+                      <p v-if="DataRoaming.international_rate == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/minute</span>
                     </div>
                   </div>
@@ -134,6 +141,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.MTC }}</h1>
+                       <p v-if="DataRoaming.MTC == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/minute</span>
                     </div>
                   </div>
@@ -152,6 +162,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.sms_rate }}</h1>
+                       <p v-if="DataRoaming.sms_rate == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/SMS</span>
                     </div>
                   </div>
@@ -162,6 +175,9 @@
                     </div>
                     <div class="detail">
                       <h1>{{ DataRoaming.GPRS }}</h1>
+                       <p v-if="DataRoaming.GPRS == 'AA14'">
+                        {{ $t('Roaming.standard_rate') }}
+                      </p>
                       <span>{{ DataRoaming.Currency }}/MB</span>
                     </div>
                   </div>
@@ -213,9 +229,11 @@
 </template>
 
 <script>
+import RoamingBanner from "../../components/roaming-banner.vue"
 export default {
   name: 'TplusNuxtProjectIndex',
   layout: 'public',
+  components:{RoamingBanner},
   data() {
     return {
       validate: false,

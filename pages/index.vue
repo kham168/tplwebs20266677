@@ -29,6 +29,7 @@
     <section
       class="sectionItem activity-section"
       :style="{ order: topping.activity }"
+      v-if="DataActivity.length > 0"
     >
       <div class="title">
         <h3 class="text-title">{{ $t('Main.activity.title') }}</h3>
@@ -60,6 +61,7 @@
     <section
       class="sectionItem promotion"
       :style="{ order: topping.promotion }"
+      v-if="DataPromotions.length > 0"
     >
       <div class="title">
         <h3 class="text-title">{{ $t('Main.promotion') }}</h3>
@@ -145,7 +147,7 @@ export default {
       await this.$axios
         .get('home')
         .then((res) => {
-          if (res.status == 200) {
+          if (res) {
             var data = res.data.data
             this.DataHome = data
             this.getPromotion();

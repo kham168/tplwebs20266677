@@ -25,7 +25,14 @@
                   link
                   @click="switchLocales(locale.value)"
                 >
-                  <v-list-item-title>{{ locale.name }}</v-list-item-title>
+                  <v-list-item-title>
+                    <div class="language-items">
+                  <div class="image-flag">
+                    <v-img :src="locale.flag"></v-img>
+                  </div>
+                  <span>{{ locale.name }}</span>
+                </div>
+                  </v-list-item-title>
                 </v-list-item>
               </v-list>
             </v-menu>

@@ -118,7 +118,7 @@
         </v-col>
       </v-row>
       <v-row>
-        <v-col cols="12" sm="12" md="6" xl="6" lg="6">
+        <v-col cols="12" sm="12" md="12" xl="12" lg="12">
           <div class="card">
             <v-row>
               <v-col cols="4">
@@ -142,7 +142,7 @@
             </v-row>
           </div>
         </v-col>
-        <v-col cols="12" sm="12" md="6" xl="6" lg="6">
+        <!-- <v-col cols="12" sm="12" md="6" xl="6" lg="6">
           <div class="card">
             <v-row>
               <v-col cols="4">
@@ -167,7 +167,7 @@
               </v-col>
             </v-row>
           </div>
-        </v-col>
+        </v-col> -->
       </v-row>
     </section>
     <section class="tplus-goal">
@@ -202,7 +202,7 @@
         </v-col>
       </v-row>
     </section>
-    <section class="business-structure">
+    <!-- <section class="business-structure">
       <div class="title text-center">
         <h3>{{$t('About-Us.bussiness-structure.title')}}</h3>
       </div>
@@ -220,7 +220,7 @@
           ></v-img>
         </div>
       </div>
-    </section>
+    </section> -->
     <section class="Branch-mission">
       <div class="title text-center">
          <h3>{{$t('About-Us.mission.title')}}</h3>

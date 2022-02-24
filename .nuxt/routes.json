@@ -54,11 +54,18 @@
         "_name": "_292df4a9"
       },
       {
-        "name": "packages-index-simnet",
-        "path": "simnet",
-        "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\simnet.vue",
-        "chunkName": "pages/packages/index/simnet",
-        "_name": "_3f986a3a"
+        "name": "packages-index-category-cateId",
+        "path": "category/:cateId?",
+        "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\category\\\\_cateId.vue",
+        "chunkName": "pages/packages/index/category/_cateId",
+        "_name": "_4865513e"
+      },
+      {
+        "name": "packages-index-category-postId",
+        "path": "category/:postId?",
+        "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\category\\\\_postId.vue",
+        "chunkName": "pages/packages/index/category/_postId",
+        "_name": "_7d7a6dcf"
       }
     ],
     "_name": "_a5436406"

@@ -47,7 +47,7 @@
         </v-row>
       </div>
       <Loading v-else />
-      <Empty v-show="noData" />
+      <Empty v-show="Promotions.length == 0" />
     </section>
   </div>
 </template>
@@ -129,38 +129,42 @@ export default {
         })
     },
     async fatchDataActivity() {
-      await this.$axios.get('posts-event-cli').then((res) => {
-        if (res.status == 200) {
-          const data = res.data.data.find((item) => item.Posts).Posts
-          if (!data.length == 0) {
-            this.acNoData = false
-            if (this.$store.getters.locale == 'en') {
-              const arr = data
-              for (const i in arr) {
-                this.Activity[i] = {
-                  title: arr[i].PostTrans.find((item) => item.title).title,
-                  slug: arr[i].PostTrans.find((item) => item.slug).slug,
-                  image: arr[i].PostImageTrans.find((item) => item.image).image,
+      await this.$axios
+        .get('posts-event-cli')
+        .then((res) => {
+          if (res.status == 200) {
+            const data = res.data.data.find((item) => item.Posts).Posts
+            if (!data.length == 0) {
+              this.acNoData = false
+              if (this.$store.getters.locale == 'en') {
+                const arr = data
+                for (const i in arr) {
+                  this.Activity[i] = {
+                    title: arr[i].PostTrans.find((item) => item.title).title,
+                    slug: arr[i].PostTrans.find((item) => item.slug).slug,
+                    image: arr[i].PostImageTrans.find((item) => item.image)
+                      .image,
+                  }
+                }
+              } else {
+                const arr = data
+                for (const i in arr) {
+                  this.Activity[i] = {
+                    title: arr[i].title,
+                    slug: arr[i].slug,
+                    image: arr[i].PostImages.find((item) => item.image).image,
+                  }
                 }
               }
             } else {
-              const arr = data
-              for (const i in arr) {
-                this.Activity[i] = {
-                  title: arr[i].title,
-                  slug: arr[i].slug,
-                  image: arr[i].PostImages.find((item) => item.image).image,
-                }
-              }
+              this.acNoData = true
             }
-          } else {
-            this.acNoData = true
           }
-        }
-        this.acloading = true
-      }).catch((error)=>{
-        console.log(error);
-      })
+          this.acloading = true
+        })
+        .catch((error) => {
+          console.log(error)
+        })
     },
   },
 }
@@ -173,7 +177,7 @@ export default {
   .title {
     width: 100%;
     padding: 1rem 0;
-    h3{
+    h3 {
       font-size: 24px;
       font-weight: 500;
       color: $black;

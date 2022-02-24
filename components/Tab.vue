@@ -3,6 +3,7 @@
        <v-tabs
            centered
            v-model="tab"
+           class="elevation-0"
        >
         <v-tab v-for="(tab , i) in tabs" :key="i" @click.prevent="isNextRoute(tab.to)">
                {{tab.text}}
@@ -47,4 +48,12 @@ export default {
     text-decoration: none;
     color: $black;
 }
+
+.v-tab {
+    background: $gray-light;
+    margin: 0 10px;
+    border-radius: 5px 5px 0 0;
+    color: $black;
+}
+
 </style>

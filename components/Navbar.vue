@@ -68,10 +68,14 @@
                 link
                 @click="switchLocales(locale.value)"
               >
-              <v-list-item-icon>
-                <v-icon>far fa-language</v-icon>
-              </v-list-item-icon>
-              <v-list-item-title>{{ locale.name }}</v-list-item-title>
+                <v-list-item-title>
+                  <div class="language-items">
+                  <div class="image-flag">
+                    <v-img :src="locale.flag"></v-img>
+                  </div>
+                  <span>{{ locale.name }}</span>
+                </div>
+                </v-list-item-title>
               </v-list-item>
             </v-list-item-group>
           </v-list>
@@ -89,7 +93,7 @@
             v-bind="attrs"
             class="pa-1"
           >
-            <i style="font-size:30px" class="fas fa-user-circle"></i>
+            <i style="font-size: 30px" class="fas fa-user-circle"></i>
           </v-avatar>
         </template>
         <v-list shaped>
@@ -154,8 +158,16 @@
               :key="i"
               link
               @click="switchLocales(locale.value)"
+              class="translate-language"
             >
-              <v-list-item-title>{{ locale.name }}</v-list-item-title>
+              <v-list-item-title>
+                <div class="language-items">
+                  <div class="image-flag">
+                    <v-img :src="locale.flag"></v-img>
+                  </div>
+                  <span>{{ locale.name }}</span>
+                </div>
+              </v-list-item-title>
             </v-list-item>
           </v-list>
         </v-menu>
@@ -165,7 +177,7 @@
     <v-navigation-drawer
       v-model="model"
       app
-      width="50%"
+      width="70%"
       class="hidden-md-and-up"
     >
       <v-list flat>
@@ -188,10 +200,23 @@
               <v-list-item-title>{{ item.header }}</v-list-item-title>
             </v-list-item-content>
           </template>
-          <div class="list-item" v-for="(header, i) in item.subheader" :key="i">
-            <v-subheader class="mx-5">{{ header.text }}</v-subheader>
-            <div class="" v-for="(item, i) in header.mymenu" :key="i">
-              <a v-if="item.href" link :href="item.href" :target="item.target">
+          <div
+            class="list-items"
+            v-for="(header, i) in item.subheader"
+            :key="i"
+          >
+            <!-- <v-subheader class="mx-5">{{ header.text }}</v-subheader> -->
+            <div
+              class="list--item--link"
+              v-for="(item, i) in header.mymenu"
+              :key="i"
+            >
+              <a
+                class="link--to--external"
+                v-if="item.href"
+                :href="item.href"
+                :target="item.target"
+              >
                 <v-list-item>
                   <v-list-item-title class="text-menu">
                     {{ item.menu }}
@@ -210,7 +235,7 @@
         </v-list-group>
       </v-list>
       <v-divider></v-divider>
-      <v-list flat class="text-left">
+      <v-list flat class="text-left" style="padding-left:38px">
         <v-list-item>
           <v-list-item-title>
             <!-- News-Activity -->
@@ -244,7 +269,7 @@
         </v-list-item>
       </v-list>
       <v-divider></v-divider>
-      <v-list flat>
+      <v-list flat style="padding-left:38px">
         <v-list-item>
           <!-- Login -->
           <nuxt-link
@@ -322,22 +347,58 @@ element.style {
   font-size: 10px !important;
 }
 
+
 .nav-menu-bar {
-  font-size: 15px;
+  font-size: 16px;
   text-transform: none;
   letter-spacing: 0;
-  font-weight: 300;
+  font-weight: 500;
   text-decoration: none;
+  padding: 0 10px;
+}
+
+.v-application--is-ltr .v-list-group--sub-group .v-list-group__items .v-list-item {
+    padding-left: 64px;
 }
 .v-application a {
   color: $black;
   text-decoration: none;
-  margin: 0 1rem;
 }
 
 a.btn-login {
-  font-size: 15px;
-  font-weight: 300;
+  font-size: 16px;
+  font-weight: 500;
   color: $black;
+  padding: 0 10px;
+}
+
+.list-item {
+  height: fit-content;
+  
+}
+.list--item--link {
+  height: fit-content;
+  font-size: 16px;
+  color: $black;
+
+  .link--to--external {
+    margin: 0 !important;
+  }
+}
+
+.v-list-item--dense .v-list-item__content, .v-list--dense .v-list-item .v-list-item__content {
+    padding: 8px 0;
+    height: 50px;
+}
+
+.v-list-item--dense .v-list-item__title, .v-list-item--dense .v-list-item__subtitle, .v-list--dense .v-list-item .v-list-item__title, .v-list--dense .v-list-item .v-list-item__subtitle {
+    font-size: 16px !important;
+    font-weight: 500;
+    line-height: 1rem;
+}
+
+
+@media (max-width:912px) {
+ 
 }
 </style>

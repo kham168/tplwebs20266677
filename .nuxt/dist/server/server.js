@@ -43,7 +43,7 @@ module.exports =
 /******/
 /******/ 		// "0" is the signal for "already loaded"
 /******/ 		if(installedChunks[chunkId] !== 0) {
-/******/ 			var chunk = require("./" + ({"1":"components/cards-activity","2":"components/cards-card-menu","3":"components/cards-job","4":"components/cards-news-card","5":"components/cards-package","6":"components/chat-button-chat","7":"components/data-empty","8":"components/io-socket-status","9":"components/loading","10":"components/main-carousel","11":"components/popup-o-t-p","12":"components/popup-social-sharing","13":"components/s-i-m-simcard","14":"components/sections-normal-section","15":"components/sections-package-section","16":"components/sections-simple-table","17":"components/tab","18":"pages/FindJobs/_apply","19":"pages/FindJobs/index","20":"pages/activity/_activity","21":"pages/activity/index","22":"pages/call-abroad/index","23":"pages/help/index","24":"pages/index","25":"pages/index/index","26":"pages/index/postpaid","27":"pages/index/simnet","28":"pages/login-form/forgetpassword","29":"pages/login-form/login","30":"pages/login-form/register","31":"pages/login-form/resetpassword","32":"pages/new-number/buy-sim","33":"pages/new-number/sim","34":"pages/new-number/sim/excusive","35":"pages/new-number/sim/index","36":"pages/news/_newsID","37":"pages/news/index","38":"pages/packages/_slug","39":"pages/packages/index","40":"pages/packages/index/index","41":"pages/packages/index/postpaid","42":"pages/packages/index/simnet","43":"pages/refill","44":"pages/refill/index","45":"pages/refill/refill-by-card","46":"pages/refill/transfer","47":"pages/roaming/index","48":"pages/roaming/roaming-in-laos","49":"pages/search/index","50":"pages/tplus/about-us"}[chunkId]||chunkId) + ".js");
+/******/ 			var chunk = require("./" + ({"1":"components/cards-activity","2":"components/cards-card-menu","3":"components/cards-job","4":"components/cards-news-card","5":"components/cards-package","6":"components/chat-button-chat","7":"components/data-empty","8":"components/io-socket-status","9":"components/loading","10":"components/main-carousel","11":"components/popup-o-t-p","12":"components/popup-social-sharing","13":"components/roaming-banner","14":"components/s-i-m-simcard","15":"components/sections-normal-section","16":"components/sections-package-section","17":"components/sections-simple-table","18":"components/tab","19":"pages/FindJobs/_apply","20":"pages/FindJobs/index","21":"pages/activity/_activity","22":"pages/activity/index","23":"pages/call-abroad/index","24":"pages/help/index","25":"pages/index","26":"pages/index/index","27":"pages/index/postpaid","28":"pages/index/simnet","29":"pages/login-form/forgetpassword","30":"pages/login-form/login","31":"pages/login-form/register","32":"pages/login-form/resetpassword","33":"pages/new-number/buy-sim","34":"pages/new-number/sim","35":"pages/new-number/sim/excusive","36":"pages/new-number/sim/index","37":"pages/news/_newsID","38":"pages/news/index","39":"pages/packages/_slug","40":"pages/packages/index","41":"pages/packages/index/category/_cateId","42":"pages/packages/index/category/_postId","43":"pages/packages/index/index","44":"pages/packages/index/postpaid","45":"pages/refill","46":"pages/refill/index","47":"pages/refill/refill-by-card","48":"pages/refill/transfer","49":"pages/roaming/index","50":"pages/roaming/roaming-in-laos","51":"pages/search/index","52":"pages/tplus/about-us"}[chunkId]||chunkId) + ".js");
 /******/ 			var moreModules = chunk.modules, chunkIds = chunk.ids;
 /******/ 			for(var moduleId in moreModules) {
 /******/ 				modules[moduleId] = moreModules[moduleId];
@@ -1393,7 +1393,7 @@ module.exports = false;
 "use strict";
 /* WEBPACK VAR INJECTION */(function(URLSearchParams) {
 
-var bind = __webpack_require__(186);
+var bind = __webpack_require__(187);
 
 // utils is a library of generic helper functions non-specific to axios
 
@@ -2368,19 +2368,19 @@ __webpack_require__.d(__webpack_exports__, "b", function() { return /* binding *
 var helpers = __webpack_require__(0);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VList.js
-var VList = __webpack_require__(115);
+var VList = __webpack_require__(116);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VListGroup.js
-var VListGroup = __webpack_require__(116);
+var VListGroup = __webpack_require__(117);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VListItem.js
 var VListItem = __webpack_require__(61);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VListItemGroup.js
-var VListItemGroup = __webpack_require__(118);
+var VListItemGroup = __webpack_require__(119);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VListItemAction.js
-var VListItemAction = __webpack_require__(117);
+var VListItemAction = __webpack_require__(118);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VAvatar/index.js
 var VAvatar = __webpack_require__(34);
@@ -2456,10 +2456,10 @@ const VListItemSubtitle = Object(helpers["h" /* createSimpleFunctional */])('v-l
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
-var getOwnPropertyDescriptor = __webpack_require__(151).f;
-var createNonEnumerableProperty = __webpack_require__(100);
+var getOwnPropertyDescriptor = __webpack_require__(152).f;
+var createNonEnumerableProperty = __webpack_require__(101);
 var redefine = __webpack_require__(295);
-var setGlobal = __webpack_require__(99);
+var setGlobal = __webpack_require__(100);
 var copyConstructorProperties = __webpack_require__(299);
 var isForced = __webpack_require__(306);
 
@@ -2537,7 +2537,7 @@ if (typeof process === 'undefined' || process.type === 'renderer' || false === t
 /* harmony import */ var _src_components_VSheet_VSheet_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VSheet_VSheet_sass__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _mixins_binds_attrs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(31);
 /* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(10);
-/* harmony import */ var _mixins_elevatable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(80);
+/* harmony import */ var _mixins_elevatable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(81);
 /* harmony import */ var _mixins_measurable__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(53);
 /* harmony import */ var _mixins_roundable__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(54);
 /* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(6);
@@ -3810,12 +3810,12 @@ var global = __webpack_require__(7);
 var bind = __webpack_require__(33);
 var call = __webpack_require__(21);
 var anObject = __webpack_require__(11);
-var tryToString = __webpack_require__(74);
+var tryToString = __webpack_require__(75);
 var isArrayIteratorMethod = __webpack_require__(308);
-var lengthOfArrayLike = __webpack_require__(133);
-var isPrototypeOf = __webpack_require__(157);
+var lengthOfArrayLike = __webpack_require__(134);
+var isPrototypeOf = __webpack_require__(158);
 var getIterator = __webpack_require__(309);
-var getIteratorMethod = __webpack_require__(165);
+var getIteratorMethod = __webpack_require__(166);
 var iteratorClose = __webpack_require__(311);
 
 var TypeError = global.TypeError;
@@ -4142,7 +4142,7 @@ function contrastRatio(c1, c2) {
 
 var global = __webpack_require__(7);
 var isCallable = __webpack_require__(24);
-var tryToString = __webpack_require__(74);
+var tryToString = __webpack_require__(75);
 
 var TypeError = global.TypeError;
 
@@ -4336,7 +4336,7 @@ function mergeListeners(...args) {
 
 "use strict";
 
-const punycode = __webpack_require__(146);
+const punycode = __webpack_require__(147);
 const tr46 = __webpack_require__(216);
 
 const specialSchemes = {
@@ -5757,7 +5757,7 @@ module.exports = function (fn, that) {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _VAvatar__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(113);
+/* harmony import */ var _VAvatar__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(114);
 
 
 /* harmony default export */ __webpack_exports__["a"] = (_VAvatar__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"]);
@@ -6023,7 +6023,7 @@ module.exports = {
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _delayable__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(82);
+/* harmony import */ var _delayable__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(83);
 /* harmony import */ var _toggleable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(12);
 /* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2);
 /* harmony import */ var _util_helpers__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(0);
@@ -6228,7 +6228,7 @@ const baseMixins = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_2__[/* default *
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _VIcon__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(114);
+/* harmony import */ var _VIcon__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(115);
 
 
 /* harmony default export */ __webpack_exports__["a"] = (_VIcon__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"]);
@@ -6625,11 +6625,11 @@ function provide(namespace, self = false) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
-var shared = __webpack_require__(160);
+var shared = __webpack_require__(161);
 var hasOwn = __webpack_require__(39);
-var uid = __webpack_require__(161);
-var NATIVE_SYMBOL = __webpack_require__(159);
-var USE_SYMBOL_AS_UID = __webpack_require__(158);
+var uid = __webpack_require__(162);
+var NATIVE_SYMBOL = __webpack_require__(160);
+var USE_SYMBOL_AS_UID = __webpack_require__(159);
 
 var WellKnownSymbolsStore = shared('wks');
 var Symbol = global.Symbol;
@@ -6767,7 +6767,7 @@ function searchChildren(children) {
 
 "use strict";
 /* unused harmony export ClickOutside */
-/* harmony import */ var _util_dom__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(91);
+/* harmony import */ var _util_dom__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(92);
 
 
 function defaultConditional() {
@@ -9267,7 +9267,7 @@ Emitter.prototype.hasListeners = function(event){
             try {
                 oldLocale = globalLocale._abbr;
                 aliasedRequire = require;
-                __webpack_require__(419)("./" + name);
+                __webpack_require__(421)("./" + name);
                 getSetGlobalLocale(oldLocale);
             } catch (e) {
                 // mark as not found to avoid repeating expensive file require call causing high CPU
@@ -12847,7 +12847,7 @@ Emitter.prototype.hasListeners = function(event){
 
 })));
 
-/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(418)(module)))
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(420)(module)))
 
 /***/ }),
 /* 57 */
@@ -12890,7 +12890,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.installTimerFunctions = exports.pick = void 0;
-const globalThis_js_1 = __importDefault(__webpack_require__(174));
+const globalThis_js_1 = __importDefault(__webpack_require__(175));
 function pick(obj, ...attr) {
     return attr.reduce((acc, k) => {
         if (obj.hasOwnProperty(k)) {
@@ -12925,7 +12925,7 @@ exports.installTimerFunctions = installTimerFunctions;
 /* harmony import */ var _src_components_VList_VListItem_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VList_VListItem_sass__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(10);
 /* harmony import */ var _mixins_routable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(36);
-/* harmony import */ var _mixins_groupable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(72);
+/* harmony import */ var _mixins_groupable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(73);
 /* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(6);
 /* harmony import */ var _mixins_toggleable__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(12);
 /* harmony import */ var _directives_ripple__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(43);
@@ -13101,7 +13101,7 @@ exports.default = exports.connect = exports.io = exports.Socket = exports.Manage
 const url_js_1 = __webpack_require__(362);
 const manager_js_1 = __webpack_require__(371);
 Object.defineProperty(exports, "Manager", { enumerable: true, get: function () { return manager_js_1.Manager; } });
-const socket_js_1 = __webpack_require__(182);
+const socket_js_1 = __webpack_require__(183);
 Object.defineProperty(exports, "Socket", { enumerable: true, get: function () { return socket_js_1.Socket; } });
 const debug_1 = __importDefault(__webpack_require__(19)); // debug()
 const debug = debug_1.default("socket.io-client"); // debug()
@@ -13157,7 +13157,7 @@ Object.assign(lookup, {
  *
  * @public
  */
-var socket_io_parser_1 = __webpack_require__(108);
+var socket_io_parser_1 = __webpack_require__(109);
 Object.defineProperty(exports, "protocol", { enumerable: true, get: function () { return socket_io_parser_1.protocol; } });
 
 module.exports = lookup;
@@ -13620,7 +13620,7 @@ class breakpoint_Breakpoint extends service["a" /* Service */] {
 }
 breakpoint_Breakpoint.property = 'breakpoint';
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/services/goto/index.js + 2 modules
-var services_goto = __webpack_require__(126);
+var services_goto = __webpack_require__(127);
 
 // CONCATENATED MODULE: ./node_modules/vuetify/lib/services/icons/presets/mdi-svg.js
 const icons = {
@@ -14706,7 +14706,7 @@ var vue_runtime_common_default = /*#__PURE__*/__webpack_require__.n(vue_runtime_
 /* 65 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var E = __webpack_require__(398);
+var E = __webpack_require__(400);
 module.exports = new E();
 
 
@@ -14714,11 +14714,12 @@ module.exports = new E();
 /* 66 */
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__(399);
+module.exports = __webpack_require__(401);
 
 /***/ }),
 /* 67 */,
-/* 68 */
+/* 68 */,
+/* 69 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -14770,7 +14771,45 @@ const Intersect = {
 /* harmony default export */ __webpack_exports__["a"] = (Intersect);
 
 /***/ }),
-/* 69 */
+/* 70 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* unused harmony export Resize */
+function inserted(el, binding) {
+  const callback = binding.value;
+  const options = binding.options || {
+    passive: true
+  };
+  window.addEventListener('resize', callback, options);
+  el._onResize = {
+    callback,
+    options
+  };
+
+  if (!binding.modifiers || !binding.modifiers.quiet) {
+    callback();
+  }
+}
+
+function unbind(el) {
+  if (!el._onResize) return;
+  const {
+    callback,
+    options
+  } = el._onResize;
+  window.removeEventListener('resize', callback, options);
+  delete el._onResize;
+}
+
+const Resize = {
+  inserted,
+  unbind
+};
+/* harmony default export */ __webpack_exports__["a"] = (Resize);
+
+/***/ }),
+/* 71 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -15044,52 +15083,14 @@ const VExpandXTransition = createJavascriptTransition('expand-x-transition', exp
 });
 
 /***/ }),
-/* 70 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* unused harmony export Resize */
-function inserted(el, binding) {
-  const callback = binding.value;
-  const options = binding.options || {
-    passive: true
-  };
-  window.addEventListener('resize', callback, options);
-  el._onResize = {
-    callback,
-    options
-  };
-
-  if (!binding.modifiers || !binding.modifiers.quiet) {
-    callback();
-  }
-}
-
-function unbind(el) {
-  if (!el._onResize) return;
-  const {
-    callback,
-    options
-  } = el._onResize;
-  window.removeEventListener('resize', callback, options);
-  delete el._onResize;
-}
-
-const Resize = {
-  inserted,
-  unbind
-};
-/* harmony default export */ __webpack_exports__["a"] = (Resize);
-
-/***/ }),
-/* 71 */
+/* 72 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "a", function() { return BaseItemGroup; });
 /* harmony import */ var _src_components_VItemGroup_VItemGroup_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(328);
 /* harmony import */ var _src_components_VItemGroup_VItemGroup_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VItemGroup_VItemGroup_sass__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _mixins_proxyable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(127);
+/* harmony import */ var _mixins_proxyable__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(128);
 /* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(6);
 /* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(2);
 /* harmony import */ var _util_console__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(3);
@@ -15314,7 +15315,7 @@ const BaseItemGroup = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_3__[/* defaul
 }));
 
 /***/ }),
-/* 72 */
+/* 73 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -15376,7 +15377,7 @@ const Groupable = factory('itemGroup');
 /* unused harmony default export */ var _unused_webpack_default_export = (Groupable);
 
 /***/ }),
-/* 73 */
+/* 74 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -15410,7 +15411,7 @@ const Groupable = factory('itemGroup');
 }));
 
 /***/ }),
-/* 74 */
+/* 75 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
@@ -15427,7 +15428,7 @@ module.exports = function (argument) {
 
 
 /***/ }),
-/* 75 */
+/* 76 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -15472,15 +15473,15 @@ exports.protocol = 4;
 
 
 /***/ }),
-/* 76 */
+/* 77 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-const zlib = __webpack_require__(96);
+const zlib = __webpack_require__(97);
 
-const bufferUtil = __webpack_require__(77);
+const bufferUtil = __webpack_require__(78);
 const Limiter = __webpack_require__(385);
 const { kStatusCode } = __webpack_require__(40);
 
@@ -15990,7 +15991,7 @@ function inflateOnError(err) {
 
 
 /***/ }),
-/* 77 */
+/* 78 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -16123,7 +16124,7 @@ try {
 
 
 /***/ }),
-/* 78 */
+/* 79 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -16254,14 +16255,13 @@ try {
 
 
 /***/ }),
-/* 79 */
+/* 80 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _components_Popup_Open_Image_vue__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(200);
+/* harmony import */ var _components_Popup_Open_Image_vue__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(88);
 /* harmony import */ var socket_io_client__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(62);
 /* harmony import */ var socket_io_client__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(socket_io_client__WEBPACK_IMPORTED_MODULE_1__);
-//
 //
 //
 //
@@ -16428,7 +16428,7 @@ try {
 
     WatchImage(image) {
       this.watchImage = image;
-      this.$store.commit('SET_ZOOMIMAGE');
+      this.$store.dispatch('ChatImageAction', image);
     },
 
     scrollToBottom() {
@@ -16577,7 +16577,7 @@ try {
 });
 
 /***/ }),
-/* 80 */
+/* 81 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -16607,7 +16607,7 @@ try {
 }));
 
 /***/ }),
-/* 81 */
+/* 82 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -16666,7 +16666,7 @@ try {
 }));
 
 /***/ }),
-/* 82 */
+/* 83 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -16724,7 +16724,7 @@ try {
 }));
 
 /***/ }),
-/* 83 */
+/* 84 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -16784,11 +16784,11 @@ try {
 }));
 
 /***/ }),
-/* 84 */
+/* 85 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var _bootable__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(81);
+/* harmony import */ var _bootable__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(82);
 /* harmony import */ var _util_helpers__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(0);
 /* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(2);
 /* harmony import */ var _util_console__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(3);
@@ -16918,7 +16918,7 @@ function validateAttachTarget(val) {
 }));
 
 /***/ }),
-/* 85 */
+/* 86 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -16958,7 +16958,7 @@ function validateAttachTarget(val) {
 }));
 
 /***/ }),
-/* 86 */
+/* 87 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -17318,7 +17318,137 @@ installComponents_default()(component, {VSnackbar: VSnackbar_VSnackbar})
 
 
 /***/ }),
-/* 87 */
+/* 88 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+// ESM COMPAT FLAG
+__webpack_require__.r(__webpack_exports__);
+
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Popup/Open-Image.vue?vue&type=template&id=46a27fd2&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Social-Sharing"}},[_vm._ssrNode("<div class=\"container\" data-v-46a27fd2>","</div>",[_c('v-dialog',{attrs:{"persistent":"","fullscreen":"","dialog-transition":""},model:{value:(_vm.$store.state.zoomImage),callback:function ($$v) {_vm.$set(_vm.$store.state, "zoomImage", $$v)},expression:"$store.state.zoomImage"}},[[_c('div',{staticClass:"social-sharing-card"},[_c('div',{staticClass:"header"},[_c('v-btn',{attrs:{"color":"success","icon":""},on:{"click":_vm.CloseImage}},[_c('i',{staticClass:"far fa-times-circle"})])],1),_vm._v(" "),_c('div',{staticClass:"content"},[_c('div',{staticClass:"container"},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":("" + _vm.imageUrl + (_vm.$store.getters.getChatImage)),"alt":"zoom chat image"}})],1)])])])]],2)],1)])}
+var staticRenderFns = []
+
+
+// CONCATENATED MODULE: ./components/Popup/Open-Image.vue?vue&type=template&id=46a27fd2&scoped=true&
+
+// CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Popup/Open-Image.vue?vue&type=script&lang=js&
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+/* harmony default export */ var Open_Imagevue_type_script_lang_js_ = ({
+  name: 'Open-Image',
+
+  data() {
+    return {
+      imageUrl: 'https://api.tplus.la/images/chat-questions/'
+    };
+  },
+
+  mounted() {},
+
+  computed: {
+    Image() {
+      return this.$store.getters.getChatImage;
+    }
+
+  },
+  methods: {
+    CloseImage() {
+      this.$store.dispatch('ChatImageAction', '');
+    }
+
+  }
+});
+// CONCATENATED MODULE: ./components/Popup/Open-Image.vue?vue&type=script&lang=js&
+ /* harmony default export */ var Popup_Open_Imagevue_type_script_lang_js_ = (Open_Imagevue_type_script_lang_js_); 
+// EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
+var componentNormalizer = __webpack_require__(8);
+
+// EXTERNAL MODULE: ./node_modules/vuetify-loader/lib/runtime/installComponents.js
+var installComponents = __webpack_require__(9);
+var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
+var VBtn = __webpack_require__(436);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VDialog/VDialog.js
+var VDialog = __webpack_require__(447);
+
+// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VImg/VImg.js + 2 modules
+var VImg = __webpack_require__(89);
+
+// CONCATENATED MODULE: ./components/Popup/Open-Image.vue
+
+
+
+function injectStyles (context) {
+  
+  var style0 = __webpack_require__(358)
+if (style0.__inject__) style0.__inject__(context)
+
+}
+
+/* normalize component */
+
+var component = Object(componentNormalizer["a" /* default */])(
+  Popup_Open_Imagevue_type_script_lang_js_,
+  render,
+  staticRenderFns,
+  false,
+  injectStyles,
+  "46a27fd2",
+  "bd56e1ba"
+  
+)
+
+/* harmony default export */ var Open_Image = __webpack_exports__["default"] = (component.exports);
+
+/* vuetify-loader */
+
+
+
+
+installComponents_default()(component, {VBtn: VBtn["a" /* default */],VDialog: VDialog["a" /* default */],VImg: VImg["a" /* default */]})
+
+
+/***/ }),
+/* 89 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -17327,7 +17457,7 @@ installComponents_default()(component, {VSnackbar: VSnackbar_VSnackbar})
 var VImg = __webpack_require__(228);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/intersect/index.js
-var intersect = __webpack_require__(68);
+var intersect = __webpack_require__(69);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/src/components/VResponsive/VResponsive.sass
 var VResponsive = __webpack_require__(230);
@@ -17677,7 +17807,7 @@ const hasIntersect = typeof window !== 'undefined' && 'IntersectionObserver' in 
 }));
 
 /***/ }),
-/* 88 */
+/* 90 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -17735,9 +17865,8 @@ module.exports = index;
 
 
 /***/ }),
-/* 89 */,
-/* 90 */,
-/* 91 */
+/* 91 */,
+/* 92 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -17767,7 +17896,60 @@ function attachedRoot(node) {
 }
 
 /***/ }),
-/* 92 */
+/* 93 */
+/***/ (function(module, exports, __webpack_require__) {
+
+// toObject with fallback for non-array-like ES3 strings
+var IndexedObject = __webpack_require__(290);
+var requireObjectCoercible = __webpack_require__(155);
+
+module.exports = function (it) {
+  return IndexedObject(requireObjectCoercible(it));
+};
+
+
+/***/ }),
+/* 94 */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+
+
+module.exports = function (url, options) {
+  if (!options) {
+    // eslint-disable-next-line no-param-reassign
+    options = {};
+  } // eslint-disable-next-line no-underscore-dangle, no-param-reassign
+
+
+  url = url && url.__esModule ? url.default : url;
+
+  if (typeof url !== 'string') {
+    return url;
+  } // If url is already wrapped in quotes, remove them
+
+
+  if (/^['"].*['"]$/.test(url)) {
+    // eslint-disable-next-line no-param-reassign
+    url = url.slice(1, -1);
+  }
+
+  if (options.hash) {
+    // eslint-disable-next-line no-param-reassign
+    url += options.hash;
+  } // Should url be wrapped?
+  // See https://drafts.csswg.org/css-values-3/#urls
+
+
+  if (/["'() \t\n]/.test(url) || options.needQuotes) {
+    return "\"".concat(url.replace(/"/g, '\\"').replace(/\n/g, '\\n'), "\"");
+  }
+
+  return url;
+};
+
+/***/ }),
+/* 95 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -17821,67 +18003,14 @@ function attachedRoot(node) {
 }));
 
 /***/ }),
-/* 93 */
-/***/ (function(module, exports, __webpack_require__) {
-
-"use strict";
-
-
-module.exports = function (url, options) {
-  if (!options) {
-    // eslint-disable-next-line no-param-reassign
-    options = {};
-  } // eslint-disable-next-line no-underscore-dangle, no-param-reassign
-
-
-  url = url && url.__esModule ? url.default : url;
-
-  if (typeof url !== 'string') {
-    return url;
-  } // If url is already wrapped in quotes, remove them
-
-
-  if (/^['"].*['"]$/.test(url)) {
-    // eslint-disable-next-line no-param-reassign
-    url = url.slice(1, -1);
-  }
-
-  if (options.hash) {
-    // eslint-disable-next-line no-param-reassign
-    url += options.hash;
-  } // Should url be wrapped?
-  // See https://drafts.csswg.org/css-values-3/#urls
-
-
-  if (/["'() \t\n]/.test(url) || options.needQuotes) {
-    return "\"".concat(url.replace(/"/g, '\\"').replace(/\n/g, '\\n'), "\"");
-  }
-
-  return url;
-};
-
-/***/ }),
-/* 94 */
-/***/ (function(module, exports, __webpack_require__) {
-
-// toObject with fallback for non-array-like ES3 strings
-var IndexedObject = __webpack_require__(290);
-var requireObjectCoercible = __webpack_require__(154);
-
-module.exports = function (it) {
-  return IndexedObject(requireObjectCoercible(it));
-};
-
-
-/***/ }),
-/* 95 */,
-/* 96 */
+/* 96 */,
+/* 97 */
 /***/ (function(module, exports) {
 
 module.exports = require("zlib");
 
 /***/ }),
-/* 97 */
+/* 98 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var aCallable = __webpack_require__(27);
@@ -17895,11 +18024,11 @@ module.exports = function (V, P) {
 
 
 /***/ }),
-/* 98 */
+/* 99 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
-var setGlobal = __webpack_require__(99);
+var setGlobal = __webpack_require__(100);
 
 var SHARED = '__core-js_shared__';
 var store = global[SHARED] || setGlobal(SHARED, {});
@@ -17908,7 +18037,7 @@ module.exports = store;
 
 
 /***/ }),
-/* 99 */
+/* 100 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
@@ -17926,12 +18055,12 @@ module.exports = function (key, value) {
 
 
 /***/ }),
-/* 100 */
+/* 101 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var DESCRIPTORS = __webpack_require__(57);
 var definePropertyModule = __webpack_require__(129);
-var createPropertyDescriptor = __webpack_require__(152);
+var createPropertyDescriptor = __webpack_require__(153);
 
 module.exports = DESCRIPTORS ? function (object, key, value) {
   return definePropertyModule.f(object, key, createPropertyDescriptor(1, value));
@@ -17942,12 +18071,12 @@ module.exports = DESCRIPTORS ? function (object, key, value) {
 
 
 /***/ }),
-/* 101 */
+/* 102 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var uncurryThis = __webpack_require__(23);
 var isCallable = __webpack_require__(24);
-var store = __webpack_require__(98);
+var store = __webpack_require__(99);
 
 var functionToString = uncurryThis(Function.toString);
 
@@ -17962,7 +18091,7 @@ module.exports = store.inspectSource;
 
 
 /***/ }),
-/* 102 */
+/* 103 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var anObject = __webpack_require__(11);
@@ -17981,7 +18110,7 @@ module.exports = function (O, defaultConstructor) {
 
 
 /***/ }),
-/* 103 */
+/* 104 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -17991,7 +18120,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.Transport = void 0;
-const engine_io_parser_1 = __webpack_require__(75);
+const engine_io_parser_1 = __webpack_require__(76);
 const component_emitter_1 = __webpack_require__(52);
 const util_js_1 = __webpack_require__(60);
 const debug_1 = __importDefault(__webpack_require__(19)); // debug()
@@ -18109,7 +18238,7 @@ exports.Transport = Transport;
 
 
 /***/ }),
-/* 104 */
+/* 105 */
 /***/ (function(module, exports) {
 
 /**
@@ -18152,25 +18281,25 @@ exports.decode = function(qs){
 
 
 /***/ }),
-/* 105 */
+/* 106 */
 /***/ (function(module, exports) {
 
 module.exports = require("net");
 
 /***/ }),
-/* 106 */
+/* 107 */
 /***/ (function(module, exports) {
 
 module.exports = require("tls");
 
 /***/ }),
-/* 107 */
+/* 108 */
 /***/ (function(module, exports) {
 
 module.exports = require("crypto");
 
 /***/ }),
-/* 108 */
+/* 109 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -18179,7 +18308,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.Decoder = exports.Encoder = exports.PacketType = exports.protocol = void 0;
 const component_emitter_1 = __webpack_require__(52);
 const binary_js_1 = __webpack_require__(390);
-const is_binary_js_1 = __webpack_require__(183);
+const is_binary_js_1 = __webpack_require__(184);
 const debug_1 = __webpack_require__(19); // debug()
 const debug = debug_1.default("socket.io-parser"); // debug()
 /**
@@ -18458,7 +18587,7 @@ class BinaryReconstructor {
 
 
 /***/ }),
-/* 109 */
+/* 110 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -18535,15 +18664,15 @@ module.exports = function buildURL(url, params, paramsSerializer) {
 
 
 /***/ }),
-/* 110 */
+/* 111 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(14);
-var normalizeHeaderName = __webpack_require__(404);
-var enhanceError = __webpack_require__(111);
+var normalizeHeaderName = __webpack_require__(406);
+var enhanceError = __webpack_require__(112);
 
 var DEFAULT_CONTENT_TYPE = {
   'Content-Type': 'application/x-www-form-urlencoded'
@@ -18559,10 +18688,10 @@ function getDefaultAdapter() {
   var adapter;
   if (typeof XMLHttpRequest !== 'undefined') {
     // For browsers use XHR adapter
-    adapter = __webpack_require__(405);
+    adapter = __webpack_require__(407);
   } else if (typeof process !== 'undefined' && Object.prototype.toString.call(process) === '[object process]') {
     // For node use HTTP adapter
-    adapter = __webpack_require__(411);
+    adapter = __webpack_require__(413);
   }
   return adapter;
 }
@@ -18676,7 +18805,7 @@ module.exports = defaults;
 
 
 /***/ }),
-/* 111 */
+/* 112 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -18725,13 +18854,13 @@ module.exports = function enhanceError(error, config, code, request, response) {
 
 
 /***/ }),
-/* 112 */
+/* 113 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var enhanceError = __webpack_require__(111);
+var enhanceError = __webpack_require__(112);
 
 /**
  * Create an Error with the specified message, config, error code, request and response.
@@ -18750,7 +18879,7 @@ module.exports = function createError(message, config, code, request, response) 
 
 
 /***/ }),
-/* 113 */
+/* 114 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -18812,7 +18941,7 @@ module.exports = function createError(message, config, code, request, response) 
 }));
 
 /***/ }),
-/* 114 */
+/* 115 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -18820,7 +18949,7 @@ module.exports = function createError(message, config, code, request, response) 
 /* harmony import */ var _src_components_VIcon_VIcon_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VIcon_VIcon_sass__WEBPACK_IMPORTED_MODULE_0__);
 /* harmony import */ var _mixins_binds_attrs__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(31);
 /* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(10);
-/* harmony import */ var _mixins_sizeable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(73);
+/* harmony import */ var _mixins_sizeable__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(74);
 /* harmony import */ var _mixins_themeable__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(6);
 /* harmony import */ var _util_helpers__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(0);
 /* harmony import */ var vue__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(1);
@@ -19061,7 +19190,7 @@ const VIcon = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"
 }));
 
 /***/ }),
-/* 115 */
+/* 116 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -19157,7 +19286,7 @@ const VIcon = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"
 }));
 
 /***/ }),
-/* 116 */
+/* 117 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -19167,12 +19296,12 @@ const VIcon = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_7__[/* default */ "a"
 /* harmony import */ var _VListItem__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(61);
 /* harmony import */ var _VListItemIcon__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(55);
 /* harmony import */ var _mixins_binds_attrs__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(31);
-/* harmony import */ var _mixins_bootable__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(81);
+/* harmony import */ var _mixins_bootable__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(82);
 /* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(10);
 /* harmony import */ var _mixins_toggleable__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(12);
 /* harmony import */ var _mixins_registrable__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(44);
 /* harmony import */ var _directives_ripple__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(43);
-/* harmony import */ var _transitions__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(69);
+/* harmony import */ var _transitions__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(71);
 /* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(2);
 /* harmony import */ var _util_helpers__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(0);
 // Styles
@@ -19353,7 +19482,7 @@ const baseMixins = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_11__[/* default 
 }));
 
 /***/ }),
-/* 117 */
+/* 118 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -19382,13 +19511,13 @@ const baseMixins = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_11__[/* default 
 }));
 
 /***/ }),
-/* 118 */
+/* 119 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony import */ var _src_components_VList_VListItemGroup_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(326);
 /* harmony import */ var _src_components_VList_VListItemGroup_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VList_VListItemGroup_sass__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _VItemGroup_VItemGroup__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(71);
+/* harmony import */ var _VItemGroup_VItemGroup__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(72);
 /* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(10);
 /* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(2);
 // Styles
@@ -19430,13 +19559,13 @@ const baseMixins = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_11__[/* default 
 }));
 
 /***/ }),
-/* 119 */
+/* 120 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony import */ var _src_components_VProgressCircular_VProgressCircular_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(338);
 /* harmony import */ var _src_components_VProgressCircular_VProgressCircular_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VProgressCircular_VProgressCircular_sass__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _directives_intersect__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(68);
+/* harmony import */ var _directives_intersect__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(69);
 /* harmony import */ var _mixins_colorable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(10);
 /* harmony import */ var _util_helpers__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(0);
 // Styles
@@ -19598,36 +19727,61 @@ const baseMixins = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_11__[/* default 
 }));
 
 /***/ }),
-/* 120 */
+/* 121 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Navbar.vue?vue&type=template&id=4f807e3f&scoped=true&
-var Navbarvue_type_template_id_4f807e3f_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Nav-bar"}},[_c('v-app-bar',{staticClass:"hidden-sm-and-down",attrs:{"fixed":"","app":"","flat":""}},[_c('router-link',{attrs:{"to":"/"}},[_c('v-avatar',{attrs:{"size":"40","color":"transparent","tile":""}},[_c('img',{attrs:{"src":_vm.$store.getters.Logo,"alt":"logo"}})])],1),_vm._v(" "),_c('Menubar',{attrs:{"Menubar":_vm.$t('Menubar.Packages')}}),_vm._v(" "),_c('router-link',{attrs:{"to":{ name: 'news' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.new-activity')))])]),_vm._v(" "),_c('router-link',{attrs:{"to":{ name: 'tplus-about-us' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.bussiness')))])]),_vm._v(" "),_c('router-link',{attrs:{"to":{ name: 'help' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Home.contact')))])]),_vm._v(" "),_c('v-spacer'),_vm._v(" "),_c('v-btn',{attrs:{"icon":""},on:{"click":function($event){return _vm.$router.push({ name: 'search' })}}},[_c('v-icon',{attrs:{"size":"20"}},[_vm._v("far fa-search")])],1),_vm._v(" "),(_vm.$store.getters['user/LoggedIn'] == false)?_c('nuxt-link',{staticClass:"btn-login",attrs:{"to":{ name: 'login-form-login' }}},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.sign in')))]):_vm._e(),_vm._v(" "),_c('div',{staticClass:"text-center mx-3"},[_c('v-menu',{attrs:{"offset-y":"","bottom":"","transition":"slide-y-transition"},scopedSlots:_vm._u([{key:"activator",fn:function(ref){
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Navbar.vue?vue&type=template&id=2abfa1ae&scoped=true&
+var Navbarvue_type_template_id_2abfa1ae_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Nav-bar"}},[_c('v-app-bar',{staticClass:"hidden-sm-and-down",attrs:{"fixed":"","app":"","flat":""}},[_c('router-link',{attrs:{"to":"/"}},[_c('v-avatar',{attrs:{"size":"40","color":"transparent","tile":""}},[_c('img',{attrs:{"src":_vm.$store.getters.Logo,"alt":"logo"}})])],1),_vm._v(" "),_c('Menubar',{attrs:{"Menubar":_vm.$t('Menubar.Packages')}}),_vm._v(" "),_c('router-link',{attrs:{"to":{ name: 'news' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.new-activity')))])]),_vm._v(" "),_c('router-link',{attrs:{"to":{ name: 'tplus-about-us' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.bussiness')))])]),_vm._v(" "),_c('router-link',{attrs:{"to":{ name: 'help' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Home.contact')))])]),_vm._v(" "),_c('v-spacer'),_vm._v(" "),_c('v-btn',{attrs:{"icon":""},on:{"click":function($event){return _vm.$router.push({ name: 'search' })}}},[_c('v-icon',{attrs:{"size":"20"}},[_vm._v("far fa-search")])],1),_vm._v(" "),(_vm.$store.getters['user/LoggedIn'] == false)?_c('nuxt-link',{staticClass:"btn-login",attrs:{"to":{ name: 'login-form-login' }}},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.sign in')))]):_vm._e(),_vm._v(" "),_c('div',{staticClass:"text-center mx-3"},[_c('v-menu',{attrs:{"offset-y":"","bottom":"","transition":"slide-y-transition"},scopedSlots:_vm._u([{key:"activator",fn:function(ref){
 var on = ref.on;
 var attrs = ref.attrs;
-return [_c('v-icon',{staticClass:"fa-globe-africa"},[_vm._v("fas fa-globe-africa")]),_vm._v(" "),_c('v-btn',_vm._g(_vm._b({attrs:{"small":"","text":""}},'v-btn',attrs,false),on),[_vm._v("\n            "+_vm._s(_vm.$store.getters.locale)+"\n            "),_c('v-icon',{staticClass:"mx-1 fa-chevron-down"},[_vm._v("far fa-chevron-down")])],1)]}}])},[_vm._v(" "),_c('v-list',{attrs:{"flat":""}},[_c('v-subheader',[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.translate')))]),_vm._v(" "),_c('v-list-item-group',_vm._l((_vm.locales),function(locale,i){return _c('v-list-item',{key:i,attrs:{"link":""},on:{"click":function($event){return _vm.switchLocales(locale.value)}}},[_c('v-list-item-icon',[_c('v-icon',[_vm._v("far fa-language")])],1),_vm._v(" "),_c('v-list-item-title',[_vm._v(_vm._s(locale.name))])],1)}),1)],1)],1)],1),_vm._v(" "),(_vm.$store.getters['user/LoggedIn'])?_c('v-menu',{attrs:{"offset-y":"","bottom":""},scopedSlots:_vm._u([{key:"activator",fn:function(ref){
+return [_c('v-icon',{staticClass:"fa-globe-africa"},[_vm._v("fas fa-globe-africa")]),_vm._v(" "),_c('v-btn',_vm._g(_vm._b({attrs:{"small":"","text":""}},'v-btn',attrs,false),on),[_vm._v("\n            "+_vm._s(_vm.$store.getters.locale)+"\n            "),_c('v-icon',{staticClass:"mx-1 fa-chevron-down"},[_vm._v("far fa-chevron-down")])],1)]}}])},[_vm._v(" "),_c('v-list',{attrs:{"flat":""}},[_c('v-subheader',[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.translate')))]),_vm._v(" "),_c('v-list-item-group',_vm._l((_vm.locales),function(locale,i){return _c('v-list-item',{key:i,attrs:{"link":""},on:{"click":function($event){return _vm.switchLocales(locale.value)}}},[_c('v-list-item-title',[_c('div',{staticClass:"language-items"},[_c('div',{staticClass:"image-flag"},[_c('v-img',{attrs:{"src":locale.flag}})],1),_vm._v(" "),_c('span',[_vm._v(_vm._s(locale.name))])])])],1)}),1)],1)],1)],1),_vm._v(" "),(_vm.$store.getters['user/LoggedIn'])?_c('v-menu',{attrs:{"offset-y":"","bottom":""},scopedSlots:_vm._u([{key:"activator",fn:function(ref){
 var on = ref.on;
 var attrs = ref.attrs;
 return [_c('v-avatar',_vm._g(_vm._b({staticClass:"pa-1",attrs:{"size":"35","color":"white"}},'v-avatar',attrs,false),on),[_c('i',{staticClass:"fas fa-user-circle",staticStyle:{"font-size":"30px"}})])]}}],null,false,339017892)},[_vm._v(" "),_c('v-list',{attrs:{"shaped":""}},[_c('v-subheader',{staticClass:"About-me"},[_vm._v(_vm._s(_vm.$t('AboutMe.title')))]),_vm._v(" "),_c('v-list-item-group',{model:{value:(_vm.select),callback:function ($$v) {_vm.select=$$v},expression:"select"}},[_vm._l((_vm.$t('AboutMe.mymenu')),function(item,i){return _c('v-list-item',{key:i,on:{"click":function($event){return _vm.$router.push({ name: item.to })}}},[_c('v-list-item-icon',[_c('v-icon',[_vm._v(_vm._s(item.icon))])],1),_vm._v(" "),_c('v-list-item-title',[_vm._v("\n              "+_vm._s(item.text)+"\n            ")])],1)}),_vm._v(" "),_c('v-list-item',{on:{"click":_vm.Loggout}},[_c('v-list-item-icon',[_c('v-icon',[_vm._v("fal fa-sign-out-alt")])],1),_vm._v(" "),_c('v-list-item-title',[_vm._v("\n              "+_vm._s(_vm.$t('AboutMe.logout'))+"\n            ")])],1)],2)],1)],1):_vm._e()],1),_vm._ssrNode(" "),_c('v-app-bar',{staticClass:"hidden-md-and-up",attrs:{"fixed":"","app":"","flat":""}},[_c('v-btn',{attrs:{"icon":""},on:{"click":function($event){_vm.model = !_vm.model}}},[_c('v-icon',[_vm._v("far fa-bars")])],1),_vm._v(" "),_c('v-spacer'),_vm._v(" "),_c('v-btn',{attrs:{"icon":""}},[_c('v-icon',{attrs:{"size":"20"}},[_vm._v("far fa-search")])],1),_vm._v(" "),_c('div',{staticClass:"text-center"},[_c('v-menu',{attrs:{"offset-y":"","bottom":"","transition":"slide-y-transition"},scopedSlots:_vm._u([{key:"activator",fn:function(ref){
 var on = ref.on;
 var attrs = ref.attrs;
-return [_c('v-icon',{staticClass:"fa-globe-africa"},[_vm._v("fas fa-globe-africa")]),_vm._v(" "),_c('v-btn',_vm._g(_vm._b({attrs:{"small":"","text":""}},'v-btn',attrs,false),on),[_vm._v("\n            "+_vm._s(_vm.$store.state.locale)+"\n            "),_c('v-icon',{staticClass:"mx-1 fa-chevron-down"},[_vm._v("far fa-chevron-down")])],1)]}}])},[_vm._v(" "),_c('v-list',{attrs:{"flat":""}},[_c('v-subheader',[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.translate')))]),_vm._v(" "),_vm._l((_vm.locales),function(locale,i){return _c('v-list-item',{key:i,attrs:{"link":""},on:{"click":function($event){return _vm.switchLocales(locale.value)}}},[_c('v-list-item-title',[_vm._v(_vm._s(locale.name))])],1)})],2)],1)],1)],1),_vm._ssrNode(" "),_c('v-navigation-drawer',{staticClass:"hidden-md-and-up",attrs:{"app":"","width":"50%"},model:{value:(_vm.model),callback:function ($$v) {_vm.model=$$v},expression:"model"}},[_c('v-list',{attrs:{"flat":""}},[_c('nuxt-link',{staticClass:"mx-7",attrs:{"to":"/"}},[_c('v-icon',{staticClass:"mr-3"},[_vm._v("fas fa-home")]),_vm._v(" "),_c('span',[_vm._v("Home")])],1)],1),_vm._v(" "),_c('v-divider'),_vm._v(" "),_c('v-list',{attrs:{"dense":"","flat":""}},_vm._l((_vm.$t('Menubar.Packages')),function(item,i){return _c('v-list-group',{key:i,attrs:{"value":false,"no-action":"","sub-group":""},scopedSlots:_vm._u([{key:"activator",fn:function(){return [_c('v-list-item-content',[_c('v-list-item-title',[_vm._v(_vm._s(item.header))])],1)]},proxy:true}],null,true)},[_vm._v(" "),_vm._l((item.subheader),function(header,i){return _c('div',{key:i,staticClass:"list-item"},[_c('v-subheader',{staticClass:"mx-5"},[_vm._v(_vm._s(header.text))]),_vm._v(" "),_vm._l((header.mymenu),function(item,i){return _c('div',{key:i},[(item.href)?_c('a',{attrs:{"link":"","href":item.href,"target":item.target}},[_c('v-list-item',[_c('v-list-item-title',{staticClass:"text-menu"},[_vm._v("\n                  "+_vm._s(item.menu)+"\n                ")])],1)],1):_c('router-link',{attrs:{"link":"","to":{ name: item.to }}},[_c('v-list-item',[_c('v-list-item-title',{staticClass:"text-menu"},[_vm._v("\n                  "+_vm._s(item.menu)+"\n                ")])],1)],1)],1)})],2)})],2)}),1),_vm._v(" "),_c('v-divider'),_vm._v(" "),_c('v-list',{staticClass:"text-left",attrs:{"flat":""}},[_c('v-list-item',[_c('v-list-item-title',[_c('router-link',{attrs:{"to":{ name: 'news' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.new-activity')))])])],1)],1),_vm._v(" "),_c('v-list-item',[_c('v-list-item-title',[_c('router-link',{attrs:{"to":{ name: 'tplus-about-us' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.bussiness')))])])],1)],1),_vm._v(" "),_c('v-list-item',[_c('v-list-item-title',[_c('router-link',{attrs:{"to":{ name: 'help' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Home.contact')))])])],1)],1)],1),_vm._v(" "),_c('v-divider'),_vm._v(" "),_c('v-list',{attrs:{"flat":""}},[_c('v-list-item',[(_vm.$store.getters['user/LoggedIn'] == false)?_c('nuxt-link',{staticClass:"btn-login",attrs:{"to":"/login-form/login"}},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.sign in')))]):_c('v-btn',{attrs:{"color":"success","text":""},on:{"click":_vm.Loggout}},[_c('v-icon',{staticClass:"mr-3"},[_vm._v("fal fa-sign-out")]),_vm._v("\n          "+_vm._s(_vm.$t('AboutMe.logout'))+"\n        ")],1)],1)],1)],1)],2)}
+return [_c('v-icon',{staticClass:"fa-globe-africa"},[_vm._v("fas fa-globe-africa")]),_vm._v(" "),_c('v-btn',_vm._g(_vm._b({attrs:{"small":"","text":""}},'v-btn',attrs,false),on),[_vm._v("\n            "+_vm._s(_vm.$store.state.locale)+"\n            "),_c('v-icon',{staticClass:"mx-1 fa-chevron-down"},[_vm._v("far fa-chevron-down")])],1)]}}])},[_vm._v(" "),_c('v-list',{attrs:{"flat":""}},[_c('v-subheader',[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.translate')))]),_vm._v(" "),_vm._l((_vm.locales),function(locale,i){return _c('v-list-item',{key:i,staticClass:"translate-language",attrs:{"link":""},on:{"click":function($event){return _vm.switchLocales(locale.value)}}},[_c('v-list-item-title',[_c('div',{staticClass:"language-items"},[_c('div',{staticClass:"image-flag"},[_c('v-img',{attrs:{"src":locale.flag}})],1),_vm._v(" "),_c('span',[_vm._v(_vm._s(locale.name))])])])],1)})],2)],1)],1)],1),_vm._ssrNode(" "),_c('v-navigation-drawer',{staticClass:"hidden-md-and-up",attrs:{"app":"","width":"70%"},model:{value:(_vm.model),callback:function ($$v) {_vm.model=$$v},expression:"model"}},[_c('v-list',{attrs:{"flat":""}},[_c('nuxt-link',{staticClass:"mx-7",attrs:{"to":"/"}},[_c('v-icon',{staticClass:"mr-3"},[_vm._v("fas fa-home")]),_vm._v(" "),_c('span',[_vm._v("Home")])],1)],1),_vm._v(" "),_c('v-divider'),_vm._v(" "),_c('v-list',{attrs:{"dense":"","flat":""}},_vm._l((_vm.$t('Menubar.Packages')),function(item,i){return _c('v-list-group',{key:i,attrs:{"value":false,"no-action":"","sub-group":""},scopedSlots:_vm._u([{key:"activator",fn:function(){return [_c('v-list-item-content',[_c('v-list-item-title',[_vm._v(_vm._s(item.header))])],1)]},proxy:true}],null,true)},[_vm._v(" "),_vm._l((item.subheader),function(header,i){return _c('div',{key:i,staticClass:"list-items"},_vm._l((header.mymenu),function(item,i){return _c('div',{key:i,staticClass:"list--item--link"},[(item.href)?_c('a',{staticClass:"link--to--external",attrs:{"href":item.href,"target":item.target}},[_c('v-list-item',[_c('v-list-item-title',{staticClass:"text-menu"},[_vm._v("\n                  "+_vm._s(item.menu)+"\n                ")])],1)],1):_c('router-link',{attrs:{"link":"","to":{ name: item.to }}},[_c('v-list-item',[_c('v-list-item-title',{staticClass:"text-menu"},[_vm._v("\n                  "+_vm._s(item.menu)+"\n                ")])],1)],1)],1)}),0)})],2)}),1),_vm._v(" "),_c('v-divider'),_vm._v(" "),_c('v-list',{staticClass:"text-left",staticStyle:{"padding-left":"38px"},attrs:{"flat":""}},[_c('v-list-item',[_c('v-list-item-title',[_c('router-link',{attrs:{"to":{ name: 'news' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.new-activity')))])])],1)],1),_vm._v(" "),_c('v-list-item',[_c('v-list-item-title',[_c('router-link',{attrs:{"to":{ name: 'tplus-about-us' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.bussiness')))])])],1)],1),_vm._v(" "),_c('v-list-item',[_c('v-list-item-title',[_c('router-link',{attrs:{"to":{ name: 'help' }}},[_c('span',{staticClass:"nav-menu-bar"},[_vm._v(_vm._s(_vm.$t('Home.contact')))])])],1)],1)],1),_vm._v(" "),_c('v-divider'),_vm._v(" "),_c('v-list',{staticStyle:{"padding-left":"38px"},attrs:{"flat":""}},[_c('v-list-item',[(_vm.$store.getters['user/LoggedIn'] == false)?_c('nuxt-link',{staticClass:"btn-login",attrs:{"to":"/login-form/login"}},[_vm._v(_vm._s(_vm.$t('Menubar.nav-menu.sign in')))]):_c('v-btn',{attrs:{"color":"success","text":""},on:{"click":_vm.Loggout}},[_c('v-icon',{staticClass:"mr-3"},[_vm._v("fal fa-sign-out")]),_vm._v("\n          "+_vm._s(_vm.$t('AboutMe.logout'))+"\n        ")],1)],1)],1)],1)],2)}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./components/Navbar.vue?vue&type=template&id=4f807e3f&scoped=true&
+// CONCATENATED MODULE: ./components/Navbar.vue?vue&type=template&id=2abfa1ae&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.common.js
 var vuex_common = __webpack_require__(22);
 
 // EXTERNAL MODULE: ./components/Menubar.vue + 4 modules
-var Menubar = __webpack_require__(121);
+var Menubar = __webpack_require__(122);
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Navbar.vue?vue&type=script&lang=js&
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 //
 //
 //
@@ -19953,7 +20107,7 @@ var VToolbar = __webpack_require__(334);
 var VSheet = __webpack_require__(20);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VImg/VImg.js + 2 modules
-var VImg = __webpack_require__(87);
+var VImg = __webpack_require__(89);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/util/helpers.js
 var helpers = __webpack_require__(0);
@@ -20575,22 +20729,22 @@ const baseMixins = Object(mixins["a" /* default */])(VToolbar_VToolbar, scrollab
 
 }));
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VAvatar/VAvatar.js
-var VAvatar = __webpack_require__(113);
+var VAvatar = __webpack_require__(114);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(434);
+var VBtn = __webpack_require__(436);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VDivider/VDivider.js
-var VDivider = __webpack_require__(431);
+var VDivider = __webpack_require__(433);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VIcon/VIcon.js
-var VIcon = __webpack_require__(114);
+var VIcon = __webpack_require__(115);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VList.js
-var VList = __webpack_require__(115);
+var VList = __webpack_require__(116);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VListGroup.js
-var VListGroup = __webpack_require__(116);
+var VListGroup = __webpack_require__(117);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VListItem.js
 var VListItem = __webpack_require__(61);
@@ -20599,13 +20753,13 @@ var VListItem = __webpack_require__(61);
 var components_VList = __webpack_require__(17);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VListItemGroup.js
-var VListItemGroup = __webpack_require__(118);
+var VListItemGroup = __webpack_require__(119);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VListItemIcon.js
 var VListItemIcon = __webpack_require__(55);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VMenu/VMenu.js + 1 modules
-var VMenu = __webpack_require__(435);
+var VMenu = __webpack_require__(437);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/src/components/VNavigationDrawer/VNavigationDrawer.sass
 var VNavigationDrawer = __webpack_require__(344);
@@ -20617,7 +20771,7 @@ var colorable = __webpack_require__(10);
 var dependent = __webpack_require__(47);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/mobile/index.js
-var mobile = __webpack_require__(92);
+var mobile = __webpack_require__(95);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/overlayable/index.js + 2 modules
 var overlayable = __webpack_require__(64);
@@ -20632,7 +20786,7 @@ var click_outside = __webpack_require__(48);
 var resize = __webpack_require__(70);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/touch/index.js
-var touch = __webpack_require__(130);
+var touch = __webpack_require__(131);
 
 // CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VNavigationDrawer/VNavigationDrawer.js
 // Styles
@@ -21046,7 +21200,7 @@ var _grid = __webpack_require__(348);
 
 /* harmony default export */ var VSpacer = (Object(helpers["h" /* createSimpleFunctional */])('spacer', 'div', 'v-spacer'));
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSubheader/VSubheader.js
-var VSubheader = __webpack_require__(432);
+var VSubheader = __webpack_require__(434);
 
 // CONCATENATED MODULE: ./components/Navbar.vue
 
@@ -21063,11 +21217,11 @@ if (style0.__inject__) style0.__inject__(context)
 
 var component = Object(componentNormalizer["a" /* default */])(
   components_Navbarvue_type_script_lang_js_,
-  Navbarvue_type_template_id_4f807e3f_scoped_true_render,
+  Navbarvue_type_template_id_2abfa1ae_scoped_true_render,
   staticRenderFns,
   false,
   injectStyles,
-  "4f807e3f",
+  "2abfa1ae",
   "5bda55ab"
   
 )
@@ -21075,7 +21229,7 @@ var component = Object(componentNormalizer["a" /* default */])(
 /* harmony default export */ var Navbar = __webpack_exports__["default"] = (component.exports);
 
 /* nuxt-component-imports */
-installComponents_default()(component, {Menubar: __webpack_require__(121).default})
+installComponents_default()(component, {Menubar: __webpack_require__(122).default})
 
 
 /* vuetify-loader */
@@ -21096,25 +21250,27 @@ installComponents_default()(component, {Menubar: __webpack_require__(121).defaul
 
 
 
-installComponents_default()(component, {VAppBar: VAppBar_VAppBar,VAvatar: VAvatar["a" /* default */],VBtn: VBtn["a" /* default */],VDivider: VDivider["a" /* default */],VIcon: VIcon["a" /* default */],VList: VList["a" /* default */],VListGroup: VListGroup["a" /* default */],VListItem: VListItem["a" /* default */],VListItemContent: components_VList["a" /* VListItemContent */],VListItemGroup: VListItemGroup["a" /* default */],VListItemIcon: VListItemIcon["a" /* default */],VListItemTitle: components_VList["b" /* VListItemTitle */],VMenu: VMenu["a" /* default */],VNavigationDrawer: VNavigationDrawer_VNavigationDrawer,VSpacer: VSpacer,VSubheader: VSubheader["a" /* default */]})
+
+installComponents_default()(component, {VAppBar: VAppBar_VAppBar,VAvatar: VAvatar["a" /* default */],VBtn: VBtn["a" /* default */],VDivider: VDivider["a" /* default */],VIcon: VIcon["a" /* default */],VImg: VImg["a" /* default */],VList: VList["a" /* default */],VListGroup: VListGroup["a" /* default */],VListItem: VListItem["a" /* default */],VListItemContent: components_VList["a" /* VListItemContent */],VListItemGroup: VListItemGroup["a" /* default */],VListItemIcon: VListItemIcon["a" /* default */],VListItemTitle: components_VList["b" /* VListItemTitle */],VMenu: VMenu["a" /* default */],VNavigationDrawer: VNavigationDrawer_VNavigationDrawer,VSpacer: VSpacer,VSubheader: VSubheader["a" /* default */]})
 
 
 /***/ }),
-/* 121 */
+/* 122 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Menubar.vue?vue&type=template&id=ce4de632&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"menu-bar"}},_vm._l((_vm.Menubar),function(item,i){return _vm._ssrNode("<div class=\"dropdown\" data-v-ce4de632>","</div>",[_vm._ssrNode("<button class=\"btn-drop\" data-v-ce4de632>","</button>",[_vm._ssrNode("<span class=\"nav-bar-menu\" data-v-ce4de632>"+_vm._ssrEscape(_vm._s(item.header))+"</span> "),_c('v-icon',{staticClass:"fa-chevron-down"},[_vm._v("far fa-chevron-down")])],2),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"dropdown-content\" data-v-ce4de632>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"10"}},[_c('div',{staticClass:"content"},_vm._l((item.subheader),function(header,i){return _c('div',{key:i,staticClass:"menu"},[_c('v-list',{attrs:{"dense":"","flat":""}},[_c('v-list-item',[_c('span',{staticClass:"text-title"},[_vm._v("\n                    "+_vm._s(header.text)+"\n                  ")])]),_vm._v(" "),_vm._l((header.mymenu),function(item,i){return _c('div',{key:i},[(item.href)?_c('a',{attrs:{"link":"","href":item.href,"target":item.target}},[_c('v-list-item',[_c('v-list-item-title',{staticClass:"text-menu"},[_c('span',[_vm._v(" "+_vm._s(item.menu))])])],1)],1):_c('router-link',{attrs:{"link":"","to":{ name: item.to }}},[_c('v-list-item',[_c('v-list-item-title',{staticClass:"text-menu"},[_c('span',[_vm._v(" "+_vm._s(item.menu))])])],1)],1)],1)})],2)],1)}),0)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"2"}},[_c('v-list',{staticClass:"d-flex justify-center"},[_c('v-list-item',[_c('v-avatar',{staticClass:"ma-1",attrs:{"size":"45","color":"red","tile":""}},[_c('img',{attrs:{"src":_vm.$store.getters.Logo,"alt":"logo-menubar"}})])],1)],1)],1)],1)],1)],2)}),0)}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Menubar.vue?vue&type=template&id=4a76efd2&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"menu-bar"}},_vm._l((_vm.Menubar),function(item,i){return _vm._ssrNode("<div class=\"dropdown\" data-v-4a76efd2>","</div>",[_vm._ssrNode("<button class=\"btn-drop\" data-v-4a76efd2>","</button>",[_vm._ssrNode("<span class=\"nav-bar-menu\" data-v-4a76efd2>"+_vm._ssrEscape(_vm._s(item.header))+"</span> "),_c('v-icon',{staticClass:"fa-chevron-down"},[_vm._v("far fa-chevron-down")])],2),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"dropdown-content\" data-v-4a76efd2>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"10"}},[_c('div',{staticClass:"content"},_vm._l((item.subheader),function(header,i){return _c('div',{key:i,staticClass:"menu"},[_c('v-list',{attrs:{"dense":"","flat":""}},_vm._l((header.mymenu),function(item,i){return _c('div',{key:i},[(item.href)?_c('a',{staticClass:"text-menu",attrs:{"link":"","href":item.href,"target":item.target}},[_c('v-list-item',[_c('v-list-item-title',{staticClass:"text-menu"},[_c('span',[_vm._v(" "+_vm._s(item.menu))])])],1)],1):_c('router-link',{attrs:{"link":"","to":{ name: item.to }}},[_c('v-list-item',[_c('v-list-item-title',{staticClass:"text-menu"},[_c('span',[_vm._v(" "+_vm._s(item.menu))])])],1)],1)],1)}),0)],1)}),0)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"2"}},[_c('v-list',{staticClass:"d-flex justify-center"},[_c('v-list-item',[_c('v-avatar',{staticClass:"ma-1",attrs:{"size":"45","color":"red","tile":""}},[_c('img',{attrs:{"src":_vm.$store.getters.Logo,"alt":"logo-menubar"}})])],1)],1)],1)],1)],1)],2)}),0)}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./components/Menubar.vue?vue&type=template&id=ce4de632&scoped=true&
+// CONCATENATED MODULE: ./components/Menubar.vue?vue&type=template&id=4a76efd2&scoped=true&
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Menubar.vue?vue&type=script&lang=js&
+//
 //
 //
 //
@@ -21199,16 +21355,16 @@ var installComponents = __webpack_require__(9);
 var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VAvatar/VAvatar.js
-var VAvatar = __webpack_require__(113);
+var VAvatar = __webpack_require__(114);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VCol.js
-var VCol = __webpack_require__(443);
+var VCol = __webpack_require__(445);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VIcon/VIcon.js
-var VIcon = __webpack_require__(114);
+var VIcon = __webpack_require__(115);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VList.js
-var VList = __webpack_require__(115);
+var VList = __webpack_require__(116);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VListItem.js
 var VListItem = __webpack_require__(61);
@@ -21217,7 +21373,7 @@ var VListItem = __webpack_require__(61);
 var components_VList = __webpack_require__(17);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VRow.js
-var VRow = __webpack_require__(444);
+var VRow = __webpack_require__(446);
 
 // CONCATENATED MODULE: ./components/Menubar.vue
 
@@ -21238,7 +21394,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "ce4de632",
+  "4a76efd2",
   "ea749f6e"
   
 )
@@ -21258,35 +21414,21 @@ installComponents_default()(component, {VAvatar: VAvatar["a" /* default */],VCol
 
 
 /***/ }),
-/* 122 */
+/* 123 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Footer.vue?vue&type=template&id=f585f4e0&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Footer"}},[_vm._ssrNode("<div class=\"footer-container\" data-v-f585f4e0>","</div>",[_vm._ssrNode("<div class=\"footer-content\" data-v-f585f4e0>","</div>",[_vm._ssrNode("<div class=\"mycontainer\" data-v-f585f4e0>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12","lg":"3","xl":"3","md":"3","sm":"12"}},[_c('div',{staticClass:"info-content"},[_c('v-avatar',{attrs:{"size":"45","color":"transparent","tile":""}},[_c('img',{attrs:{"src":_vm.dataInfo.websiteLogo,"alt":"logo-footer"}})]),_vm._v(" "),(_vm.$store.state.locale == 'la')?_c('h3',{staticClass:"my-2",staticStyle:{"color":"#000","font-weight":"500"}},[_vm._v("\n                "+_vm._s(_vm.dataInfo.siteName)+"\n              ")]):_c('h3',{staticClass:"my-2",staticStyle:{"color":"#000","font-weight":"500"}},[_vm._v("\n                "+_vm._s(_vm.tranInfo.siteName)+"\n              ")]),_vm._v(" "),_c('div',{staticClass:"slogan"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Footer.slogan')))])]),_vm._v(" "),_c('div',{staticClass:"follow-us"},[_c('v-btn',{staticClass:"follow facebook",attrs:{"icon":"","href":"https://www.facebook.com/TPLUSLAO","target":"blank"}},[_c('v-icon',{attrs:{"size":"15"}},[_vm._v("fab fa-facebook-f")])],1),_vm._v(" "),_c('v-btn',{staticClass:"follow youtube",attrs:{"icon":""}},[_c('v-icon',{attrs:{"size":"15"}},[_vm._v("fab fa-youtube")])],1),_vm._v(" "),_c('v-btn',{staticClass:"follow instargram",attrs:{"icon":""}},[_c('v-icon',{attrs:{"size":"15"}},[_vm._v("fab fa-instagram")])],1)],1)],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","lg":"6","xl":"6","md":"6","sm":"12"}},[_c('v-row',[_vm._l((_vm.$t('Footer.footerMenu')),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"service menu-container"},[_c('h3',[_vm._v(_vm._s(item.title))]),_vm._v(" "),_c('div',{staticClass:"menu-item"},_vm._l((item.menu),function(list,i){return _c('router-link',{key:i,attrs:{"to":{ name: list.to }}},[_c('span',{staticClass:"link"},[_vm._v(_vm._s(list.text))])])}),1)])])}),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"menu-container"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Footer.contact')))]),_vm._v(" "),_c('div',{staticClass:"menu-item"},[_c('router-link',{attrs:{"to":{ name: 'help' }}},[_c('span',{staticClass:"link"},[_vm._v(_vm._s(_vm.$t('Footer.contact')))])])],1),_vm._v(" "),_c('div',{staticClass:"menu-item"},[_c('a',{attrs:{"href":("tel://+" + (_vm.dataInfo.phone))}},[_c('span',{staticClass:"link"},[_c('i',{staticClass:"fas fa-phone-alt mr-3",staticStyle:{"font-size":"14px"}}),_vm._v(_vm._s(_vm.dataInfo.phone))])])]),_vm._v(" "),_c('div',{staticClass:"menu-item"},[_c('span',{staticClass:"item"},[_c('i',{staticClass:"fad fa-envelope-square mr-3",staticStyle:{"font-size":"18px"}}),_vm._v(_vm._s(_vm.dataInfo.email))])]),_vm._v(" "),(_vm.$store.state.locale == 'la')?_c('div',{staticClass:"menu-item"},[_c('span',{staticClass:"item"},[_c('i',{staticClass:"fad fa-map-marker-alt mr-3",staticStyle:{"font-size":"18px"}}),_vm._v(_vm._s(_vm.dataInfo.address))])]):_c('div',{staticClass:"menu-item"},[_c('span',{staticClass:"item"},[_c('i',{staticClass:"fad fa-map-marker-alt mr-3",staticStyle:{"font-size":"18px"}}),_vm._v(_vm._s(_vm.tranInfo.address))])])])])],2)],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","lg":"3","xl":"3","md":"3","sm":"12"}},[_c('div',{staticClass:"download-app"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Footer.download')))]),_vm._v(" "),_c('div',{staticClass:"content"},[_c('div',{staticClass:"image-qrcode"},[_c('v-img',{attrs:{"src":__webpack_require__(352)}})],1)]),_vm._v(" "),_c('h3',[_vm._v(_vm._s(_vm.$t('Footer.tpus-queue')))]),_vm._v(" "),_c('div',{staticClass:"content"},[_c('div',{staticClass:"image-qrcode"},[_c('a',{attrs:{"href":"https://queue.tplus.la:7888/?","target":"_blank"}},[_c('v-img',{attrs:{"src":__webpack_require__(353)}})],1)])])])])],1),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"bottom-content\" data-v-f585f4e0>","</div>",[_vm._ssrNode("<div class=\"f-container\" data-v-f585f4e0>","</div>",[_vm._ssrNode("<div class=\"divider\" data-v-f585f4e0></div> "),_vm._ssrNode("<div class=\"content\" data-v-f585f4e0>","</div>",[_vm._ssrNode("<div class=\"copy-right\" data-v-f585f4e0><h4 data-v-f585f4e0>\n                  TPLUS LAOS <i class=\"fas fa-copyright\" data-v-f585f4e0></i>"+_vm._ssrEscape("\n                  "+_vm._s(new Date().getFullYear())+"\n                ")+"</h4></div> "),_vm._ssrNode("<div class=\"policy\" data-v-f585f4e0>","</div>",[_c('router-link',{attrs:{"to":"#"}},[_c('span',[_vm._v(_vm._s(_vm.$t('Footer.policy')))])])],1)],2)],2)])],2)])])])}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Footer.vue?vue&type=template&id=8321a76e&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Footer"}},[_vm._ssrNode("<div class=\"footer-container\" data-v-8321a76e>","</div>",[_vm._ssrNode("<div class=\"footer-content\" data-v-8321a76e>","</div>",[_vm._ssrNode("<div class=\"mycontainer\" data-v-8321a76e>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12","lg":"3","xl":"3","md":"3","sm":"12"}},[_c('div',{staticClass:"info-content"},[_c('v-avatar',{attrs:{"size":"45","color":"transparent","tile":""}},[_c('img',{attrs:{"src":_vm.dataInfo.websiteLogo,"alt":"logo-footer"}})]),_vm._v(" "),(_vm.$store.state.locale == 'la')?_c('h3',{staticClass:"my-2",staticStyle:{"color":"#000","font-weight":"500"}},[_vm._v("\n                "+_vm._s(_vm.dataInfo.siteName)+"\n              ")]):_c('h3',{staticClass:"my-2",staticStyle:{"color":"#000","font-weight":"500"}},[_vm._v("\n                "+_vm._s(_vm.tranInfo.siteName)+"\n              ")]),_vm._v(" "),_c('div',{staticClass:"slogan"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Footer.slogan')))])]),_vm._v(" "),_c('div',{staticClass:"follow-us"},[_c('v-btn',{staticClass:"follow facebook",attrs:{"icon":"","href":"https://www.facebook.com/TPLUSLAO","target":"blank"}},[_c('v-icon',{attrs:{"size":"15"}},[_vm._v("fab fa-facebook-f")])],1),_vm._v(" "),_c('v-btn',{staticClass:"follow youtube",attrs:{"icon":""}},[_c('v-icon',{attrs:{"size":"15"}},[_vm._v("fab fa-youtube")])],1),_vm._v(" "),_c('v-btn',{staticClass:"follow instargram",attrs:{"icon":""}},[_c('v-icon',{attrs:{"size":"15"}},[_vm._v("fab fa-instagram")])],1)],1)],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","lg":"6","xl":"6","md":"6","sm":"12"}},[_c('v-row',[_vm._l((_vm.$t('Footer.footerMenu')),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"4","sm":"4","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"service menu-container"},[_c('div',{staticClass:"menu-item"},_vm._l((item.menu),function(list,i){return _c('router-link',{key:i,attrs:{"to":{ name: list.to }}},[_c('span',{staticClass:"link"},[_vm._v(_vm._s(list.text))])])}),1)])])}),_vm._v(" "),_c('v-col',{attrs:{"cols":"4","sm":"4","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"menu-container"},[_c('div',{staticClass:"menu-item"},[_c('router-link',{attrs:{"to":{ name: 'help' }}},[_c('span',{staticClass:"link"},[_vm._v(_vm._s(_vm.$t('Footer.contact')))])])],1),_vm._v(" "),_c('div',{staticClass:"menu-item"},[_c('a',{attrs:{"href":("tel://+" + (_vm.dataInfo.phone))}},[_c('span',{staticClass:"link"},[_vm._v("Tel: "+_vm._s(_vm.dataInfo.phone))])])]),_vm._v(" "),_c('div',{staticClass:"menu-item"},[_c('span',{staticClass:"item"},[_vm._v("\n                      Email: "+_vm._s(_vm.dataInfo.email))])]),_vm._v(" "),(_vm.$store.state.locale == 'la')?_c('div',{staticClass:"menu-item"},[_c('span',{staticClass:"item"},[_vm._v("\n                      "+_vm._s(_vm.dataInfo.address))])]):_c('div',{staticClass:"menu-item"},[_c('span',{staticClass:"item"},[_vm._v(_vm._s(_vm.tranInfo.address))])])])])],2)],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","lg":"3","xl":"3","md":"3","sm":"12"}},[_c('div',{staticClass:"download-app"},[_c('div',{staticClass:"content"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Footer.download')))]),_vm._v(" "),_c('div',{staticClass:"image-qrcode"},[_c('v-img',{attrs:{"src":__webpack_require__(352)}})],1)]),_vm._v(" "),_c('div',{staticClass:"content"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Footer.tpus-queue')))]),_vm._v(" "),_c('div',{staticClass:"image-qrcode"},[_c('a',{attrs:{"href":"https://queue.tplus.la:7888/?","target":"_blank"}},[_c('v-img',{attrs:{"src":__webpack_require__(353)}})],1)])])])])],1),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"bottom-content\" data-v-8321a76e>","</div>",[_vm._ssrNode("<div class=\"f-container\" data-v-8321a76e>","</div>",[_vm._ssrNode("<div class=\"divider\" data-v-8321a76e></div> "),_vm._ssrNode("<div class=\"content\" data-v-8321a76e>","</div>",[_vm._ssrNode("<div class=\"copy-right\" data-v-8321a76e><h4 data-v-8321a76e>\n                  TPLUS LAOS <i class=\"fas fa-copyright\" data-v-8321a76e></i>"+_vm._ssrEscape("\n                  "+_vm._s(new Date().getFullYear())+"\n                ")+"</h4></div> "),_vm._ssrNode("<div class=\"policy\" data-v-8321a76e>","</div>",[_c('router-link',{attrs:{"to":"#"}},[_c('span',[_vm._v(_vm._s(_vm.$t('Footer.policy')))])])],1)],2)],2)])],2)])])])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./components/Footer.vue?vue&type=template&id=f585f4e0&scoped=true&
+// CONCATENATED MODULE: ./components/Footer.vue?vue&type=template&id=8321a76e&scoped=true&
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Footer.vue?vue&type=script&lang=js&
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
 //
 //
 //
@@ -21492,22 +21634,22 @@ var installComponents = __webpack_require__(9);
 var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VAvatar/VAvatar.js
-var VAvatar = __webpack_require__(113);
+var VAvatar = __webpack_require__(114);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(434);
+var VBtn = __webpack_require__(436);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VCol.js
-var VCol = __webpack_require__(443);
+var VCol = __webpack_require__(445);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VIcon/VIcon.js
-var VIcon = __webpack_require__(114);
+var VIcon = __webpack_require__(115);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VImg/VImg.js + 2 modules
-var VImg = __webpack_require__(87);
+var VImg = __webpack_require__(89);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VRow.js
-var VRow = __webpack_require__(444);
+var VRow = __webpack_require__(446);
 
 // CONCATENATED MODULE: ./components/Footer.vue
 
@@ -21528,7 +21670,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "f585f4e0",
+  "8321a76e",
   "85af9c94"
   
 )
@@ -21547,7 +21689,7 @@ installComponents_default()(component, {VAvatar: VAvatar["a" /* default */],VBtn
 
 
 /***/ }),
-/* 123 */
+/* 124 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -21605,7 +21747,7 @@ module.exports = index;
 
 
 /***/ }),
-/* 124 */
+/* 125 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -24641,7 +24783,7 @@ module.exports = VueRouter;
 
 
 /***/ }),
-/* 125 */
+/* 126 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -26842,7 +26984,7 @@ module.exports = VueI18n;
 
 
 /***/ }),
-/* 126 */
+/* 127 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -27019,7 +27161,7 @@ class goto_Goto extends service["a" /* Service */] {
 goto_Goto.property = 'goTo';
 
 /***/ }),
-/* 127 */
+/* 128 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -27074,24 +27216,14 @@ const Proxyable = factory();
 /* harmony default export */ __webpack_exports__["a"] = (Proxyable);
 
 /***/ }),
-/* 128 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-/* harmony import */ var _VProgressCircular__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(119);
-
-
-/* harmony default export */ __webpack_exports__["a"] = (_VProgressCircular__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"]);
-
-/***/ }),
 /* 129 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
 var DESCRIPTORS = __webpack_require__(57);
-var IE8_DOM_DEFINE = __webpack_require__(162);
+var IE8_DOM_DEFINE = __webpack_require__(163);
 var anObject = __webpack_require__(11);
-var toPropertyKey = __webpack_require__(155);
+var toPropertyKey = __webpack_require__(156);
 
 var TypeError = global.TypeError;
 // eslint-disable-next-line es/no-object-defineproperty -- safe
@@ -27114,6 +27246,16 @@ exports.f = DESCRIPTORS ? $defineProperty : function defineProperty(O, P, Attrib
 
 /***/ }),
 /* 130 */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+/* harmony import */ var _VProgressCircular__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(120);
+
+
+/* harmony default export */ __webpack_exports__["a"] = (_VProgressCircular__WEBPACK_IMPORTED_MODULE_0__[/* default */ "a"]);
+
+/***/ }),
+/* 131 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -27224,7 +27366,7 @@ const Touch = {
 /* harmony default export */ __webpack_exports__["a"] = (Touch);
 
 /***/ }),
-/* 131 */
+/* 132 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27241,14 +27383,14 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 132 */
+/* 133 */
 /***/ (function(module, exports) {
 
 module.exports = {};
 
 
 /***/ }),
-/* 133 */
+/* 134 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var toLength = __webpack_require__(304);
@@ -27261,7 +27403,7 @@ module.exports = function (obj) {
 
 
 /***/ }),
-/* 134 */
+/* 135 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27288,7 +27430,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 135 */
+/* 136 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27300,7 +27442,7 @@ var bind = __webpack_require__(33);
 var call = __webpack_require__(21);
 var aCallable = __webpack_require__(27);
 var anObject = __webpack_require__(11);
-var speciesConstructor = __webpack_require__(102);
+var speciesConstructor = __webpack_require__(103);
 var getMapIterator = __webpack_require__(28);
 var iterate = __webpack_require__(25);
 
@@ -27322,7 +27464,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 136 */
+/* 137 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27349,7 +27491,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 137 */
+/* 138 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27376,7 +27518,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 138 */
+/* 139 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27400,7 +27542,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 139 */
+/* 140 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27423,7 +27565,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 140 */
+/* 141 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27435,7 +27577,7 @@ var bind = __webpack_require__(33);
 var call = __webpack_require__(21);
 var aCallable = __webpack_require__(27);
 var anObject = __webpack_require__(11);
-var speciesConstructor = __webpack_require__(102);
+var speciesConstructor = __webpack_require__(103);
 var getMapIterator = __webpack_require__(28);
 var iterate = __webpack_require__(25);
 
@@ -27457,7 +27599,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 141 */
+/* 142 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27469,7 +27611,7 @@ var bind = __webpack_require__(33);
 var call = __webpack_require__(21);
 var aCallable = __webpack_require__(27);
 var anObject = __webpack_require__(11);
-var speciesConstructor = __webpack_require__(102);
+var speciesConstructor = __webpack_require__(103);
 var getMapIterator = __webpack_require__(28);
 var iterate = __webpack_require__(25);
 
@@ -27491,7 +27633,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 142 */
+/* 143 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27520,7 +27662,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 143 */
+/* 144 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27559,7 +27701,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 144 */
+/* 145 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27586,7 +27728,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 145 */
+/* 146 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -27622,13 +27764,13 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 
 /***/ }),
-/* 146 */
+/* 147 */
 /***/ (function(module, exports) {
 
 module.exports = require("punycode");
 
 /***/ }),
-/* 147 */
+/* 148 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -27645,7 +27787,7 @@ module.exports.__inject__ = function (context) {
 };
 
 /***/ }),
-/* 148 */
+/* 149 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -27662,7 +27804,7 @@ module.exports.__inject__ = function (context) {
 };
 
 /***/ }),
-/* 149 */
+/* 150 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -27679,7 +27821,7 @@ module.exports.__inject__ = function (context) {
 };
 
 /***/ }),
-/* 150 */
+/* 151 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -27692,21 +27834,21 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("1407e124", content, true, context)
+  add("5bbf377d", content, true, context)
 };
 
 /***/ }),
-/* 151 */
+/* 152 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var DESCRIPTORS = __webpack_require__(57);
 var call = __webpack_require__(21);
 var propertyIsEnumerableModule = __webpack_require__(289);
-var createPropertyDescriptor = __webpack_require__(152);
-var toIndexedObject = __webpack_require__(94);
-var toPropertyKey = __webpack_require__(155);
+var createPropertyDescriptor = __webpack_require__(153);
+var toIndexedObject = __webpack_require__(93);
+var toPropertyKey = __webpack_require__(156);
 var hasOwn = __webpack_require__(39);
-var IE8_DOM_DEFINE = __webpack_require__(162);
+var IE8_DOM_DEFINE = __webpack_require__(163);
 
 // eslint-disable-next-line es/no-object-getownpropertydescriptor -- safe
 var $getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
@@ -27724,7 +27866,7 @@ exports.f = DESCRIPTORS ? $getOwnPropertyDescriptor : function getOwnPropertyDes
 
 
 /***/ }),
-/* 152 */
+/* 153 */
 /***/ (function(module, exports) {
 
 module.exports = function (bitmap, value) {
@@ -27738,7 +27880,7 @@ module.exports = function (bitmap, value) {
 
 
 /***/ }),
-/* 153 */
+/* 154 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var uncurryThis = __webpack_require__(23);
@@ -27752,7 +27894,7 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 154 */
+/* 155 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
@@ -27768,11 +27910,11 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 155 */
+/* 156 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var toPrimitive = __webpack_require__(291);
-var isSymbol = __webpack_require__(156);
+var isSymbol = __webpack_require__(157);
 
 // `ToPropertyKey` abstract operation
 // https://tc39.es/ecma262/#sec-topropertykey
@@ -27783,14 +27925,14 @@ module.exports = function (argument) {
 
 
 /***/ }),
-/* 156 */
+/* 157 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
 var getBuiltIn = __webpack_require__(37);
 var isCallable = __webpack_require__(24);
-var isPrototypeOf = __webpack_require__(157);
-var USE_SYMBOL_AS_UID = __webpack_require__(158);
+var isPrototypeOf = __webpack_require__(158);
+var USE_SYMBOL_AS_UID = __webpack_require__(159);
 
 var Object = global.Object;
 
@@ -27803,7 +27945,7 @@ module.exports = USE_SYMBOL_AS_UID ? function (it) {
 
 
 /***/ }),
-/* 157 */
+/* 158 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var uncurryThis = __webpack_require__(23);
@@ -27812,11 +27954,11 @@ module.exports = uncurryThis({}.isPrototypeOf);
 
 
 /***/ }),
-/* 158 */
+/* 159 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* eslint-disable es/no-symbol -- required for testing */
-var NATIVE_SYMBOL = __webpack_require__(159);
+var NATIVE_SYMBOL = __webpack_require__(160);
 
 module.exports = NATIVE_SYMBOL
   && !Symbol.sham
@@ -27824,7 +27966,7 @@ module.exports = NATIVE_SYMBOL
 
 
 /***/ }),
-/* 159 */
+/* 160 */
 /***/ (function(module, exports, __webpack_require__) {
 
 /* eslint-disable es/no-symbol -- required for testing */
@@ -27843,11 +27985,11 @@ module.exports = !!Object.getOwnPropertySymbols && !fails(function () {
 
 
 /***/ }),
-/* 160 */
+/* 161 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var IS_PURE = __webpack_require__(13);
-var store = __webpack_require__(98);
+var store = __webpack_require__(99);
 
 (module.exports = function (key, value) {
   return store[key] || (store[key] = value !== undefined ? value : {});
@@ -27859,7 +28001,7 @@ var store = __webpack_require__(98);
 
 
 /***/ }),
-/* 161 */
+/* 162 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var uncurryThis = __webpack_require__(23);
@@ -27874,7 +28016,7 @@ module.exports = function (key) {
 
 
 /***/ }),
-/* 162 */
+/* 163 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var DESCRIPTORS = __webpack_require__(57);
@@ -27891,7 +28033,7 @@ module.exports = !DESCRIPTORS && !fails(function () {
 
 
 /***/ }),
-/* 163 */
+/* 164 */
 /***/ (function(module, exports) {
 
 var ceil = Math.ceil;
@@ -27907,19 +28049,19 @@ module.exports = function (argument) {
 
 
 /***/ }),
-/* 164 */
+/* 165 */
 /***/ (function(module, exports) {
 
 module.exports = {};
 
 
 /***/ }),
-/* 165 */
+/* 166 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var classof = __webpack_require__(166);
-var getMethod = __webpack_require__(97);
-var Iterators = __webpack_require__(164);
+var classof = __webpack_require__(167);
+var getMethod = __webpack_require__(98);
+var Iterators = __webpack_require__(165);
 var wellKnownSymbol = __webpack_require__(45);
 
 var ITERATOR = wellKnownSymbol('iterator');
@@ -27932,13 +28074,13 @@ module.exports = function (it) {
 
 
 /***/ }),
-/* 166 */
+/* 167 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
 var TO_STRING_TAG_SUPPORT = __webpack_require__(310);
 var isCallable = __webpack_require__(24);
-var classofRaw = __webpack_require__(153);
+var classofRaw = __webpack_require__(154);
 var wellKnownSymbol = __webpack_require__(45);
 
 var TO_STRING_TAG = wellKnownSymbol('toStringTag');
@@ -27968,7 +28110,7 @@ module.exports = TO_STRING_TAG_SUPPORT ? classofRaw : function (it) {
 
 
 /***/ }),
-/* 167 */
+/* 168 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -27981,7 +28123,7 @@ if(content.locals) module.exports = content.locals;
 __webpack_require__(5).default("b9f570ac", content, true)
 
 /***/ }),
-/* 168 */
+/* 169 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -27994,11 +28136,11 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("12946055", content, true, context)
+  add("4939d799", content, true, context)
 };
 
 /***/ }),
-/* 169 */
+/* 170 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -28011,11 +28153,11 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("2d80ea1e", content, true, context)
+  add("0fb17dd2", content, true, context)
 };
 
 /***/ }),
-/* 170 */
+/* 171 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -28028,11 +28170,11 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("7b1bd406", content, true, context)
+  add("b4afc14e", content, true, context)
 };
 
 /***/ }),
-/* 171 */
+/* 172 */
 /***/ (function(module, exports) {
 
 /**
@@ -28106,7 +28248,7 @@ function queryKey(uri, query) {
 
 
 /***/ }),
-/* 172 */
+/* 173 */
 /***/ (function(module, exports, __webpack_require__) {
 
 
@@ -28386,7 +28528,7 @@ module.exports = setup;
 
 
 /***/ }),
-/* 173 */
+/* 174 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -28402,7 +28544,7 @@ exports.transports = {
 
 
 /***/ }),
-/* 174 */
+/* 175 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -28412,7 +28554,7 @@ exports.default = global;
 
 
 /***/ }),
-/* 175 */
+/* 176 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -28438,7 +28580,7 @@ exports.ERROR_PACKET = ERROR_PACKET;
 
 
 /***/ }),
-/* 176 */
+/* 177 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -28513,7 +28655,7 @@ module.exports = yeast;
 
 
 /***/ }),
-/* 177 */
+/* 178 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -28521,18 +28663,18 @@ module.exports = yeast;
 
 
 
-const EventEmitter = __webpack_require__(178);
+const EventEmitter = __webpack_require__(179);
 const https = __webpack_require__(50);
 const http = __webpack_require__(49);
-const net = __webpack_require__(105);
-const tls = __webpack_require__(106);
-const { randomBytes, createHash } = __webpack_require__(107);
+const net = __webpack_require__(106);
+const tls = __webpack_require__(107);
+const { randomBytes, createHash } = __webpack_require__(108);
 const { Readable } = __webpack_require__(58);
 const { URL } = __webpack_require__(38);
 
-const PerMessageDeflate = __webpack_require__(76);
-const Receiver = __webpack_require__(179);
-const Sender = __webpack_require__(180);
+const PerMessageDeflate = __webpack_require__(77);
+const Receiver = __webpack_require__(180);
+const Sender = __webpack_require__(181);
 const {
   BINARY_TYPES,
   EMPTY_BUFFER,
@@ -28546,8 +28688,8 @@ const {
 const {
   EventTarget: { addEventListener, removeEventListener }
 } = __webpack_require__(386);
-const { format, parse } = __webpack_require__(181);
-const { toBuffer } = __webpack_require__(77);
+const { format, parse } = __webpack_require__(182);
+const { toBuffer } = __webpack_require__(78);
 
 const readyStates = ['CONNECTING', 'OPEN', 'CLOSING', 'CLOSED'];
 const subprotocolRegex = /^[!#$%&'*+\-.0-9A-Z^_`|a-z~]+$/;
@@ -29669,13 +29811,13 @@ function socketOnError() {
 
 
 /***/ }),
-/* 178 */
+/* 179 */
 /***/ (function(module, exports) {
 
 module.exports = require("events");
 
 /***/ }),
-/* 179 */
+/* 180 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -29683,15 +29825,15 @@ module.exports = require("events");
 
 const { Writable } = __webpack_require__(58);
 
-const PerMessageDeflate = __webpack_require__(76);
+const PerMessageDeflate = __webpack_require__(77);
 const {
   BINARY_TYPES,
   EMPTY_BUFFER,
   kStatusCode,
   kWebSocket
 } = __webpack_require__(40);
-const { concat, toArrayBuffer, unmask } = __webpack_require__(77);
-const { isValidStatusCode, isValidUTF8 } = __webpack_require__(78);
+const { concat, toArrayBuffer, unmask } = __webpack_require__(78);
+const { isValidStatusCode, isValidUTF8 } = __webpack_require__(79);
 
 const GET_INFO = 0;
 const GET_PAYLOAD_LENGTH_16 = 1;
@@ -30294,7 +30436,7 @@ function error(ErrorCtor, message, prefix, statusCode, errorCode) {
 
 
 /***/ }),
-/* 180 */
+/* 181 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -30302,14 +30444,14 @@ function error(ErrorCtor, message, prefix, statusCode, errorCode) {
 
 
 
-const net = __webpack_require__(105);
-const tls = __webpack_require__(106);
-const { randomFillSync } = __webpack_require__(107);
+const net = __webpack_require__(106);
+const tls = __webpack_require__(107);
+const { randomFillSync } = __webpack_require__(108);
 
-const PerMessageDeflate = __webpack_require__(76);
+const PerMessageDeflate = __webpack_require__(77);
 const { EMPTY_BUFFER } = __webpack_require__(40);
-const { isValidStatusCode } = __webpack_require__(78);
-const { mask: applyMask, toBuffer } = __webpack_require__(77);
+const { isValidStatusCode } = __webpack_require__(79);
+const { mask: applyMask, toBuffer } = __webpack_require__(78);
 
 const mask = Buffer.alloc(4);
 
@@ -30723,13 +30865,13 @@ module.exports = Sender;
 
 
 /***/ }),
-/* 181 */
+/* 182 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-const { tokenChars } = __webpack_require__(78);
+const { tokenChars } = __webpack_require__(79);
 
 /**
  * Adds an offer to the map of extension offers or a parameter to the map of
@@ -30933,7 +31075,7 @@ module.exports = { format, parse };
 
 
 /***/ }),
-/* 182 */
+/* 183 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -30943,8 +31085,8 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.Socket = void 0;
-const socket_io_parser_1 = __webpack_require__(108);
-const on_js_1 = __webpack_require__(184);
+const socket_io_parser_1 = __webpack_require__(109);
+const on_js_1 = __webpack_require__(185);
 const component_emitter_1 = __webpack_require__(52);
 const debug_1 = __importDefault(__webpack_require__(19)); // debug()
 const debug = debug_1.default("socket.io-client:socket"); // debug()
@@ -31448,7 +31590,7 @@ exports.Socket = Socket;
 
 
 /***/ }),
-/* 183 */
+/* 184 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31510,7 +31652,7 @@ exports.hasBinary = hasBinary;
 
 
 /***/ }),
-/* 184 */
+/* 185 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31527,7 +31669,7 @@ exports.on = on;
 
 
 /***/ }),
-/* 185 */
+/* 186 */
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -31540,11 +31682,11 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("7c075cbc", content, true, context)
+  add("64959744", content, true, context)
 };
 
 /***/ }),
-/* 186 */
+/* 187 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -31562,13 +31704,13 @@ module.exports = function bind(fn, thisArg) {
 
 
 /***/ }),
-/* 187 */
+/* 188 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var createError = __webpack_require__(112);
+var createError = __webpack_require__(113);
 
 /**
  * Resolve or reject a Promise based on response status.
@@ -31594,14 +31736,14 @@ module.exports = function settle(resolve, reject, response) {
 
 
 /***/ }),
-/* 188 */
+/* 189 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var isAbsoluteURL = __webpack_require__(407);
-var combineURLs = __webpack_require__(408);
+var isAbsoluteURL = __webpack_require__(409);
+var combineURLs = __webpack_require__(410);
 
 /**
  * Creates a new URL by combining the baseURL with the requestedURL,
@@ -31621,7 +31763,7 @@ module.exports = function buildFullPath(baseURL, requestedURL) {
 
 
 /***/ }),
-/* 189 */
+/* 190 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var url = __webpack_require__(38);
@@ -31629,8 +31771,8 @@ var URL = url.URL;
 var http = __webpack_require__(49);
 var https = __webpack_require__(50);
 var Writable = __webpack_require__(58).Writable;
-var assert = __webpack_require__(412);
-var debug = __webpack_require__(413);
+var assert = __webpack_require__(414);
+var debug = __webpack_require__(415);
 
 // Create handlers that pass events from native requests
 var events = ["abort", "aborted", "connect", "error", "socket", "timeout"];
@@ -32165,13 +32307,13 @@ module.exports.wrap = wrap;
 
 
 /***/ }),
-/* 190 */
+/* 191 */
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"_from\":\"axios@^0.21.1\",\"_id\":\"axios@0.21.4\",\"_inBundle\":false,\"_integrity\":\"sha512-ut5vewkiu8jjGBdqpM44XxjuCjq9LAKeHVmoVfHVzy8eHgxxq8SbAVQNovDA8mVi05kP0Ea/n/UzcSHcTJQfNg==\",\"_location\":\"/axios\",\"_phantomChildren\":{},\"_requested\":{\"type\":\"range\",\"registry\":true,\"raw\":\"axios@^0.21.1\",\"name\":\"axios\",\"escapedName\":\"axios\",\"rawSpec\":\"^0.21.1\",\"saveSpec\":null,\"fetchSpec\":\"^0.21.1\"},\"_requiredBy\":[\"/@nuxtjs/axios\"],\"_resolved\":\"https://registry.npmjs.org/axios/-/axios-0.21.4.tgz\",\"_shasum\":\"c67b90dc0568e5c1cf2b0b858c43ba28e2eda575\",\"_spec\":\"axios@^0.21.1\",\"_where\":\"D:\\\\Hal all projects\\\\TPlus projects\\\\tplus-nuxt-project\\\\node_modules\\\\@nuxtjs\\\\axios\",\"author\":{\"name\":\"Matt Zabriskie\"},\"browser\":{\"./lib/adapters/http.js\":\"./lib/adapters/xhr.js\"},\"bugs\":{\"url\":\"https://github.com/axios/axios/issues\"},\"bundleDependencies\":false,\"bundlesize\":[{\"path\":\"./dist/axios.min.js\",\"threshold\":\"5kB\"}],\"dependencies\":{\"follow-redirects\":\"^1.14.0\"},\"deprecated\":false,\"description\":\"Promise based HTTP client for the browser and node.js\",\"devDependencies\":{\"coveralls\":\"^3.0.0\",\"es6-promise\":\"^4.2.4\",\"grunt\":\"^1.3.0\",\"grunt-banner\":\"^0.6.0\",\"grunt-cli\":\"^1.2.0\",\"grunt-contrib-clean\":\"^1.1.0\",\"grunt-contrib-watch\":\"^1.0.0\",\"grunt-eslint\":\"^23.0.0\",\"grunt-karma\":\"^4.0.0\",\"grunt-mocha-test\":\"^0.13.3\",\"grunt-ts\":\"^6.0.0-beta.19\",\"grunt-webpack\":\"^4.0.2\",\"istanbul-instrumenter-loader\":\"^1.0.0\",\"jasmine-core\":\"^2.4.1\",\"karma\":\"^6.3.2\",\"karma-chrome-launcher\":\"^3.1.0\",\"karma-firefox-launcher\":\"^2.1.0\",\"karma-jasmine\":\"^1.1.1\",\"karma-jasmine-ajax\":\"^0.1.13\",\"karma-safari-launcher\":\"^1.0.0\",\"karma-sauce-launcher\":\"^4.3.6\",\"karma-sinon\":\"^1.0.5\",\"karma-sourcemap-loader\":\"^0.3.8\",\"karma-webpack\":\"^4.0.2\",\"load-grunt-tasks\":\"^3.5.2\",\"minimist\":\"^1.2.0\",\"mocha\":\"^8.2.1\",\"sinon\":\"^4.5.0\",\"terser-webpack-plugin\":\"^4.2.3\",\"typescript\":\"^4.0.5\",\"url-search-params\":\"^0.10.0\",\"webpack\":\"^4.44.2\",\"webpack-dev-server\":\"^3.11.0\"},\"homepage\":\"https://axios-http.com\",\"jsdelivr\":\"dist/axios.min.js\",\"keywords\":[\"xhr\",\"http\",\"ajax\",\"promise\",\"node\"],\"license\":\"MIT\",\"main\":\"index.js\",\"name\":\"axios\",\"repository\":{\"type\":\"git\",\"url\":\"git+https://github.com/axios/axios.git\"},\"scripts\":{\"build\":\"NODE_ENV=production grunt build\",\"coveralls\":\"cat coverage/lcov.info | ./node_modules/coveralls/bin/coveralls.js\",\"examples\":\"node ./examples/server.js\",\"fix\":\"eslint --fix lib/**/*.js\",\"postversion\":\"git push && git push --tags\",\"preversion\":\"npm test\",\"start\":\"node ./sandbox/server.js\",\"test\":\"grunt test\",\"version\":\"npm run build && grunt version && git add -A dist && git add CHANGELOG.md bower.json package.json\"},\"typings\":\"./index.d.ts\",\"unpkg\":\"dist/axios.min.js\",\"version\":\"0.21.4\"}");
 
 /***/ }),
-/* 191 */
+/* 192 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -32183,7 +32325,7 @@ module.exports = function isCancel(value) {
 
 
 /***/ }),
-/* 192 */
+/* 193 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -32277,7 +32419,7 @@ module.exports = function mergeConfig(config1, config2) {
 
 
 /***/ }),
-/* 193 */
+/* 194 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -32303,7 +32445,7 @@ module.exports = Cancel;
 
 
 /***/ }),
-/* 194 */
+/* 195 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -32318,7 +32460,7 @@ var http = _interopDefault(__webpack_require__(49));
 var Url = _interopDefault(__webpack_require__(38));
 var whatwgUrl = _interopDefault(__webpack_require__(211));
 var https = _interopDefault(__webpack_require__(50));
-var zlib = _interopDefault(__webpack_require__(96));
+var zlib = _interopDefault(__webpack_require__(97));
 
 // Based on https://github.com/tmpvar/jsdom/blob/aa85b2abf07766ff7bf5c1f6daafb3726f2f2db5/lib/jsdom/living/blob.js
 
@@ -33981,7 +34123,7 @@ exports.FetchError = FetchError;
 
 
 /***/ }),
-/* 195 */
+/* 196 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -36005,13 +36147,13 @@ module.exports = index;
 
 
 /***/ }),
-/* 196 */
+/* 197 */
 /***/ (function(module, exports, __webpack_require__) {
 
 !function(t,e){ true?module.exports=e():undefined}("undefined"!=typeof self?self:this,(function(){return function(t){var e={};function r(i){if(e[i])return e[i].exports;var n=e[i]={i:i,l:!1,exports:{}};return t[i].call(n.exports,n,n.exports,r),n.l=!0,n.exports}return r.m=t,r.c=e,r.d=function(t,e,i){r.o(t,e)||Object.defineProperty(t,e,{enumerable:!0,get:i})},r.r=function(t){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(t,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(t,"__esModule",{value:!0})},r.t=function(t,e){if(1&e&&(t=r(t)),8&e)return t;if(4&e&&"object"==typeof t&&t&&t.__esModule)return t;var i=Object.create(null);if(r.r(i),Object.defineProperty(i,"default",{enumerable:!0,value:t}),2&e&&"string"!=typeof t)for(var n in t)r.d(i,n,function(e){return t[e]}.bind(null,n));return i},r.n=function(t){var e=t&&t.__esModule?function(){return t.default}:function(){return t};return r.d(e,"a",e),e},r.o=function(t,e){return Object.prototype.hasOwnProperty.call(t,e)},r.p="",r(r.s=0)}([function(t,e,r){t.exports=r(1)},function(t,e,r){"use strict";r.r(e),r.d(e,"ShareNetwork",(function(){return o}));var i={baidu:"http://cang.baidu.com/do/add?iu=@u&it=@t",buffer:"https://bufferapp.com/add?text=@t&url=@u",email:"mailto:?subject=@t&body=@u%0D%0A@d",evernote:"https://www.evernote.com/clip.action?url=@u&title=@t",facebook:"https://www.facebook.com/sharer/sharer.php?u=@u&title=@t&description=@d&quote=@q&hashtag=@h",flipboard:"https://share.flipboard.com/bookmarklet/popout?v=2&url=@u&title=@t",hackernews:"https://news.ycombinator.com/submitlink?u=@u&t=@t",instapaper:"http://www.instapaper.com/edit?url=@u&title=@t&description=@d",line:"http://line.me/R/msg/text/?@t%0D%0A@u%0D%0A@d",linkedin:"https://www.linkedin.com/shareArticle?url=@u",messenger:"fb-messenger://share/?link=@u",odnoklassniki:"https://connect.ok.ru/dk?st.cmd=WidgetSharePreview&st.shareUrl=@u&st.comments=@t",pinterest:"https://pinterest.com/pin/create/button/?url=@u&media=@m&description=@t",pocket:"https://getpocket.com/save?url=@u&title=@t",quora:"https://www.quora.com/share?url=@u&title=@t",reddit:"https://www.reddit.com/submit?url=@u&title=@t",skype:"https://web.skype.com/share?url=@t%0D%0A@u%0D%0A@d",sms:"sms:?body=@t%0D%0A@u%0D%0A@d",stumbleupon:"https://www.stumbleupon.com/submit?url=@u&title=@t",telegram:"https://t.me/share/url?url=@u&text=@t%0D%0A@d",tumblr:"https://www.tumblr.com/share/link?url=@u&name=@t&description=@d",twitter:"https://twitter.com/intent/tweet?text=@t&url=@u&hashtags=@h@tu",viber:"viber://forward?text=@t%0D%0A@u%0D%0A@d",vk:"https://vk.com/share.php?url=@u&title=@t&description=@d&image=@m&noparse=true",weibo:"http://service.weibo.com/share/share.php?url=@u&title=@t&pic=@m",whatsapp:"https://api.whatsapp.com/send?text=@t%0D%0A@u%0D%0A@d",wordpress:"https://wordpress.com/press-this.php?u=@u&t=@t&s=@d&i=@m",xing:"https://www.xing.com/social/share/spi?op=share&url=@u&title=@t",yammer:"https://www.yammer.com/messages/new?login=true&status=@t%0D%0A@u%0D%0A@d"},n="undefined"!=typeof window?window:null;var o={name:"ShareNetwork",props:{network:{type:String,required:!0},url:{type:String,required:!0},title:{type:String,required:!0},description:{type:String,default:""},quote:{type:String,default:""},hashtags:{type:String,default:""},twitterUser:{type:String,default:""},media:{type:String,default:""},tag:{type:String,default:"a"},popup:{type:Object,default:function(){return{width:626,height:436}}}},data:function(){return{popupTop:0,popupLeft:0,popupWindow:void 0,popupInterval:null}},computed:{networks:function(){return this.$SocialSharing?this.$SocialSharing.options.networks:i},key:function(){return this.network.toLowerCase()},rawLink:function(){var t=navigator.userAgent.toLowerCase();return"sms"===this.key&&(t.indexOf("iphone")>-1||t.indexOf("ipad")>-1)?this.networks[this.key].replace(":?",":&"):this.networks[this.key]},shareLink:function(){var t=this.rawLink;return"twitter"===this.key&&(this.hashtags.length||(t=t.replace("&hashtags=@h","")),this.twitterUser.length||(t=t.replace("@tu",""))),t.replace(/@tu/g,"&via="+encodeURIComponent(this.twitterUser)).replace(/@u/g,encodeURIComponent(this.url)).replace(/@t/g,encodeURIComponent(this.title)).replace(/@d/g,encodeURIComponent(this.description)).replace(/@q/g,encodeURIComponent(this.quote)).replace(/@h/g,this.encodedHashtags).replace(/@m/g,encodeURIComponent(this.media))},encodedHashtags:function(){return"facebook"===this.key&&this.hashtags.length?"%23"+this.hashtags.split(",")[0]:this.hashtags}},render:function(t){var e=this;if(!this.networks.hasOwnProperty(this.key))throw new Error("Network "+this.key+" does not exist");var r={class:"share-network-"+this.key,on:{click:function(){return e["http"===e.rawLink.substring(0,4)?"share":"touch"]()}}};return"a"===this.tag&&(r.attrs={href:"javascript:void(0)"}),t(this.tag,r,this.$slots.default)},methods:{resizePopup:function(){var t=n.innerWidth||document.documentElement.clientWidth||n.screenX,e=n.innerHeight||document.documentElement.clientHeight||n.screenY,r=t/n.screen.availWidth;this.popupLeft=(t-this.popup.width)/2/r+(void 0!==n.screenLeft?n.screenLeft:n.screenX),this.popupTop=(e-this.popup.height)/2/r+(void 0!==n.screenTop?n.screenTop:n.screenY)},share:function(){var t=this;this.resizePopup(),this.popupWindow&&this.popupInterval&&(clearInterval(this.popupInterval),this.popupWindow.close(),this.emit("change")),this.popupWindow=n.open(this.shareLink,"sharer-"+this.key,",height="+this.popup.height+",width="+this.popup.width+",left="+this.popupLeft+",top="+this.popupTop+",screenX="+this.popupLeft+",screenY="+this.popupTop),this.popupWindow&&(this.popupWindow.focus(),this.popupInterval=setInterval((function(){t.popupWindow&&!t.popupWindow.closed||(clearInterval(t.popupInterval),t.popupWindow=null,t.emit("close"))}),500),this.emit("open"))},touch:function(){window.open(this.shareLink,"_blank"),this.emit("open")},emit:function(t){this.$root.$emit("share_network_"+t,this.key,this.url),this.$emit(t,this.key,this.url)}}};e.default={install:function(t,e){t.component(o.name,o),t.prototype.$SocialSharing={options:{networks:e&&e.hasOwnProperty("networks")?Object.assign(i,e.networks):i}}}}}])}));
 
 /***/ }),
-/* 197 */
+/* 198 */
 /***/ (function(module, exports) {
 
 module.exports=function(e){function t(o){if(r[o])return r[o].exports;var n=r[o]={i:o,l:!1,exports:{}};return e[o].call(n.exports,n,n.exports,t),n.l=!0,n.exports}var r={};return t.m=e,t.c=r,t.d=function(e,r,o){t.o(e,r)||Object.defineProperty(e,r,{configurable:!1,enumerable:!0,get:o})},t.n=function(e){var r=e&&e.__esModule?function(){return e.default}:function(){return e};return t.d(r,"a",r),r},t.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},t.p="",t(t.s=0)}([function(e,t,r){"use strict";var o="function"==typeof Symbol&&"symbol"==typeof Symbol.iterator?function(e){return typeof e}:function(e){return e&&"function"==typeof Symbol&&e.constructor===Symbol&&e!==Symbol.prototype?"symbol":typeof e},n=r(1);e.exports=function(t,r){var i=!(arguments.length>2&&void 0!==arguments[2])||arguments[2],a="object"===("undefined"==typeof document?"undefined":o(document))&&"string"==typeof document.cookie,s="object"===(void 0===t?"undefined":o(t))&&"object"===(void 0===r?"undefined":o(r))&&void 0!==e,u=!a&&!s||a&&s,f=function(e){if(s){var o=t.headers.cookie||"";return e&&(o=r.getHeaders(),o=o["set-cookie"]?o["set-cookie"].map(function(e){return e.split(";")[0]}).join(";"):""),o}if(a)return document.cookie||""},c=function(){var e=r.getHeader("Set-Cookie");return(e="string"==typeof e?[e]:e)||[]},p=function(e){return r.setHeader("Set-Cookie",e)},d=function(e,t){if(!t)return e;try{return JSON.parse(e)}catch(t){return e}},l={parseJSON:i,set:function(){var e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:"",t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:"",r=arguments.length>2&&void 0!==arguments[2]?arguments[2]:{path:"/"};if(!u)if(t="object"===(void 0===t?"undefined":o(t))?JSON.stringify(t):t,s){var i=c();i.push(n.serialize(e,t,r)),p(i)}else document.cookie=n.serialize(e,t,r)},setAll:function(){var e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:[];u||Array.isArray(e)&&e.forEach(function(e){var t=e.name,r=void 0===t?"":t,o=e.value,n=void 0===o?"":o,i=e.opts,a=void 0===i?{path:"/"}:i;l.set(r,n,a)})},get:function(){var e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:"",t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{fromRes:!1,parseJSON:l.parseJSON};if(u)return"";var r=n.parse(f(t.fromRes)),o=r[e];return d(o,t.parseJSON)},getAll:function(){var e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{fromRes:!1,parseJSON:l.parseJSON};if(u)return{};var t=n.parse(f(e.fromRes));for(var r in t)t[r]=d(t[r],e.parseJSON);return t},remove:function(){var e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:"",t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{path:"/"};if(!u){var r=l.get(e);t.expires=new Date(0),void 0!==r&&l.set(e,"",t)}},removeAll:function(){if(!u){var e=n.parse(f());for(var t in e)l.remove(t)}},nodeCookie:n};return l}},function(e,t,r){"use strict";function o(e,t){if("string"!=typeof e)throw new TypeError("argument str must be a string");for(var r={},o=t||{},n=e.split(u),s=o.decode||a,f=0;f<n.length;f++){var c=n[f],p=c.indexOf("=");if(!(p<0)){var d=c.substr(0,p).trim(),l=c.substr(++p,c.length).trim();'"'==l[0]&&(l=l.slice(1,-1)),void 0==r[d]&&(r[d]=i(l,s))}}return r}function n(e,t,r){var o=r||{},n=o.encode||s;if("function"!=typeof n)throw new TypeError("option encode is invalid");if(!f.test(e))throw new TypeError("argument name is invalid");var i=n(t);if(i&&!f.test(i))throw new TypeError("argument val is invalid");var a=e+"="+i;if(null!=o.maxAge){var u=o.maxAge-0;if(isNaN(u))throw new Error("maxAge should be a Number");a+="; Max-Age="+Math.floor(u)}if(o.domain){if(!f.test(o.domain))throw new TypeError("option domain is invalid");a+="; Domain="+o.domain}if(o.path){if(!f.test(o.path))throw new TypeError("option path is invalid");a+="; Path="+o.path}if(o.expires){if("function"!=typeof o.expires.toUTCString)throw new TypeError("option expires is invalid");a+="; Expires="+o.expires.toUTCString()}if(o.httpOnly&&(a+="; HttpOnly"),o.secure&&(a+="; Secure"),o.sameSite){switch("string"==typeof o.sameSite?o.sameSite.toLowerCase():o.sameSite){case!0:a+="; SameSite=Strict";break;case"lax":a+="; SameSite=Lax";break;case"strict":a+="; SameSite=Strict";break;case"none":a+="; SameSite=None";break;default:throw new TypeError("option sameSite is invalid")}}return a}function i(e,t){try{return t(e)}catch(t){return e}}/*!
@@ -36023,7 +36165,7 @@ module.exports=function(e){function t(o){if(r[o])return r[o].exports;var n=r[o]=
 t.parse=o,t.serialize=n;var a=decodeURIComponent,s=encodeURIComponent,u=/; */,f=/^[\u0009\u0020-\u007e\u0080-\u00ff]+$/}]);
 
 /***/ }),
-/* 198 */
+/* 199 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -36080,7 +36222,7 @@ module.exports = defu;
 
 
 /***/ }),
-/* 199 */
+/* 200 */
 /***/ (function(module, exports) {
 
 module.exports =
@@ -38360,134 +38502,6 @@ var OtpInput_component = normalizeComponent(
 //# sourceMappingURL=vueOtpInput.common.js.map
 
 /***/ }),
-/* 200 */
-/***/ (function(module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-// ESM COMPAT FLAG
-__webpack_require__.r(__webpack_exports__);
-
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Popup/Open-Image.vue?vue&type=template&id=10a064cc&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Social-Sharing"}},[_vm._ssrNode("<div class=\"container\" data-v-10a064cc>","</div>",[_c('v-dialog',{attrs:{"max-width":"800px","persistent":"","dialog-transition":""},model:{value:(_vm.$store.state.zoomImage),callback:function ($$v) {_vm.$set(_vm.$store.state, "zoomImage", $$v)},expression:"$store.state.zoomImage"}},[[_c('div',{staticClass:"social-sharing-card"},[_c('div',{staticClass:"header"},[_c('v-btn',{attrs:{"color":"success","icon":""},on:{"click":function($event){return _vm.$store.commit('SET_ZOOMIMAGE')}}},[_c('i',{staticClass:"far fa-times-circle"})])],1),_vm._v(" "),_c('div',{staticClass:"content"},[_c('div',{staticClass:"container"},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":("" + _vm.imageUrl + _vm.image),"alt":"zoom chat image"}})],1)])])])]],2)],1)])}
-var staticRenderFns = []
-
-
-// CONCATENATED MODULE: ./components/Popup/Open-Image.vue?vue&type=template&id=10a064cc&scoped=true&
-
-// CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Popup/Open-Image.vue?vue&type=script&lang=js&
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-//
-/* harmony default export */ var Open_Imagevue_type_script_lang_js_ = ({
-  name: 'Open-Image',
-  props: ['image'],
-
-  data() {
-    return {
-      imageUrl: 'http://172.28.26.82:7001/images/chat-questions/'
-    };
-  },
-
-  mounted() {
-    this.url = window.location.href;
-  },
-
-  methods: {
-    async copyUrl() {
-      const url = window.location.href;
-      await navigator.clipboard.writeText(url);
-    }
-
-  }
-});
-// CONCATENATED MODULE: ./components/Popup/Open-Image.vue?vue&type=script&lang=js&
- /* harmony default export */ var Popup_Open_Imagevue_type_script_lang_js_ = (Open_Imagevue_type_script_lang_js_); 
-// EXTERNAL MODULE: ./node_modules/vue-loader/lib/runtime/componentNormalizer.js
-var componentNormalizer = __webpack_require__(8);
-
-// EXTERNAL MODULE: ./node_modules/vuetify-loader/lib/runtime/installComponents.js
-var installComponents = __webpack_require__(9);
-var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(434);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VDialog/VDialog.js
-var VDialog = __webpack_require__(445);
-
-// EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VImg/VImg.js + 2 modules
-var VImg = __webpack_require__(87);
-
-// CONCATENATED MODULE: ./components/Popup/Open-Image.vue
-
-
-
-function injectStyles (context) {
-  
-  var style0 = __webpack_require__(358)
-if (style0.__inject__) style0.__inject__(context)
-
-}
-
-/* normalize component */
-
-var component = Object(componentNormalizer["a" /* default */])(
-  Popup_Open_Imagevue_type_script_lang_js_,
-  render,
-  staticRenderFns,
-  false,
-  injectStyles,
-  "10a064cc",
-  "bd56e1ba"
-  
-)
-
-/* harmony default export */ var Open_Image = __webpack_exports__["default"] = (component.exports);
-
-/* vuetify-loader */
-
-
-
-
-installComponents_default()(component, {VBtn: VBtn["a" /* default */],VDialog: VDialog["a" /* default */],VImg: VImg["a" /* default */]})
-
-
-/***/ }),
 /* 201 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
@@ -38495,7 +38509,7 @@ installComponents_default()(component, {VBtn: VBtn["a" /* default */],VDialog: V
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Chat/Chatroom.vue?vue&type=template&id=2c52a0a5&scoped=true&
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Chat/Chatroom.vue?vue&type=template&id=2ff9f200&scoped=true&
 var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{directives:[{name:"show",rawName:"v-show",value:(_vm.$store.state.Chatapp),expression:"$store.state.Chatapp"}],attrs:{"id":"Chat-Room"}},[_c('v-fab-transition',[_c('div',{staticClass:"Chat-app"},[_c('div',{staticClass:"header"},[_c('h3',[_vm._v("TPLUS")]),_vm._v(" "),_c('v-btn',{attrs:{"icon":""},on:{"click":function($event){return _vm.$store.commit('SET_CHATAPP')}}},[_c('v-icon',{attrs:{"light":"","color":"white"}},[_vm._v("far fa-times-circle")])],1)],1),_vm._v(" "),_c('div',{ref:"scrollPosition",staticClass:"room"},[_c('div',{staticClass:"profile"},[_c('v-avatar',{attrs:{"size":"45","color":"yellow"}},[_c('img',{attrs:{"src":__webpack_require__(357),"alt":"profile"}})]),_vm._v(" "),_c('span',[_vm._v("TPLUS Bot")])],1),_vm._v(" "),_vm._l((_vm.clientMessageBox),function(chat,i){return _c('div',{key:i,class:chat.send_by === _vm.User.userId ? 'message current-user' : 'message'},[_c('div',{staticClass:"message-inner"},[(
                 chat.send_by !== _vm.User.userId &&
                 chat.send_by !== undefined &&
@@ -38506,14 +38520,14 @@ var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._sel
                 chat.send_by !== undefined &&
                 chat.message.answer === undefined &&
                 chat.image_option === false
-              )?_c('div',{staticClass:"content"},[_vm._v("\n              "+_vm._s(chat.message)+"\n            ")]):(chat.image_option === true)?_c('div',[_c('v-img',{attrs:{"src":("" + _vm.imageUrl + (chat.message)),"max-width":"100","max-height":"100"},on:{"click":function($event){$event.preventDefault();return _vm.WatchImage(chat.message)}}})],1):_c('div',{staticClass:"chat-questions"},_vm._l((chat.message.answer),function(q,i){return _c('button',{directives:[{name:"show",rawName:"v-show",value:(q.multiOption === undefined),expression:"q.multiOption === undefined"}],key:i,attrs:{"type":"button"},on:{"click":function($event){$event.preventDefault();return _vm.AddQuestion(q.question, q.chatQuestionId)}}},[_vm._v("\n                "+_vm._s(q.question)+"\n              ")])}),0)])])}),_vm._v(" "),_c('div',{staticClass:"chat-questions"},_vm._l((_vm.questions),function(q,i){return _c('button',{key:i,attrs:{"type":"button"},on:{"click":function($event){$event.preventDefault();return _vm.AddQuestion(q.question, q.chatQuestionId)}}},[_vm._v("\n            "+_vm._s(q.question)+"\n          ")])}),0)],2),_vm._v(" "),_c('div',{staticClass:"footer"},[_c('div',{staticClass:"input-message"},[_c('v-form',{on:{"submit":function($event){$event.preventDefault();return _vm.sendMessage.apply(null, arguments)}}},[_c('input',{directives:[{name:"model",rawName:"v-model",value:(_vm.message),expression:"message"}],attrs:{"type":"text","name":"message","placeholder":"Typing message","autocomplete":"off","autofocus":""},domProps:{"value":(_vm.message)},on:{"input":function($event){if($event.target.composing){ return; }_vm.message=$event.target.value}}})])],1),_vm._v(" "),_c('v-btn',{attrs:{"color":"success","icon":""},on:{"click":_vm.sendMessage}},[_c('v-icon',{staticClass:"icon"},[_vm._v("fas fa-paper-plane")])],1)],1)])]),_vm._ssrNode(" "),_c('OpenImage',{attrs:{"image":_vm.watchImage}})],2)}
+              )?_c('div',{staticClass:"content"},[_vm._v("\n              "+_vm._s(chat.message)+"\n            ")]):(chat.image_option === true)?_c('div',[_c('v-img',{attrs:{"src":("" + _vm.imageUrl + (chat.message)),"max-width":"100","max-height":"100"},on:{"click":function($event){$event.preventDefault();return _vm.WatchImage(chat.message)}}})],1):_c('div',{staticClass:"chat-questions"},_vm._l((chat.message.answer),function(q,i){return _c('button',{directives:[{name:"show",rawName:"v-show",value:(q.multiOption === undefined),expression:"q.multiOption === undefined"}],key:i,attrs:{"type":"button"},on:{"click":function($event){$event.preventDefault();return _vm.AddQuestion(q.question, q.chatQuestionId)}}},[_vm._v("\n                "+_vm._s(q.question)+"\n              ")])}),0)])])}),_vm._v(" "),_c('div',{staticClass:"chat-questions"},_vm._l((_vm.questions),function(q,i){return _c('button',{key:i,attrs:{"type":"button"},on:{"click":function($event){$event.preventDefault();return _vm.AddQuestion(q.question, q.chatQuestionId)}}},[_vm._v("\n            "+_vm._s(q.question)+"\n          ")])}),0)],2),_vm._v(" "),_c('div',{staticClass:"footer"},[_c('div',{staticClass:"input-message"},[_c('v-form',{on:{"submit":function($event){$event.preventDefault();return _vm.sendMessage.apply(null, arguments)}}},[_c('input',{directives:[{name:"model",rawName:"v-model",value:(_vm.message),expression:"message"}],attrs:{"type":"text","name":"message","placeholder":"Typing message","autocomplete":"off","autofocus":""},domProps:{"value":(_vm.message)},on:{"input":function($event){if($event.target.composing){ return; }_vm.message=$event.target.value}}})])],1),_vm._v(" "),_c('v-btn',{attrs:{"color":"success","icon":""},on:{"click":_vm.sendMessage}},[_c('v-icon',{staticClass:"icon"},[_vm._v("fas fa-paper-plane")])],1)],1)])])],1)}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./components/Chat/Chatroom.vue?vue&type=template&id=2c52a0a5&scoped=true&
+// CONCATENATED MODULE: ./components/Chat/Chatroom.vue?vue&type=template&id=2ff9f200&scoped=true&
 
 // EXTERNAL MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./components/Chat/Chatroom.vue?vue&type=script&lang=js&
-var Chatroomvue_type_script_lang_js_ = __webpack_require__(79);
+var Chatroomvue_type_script_lang_js_ = __webpack_require__(80);
 
 // CONCATENATED MODULE: ./components/Chat/Chatroom.vue?vue&type=script&lang=js&
  /* harmony default export */ var Chat_Chatroomvue_type_script_lang_js_ = (Chatroomvue_type_script_lang_js_["a" /* default */]); 
@@ -38525,22 +38539,22 @@ var installComponents = __webpack_require__(9);
 var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VAvatar/VAvatar.js
-var VAvatar = __webpack_require__(113);
+var VAvatar = __webpack_require__(114);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VBtn/VBtn.js + 1 modules
-var VBtn = __webpack_require__(434);
+var VBtn = __webpack_require__(436);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/transitions/index.js + 2 modules
-var transitions = __webpack_require__(69);
+var transitions = __webpack_require__(71);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VForm/VForm.js
-var VForm = __webpack_require__(446);
+var VForm = __webpack_require__(448);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VIcon/VIcon.js
-var VIcon = __webpack_require__(114);
+var VIcon = __webpack_require__(115);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VImg/VImg.js + 2 modules
-var VImg = __webpack_require__(87);
+var VImg = __webpack_require__(89);
 
 // CONCATENATED MODULE: ./components/Chat/Chatroom.vue
 
@@ -38561,7 +38575,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "2c52a0a5",
+  "2ff9f200",
   "44ca31e8"
   
 )
@@ -38600,7 +38614,7 @@ module.exports = [
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
-var requireObjectCoercible = __webpack_require__(154);
+var requireObjectCoercible = __webpack_require__(155);
 
 var Object = global.Object;
 
@@ -38631,8 +38645,8 @@ module.exports = function (it) {
 /* 205 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var shared = __webpack_require__(160);
-var uid = __webpack_require__(161);
+var shared = __webpack_require__(161);
+var uid = __webpack_require__(162);
 
 var keys = shared('keys');
 
@@ -38647,9 +38661,9 @@ module.exports = function (key) {
 
 var uncurryThis = __webpack_require__(23);
 var hasOwn = __webpack_require__(39);
-var toIndexedObject = __webpack_require__(94);
+var toIndexedObject = __webpack_require__(93);
 var indexOf = __webpack_require__(302).indexOf;
-var hiddenKeys = __webpack_require__(132);
+var hiddenKeys = __webpack_require__(133);
 
 var push = uncurryThis([].push);
 
@@ -38674,7 +38688,7 @@ module.exports = function (object, names) {
 /***/ (function(module, exports, __webpack_require__) {
 
 __webpack_require__(210);
-module.exports = __webpack_require__(426);
+module.exports = __webpack_require__(428);
 
 
 /***/ }),
@@ -39379,7 +39393,7 @@ exports.implementation = class URLImpl {
 "use strict";
 
 
-var punycode = __webpack_require__(146);
+var punycode = __webpack_require__(147);
 var mappingTable = __webpack_require__(217);
 
 var PROCESSING_OPTIONS = {
@@ -39792,7 +39806,7 @@ module.exports = __webpack_require__.p + "img/Page.7c3ac99.svg";
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_error_vue_vue_type_style_index_0_id_2b1b4b56_scoped_true_lang_css___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(147);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_error_vue_vue_type_style_index_0_id_2b1b4b56_scoped_true_lang_css___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(148);
 /* harmony import */ var _node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_error_vue_vue_type_style_index_0_id_2b1b4b56_scoped_true_lang_css___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_error_vue_vue_type_style_index_0_id_2b1b4b56_scoped_true_lang_css___WEBPACK_IMPORTED_MODULE_0__);
 /* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_error_vue_vue_type_style_index_0_id_2b1b4b56_scoped_true_lang_css___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_error_vue_vue_type_style_index_0_id_2b1b4b56_scoped_true_lang_css___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
@@ -39920,7 +39934,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_nuxt_loading_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(148);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_nuxt_loading_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(149);
 /* harmony import */ var _node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_nuxt_loading_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_nuxt_loading_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0__);
 /* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_nuxt_loading_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_3_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_3_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_3_oneOf_1_2_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_nuxt_loading_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
@@ -39957,7 +39971,7 @@ __webpack_require__(5).default("1fc02f3a", content, true)
 
 // Imports
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
-var ___CSS_LOADER_GET_URL_IMPORT___ = __webpack_require__(93);
+var ___CSS_LOADER_GET_URL_IMPORT___ = __webpack_require__(94);
 var ___CSS_LOADER_URL_IMPORT_0___ = __webpack_require__(238);
 var ___CSS_LOADER_URL_IMPORT_1___ = __webpack_require__(239);
 var ___CSS_LOADER_URL_IMPORT_2___ = __webpack_require__(240);
@@ -40064,7 +40078,7 @@ __webpack_require__(5).default("2393a6c4", content, true)
 
 // Imports
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
-var ___CSS_LOADER_GET_URL_IMPORT___ = __webpack_require__(93);
+var ___CSS_LOADER_GET_URL_IMPORT___ = __webpack_require__(94);
 var ___CSS_LOADER_URL_IMPORT_0___ = __webpack_require__(250);
 var ___CSS_LOADER_URL_IMPORT_1___ = __webpack_require__(251);
 var ___CSS_LOADER_URL_IMPORT_2___ = __webpack_require__(252);
@@ -40298,7 +40312,7 @@ __webpack_require__(5).default("12ba2d00", content, true)
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "*{margin:0;padding:0;font-family:Notosan-lao,Roboto,sans-serif}html{scroll-behavior:smooth}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{border-radius:10px;box-shadow:0 7px 29px 0 rgba(100,100,111,.2)}::-webkit-scrollbar-thumb{border-radius:10px;background-color:#fddd1c}section{width:100%;padding:1rem 2rem}.transition{transition:.3s ease-in-out}.transition:hover{transform:translateY(-2px)}.v-toolbar__content,.v-toolbar__extension{padding:4px 2rem!important}.v-application a{cursor:pointer;text-decoration:none;color:#000}.dropdown{float:left;overflow:hidden;padding:0 .5rem}.dropdown .btn-drop{padding:1rem 0;position:relative;color:#000;margin:0 5px}.dropdown .btn-drop span{font-size:15px;font-weight:300;font-style:normal}.dropdown .dropdown-content{display:none;position:absolute;background-color:#fff;width:100%;height:auto;left:0;right:0;box-shadow:0 2px 8px 0 hsla(0,0%,83.1%,.2);z-index:10001;transition:all .5s ease-in-out}.dropdown .dropdown-content .content{width:100%;display:flex;flex-direction:row;padding:0 2rem;grid-gap:2.5rem;gap:2.5rem}.dropdown:hover .dropdown-content{display:block}.show-all{font-size:14px;font-weight:400;color:#000;transition:.3s ease}.show-all:hover{color:#fddd1c}.v-text-field input{line-height:1px!important;font-size:1rem!important;font-weight:500!important}.v-text-field input::-moz-placeholder{font-size:14px!important}.v-text-field input:-ms-input-placeholder{font-size:14px!important}.v-text-field input::placeholder{font-size:14px!important}.v-label{font-size:14px!important;line-height:1}.v-input input{max-height:20px}.v-btn{letter-spacing:normal!important;font-size:1rem;font-weight:400}.theme--light.v-btn.v-btn--has-bg{background-color:#fddd1c!important}.v-btn--is-elevated{box-shadow:0 8px 24px rgba(198,200,202,.2)!important}.v-messages__message{line-height:25px!important}.v-tabs-slider{height:100%;width:100%;background-color:#fddd1c}.v-application .primary--text{color:#fddd1c!important;caret-color:#fddd1c!important}.theme--light.v-tabs>.v-tabs-bar{background-color:#fff!important;box-shadow:0 1px 2px 0 rgba(0,0,0,.05)}.v-icon.v-icon{font-size:18px!important}.v-list-item-group .v-list-item--active{color:#fddd1c!important}.v-list-item .v-list-item__subtitle,.v-list-item .v-list-item__title{line-height:2}.v-application .primary{background-color:#fddd1c!important;border-color:#fddd1c!important}.v-pagination__item,.v-pagination__item--active,.v-pagination__navigation{box-shadow:0 3px 5px rgba(0,0,0,.04)!important}.otp-input{width:30px!important;height:30px!important;padding:5px;margin:0 5px!important;font-size:10px!important;border-radius:4px;border:1px solid #fddd1c;text-align:center}@media(max-width:768px){section{width:100%;padding:0 16px}}@media(max-width:600px){.v-toolbar__content,.v-toolbar__extension{padding:4px 30px!important}section{width:100%;padding:1rem 10px}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, "*{margin:0;padding:0;font-family:Notosan-lao,Roboto,sans-serif}html{scroll-behavior:smooth}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{border-radius:10px;box-shadow:0 7px 29px 0 rgba(100,100,111,.2)}::-webkit-scrollbar-thumb{border-radius:10px;background-color:#fddd1c}section{width:100%;padding:1rem 2rem}.container{width:100%;padding:0!important;margin-right:0!important;margin-left:0!important}.transition{transition:.3s ease-in-out}.transition:hover{transform:translateY(-2px)}.v-toolbar__content,.v-toolbar__extension{padding:4px 2rem!important}.v-application a{cursor:pointer;text-decoration:none;color:#000}.dropdown{float:left;overflow:hidden;padding:0 .5rem}.dropdown .btn-drop{padding:1rem 0;position:relative;color:#000;margin:0 5px}.dropdown .btn-drop span{font-size:16px;font-weight:500;font-style:normal}.dropdown .dropdown-content{display:none;position:absolute;background-color:#fff;width:100%;height:auto;left:0;right:0;box-shadow:0 2px 8px 0 hsla(0,0%,83.1%,.2);z-index:10001;transition:all .5s ease-in-out}.dropdown .dropdown-content .content{width:100%;display:flex;flex-direction:row;padding:0 2rem;grid-gap:2.5rem;gap:2.5rem}.dropdown:hover .dropdown-content{display:block}.show-all{font-size:14px;font-weight:400;color:#000;transition:.3s ease}.show-all:hover{color:#fddd1c}.v-text-field input{line-height:1px!important;font-size:1rem!important;font-weight:500!important}.v-text-field input::-moz-placeholder{font-size:14px!important}.v-text-field input:-ms-input-placeholder{font-size:14px!important}.v-text-field input::placeholder{font-size:14px!important}.v-label{font-size:14px!important;line-height:1}.v-input input{max-height:20px}.v-btn{letter-spacing:normal!important;font-size:1rem;font-weight:400}.theme--light.v-btn.v-btn--has-bg{background-color:#fddd1c!important}.v-btn--is-elevated{box-shadow:0 8px 24px rgba(198,200,202,.2)!important}.v-messages__message{line-height:25px!important}.v-tabs-slider{height:100%;width:100%;background-color:#000}.v-application .primary--text{color:#000!important;caret-color:#000!important}.theme--light.v-tabs>.v-tabs-bar{background-color:#fff!important;border:none;border-bottom:3px solid #000}.v-tab--active{background-color:#000!important;color:#fff!important}.v-icon.v-icon{font-size:18px!important}.v-list-item-group .v-list-item--active{color:#fddd1c!important}.v-list-item .v-list-item__subtitle,.v-list-item .v-list-item__title{line-height:2}.v-application .primary{background-color:#fddd1c!important;border-color:#fddd1c!important}.v-pagination__item,.v-pagination__item--active,.v-pagination__navigation{box-shadow:0 3px 5px rgba(0,0,0,.04)!important}.otp-input{width:30px!important;height:30px!important;padding:5px;margin:0 5px!important;font-size:10px!important;border-radius:4px;border:1px solid #fddd1c;text-align:center}a.link--to--external{margin:0!important}.language-items{display:flex;flex-direction:row;align-items:center;grid-gap:20px;gap:20px}.language-items .image-flag{width:40px;height:30px;overflow:hidden;-o-object-fit:cover;object-fit:cover}.section-type-package{display:flex;justify-content:center;align-items:center}.section-type-package .package-type-container{width:70%;padding:20px 0}.section-type-package .package-type-container .card-package-type{background-color:#fff;border-radius:3px;box-shadow:0 8px 24px rgba(149,157,165,.2);overflow:hidden}.section-type-package .package-type-container .card-package-type .image{width:100%;height:100%;overflow:hidden;-o-object-fit:cover;object-fit:cover;-o-object-position:center;object-position:center}.section-type-package .package-type-container .card-package-type:hover{cursor:pointer}@media(max-width:912px){.section-type-package .package-type-container{width:100%}}@media(max-width:768px){section{width:100%;padding:0 16px}}@media(max-width:600px){.v-toolbar__content,.v-toolbar__extension{padding:4px 30px!important}section{width:100%;padding:1rem 10px}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -40309,7 +40323,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Modal_vue_vue_type_style_index_0_id_7b709ad3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(149);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Modal_vue_vue_type_style_index_0_id_7b709ad3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(150);
 /* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Modal_vue_vue_type_style_index_0_id_7b709ad3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Modal_vue_vue_type_style_index_0_id_7b709ad3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
 /* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Modal_vue_vue_type_style_index_0_id_7b709ad3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Modal_vue_vue_type_style_index_0_id_7b709ad3_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
@@ -40411,9 +40425,9 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Menubar_vue_vue_type_style_index_0_id_ce4de632_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(150);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Menubar_vue_vue_type_style_index_0_id_ce4de632_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Menubar_vue_vue_type_style_index_0_id_ce4de632_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Menubar_vue_vue_type_style_index_0_id_ce4de632_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Menubar_vue_vue_type_style_index_0_id_ce4de632_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Menubar_vue_vue_type_style_index_0_id_4a76efd2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(151);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Menubar_vue_vue_type_style_index_0_id_4a76efd2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Menubar_vue_vue_type_style_index_0_id_4a76efd2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Menubar_vue_vue_type_style_index_0_id_4a76efd2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Menubar_vue_vue_type_style_index_0_id_4a76efd2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -40424,7 +40438,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".v-list--dense .v-list-item .v-list-item__subtitle[data-v-ce4de632],.v-list-item__title[data-v-ce4de632]{font-size:14px!important;font-weight:400!important;line-height:1rem;transition:all .2s ease}.v-list--dense .v-list-item .v-list-item__subtitle[data-v-ce4de632]:hover,.v-list-item__title[data-v-ce4de632]:hover{color:#fddd1c}.fa-chevron-down[data-v-ce4de632]{font-size:10px!important}.text-title[data-v-ce4de632]{font-size:16px;font-weight:300!important;color:#fddd1c}.text-menu[data-v-ce4de632]{font-size:14px;font-weight:500!important;color:#000}.v-list--dense .v-list-item .v-list-item__subtitle[data-v-ce4de632],.v-list--dense .v-list-item .v-list-item__title[data-v-ce4de632],.v-list-item--dense .v-list-item__subtitle[data-v-ce4de632],.v-list-item--dense .v-list-item__title[data-v-ce4de632]{font-size:.8125rem;font-weight:500;line-height:2rem!important}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".v-list--dense .v-list-item .v-list-item__subtitle[data-v-4a76efd2],.v-list-item__title[data-v-4a76efd2]{font-size:14px!important;font-weight:400!important;line-height:1rem;transition:all .2s ease}.v-list--dense .v-list-item .v-list-item__subtitle[data-v-4a76efd2]:hover,.v-list-item__title[data-v-4a76efd2]:hover{color:#fddd1c}.fa-chevron-down[data-v-4a76efd2]{font-size:10px!important}.text-title[data-v-4a76efd2]{font-size:16px;color:#fddd1c}.text-menu[data-v-4a76efd2],.text-title[data-v-4a76efd2]{font-weight:500!important}.text-menu[data-v-4a76efd2]{font-size:14px;color:#000}.v-list--dense .v-list-item .v-list-item__subtitle[data-v-4a76efd2],.v-list--dense .v-list-item .v-list-item__title[data-v-4a76efd2],.v-list-item--dense .v-list-item__subtitle[data-v-4a76efd2],.v-list-item--dense .v-list-item__title[data-v-4a76efd2]{font-size:16px!important;font-weight:500;line-height:2rem!important;padding:10px 0!important}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -40483,7 +40497,7 @@ exports.f = NASHORN_BUG ? function propertyIsEnumerable(V) {
 var global = __webpack_require__(7);
 var uncurryThis = __webpack_require__(23);
 var fails = __webpack_require__(51);
-var classof = __webpack_require__(153);
+var classof = __webpack_require__(154);
 
 var Object = global.Object;
 var split = uncurryThis(''.split);
@@ -40505,8 +40519,8 @@ module.exports = fails(function () {
 var global = __webpack_require__(7);
 var call = __webpack_require__(21);
 var isObject = __webpack_require__(59);
-var isSymbol = __webpack_require__(156);
-var getMethod = __webpack_require__(97);
+var isSymbol = __webpack_require__(157);
+var getMethod = __webpack_require__(98);
 var ordinaryToPrimitive = __webpack_require__(294);
 var wellKnownSymbol = __webpack_require__(45);
 
@@ -40601,9 +40615,9 @@ module.exports = function (input, pref) {
 var global = __webpack_require__(7);
 var isCallable = __webpack_require__(24);
 var hasOwn = __webpack_require__(39);
-var createNonEnumerableProperty = __webpack_require__(100);
-var setGlobal = __webpack_require__(99);
-var inspectSource = __webpack_require__(101);
+var createNonEnumerableProperty = __webpack_require__(101);
+var setGlobal = __webpack_require__(100);
+var inspectSource = __webpack_require__(102);
 var InternalStateModule = __webpack_require__(296);
 var CONFIGURABLE_FUNCTION_NAME = __webpack_require__(298).CONFIGURABLE;
 
@@ -40654,11 +40668,11 @@ var NATIVE_WEAK_MAP = __webpack_require__(297);
 var global = __webpack_require__(7);
 var uncurryThis = __webpack_require__(23);
 var isObject = __webpack_require__(59);
-var createNonEnumerableProperty = __webpack_require__(100);
+var createNonEnumerableProperty = __webpack_require__(101);
 var hasOwn = __webpack_require__(39);
-var shared = __webpack_require__(98);
+var shared = __webpack_require__(99);
 var sharedKey = __webpack_require__(205);
-var hiddenKeys = __webpack_require__(132);
+var hiddenKeys = __webpack_require__(133);
 
 var OBJECT_ALREADY_INITIALIZED = 'Object already initialized';
 var TypeError = global.TypeError;
@@ -40727,7 +40741,7 @@ module.exports = {
 
 var global = __webpack_require__(7);
 var isCallable = __webpack_require__(24);
-var inspectSource = __webpack_require__(101);
+var inspectSource = __webpack_require__(102);
 
 var WeakMap = global.WeakMap;
 
@@ -40763,7 +40777,7 @@ module.exports = {
 
 var hasOwn = __webpack_require__(39);
 var ownKeys = __webpack_require__(300);
-var getOwnPropertyDescriptorModule = __webpack_require__(151);
+var getOwnPropertyDescriptorModule = __webpack_require__(152);
 var definePropertyModule = __webpack_require__(129);
 
 module.exports = function (target, source) {
@@ -40818,9 +40832,9 @@ exports.f = Object.getOwnPropertyNames || function getOwnPropertyNames(O) {
 /* 302 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var toIndexedObject = __webpack_require__(94);
+var toIndexedObject = __webpack_require__(93);
 var toAbsoluteIndex = __webpack_require__(303);
-var lengthOfArrayLike = __webpack_require__(133);
+var lengthOfArrayLike = __webpack_require__(134);
 
 // `Array.prototype.{ indexOf, includes }` methods implementation
 var createMethod = function (IS_INCLUDES) {
@@ -40856,7 +40870,7 @@ module.exports = {
 /* 303 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var toIntegerOrInfinity = __webpack_require__(163);
+var toIntegerOrInfinity = __webpack_require__(164);
 
 var max = Math.max;
 var min = Math.min;
@@ -40874,7 +40888,7 @@ module.exports = function (index, length) {
 /* 304 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var toIntegerOrInfinity = __webpack_require__(163);
+var toIntegerOrInfinity = __webpack_require__(164);
 
 var min = Math.min;
 
@@ -40950,7 +40964,7 @@ module.exports = function deleteAll(/* ...elements */) {
 /***/ (function(module, exports, __webpack_require__) {
 
 var wellKnownSymbol = __webpack_require__(45);
-var Iterators = __webpack_require__(164);
+var Iterators = __webpack_require__(165);
 
 var ITERATOR = wellKnownSymbol('iterator');
 var ArrayPrototype = Array.prototype;
@@ -40969,8 +40983,8 @@ var global = __webpack_require__(7);
 var call = __webpack_require__(21);
 var aCallable = __webpack_require__(27);
 var anObject = __webpack_require__(11);
-var tryToString = __webpack_require__(74);
-var getIteratorMethod = __webpack_require__(165);
+var tryToString = __webpack_require__(75);
+var getIteratorMethod = __webpack_require__(166);
 
 var TypeError = global.TypeError;
 
@@ -41001,7 +41015,7 @@ module.exports = String(test) === '[object z]';
 
 var call = __webpack_require__(21);
 var anObject = __webpack_require__(11);
-var getMethod = __webpack_require__(97);
+var getMethod = __webpack_require__(98);
 
 module.exports = function (iterator, kind, value) {
   var innerResult, innerError;
@@ -41030,7 +41044,7 @@ module.exports = function (iterator, kind, value) {
 
 var global = __webpack_require__(7);
 var isConstructor = __webpack_require__(313);
-var tryToString = __webpack_require__(74);
+var tryToString = __webpack_require__(75);
 
 var TypeError = global.TypeError;
 
@@ -41048,9 +41062,9 @@ module.exports = function (argument) {
 var uncurryThis = __webpack_require__(23);
 var fails = __webpack_require__(51);
 var isCallable = __webpack_require__(24);
-var classof = __webpack_require__(166);
+var classof = __webpack_require__(167);
 var getBuiltIn = __webpack_require__(37);
-var inspectSource = __webpack_require__(101);
+var inspectSource = __webpack_require__(102);
 
 var noop = function () { /* empty */ };
 var empty = [];
@@ -41303,9 +41317,9 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Navbar_vue_vue_type_style_index_0_id_4f807e3f_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(168);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Navbar_vue_vue_type_style_index_0_id_4f807e3f_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Navbar_vue_vue_type_style_index_0_id_4f807e3f_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Navbar_vue_vue_type_style_index_0_id_4f807e3f_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Navbar_vue_vue_type_style_index_0_id_4f807e3f_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Navbar_vue_vue_type_style_index_0_id_2abfa1ae_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(169);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Navbar_vue_vue_type_style_index_0_id_2abfa1ae_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Navbar_vue_vue_type_style_index_0_id_2abfa1ae_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Navbar_vue_vue_type_style_index_0_id_2abfa1ae_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Navbar_vue_vue_type_style_index_0_id_2abfa1ae_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -41316,7 +41330,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, "element.style[data-v-4f807e3f]{height:60px}.theme--light.v-app-bar.v-toolbar.v-sheet[data-v-4f807e3f]{background-color:#fff}.fa-globe-africa[data-v-4f807e3f]{color:#000}.fa-chevron-down[data-v-4f807e3f]{font-size:10px!important}.nav-menu-bar[data-v-4f807e3f]{font-size:15px;text-transform:none;letter-spacing:0;font-weight:300;text-decoration:none}.v-application a[data-v-4f807e3f]{color:#000;text-decoration:none;margin:0 1rem}a.btn-login[data-v-4f807e3f]{font-size:15px;font-weight:300;color:#000}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, "element.style[data-v-2abfa1ae]{height:60px}.theme--light.v-app-bar.v-toolbar.v-sheet[data-v-2abfa1ae]{background-color:#fff}.fa-globe-africa[data-v-2abfa1ae]{color:#000}.fa-chevron-down[data-v-2abfa1ae]{font-size:10px!important}.nav-menu-bar[data-v-2abfa1ae]{font-size:16px;text-transform:none;letter-spacing:0;font-weight:500;text-decoration:none;padding:0 10px}.v-application--is-ltr .v-list-group--sub-group .v-list-group__items .v-list-item[data-v-2abfa1ae]{padding-left:64px}.v-application a[data-v-2abfa1ae]{color:#000;text-decoration:none}a.btn-login[data-v-2abfa1ae]{font-size:16px;font-weight:500;color:#000;padding:0 10px}.list--item--link[data-v-2abfa1ae],.list-item[data-v-2abfa1ae]{height:-webkit-fit-content;height:-moz-fit-content;height:fit-content}.list--item--link[data-v-2abfa1ae]{font-size:16px;color:#000}.list--item--link .link--to--external[data-v-2abfa1ae]{margin:0!important}.v-list--dense .v-list-item .v-list-item__content[data-v-2abfa1ae],.v-list-item--dense .v-list-item__content[data-v-2abfa1ae]{padding:8px 0;height:50px}.v-list--dense .v-list-item .v-list-item__subtitle[data-v-2abfa1ae],.v-list--dense .v-list-item .v-list-item__title[data-v-2abfa1ae],.v-list-item--dense .v-list-item__subtitle[data-v-2abfa1ae],.v-list-item--dense .v-list-item__title[data-v-2abfa1ae]{font-size:16px!important;font-weight:500;line-height:1rem}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -41599,9 +41613,9 @@ module.exports = __webpack_require__.p + "img/tplus-queue.f104c40.jpeg";
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Footer_vue_vue_type_style_index_0_id_f585f4e0_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(169);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Footer_vue_vue_type_style_index_0_id_f585f4e0_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Footer_vue_vue_type_style_index_0_id_f585f4e0_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Footer_vue_vue_type_style_index_0_id_f585f4e0_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Footer_vue_vue_type_style_index_0_id_f585f4e0_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Footer_vue_vue_type_style_index_0_id_8321a76e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(170);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Footer_vue_vue_type_style_index_0_id_8321a76e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Footer_vue_vue_type_style_index_0_id_8321a76e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Footer_vue_vue_type_style_index_0_id_8321a76e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Footer_vue_vue_type_style_index_0_id_8321a76e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -41610,12 +41624,12 @@ __webpack_require__.r(__webpack_exports__);
 
 // Imports
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
-var ___CSS_LOADER_GET_URL_IMPORT___ = __webpack_require__(93);
+var ___CSS_LOADER_GET_URL_IMPORT___ = __webpack_require__(94);
 var ___CSS_LOADER_URL_IMPORT_0___ = __webpack_require__(356);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 var ___CSS_LOADER_URL_REPLACEMENT_0___ = ___CSS_LOADER_GET_URL_IMPORT___(___CSS_LOADER_URL_IMPORT_0___);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".footer-container[data-v-f585f4e0]{width:100%;background-image:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ");background-repeat:no-repeat;background-size:cover;display:flex;justify-content:flex-end;align-items:center}.footer-container .footer-content[data-v-f585f4e0]{width:90%;padding:2rem 0}.footer-container .footer-content .info-content[data-v-f585f4e0]{text-align:center}.footer-container .footer-content .info-content .slogan[data-v-f585f4e0]{margin:.5rem 0}.footer-container .footer-content .info-content .slogan h3[data-v-f585f4e0]{font-size:16px;font-weight:500;color:#000}.footer-container .footer-content .info-content h3[data-v-f585f4e0]{font-size:18px;color:#000;font-weight:500}.footer-container .footer-content .info-content .content[data-v-f585f4e0]{padding:10px 0;width:100%;display:flex;justify-content:center;align-items:center}.footer-container .footer-content .info-content .content .image-qrcode[data-v-f585f4e0]{width:80px;height:80px;border-radius:2px}.footer-container .footer-content .info-content .follow-us[data-v-f585f4e0]{width:100%;margin-bottom:20px}.footer-container .footer-content .info-content .follow-us .follow.facebook[data-v-f585f4e0]{background-color:#1b9cfc;margin-right:.5rem;color:#fff}.footer-container .footer-content .info-content .follow-us .follow.youtube[data-v-f585f4e0]{background-color:#ff3838;margin-right:.5rem;color:#fff}.footer-container .footer-content .info-content .follow-us .follow.instargram[data-v-f585f4e0]{background-color:#262626;margin-right:.5rem;color:#fff}.footer-container .footer-content .menu-container[data-v-f585f4e0]{width:100%;margin-top:50px}.footer-container .footer-content .menu-container h3[data-v-f585f4e0]{font-size:18px;color:#000;font-weight:500}.footer-container .footer-content .menu-container .menu-item[data-v-f585f4e0]{display:flex;flex-direction:column;grid-gap:1rem;gap:1rem;margin:.5rem 0}.footer-container .footer-content .menu-container .menu-item span.link[data-v-f585f4e0]{font-size:16px;font-weight:500;transition:.3s ease;color:#000}.footer-container .footer-content .menu-container .menu-item span.link[data-v-f585f4e0]:hover{color:#fff}.footer-container .footer-content .menu-container .menu-item .item[data-v-f585f4e0]{font-size:14px;font-weight:500;transition:.3s ease;color:#000}.footer-container .footer-content .download-app[data-v-f585f4e0]{width:100%;padding-top:3rem;display:flex;justify-content:center;align-items:center;flex-direction:column}.footer-container .footer-content .download-app h3[data-v-f585f4e0]{font-size:18px;color:#000;font-weight:500}.footer-container .footer-content .download-app .content[data-v-f585f4e0]{padding:10px 0;width:100%;display:flex;justify-content:center;align-items:center}.footer-container .footer-content .download-app .content .image-qrcode[data-v-f585f4e0]{width:70px;height:70px;border-radius:2px}.footer-container .footer-content .bottom-content[data-v-f585f4e0]{width:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end}.footer-container .footer-content .bottom-content .f-container[data-v-f585f4e0]{width:80%}.footer-container .footer-content .bottom-content .f-container .divider[data-v-f585f4e0]{width:100%;display:inline-block;border:.5px solid #fddd1c;background-color:#fddd1c}.footer-container .footer-content .bottom-content .f-container .content[data-v-f585f4e0]{display:flex;justify-content:flex-end;align-items:center;grid-gap:1rem;gap:1rem}.footer-container .footer-content .bottom-content .f-container .content .copy-right[data-v-f585f4e0]{text-align:center;padding:.5rem 0}.footer-container .footer-content .bottom-content .f-container .content .copy-right h4[data-v-f585f4e0],.footer-container .footer-content .bottom-content .f-container .content .copy-right i[data-v-f585f4e0]{font-size:14px;font-weight:500;color:#000}.footer-container .footer-content .bottom-content .f-container .content .policy[data-v-f585f4e0]{z-index:10001}.footer-container .footer-content .bottom-content .f-container .content .policy span[data-v-f585f4e0]{font-size:14px;color:#000;margin:0 1rem;cursor:pointer;transition:.3s ease}.footer-container .footer-content .bottom-content .f-container .content .policy span[data-v-f585f4e0]:hover{color:#fff}@media(max-width:912px){.footer-container .footer-content[data-v-f585f4e0]{width:100%;padding:2rem 20px}.footer-container .footer-content .info-content[data-v-f585f4e0]{text-align:left}.footer-container .footer-content .info-content .content[data-v-f585f4e0]{display:flex;justify-content:flex-start;align-items:center}.footer-container .footer-content .download-app[data-v-f585f4e0]{margin:0;padding:0}.footer-container .footer-content .download-app[data-v-f585f4e0],.footer-container .footer-content .download-app .content[data-v-f585f4e0]{display:flex;justify-content:flex-start;align-items:flex-start}.footer-container .footer-content .bottom-content .f-container[data-v-f585f4e0]{width:100%}.footer-container .footer-content .bottom-content .f-container .content[data-v-f585f4e0]{justify-content:center}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".footer-container[data-v-8321a76e]{width:100%;background-image:url(" + ___CSS_LOADER_URL_REPLACEMENT_0___ + ");background-repeat:no-repeat;background-size:cover;display:flex;justify-content:flex-end;align-items:center}.footer-container .footer-content[data-v-8321a76e]{width:90%;padding:2rem 0}.footer-container .footer-content .info-content[data-v-8321a76e]{text-align:center}.footer-container .footer-content .info-content .slogan[data-v-8321a76e]{margin:.5rem 0}.footer-container .footer-content .info-content .slogan h3[data-v-8321a76e]{font-size:16px;font-weight:500;color:#000}.footer-container .footer-content .info-content h3[data-v-8321a76e]{font-size:18px;color:#000;font-weight:500}.footer-container .footer-content .info-content .content[data-v-8321a76e]{padding:10px 0;width:100%;display:flex;justify-content:center;align-items:center}.footer-container .footer-content .info-content .content .image-qrcode[data-v-8321a76e]{width:80px;height:80px;border-radius:2px}.footer-container .footer-content .info-content .follow-us[data-v-8321a76e]{width:100%;margin-bottom:20px}.footer-container .footer-content .info-content .follow-us .follow.facebook[data-v-8321a76e]{background-color:#1b9cfc;margin-right:.5rem;color:#fff}.footer-container .footer-content .info-content .follow-us .follow.youtube[data-v-8321a76e]{background-color:#ff3838;margin-right:.5rem;color:#fff}.footer-container .footer-content .info-content .follow-us .follow.instargram[data-v-8321a76e]{background-color:#262626;margin-right:.5rem;color:#fff}.footer-container .footer-content .menu-container[data-v-8321a76e]{width:100%;margin-top:50px}.footer-container .footer-content .menu-container h3[data-v-8321a76e]{font-size:18px;color:#000;font-weight:500}.footer-container .footer-content .menu-container .menu-item[data-v-8321a76e]{display:flex;flex-direction:column;grid-gap:1rem;gap:1rem;margin:.5rem 0}.footer-container .footer-content .menu-container .menu-item span.link[data-v-8321a76e]{font-size:14px;font-weight:500;transition:.3s ease;color:#000}.footer-container .footer-content .menu-container .menu-item span.link[data-v-8321a76e]:hover{color:#fff}.footer-container .footer-content .menu-container .menu-item .item[data-v-8321a76e]{width:100%;font-size:14px;font-weight:500;transition:.3s ease;color:#000;display:inline-flex;flex-wrap:wrap}.footer-container .footer-content .download-app[data-v-8321a76e]{width:100%;padding-top:3rem;display:flex;justify-content:center;align-items:center;flex-direction:column}.footer-container .footer-content .download-app .content[data-v-8321a76e]{padding:10px 0;width:100%;display:flex;justify-content:center;align-items:center;flex-direction:column}.footer-container .footer-content .download-app .content h3[data-v-8321a76e]{font-size:18px;color:#000;font-weight:500}.footer-container .footer-content .download-app .content .image-qrcode[data-v-8321a76e]{width:70px;height:70px;border-radius:2px}.footer-container .footer-content .bottom-content[data-v-8321a76e]{width:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end}.footer-container .footer-content .bottom-content .f-container[data-v-8321a76e]{width:80%}.footer-container .footer-content .bottom-content .f-container .divider[data-v-8321a76e]{width:100%;display:inline-block;border:.5px solid #fddd1c;background-color:#fddd1c}.footer-container .footer-content .bottom-content .f-container .content[data-v-8321a76e]{display:flex;justify-content:flex-end;align-items:center;grid-gap:1rem;gap:1rem}.footer-container .footer-content .bottom-content .f-container .content .copy-right[data-v-8321a76e]{text-align:center;padding:.5rem 0}.footer-container .footer-content .bottom-content .f-container .content .copy-right h4[data-v-8321a76e],.footer-container .footer-content .bottom-content .f-container .content .copy-right i[data-v-8321a76e]{font-size:14px;font-weight:500;color:#000}.footer-container .footer-content .bottom-content .f-container .content .policy[data-v-8321a76e]{z-index:10001}.footer-container .footer-content .bottom-content .f-container .content .policy span[data-v-8321a76e]{font-size:14px;color:#000;margin:0 1rem;cursor:pointer;transition:.3s ease}.footer-container .footer-content .bottom-content .f-container .content .policy span[data-v-8321a76e]:hover{color:#fff}@media(max-width:912px){.footer-container .footer-content[data-v-8321a76e]{width:100%;padding:2rem 10px}.footer-container .footer-content .info-content[data-v-8321a76e]{text-align:center}.footer-container .footer-content .info-content .content[data-v-8321a76e]{display:flex;justify-content:flex-start;align-items:center}.footer-container .footer-content .download-app[data-v-8321a76e]{display:flex;flex-direction:row;justify-content:flex-start;align-items:flex-start;margin:0;padding:0}.footer-container .footer-content .download-app .content[data-v-8321a76e]{display:flex;justify-content:center;align-items:center}.footer-container .footer-content .download-app .content h3[data-v-8321a76e]{font-size:14px;font-weight:500;color:#000;margin:10px 0}.footer-container .footer-content .bottom-content .f-container[data-v-8321a76e]{width:100%}.footer-container .footer-content .bottom-content .f-container .content[data-v-8321a76e]{justify-content:center}.footer-container .footer-content .menu-container[data-v-8321a76e]{margin-top:0}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -41638,9 +41652,9 @@ module.exports = __webpack_require__.p + "img/logo.bbd8601.png";
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Open_Image_vue_vue_type_style_index_0_id_10a064cc_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(170);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Open_Image_vue_vue_type_style_index_0_id_10a064cc_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Open_Image_vue_vue_type_style_index_0_id_10a064cc_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Open_Image_vue_vue_type_style_index_0_id_10a064cc_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Open_Image_vue_vue_type_style_index_0_id_10a064cc_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Open_Image_vue_vue_type_style_index_0_id_46a27fd2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(171);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Open_Image_vue_vue_type_style_index_0_id_46a27fd2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Open_Image_vue_vue_type_style_index_0_id_46a27fd2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Open_Image_vue_vue_type_style_index_0_id_46a27fd2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Open_Image_vue_vue_type_style_index_0_id_46a27fd2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -41651,7 +41665,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".social-sharing-card[data-v-10a064cc]{width:100%;height:100%;background-color:#fff;border-radius:.3rem;z-index:20005}.social-sharing-card .bar[data-v-10a064cc]{width:100%;height:10px;border-radius:.3rem .3rem 0 0;background-color:#fddd1c}.social-sharing-card .header[data-v-10a064cc]{width:100%;text-align:right;padding:.5rem}.social-sharing-card .header i[data-v-10a064cc]{color:#fddd1c}.social-sharing-card .content .container[data-v-10a064cc]{width:100%;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;grid-gap:2rem;gap:2rem}.social-sharing-card .content .container .image[data-v-10a064cc]{width:100%;height:100%}.social-sharing-card .content .container i[data-v-10a064cc]{font-size:24px;font-weight:400;color:#fff}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".social-sharing-card[data-v-46a27fd2]{width:100%;height:-webkit-fit-content;height:-moz-fit-content;height:fit-content;background-color:#fff;border-radius:.3rem;z-index:20005}.social-sharing-card .bar[data-v-46a27fd2]{width:100%;height:10px;border-radius:.3rem .3rem 0 0;background-color:#fddd1c}.social-sharing-card .header[data-v-46a27fd2]{width:100%;text-align:right;padding:.5rem;position:fixed}.social-sharing-card .header i[data-v-46a27fd2]{color:#fddd1c}.social-sharing-card .content .container[data-v-46a27fd2]{width:100%;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;grid-gap:2rem;gap:2rem}.social-sharing-card .content .container .image[data-v-46a27fd2]{width:500px;height:800px;overflow:hidden;-o-object-fit:contain;object-fit:contain}.social-sharing-card .content .container i[data-v-46a27fd2]{font-size:24px;font-weight:400;color:#fff}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -41693,7 +41707,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.url = void 0;
-const parseuri_1 = __importDefault(__webpack_require__(171));
+const parseuri_1 = __importDefault(__webpack_require__(172));
 const debug_1 = __importDefault(__webpack_require__(19)); // debug()
 const debug = debug_1.default("socket.io-client:url"); // debug()
 /**
@@ -42017,7 +42031,7 @@ function localstorage() {
 	}
 }
 
-module.exports = __webpack_require__(172)(exports);
+module.exports = __webpack_require__(173)(exports);
 
 const {formatters} = module.exports;
 
@@ -42445,7 +42459,7 @@ function init(debug) {
 	}
 }
 
-module.exports = __webpack_require__(172)(exports);
+module.exports = __webpack_require__(173)(exports);
 
 const {formatters} = module.exports;
 
@@ -42673,9 +42687,9 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.Manager = void 0;
 const engine_io_client_1 = __webpack_require__(372);
-const socket_js_1 = __webpack_require__(182);
-const parser = __importStar(__webpack_require__(108));
-const on_js_1 = __webpack_require__(184);
+const socket_js_1 = __webpack_require__(183);
+const parser = __importStar(__webpack_require__(109));
+const on_js_1 = __webpack_require__(185);
 const backo2_1 = __importDefault(__webpack_require__(391));
 const component_emitter_1 = __webpack_require__(52);
 const debug_1 = __importDefault(__webpack_require__(19)); // debug()
@@ -43055,9 +43069,9 @@ exports.installTimerFunctions = exports.transports = exports.Transport = exports
 const socket_js_1 = __webpack_require__(373);
 Object.defineProperty(exports, "Socket", { enumerable: true, get: function () { return socket_js_1.Socket; } });
 exports.protocol = socket_js_1.Socket.protocol;
-var transport_js_1 = __webpack_require__(103);
+var transport_js_1 = __webpack_require__(104);
 Object.defineProperty(exports, "Transport", { enumerable: true, get: function () { return transport_js_1.Transport; } });
-var index_js_1 = __webpack_require__(173);
+var index_js_1 = __webpack_require__(174);
 Object.defineProperty(exports, "transports", { enumerable: true, get: function () { return index_js_1.transports; } });
 var util_js_1 = __webpack_require__(60);
 Object.defineProperty(exports, "installTimerFunctions", { enumerable: true, get: function () { return util_js_1.installTimerFunctions; } });
@@ -43074,13 +43088,13 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.Socket = void 0;
-const index_js_1 = __webpack_require__(173);
+const index_js_1 = __webpack_require__(174);
 const util_js_1 = __webpack_require__(60);
-const parseqs_1 = __importDefault(__webpack_require__(104));
-const parseuri_1 = __importDefault(__webpack_require__(171));
+const parseqs_1 = __importDefault(__webpack_require__(105));
+const parseuri_1 = __importDefault(__webpack_require__(172));
 const debug_1 = __importDefault(__webpack_require__(19)); // debug()
 const component_emitter_1 = __webpack_require__(52);
-const engine_io_parser_1 = __webpack_require__(75);
+const engine_io_parser_1 = __webpack_require__(76);
 const debug = (0, debug_1.default)("engine.io-client:socket"); // debug()
 class Socket extends component_emitter_1.Emitter {
     /**
@@ -43674,7 +43688,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.Request = exports.XHR = void 0;
 const xmlhttprequest_js_1 = __importDefault(__webpack_require__(375));
 const debug_1 = __importDefault(__webpack_require__(19)); // debug()
-const globalThis_js_1 = __importDefault(__webpack_require__(174));
+const globalThis_js_1 = __importDefault(__webpack_require__(175));
 const util_js_1 = __webpack_require__(60);
 const component_emitter_1 = __webpack_require__(52);
 const polling_js_1 = __webpack_require__(379);
@@ -44678,11 +44692,11 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.Polling = void 0;
-const transport_js_1 = __webpack_require__(103);
+const transport_js_1 = __webpack_require__(104);
 const debug_1 = __importDefault(__webpack_require__(19)); // debug()
-const yeast_1 = __importDefault(__webpack_require__(176));
-const parseqs_1 = __importDefault(__webpack_require__(104));
-const engine_io_parser_1 = __webpack_require__(75);
+const yeast_1 = __importDefault(__webpack_require__(177));
+const parseqs_1 = __importDefault(__webpack_require__(105));
+const engine_io_parser_1 = __webpack_require__(76);
 const debug = (0, debug_1.default)("engine.io-client:polling"); // debug()
 class Polling extends transport_js_1.Transport {
     constructor() {
@@ -44865,7 +44879,7 @@ exports.Polling = Polling;
 "use strict";
 
 Object.defineProperty(exports, "__esModule", { value: true });
-const commons_js_1 = __webpack_require__(175);
+const commons_js_1 = __webpack_require__(176);
 const encodePacket = ({ type, data }, supportsBinary, callback) => {
     if (data instanceof ArrayBuffer || ArrayBuffer.isView(data)) {
         const buffer = toBuffer(data);
@@ -44899,7 +44913,7 @@ exports.default = encodePacket;
 "use strict";
 
 Object.defineProperty(exports, "__esModule", { value: true });
-const commons_js_1 = __webpack_require__(175);
+const commons_js_1 = __webpack_require__(176);
 const decodePacket = (encodedPacket, binaryType) => {
     if (typeof encodedPacket !== "string") {
         return {
@@ -44959,13 +44973,13 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.WS = void 0;
-const transport_js_1 = __webpack_require__(103);
-const parseqs_1 = __importDefault(__webpack_require__(104));
-const yeast_1 = __importDefault(__webpack_require__(176));
+const transport_js_1 = __webpack_require__(104);
+const parseqs_1 = __importDefault(__webpack_require__(105));
+const yeast_1 = __importDefault(__webpack_require__(177));
 const util_js_1 = __webpack_require__(60);
 const websocket_constructor_js_1 = __webpack_require__(383);
 const debug_1 = __importDefault(__webpack_require__(19)); // debug()
-const engine_io_parser_1 = __webpack_require__(75);
+const engine_io_parser_1 = __webpack_require__(76);
 const debug = (0, debug_1.default)("engine.io-client:websocket"); // debug()
 // detect ReactNative environment
 const isReactNative = typeof navigator !== "undefined" &&
@@ -45174,12 +45188,12 @@ exports.nextTick = process.nextTick;
 "use strict";
 
 
-const WebSocket = __webpack_require__(177);
+const WebSocket = __webpack_require__(178);
 
 WebSocket.createWebSocketStream = __webpack_require__(387);
 WebSocket.Server = __webpack_require__(388);
-WebSocket.Receiver = __webpack_require__(179);
-WebSocket.Sender = __webpack_require__(180);
+WebSocket.Receiver = __webpack_require__(180);
+WebSocket.Sender = __webpack_require__(181);
 
 WebSocket.WebSocket = WebSocket;
 WebSocket.WebSocketServer = WebSocket.Server;
@@ -45718,17 +45732,17 @@ module.exports = createWebSocketStream;
 
 
 
-const EventEmitter = __webpack_require__(178);
+const EventEmitter = __webpack_require__(179);
 const http = __webpack_require__(49);
 const https = __webpack_require__(50);
-const net = __webpack_require__(105);
-const tls = __webpack_require__(106);
-const { createHash } = __webpack_require__(107);
+const net = __webpack_require__(106);
+const tls = __webpack_require__(107);
+const { createHash } = __webpack_require__(108);
 
-const extension = __webpack_require__(181);
-const PerMessageDeflate = __webpack_require__(76);
+const extension = __webpack_require__(182);
+const PerMessageDeflate = __webpack_require__(77);
 const subprotocol = __webpack_require__(389);
-const WebSocket = __webpack_require__(177);
+const WebSocket = __webpack_require__(178);
 const { GUID, kWebSocket } = __webpack_require__(40);
 
 const keyRegex = /^[+/0-9A-Za-z]{22}==$/;
@@ -46208,7 +46222,7 @@ function abortHandshake(socket, code, message, headers) {
 "use strict";
 
 
-const { tokenChars } = __webpack_require__(78);
+const { tokenChars } = __webpack_require__(79);
 
 /**
  * Parses the `Sec-WebSocket-Protocol` header into a set of subprotocol names.
@@ -46278,7 +46292,7 @@ module.exports = { parse };
 
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.reconstructPacket = exports.deconstructPacket = void 0;
-const is_binary_js_1 = __webpack_require__(183);
+const is_binary_js_1 = __webpack_require__(184);
 /**
  * Replaces every Buffer | ArrayBuffer | Blob | File in packet with a numbered placeholder.
  *
@@ -46454,9 +46468,9 @@ Backoff.prototype.setJitter = function(jitter){
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_2c52a0a5_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(185);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_2c52a0a5_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_2c52a0a5_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_2c52a0a5_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_2c52a0a5_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_2ff9f200_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(186);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_2ff9f200_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_2ff9f200_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_2ff9f200_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_Chatroom_vue_vue_type_style_index_0_id_2ff9f200_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -46467,7 +46481,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".Chat-app[data-v-2c52a0a5]{width:320px;height:520px;background-color:#1e272e;position:fixed;z-index:10002;right:5px;bottom:0;border-radius:.3rem;box-shadow:0 2px 8px 0 rgba(99,99,99,.2)}.Chat-app .header[data-v-2c52a0a5]{width:100%;height:45px;display:flex;justify-content:space-between;align-items:center;padding:0 .8rem}.Chat-app .header h3[data-v-2c52a0a5]{font-size:18px;font-weight:500;color:#fff}.Chat-app .room[data-v-2c52a0a5]{width:100%;height:400px;background-color:#fff;border-radius:0;flex:1 1 100%;padding:10px;overflow-y:scroll;overflow-x:hidden;scroll-behavior:smooth}.Chat-app .room .profile[data-v-2c52a0a5]{padding:1rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}.Chat-app .room .profile span[data-v-2c52a0a5]{font-size:18px;font-weight:500px;margin:.5rem}.Chat-app .room .message[data-v-2c52a0a5]{display:flex;margin-bottom:15px}.Chat-app .room .message .message-inner[data-v-2c52a0a5]{max-width:75%;text-overflow:ellipsis}.Chat-app .room .message .message-inner .username[data-v-2c52a0a5]{color:#4f4f4f;font-weight:300;font-size:12px;margin-bottom:5px;padding-left:5px;padding-right:15px}.Chat-app .room .message .message-inner .content[data-v-2c52a0a5]{display:inline-block;padding:10px 20px;background-color:#f5f5f5;border-radius:0 30px 30px 30px;color:#1e272e;font-size:14px;line-height:1.2rem;text-align:left;font-weight:500}.Chat-app .room .message.current-user[data-v-2c52a0a5]{margin-top:30px;justify-content:flex-end;text-align:right}.Chat-app .room .message.current-user .message-inner[data-v-2c52a0a5]{max-width:75%}.Chat-app .room .message.current-user .message-inner .content[data-v-2c52a0a5]{color:#1e272e;font-weight:500;background-color:#fddd1c;border-radius:30px 0 30px 30px}.Chat-app .room .chat-questions[data-v-2c52a0a5]{display:flex;flex-direction:row;flex-wrap:wrap}.Chat-app .room .chat-questions button[data-v-2c52a0a5]{border-radius:30px;border:1.5px solid #1e272e;padding:5px 1rem;color:#1e272e;font-size:14px;transition:.3s ease-in-out;margin:5px 10px;text-align:left}.Chat-app .room .chat-questions button[data-v-2c52a0a5]:hover{background-color:#1e272e;color:#fff}.Chat-app .footer[data-v-2c52a0a5]{padding:10px;flex-direction:row;flex-wrap:nowrap;grid-gap:10px;gap:10px;position:relative;background-color:#fff}.Chat-app .footer[data-v-2c52a0a5],.Chat-app .footer .file[data-v-2c52a0a5]{width:100%;display:flex;align-items:center}.Chat-app .footer .file[data-v-2c52a0a5]{position:absolute;top:-20px;background-color:#fee868;border-radius:.1rem;left:0;padding:0 .5rem;justify-content:space-between}.Chat-app .footer .file span[data-v-2c52a0a5]{font-size:12px;font-weight:500;color:#fff;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;text-overflow:ellipsis}.Chat-app .footer .input-message[data-v-2c52a0a5]{width:100%;height:100%}.Chat-app .footer .input-message input[data-v-2c52a0a5]{width:100%;height:45px;padding:0 .7rem;font-size:14px;font-weight:500;background-color:#f5f5f5;border-radius:3px}.Chat-app .footer .input-message input[data-v-2c52a0a5]::-moz-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-2c52a0a5]:-ms-input-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-2c52a0a5]::placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-2c52a0a5]:focus{outline:none;font-size:14px}.Chat-app .v-text-field[data-v-2c52a0a5]{padding-top:0!important;margin-top:0!important}.Chat-app .v-input[data-v-2c52a0a5]{flex:none!important}.Chat-app .icon[data-v-2c52a0a5]{color:#1e272e}@media(max-width:768px){.Chat-app[data-v-2c52a0a5]{width:100%;height:100vh}.Chat-app .room[data-v-2c52a0a5]{height:860px}.Chat-app .footer[data-v-2c52a0a5]{width:100%}.Chat-app .footer .input-message[data-v-2c52a0a5]{width:90%}.Chat-app .footer .input-message input[data-v-2c52a0a5]{width:100%}}@media(max-width:600px){.Chat-app[data-v-2c52a0a5]{width:100%;height:100vh}.Chat-app .room[data-v-2c52a0a5]{height:640px}.Chat-app .footer[data-v-2c52a0a5]{width:100%;grid-gap:1rem;gap:1rem}.Chat-app .footer .input-message[data-v-2c52a0a5]{width:80%}.Chat-app .footer .input-message input[data-v-2c52a0a5]{width:100%;height:2.5rem}}@media(max-width:420px){.Chat-app .room[data-v-2c52a0a5]{height:566px}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".Chat-app[data-v-2ff9f200]{width:320px;height:520px;background-color:#1e272e;position:fixed;z-index:10002;right:5px;bottom:0;border-radius:.3rem;box-shadow:0 2px 8px 0 rgba(99,99,99,.2)}.Chat-app .header[data-v-2ff9f200]{width:100%;height:45px;display:flex;justify-content:space-between;align-items:center;padding:0 .8rem}.Chat-app .header h3[data-v-2ff9f200]{font-size:18px;font-weight:500;color:#fff}.Chat-app .room[data-v-2ff9f200]{width:100%;height:400px;background-color:#fff;border-radius:0;flex:1 1 100%;padding:10px;overflow-y:scroll;overflow-x:hidden;scroll-behavior:smooth}.Chat-app .room .profile[data-v-2ff9f200]{padding:1rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}.Chat-app .room .profile span[data-v-2ff9f200]{font-size:18px;font-weight:500px;margin:.5rem}.Chat-app .room .message[data-v-2ff9f200]{display:flex;margin-bottom:15px}.Chat-app .room .message .message-inner[data-v-2ff9f200]{max-width:75%;text-overflow:ellipsis}.Chat-app .room .message .message-inner .username[data-v-2ff9f200]{color:#4f4f4f;font-weight:300;font-size:12px;margin-bottom:5px;padding-left:5px;padding-right:15px}.Chat-app .room .message .message-inner .content[data-v-2ff9f200]{display:inline-block;padding:10px 20px;background-color:#f5f5f5;border-radius:0 30px 30px 30px;color:#1e272e;font-size:14px;line-height:1.2rem;text-align:left;font-weight:500}.Chat-app .room .message.current-user[data-v-2ff9f200]{margin-top:30px;justify-content:flex-end;text-align:right}.Chat-app .room .message.current-user .message-inner[data-v-2ff9f200]{max-width:75%}.Chat-app .room .message.current-user .message-inner .content[data-v-2ff9f200]{color:#1e272e;font-weight:500;background-color:#fddd1c;border-radius:30px 0 30px 30px}.Chat-app .room .chat-questions[data-v-2ff9f200]{display:flex;flex-direction:row;flex-wrap:wrap}.Chat-app .room .chat-questions button[data-v-2ff9f200]{border-radius:30px;border:1.5px solid #1e272e;padding:5px 1rem;color:#1e272e;font-size:14px;transition:.3s ease-in-out;margin:5px 10px;text-align:left}.Chat-app .room .chat-questions button[data-v-2ff9f200]:hover{background-color:#1e272e;color:#fff}.Chat-app .footer[data-v-2ff9f200]{padding:10px;flex-direction:row;flex-wrap:nowrap;grid-gap:10px;gap:10px;position:relative;background-color:#fff}.Chat-app .footer[data-v-2ff9f200],.Chat-app .footer .file[data-v-2ff9f200]{width:100%;display:flex;align-items:center}.Chat-app .footer .file[data-v-2ff9f200]{position:absolute;top:-20px;background-color:#fee868;border-radius:.1rem;left:0;padding:0 .5rem;justify-content:space-between}.Chat-app .footer .file span[data-v-2ff9f200]{font-size:12px;font-weight:500;color:#fff;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;text-overflow:ellipsis}.Chat-app .footer .input-message[data-v-2ff9f200]{width:100%;height:100%}.Chat-app .footer .input-message input[data-v-2ff9f200]{width:100%;height:45px;padding:0 .7rem;font-size:14px;font-weight:500;background-color:#f5f5f5;border-radius:3px}.Chat-app .footer .input-message input[data-v-2ff9f200]::-moz-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-2ff9f200]:-ms-input-placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-2ff9f200]::placeholder{font-size:14px;font-weight:300;color:grey}.Chat-app .footer .input-message input[data-v-2ff9f200]:focus{outline:none;font-size:14px}.Chat-app .v-text-field[data-v-2ff9f200]{padding-top:0!important;margin-top:0!important}.Chat-app .v-input[data-v-2ff9f200]{flex:none!important}.Chat-app .icon[data-v-2ff9f200]{color:#1e272e}@media(max-width:768px){.Chat-app[data-v-2ff9f200]{width:100%;height:100vh}.Chat-app .room[data-v-2ff9f200]{height:860px}.Chat-app .footer[data-v-2ff9f200]{width:100%}.Chat-app .footer .input-message[data-v-2ff9f200]{width:90%}.Chat-app .footer .input-message input[data-v-2ff9f200]{width:100%}}@media(max-width:600px){.Chat-app[data-v-2ff9f200]{width:100%;height:100vh}.Chat-app .room[data-v-2ff9f200]{height:640px}.Chat-app .footer[data-v-2ff9f200]{width:100%;grid-gap:1rem;gap:1rem}.Chat-app .footer .input-message[data-v-2ff9f200]{width:80%}.Chat-app .footer .input-message input[data-v-2ff9f200]{width:100%;height:2.5rem}}@media(max-width:420px){.Chat-app .room[data-v-2ff9f200]{height:566px}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -46485,26 +46499,30 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "strict", function() { return strict; });
 const state = () => ({
   locales: [{
-    name: "Lao",
-    value: "la"
+    name: 'Lao',
+    value: 'la',
+    flag: __webpack_require__(395)
   }, {
-    name: "English",
-    value: "en"
+    name: 'English',
+    value: 'en',
+    flag: __webpack_require__(396)
   }],
-  locale: "en",
+  locale: 'en',
   OptPopup: false,
   package_detail: false,
   Chatapp: false,
   Chatbutton: false,
   websignLogo: null,
   socialShare: false,
-  zoomImage: false
+  zoomImage: false,
+  Chat_Image: null
 });
 const getters = {
   locales: state => state.locales,
   locale: state => state.locale,
   Logo: state => state.websignLogo,
-  activities: state => state.activity
+  activities: state => state.activity,
+  getChatImage: state => state.Chat_Image
 };
 const mutations = {
   //set language
@@ -46530,8 +46548,13 @@ const mutations = {
     state.socialShare = !state.socialShare;
   },
 
-  SET_ZOOMIMAGE(state) {
-    state.zoomImage = !state.zoomImage;
+  SET_ZOOMIMAGE(state, img) {
+    if (img) {
+      state.zoomImage = !state.zoomImage;
+      state.Chat_Image = img;
+    } else {
+      state.zoomImage = !state.zoomImage;
+    }
   },
 
   SET_LOGO(state, img) {
@@ -46562,6 +46585,16 @@ const actions = {
     if (img) {
       commit('SET_LOGO', img);
     }
+  },
+
+  ChatImageAction({
+    commit
+  }, img) {
+    if (img) {
+      commit('SET_ZOOMIMAGE', img);
+    } else {
+      commit('SET_ZOOMIMAGE', null);
+    }
   }
 
 };
@@ -46569,6 +46602,18 @@ const strict = false;
 
 /***/ }),
 /* 395 */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "img/flag_laos.2ea2528.jpg";
+
+/***/ }),
+/* 396 */
+/***/ (function(module, exports, __webpack_require__) {
+
+module.exports = __webpack_require__.p + "img/flag_amarica.b9d84fd.png";
+
+/***/ }),
+/* 397 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -46733,7 +46778,7 @@ const actions = {
 };
 
 /***/ }),
-/* 396 */
+/* 398 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -46779,7 +46824,7 @@ const actions = {
 };
 
 /***/ }),
-/* 397 */
+/* 399 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -46859,7 +46904,7 @@ const actions = {
 };
 
 /***/ }),
-/* 398 */
+/* 400 */
 /***/ (function(module, exports) {
 
 function E () {
@@ -46932,17 +46977,17 @@ module.exports.TinyEmitter = E;
 
 
 /***/ }),
-/* 399 */
+/* 401 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(14);
-var bind = __webpack_require__(186);
-var Axios = __webpack_require__(400);
-var mergeConfig = __webpack_require__(192);
-var defaults = __webpack_require__(110);
+var bind = __webpack_require__(187);
+var Axios = __webpack_require__(402);
+var mergeConfig = __webpack_require__(193);
+var defaults = __webpack_require__(111);
 
 /**
  * Create an instance of Axios
@@ -46975,18 +47020,18 @@ axios.create = function create(instanceConfig) {
 };
 
 // Expose Cancel & CancelToken
-axios.Cancel = __webpack_require__(193);
-axios.CancelToken = __webpack_require__(415);
-axios.isCancel = __webpack_require__(191);
+axios.Cancel = __webpack_require__(194);
+axios.CancelToken = __webpack_require__(417);
+axios.isCancel = __webpack_require__(192);
 
 // Expose all/spread
 axios.all = function all(promises) {
   return Promise.all(promises);
 };
-axios.spread = __webpack_require__(416);
+axios.spread = __webpack_require__(418);
 
 // Expose isAxiosError
-axios.isAxiosError = __webpack_require__(417);
+axios.isAxiosError = __webpack_require__(419);
 
 module.exports = axios;
 
@@ -46995,18 +47040,18 @@ module.exports.default = axios;
 
 
 /***/ }),
-/* 400 */
+/* 402 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(14);
-var buildURL = __webpack_require__(109);
-var InterceptorManager = __webpack_require__(401);
-var dispatchRequest = __webpack_require__(402);
-var mergeConfig = __webpack_require__(192);
-var validator = __webpack_require__(414);
+var buildURL = __webpack_require__(110);
+var InterceptorManager = __webpack_require__(403);
+var dispatchRequest = __webpack_require__(404);
+var mergeConfig = __webpack_require__(193);
+var validator = __webpack_require__(416);
 
 var validators = validator.validators;
 /**
@@ -47150,7 +47195,7 @@ module.exports = Axios;
 
 
 /***/ }),
-/* 401 */
+/* 403 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -47211,16 +47256,16 @@ module.exports = InterceptorManager;
 
 
 /***/ }),
-/* 402 */
+/* 404 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(14);
-var transformData = __webpack_require__(403);
-var isCancel = __webpack_require__(191);
-var defaults = __webpack_require__(110);
+var transformData = __webpack_require__(405);
+var isCancel = __webpack_require__(192);
+var defaults = __webpack_require__(111);
 
 /**
  * Throws a `Cancel` if cancellation has been requested.
@@ -47300,14 +47345,14 @@ module.exports = function dispatchRequest(config) {
 
 
 /***/ }),
-/* 403 */
+/* 405 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(14);
-var defaults = __webpack_require__(110);
+var defaults = __webpack_require__(111);
 
 /**
  * Transform the data for a request or a response
@@ -47329,7 +47374,7 @@ module.exports = function transformData(data, headers, fns) {
 
 
 /***/ }),
-/* 404 */
+/* 406 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -47348,20 +47393,20 @@ module.exports = function normalizeHeaderName(headers, normalizedName) {
 
 
 /***/ }),
-/* 405 */
+/* 407 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(14);
-var settle = __webpack_require__(187);
-var cookies = __webpack_require__(406);
-var buildURL = __webpack_require__(109);
-var buildFullPath = __webpack_require__(188);
-var parseHeaders = __webpack_require__(409);
-var isURLSameOrigin = __webpack_require__(410);
-var createError = __webpack_require__(112);
+var settle = __webpack_require__(188);
+var cookies = __webpack_require__(408);
+var buildURL = __webpack_require__(110);
+var buildFullPath = __webpack_require__(189);
+var parseHeaders = __webpack_require__(411);
+var isURLSameOrigin = __webpack_require__(412);
+var createError = __webpack_require__(113);
 
 module.exports = function xhrAdapter(config) {
   return new Promise(function dispatchXhrRequest(resolve, reject) {
@@ -47544,7 +47589,7 @@ module.exports = function xhrAdapter(config) {
 
 
 /***/ }),
-/* 406 */
+/* 408 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -47604,7 +47649,7 @@ module.exports = (
 
 
 /***/ }),
-/* 407 */
+/* 409 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -47625,7 +47670,7 @@ module.exports = function isAbsoluteURL(url) {
 
 
 /***/ }),
-/* 408 */
+/* 410 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -47646,7 +47691,7 @@ module.exports = function combineURLs(baseURL, relativeURL) {
 
 
 /***/ }),
-/* 409 */
+/* 411 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -47706,7 +47751,7 @@ module.exports = function parseHeaders(headers) {
 
 
 /***/ }),
-/* 410 */
+/* 412 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -47781,25 +47826,25 @@ module.exports = (
 
 
 /***/ }),
-/* 411 */
+/* 413 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
 var utils = __webpack_require__(14);
-var settle = __webpack_require__(187);
-var buildFullPath = __webpack_require__(188);
-var buildURL = __webpack_require__(109);
+var settle = __webpack_require__(188);
+var buildFullPath = __webpack_require__(189);
+var buildURL = __webpack_require__(110);
 var http = __webpack_require__(49);
 var https = __webpack_require__(50);
-var httpFollow = __webpack_require__(189).http;
-var httpsFollow = __webpack_require__(189).https;
+var httpFollow = __webpack_require__(190).http;
+var httpsFollow = __webpack_require__(190).https;
 var url = __webpack_require__(38);
-var zlib = __webpack_require__(96);
-var pkg = __webpack_require__(190);
-var createError = __webpack_require__(112);
-var enhanceError = __webpack_require__(111);
+var zlib = __webpack_require__(97);
+var pkg = __webpack_require__(191);
+var createError = __webpack_require__(113);
+var enhanceError = __webpack_require__(112);
 
 var isHttps = /https:?/;
 
@@ -48119,13 +48164,13 @@ module.exports = function httpAdapter(config) {
 
 
 /***/ }),
-/* 412 */
+/* 414 */
 /***/ (function(module, exports) {
 
 module.exports = require("assert");
 
 /***/ }),
-/* 413 */
+/* 415 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var debug;
@@ -48146,13 +48191,13 @@ module.exports = function () {
 
 
 /***/ }),
-/* 414 */
+/* 416 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var pkg = __webpack_require__(190);
+var pkg = __webpack_require__(191);
 
 var validators = {};
 
@@ -48258,13 +48303,13 @@ module.exports = {
 
 
 /***/ }),
-/* 415 */
+/* 417 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 
-var Cancel = __webpack_require__(193);
+var Cancel = __webpack_require__(194);
 
 /**
  * A `CancelToken` is an object that can be used to request cancellation of an operation.
@@ -48322,7 +48367,7 @@ module.exports = CancelToken;
 
 
 /***/ }),
-/* 416 */
+/* 418 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -48356,7 +48401,7 @@ module.exports = function spread(callback) {
 
 
 /***/ }),
-/* 417 */
+/* 419 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -48374,7 +48419,7 @@ module.exports = function isAxiosError(payload) {
 
 
 /***/ }),
-/* 418 */
+/* 420 */
 /***/ (function(module, exports) {
 
 module.exports = function(module) {
@@ -48402,7 +48447,7 @@ module.exports = function(module) {
 
 
 /***/ }),
-/* 419 */
+/* 421 */
 /***/ (function(module, exports) {
 
 function webpackEmptyContext(req) {
@@ -48413,18 +48458,18 @@ function webpackEmptyContext(req) {
 webpackEmptyContext.keys = function() { return []; };
 webpackEmptyContext.resolve = webpackEmptyContext;
 module.exports = webpackEmptyContext;
-webpackEmptyContext.id = 419;
+webpackEmptyContext.id = 421;
 
 /***/ }),
-/* 420 */
+/* 422 */
 /***/ (function(module, exports, __webpack_require__) {
 
-var moment = module.exports = __webpack_require__(421);
-moment.tz.load(__webpack_require__(422));
+var moment = module.exports = __webpack_require__(423);
+moment.tz.load(__webpack_require__(424));
 
 
 /***/ }),
-/* 421 */
+/* 423 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_DEFINE_RESULT__;//! moment-timezone.js
@@ -49127,31 +49172,31 @@ var __WEBPACK_AMD_DEFINE_FACTORY__, __WEBPACK_AMD_DEFINE_ARRAY__, __WEBPACK_AMD_
 
 
 /***/ }),
-/* 422 */
+/* 424 */
 /***/ (function(module) {
 
 module.exports = JSON.parse("{\"version\":\"2021e\",\"zones\":[\"Africa/Abidjan|LMT GMT|g.8 0|01|-2ldXH.Q|48e5\",\"Africa/Nairobi|LMT +0230 EAT +0245|-2r.g -2u -30 -2J|012132|-2ua2r.g N6nV.g 3Fbu h1cu dzbJ|47e5\",\"Africa/Algiers|PMT WET WEST CET CEST|-9.l 0 -10 -10 -20|0121212121212121343431312123431213|-2nco9.l cNb9.l HA0 19A0 1iM0 11c0 1oo0 Wo0 1rc0 QM0 1EM0 UM0 DA0 Imo0 rd0 De0 9Xz0 1fb0 1ap0 16K0 2yo0 mEp0 hwL0 jxA0 11A0 dDd0 17b0 11B0 1cN0 2Dy0 1cN0 1fB0 1cL0|26e5\",\"Africa/Lagos|LMT GMT +0030 WAT|-d.z 0 -u -10|01023|-2B40d.z 7iod.z dnXK.p dLzH.z|17e6\",\"Africa/Bissau|LMT -01 GMT|12.k 10 0|012|-2ldX0 2xoo0|39e4\",\"Africa/Maputo|LMT CAT|-2a.k -20|01|-2GJea.k|26e5\",\"Africa/Cairo|EET EEST|-20 -30|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-1bIO0 vb0 1ip0 11z0 1iN0 1nz0 12p0 1pz0 10N0 1pz0 16p0 1jz0 s3d0 Vz0 1oN0 11b0 1oO0 10N0 1pz0 10N0 1pb0 10N0 1pb0 10N0 1pb0 10N0 1pz0 10N0 1pb0 10N0 1pb0 11d0 1oL0 11d0 1pb0 11d0 1oL0 11d0 1oL0 11d0 1oL0 11d0 1pb0 11d0 1oL0 11d0 1oL0 11d0 1oL0 11d0 1pb0 11d0 1oL0 11d0 1oL0 11d0 1oL0 11d0 1pb0 11d0 1oL0 11d0 1WL0 rd0 1Rz0 wp0 1pb0 11d0 1oL0 11d0 1oL0 11d0 1oL0 11d0 1pb0 11d0 1qL0 Xd0 1oL0 11d0 1oL0 11d0 1pb0 11d0 1oL0 11d0 1oL0 11d0 1ny0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 WL0 1qN0 Rb0 1wp0 On0 1zd0 Lz0 1EN0 Fb0 c10 8n0 8Nd0 gL0 e10 mn0|15e6\",\"Africa/Casablanca|LMT +00 +01|u.k 0 -10|01212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212|-2gMnt.E 130Lt.E rb0 Dd0 dVb0 b6p0 TX0 EoB0 LL0 gnd0 rz0 43d0 AL0 1Nd0 XX0 1Cp0 pz0 dEp0 4mn0 SyN0 AL0 1Nd0 wn0 1FB0 Db0 1zd0 Lz0 1Nf0 wM0 co0 go0 1o00 s00 dA0 vc0 11A0 A00 e00 y00 11A0 uM0 e00 Dc0 11A0 s00 e00 IM0 WM0 mo0 gM0 LA0 WM0 jA0 e00 28M0 e00 2600 gM0 2600 e00 2600 gM0 2600 gM0 2600 e00 2600 gM0 2600 e00 28M0 e00 2600 gM0 2600 e00 2600 gM0 2600 gM0 2600 e00 2600 gM0 2600 e00 2600 gM0 2600 gM0 2600 e00 2600 gM0|32e5\",\"Africa/Ceuta|WET WEST CET CEST|0 -10 -10 -20|010101010101010101010232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232|-25KN0 11z0 drd0 18p0 3HX0 17d0 1fz0 1a10 1io0 1a00 1y7o0 LL0 gnd0 rz0 43d0 AL0 1Nd0 XX0 1Cp0 pz0 dEp0 4VB0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|85e3\",\"Africa/El_Aaiun|LMT -01 +00 +01|Q.M 10 0 -10|012323232323232323232323232323232323232323232323232323232323232323232323232323232323|-1rDz7.c 1GVA7.c 6L0 AL0 1Nd0 XX0 1Cp0 pz0 1cBB0 AL0 1Nd0 wn0 1FB0 Db0 1zd0 Lz0 1Nf0 wM0 co0 go0 1o00 s00 dA0 vc0 11A0 A00 e00 y00 11A0 uM0 e00 Dc0 11A0 s00 e00 IM0 WM0 mo0 gM0 LA0 WM0 jA0 e00 28M0 e00 2600 gM0 2600 e00 2600 gM0 2600 gM0 2600 e00 2600 gM0 2600 e00 28M0 e00 2600 gM0 2600 e00 2600 gM0 2600 gM0 2600 e00 2600 gM0 2600 e00 2600 gM0 2600 gM0 2600 e00 2600 gM0|20e4\",\"Africa/Johannesburg|SAST SAST SAST|-1u -20 -30|012121|-2GJdu 1Ajdu 1cL0 1cN0 1cL0|84e5\",\"Africa/Juba|LMT CAT CAST EAT|-26.s -20 -30 -30|012121212121212121212121212121212131|-1yW26.s 1zK06.s 16L0 1iN0 17b0 1jd0 17b0 1ip0 17z0 1i10 17X0 1hB0 18n0 1hd0 19b0 1gp0 19z0 1iN0 17b0 1ip0 17z0 1i10 18n0 1hd0 18L0 1gN0 19b0 1gp0 19z0 1iN0 17z0 1i10 17X0 yGd0 PeX0|\",\"Africa/Khartoum|LMT CAT CAST EAT|-2a.8 -20 -30 -30|012121212121212121212121212121212131|-1yW2a.8 1zK0a.8 16L0 1iN0 17b0 1jd0 17b0 1ip0 17z0 1i10 17X0 1hB0 18n0 1hd0 19b0 1gp0 19z0 1iN0 17b0 1ip0 17z0 1i10 18n0 1hd0 18L0 1gN0 19b0 1gp0 19z0 1iN0 17z0 1i10 17X0 yGd0 HjL0|51e5\",\"Africa/Monrovia|MMT MMT GMT|H.8 I.u 0|012|-23Lzg.Q 28G01.m|11e5\",\"Africa/Ndjamena|LMT WAT WAST|-10.c -10 -20|0121|-2le10.c 2J3c0.c Wn0|13e5\",\"Africa/Sao_Tome|LMT GMT WAT|A.J 0 -10|0121|-2le00 4i6N0 2q00|\",\"Africa/Tripoli|LMT CET CEST EET|-Q.I -10 -20 -20|012121213121212121212121213123123|-21JcQ.I 1hnBQ.I vx0 4iP0 xx0 4eN0 Bb0 7ip0 U0n0 A10 1db0 1cN0 1db0 1dd0 1db0 1eN0 1bb0 1e10 1cL0 1c10 1db0 1dd0 1db0 1cN0 1db0 1q10 fAn0 1ep0 1db0 AKq0 TA0 1o00|11e5\",\"Africa/Tunis|PMT CET CEST|-9.l -10 -20|0121212121212121212121212121212121|-2nco9.l 18pa9.l 1qM0 DA0 3Tc0 11B0 1ze0 WM0 7z0 3d0 14L0 1cN0 1f90 1ar0 16J0 1gXB0 WM0 1rA0 11c0 nwo0 Ko0 1cM0 1cM0 1rA0 10M0 zuM0 10N0 1aN0 1qM0 WM0 1qM0 11A0 1o00|20e5\",\"Africa/Windhoek|+0130 SAST SAST CAT WAT|-1u -20 -30 -20 -10|01213434343434343434343434343434343434343434343434343|-2GJdu 1Ajdu 1cL0 1SqL0 9Io0 16P0 1nX0 11B0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0|32e4\",\"America/Adak|NST NWT NPT BST BDT AHST HST HDT|b0 a0 a0 b0 a0 a0 a0 90|012034343434343434343434343434343456767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676|-17SX0 8wW0 iB0 Qlb0 52O0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 cm0 10q0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|326\",\"America/Anchorage|AST AWT APT AHST AHDT YST AKST AKDT|a0 90 90 a0 90 90 90 80|012034343434343434343434343434343456767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676|-17T00 8wX0 iA0 Qlb0 52O0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 cm0 10q0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|30e4\",\"America/Puerto_Rico|AST AWT APT|40 30 30|0120|-17lU0 7XT0 iu0|24e5\",\"America/Araguaina|LMT -03 -02|3c.M 30 20|0121212121212121212121212121212121212121212121212121|-2glwL.c HdKL.c 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 1EN0 FX0 1HB0 Lz0 dMN0 Lz0 1zd0 Rb0 1wN0 Wn0 1tB0 Rb0 1tB0 WL0 1tB0 Rb0 1zd0 On0 1HB0 FX0 ny10 Lz0|14e4\",\"America/Argentina/Buenos_Aires|CMT -04 -03 -02|4g.M 40 30 20|01212121212121212121212121212121212121212123232323232323232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1wp0 Rb0 1wp0 Rb0 1wp0 TX0 A4p0 uL0 1qN0 WL0|\",\"America/Argentina/Catamarca|CMT -04 -03 -02|4g.M 40 30 20|01212121212121212121212121212121212121212123232323132321232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1wp0 Rb0 1wq0 Ra0 1wp0 TX0 rlB0 7B0 8zb0 uL0|\",\"America/Argentina/Cordoba|CMT -04 -03 -02|4g.M 40 30 20|01212121212121212121212121212121212121212123232323132323232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1wp0 Rb0 1wq0 Ra0 1wp0 TX0 A4p0 uL0 1qN0 WL0|\",\"America/Argentina/Jujuy|CMT -04 -03 -02|4g.M 40 30 20|012121212121212121212121212121212121212121232323121323232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1ze0 TX0 1ld0 WK0 1wp0 TX0 A4p0 uL0|\",\"America/Argentina/La_Rioja|CMT -04 -03 -02|4g.M 40 30 20|012121212121212121212121212121212121212121232323231232321232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1wp0 Qn0 qO0 16n0 Rb0 1wp0 TX0 rlB0 7B0 8zb0 uL0|\",\"America/Argentina/Mendoza|CMT -04 -03 -02|4g.M 40 30 20|01212121212121212121212121212121212121212123232312121321232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1u20 SL0 1vd0 Tb0 1wp0 TW0 ri10 Op0 7TX0 uL0|\",\"America/Argentina/Rio_Gallegos|CMT -04 -03 -02|4g.M 40 30 20|01212121212121212121212121212121212121212123232323232321232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1wp0 Rb0 1wp0 Rb0 1wp0 TX0 rlB0 7B0 8zb0 uL0|\",\"America/Argentina/Salta|CMT -04 -03 -02|4g.M 40 30 20|012121212121212121212121212121212121212121232323231323232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1wp0 Rb0 1wq0 Ra0 1wp0 TX0 A4p0 uL0|\",\"America/Argentina/San_Juan|CMT -04 -03 -02|4g.M 40 30 20|012121212121212121212121212121212121212121232323231232321232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1wp0 Qn0 qO0 16n0 Rb0 1wp0 TX0 rld0 m10 8lb0 uL0|\",\"America/Argentina/San_Luis|CMT -04 -03 -02|4g.M 40 30 20|012121212121212121212121212121212121212121232323121212321212|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 XX0 1q20 SL0 AN0 vDb0 m10 8lb0 8L0 jd0 1qN0 WL0 1qN0|\",\"America/Argentina/Tucuman|CMT -04 -03 -02|4g.M 40 30 20|0121212121212121212121212121212121212121212323232313232123232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1wp0 Rb0 1wq0 Ra0 1wp0 TX0 rlB0 4N0 8BX0 uL0 1qN0 WL0|\",\"America/Argentina/Ushuaia|CMT -04 -03 -02|4g.M 40 30 20|01212121212121212121212121212121212121212123232323232321232|-20UHH.c pKnH.c Mn0 1iN0 Tb0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 1C10 LX0 1C10 LX0 1C10 LX0 1C10 Mn0 MN0 2jz0 MN0 4lX0 u10 5Lb0 1pB0 Fnz0 u10 uL0 1vd0 SL0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 zvd0 Bz0 1tB0 TX0 1wp0 Rb0 1wp0 Rb0 1wp0 TX0 rkN0 8p0 8zb0 uL0|\",\"America/Asuncion|AMT -04 -03|3O.E 40 30|012121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212|-1x589.k 1DKM9.k 3CL0 3Dd0 10L0 1pB0 10n0 1pB0 10n0 1pB0 1cL0 1dd0 1db0 1dd0 1cL0 1dd0 1cL0 1dd0 1cL0 1dd0 1db0 1dd0 1cL0 1dd0 1cL0 1dd0 1cL0 1dd0 1db0 1dd0 1cL0 1lB0 14n0 1dd0 1cL0 1fd0 WL0 1rd0 1aL0 1dB0 Xz0 1qp0 Xb0 1qN0 10L0 1rB0 TX0 1tB0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1qN0 1cL0 WN0 1qL0 11B0 1nX0 1ip0 WL0 1qN0 WL0 1qN0 WL0 1tB0 TX0 1tB0 TX0 1tB0 19X0 1a10 1fz0 1a10 1fz0 1cN0 17b0 1ip0 17b0 1ip0 17b0 1ip0 19X0 1fB0 19X0 1fB0 19X0 1ip0 17b0 1ip0 17b0 1ip0 19X0 1fB0 19X0 1fB0 19X0 1fB0 19X0 1ip0 17b0 1ip0 17b0 1ip0 19X0 1fB0 19X0 1fB0 19X0 1ip0 17b0 1ip0 17b0 1ip0 19X0 1fB0 19X0 1fB0 19X0 1fB0 19X0 1ip0 17b0 1ip0 17b0 1ip0|28e5\",\"America/Panama|CMT EST|5j.A 50|01|-2uduE.o|15e5\",\"America/Bahia_Banderas|LMT MST CST PST MDT CDT|71 70 60 80 60 50|0121212131414141414141414141414141414152525252525252525252525252525252525252525252525252525252|-1UQF0 deL0 8lc0 17c0 10M0 1dd0 otX0 gmN0 P2N0 13Vd0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 1fB0 WL0 1fB0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nW0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0|84e3\",\"America/Bahia|LMT -03 -02|2y.4 30 20|01212121212121212121212121212121212121212121212121212121212121|-2glxp.U HdLp.U 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 1EN0 FX0 1HB0 Lz0 1EN0 Lz0 1C10 IL0 1HB0 Db0 1HB0 On0 1zd0 On0 1zd0 Lz0 1zd0 Rb0 1wN0 Wn0 1tB0 Rb0 1tB0 WL0 1tB0 Rb0 1zd0 On0 1HB0 FX0 l5B0 Rb0|27e5\",\"America/Barbados|LMT AST ADT -0330|3W.t 40 30 3u|0121213121212121|-2m4k1.v 1eAN1.v RB0 1Bz0 Op0 1rb0 11d0 1jJc0 IL0 1ip0 17b0 1ip0 17b0 1ld0 13b0|28e4\",\"America/Belem|LMT -03 -02|3d.U 30 20|012121212121212121212121212121|-2glwK.4 HdKK.4 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0|20e5\",\"America/Belize|LMT CST -0530 CWT CPT CDT|5Q.M 60 5u 50 50 50|012121212121212121212121212121212121212121212121213412121212121212121212121212121212121212121215151|-2kBu7.c fPA7.c Onu 1zcu Rbu 1wou Rbu 1wou Rbu 1zcu Onu 1zcu Onu 1zcu Rbu 1wou Rbu 1wou Rbu 1wou Rbu 1zcu Onu 1zcu Onu 1zcu Rbu 1wou Rbu 1wou Rbu 1zcu Onu 1zcu Onu 1zcu Onu 1zcu Rbu 1wou Rbu 1wou Rbu 1zcu Onu 1zcu Onu 1zcu Rbu Rcu 7Bt0 Ni0 4nd0 Rbu 1wou Rbu 1wou Rbu 1zcu Onu 1zcu Onu 1zcu Rbu 1wou Rbu 1wou Rbu 1wou Rbu 1zcu Onu 1zcu Onu 1zcu Rbu 1wou Rbu 1wou Rbu 1zcu Onu 1zcu Onu 1zcu Onu 1zcu Rbu 1wou Rbu 1wou Rbu 1zcu Onu e9Au qn0 lxB0 mn0|57e3\",\"America/Boa_Vista|LMT -04 -03|42.E 40 30|0121212121212121212121212121212121|-2glvV.k HdKV.k 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 smp0 WL0 1tB0 2L0|62e2\",\"America/Bogota|BMT -05 -04|4U.g 50 40|0121|-2eb73.I 38yo3.I 2en0|90e5\",\"America/Boise|PST PDT MST MWT MPT MDT|80 70 70 60 60 60|0101023425252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252|-261q0 1nX0 11B0 1nX0 8C10 JCL0 8x20 ix0 QwN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 Dd0 1Kn0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|21e4\",\"America/Cambridge_Bay|-00 MST MWT MPT MDDT MDT CST CDT EST|0 70 60 60 50 60 60 50 50|0123141515151515151515151515151515151515151515678651515151515151515151515151515151515151515151515151515151515151515151515151|-21Jc0 RO90 8x20 ix0 LCL0 1fA0 zgO0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11A0 1nX0 2K0 WQ0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|15e2\",\"America/Campo_Grande|LMT -04 -03|3C.s 40 30|01212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2glwl.w HdLl.w 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 1EN0 FX0 1HB0 Lz0 1EN0 Lz0 1C10 IL0 1HB0 Db0 1HB0 On0 1zd0 On0 1zd0 Lz0 1zd0 Rb0 1wN0 Wn0 1tB0 Rb0 1tB0 WL0 1tB0 Rb0 1zd0 On0 1HB0 FX0 1C10 Lz0 1Ip0 HX0 1zd0 On0 1HB0 IL0 1wp0 On0 1C10 Lz0 1C10 On0 1zd0 On0 1zd0 Rb0 1zd0 Lz0 1C10 Lz0 1C10 On0 1zd0 On0 1zd0 On0 1zd0 On0 1HB0 FX0|77e4\",\"America/Cancun|LMT CST EST EDT CDT|5L.4 60 50 40 50|0123232341414141414141414141414141414141412|-1UQG0 2q2o0 yLB0 1lb0 14p0 1lb0 14p0 Lz0 xB0 14p0 1nX0 11B0 1nX0 1fB0 WL0 1fB0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 Dd0|63e4\",\"America/Caracas|CMT -0430 -04|4r.E 4u 40|01212|-2kV7w.k 28KM2.k 1IwOu kqo0|29e5\",\"America/Cayenne|LMT -04 -03|3t.k 40 30|012|-2mrwu.E 2gWou.E|58e3\",\"America/Chicago|CST CDT EST CWT CPT|60 50 50 50 50|01010101010101010101010101010101010102010101010103401010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-261s0 1nX0 11B0 1nX0 1wp0 TX0 WN0 1qL0 1cN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 11B0 1Hz0 14p0 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 RB0 8x30 iw0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|92e5\",\"America/Chihuahua|LMT MST CST CDT MDT|74.k 70 60 50 60|0121212323241414141414141414141414141414141414141414141414141414141414141414141414141414141|-1UQF0 deL0 8lc0 17c0 10M0 1dd0 2zQN0 1lb0 14p0 1lb0 14q0 1lb0 14p0 1nX0 11B0 1nX0 1fB0 WL0 1fB0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0|81e4\",\"America/Costa_Rica|SJMT CST CDT|5A.d 60 50|0121212121|-1Xd6n.L 2lu0n.L Db0 1Kp0 Db0 pRB0 15b0 1kp0 mL0|12e5\",\"America/Phoenix|MST MDT MWT|70 60 60|01010202010|-261r0 1nX0 11B0 1nX0 SgN0 4Al1 Ap0 1db0 SWqX 1cL0|42e5\",\"America/Cuiaba|LMT -04 -03|3I.k 40 30|012121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2glwf.E HdLf.E 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 1EN0 FX0 1HB0 Lz0 1EN0 Lz0 1C10 IL0 1HB0 Db0 1HB0 On0 1zd0 On0 1zd0 Lz0 1zd0 Rb0 1wN0 Wn0 1tB0 Rb0 1tB0 WL0 1tB0 Rb0 1zd0 On0 1HB0 FX0 4a10 HX0 1zd0 On0 1HB0 IL0 1wp0 On0 1C10 Lz0 1C10 On0 1zd0 On0 1zd0 Rb0 1zd0 Lz0 1C10 Lz0 1C10 On0 1zd0 On0 1zd0 On0 1zd0 On0 1HB0 FX0|54e4\",\"America/Danmarkshavn|LMT -03 -02 GMT|1e.E 30 20 0|01212121212121212121212121212121213|-2a5WJ.k 2z5fJ.k 19U0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 DC0|8\",\"America/Dawson_Creek|PST PDT PWT PPT MST|80 70 70 70 70|0102301010101010101010101010101010101010101010101010101014|-25TO0 1in0 UGp0 8x10 iy0 3NB0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 ML0|12e3\",\"America/Dawson|YST YDT YWT YPT YDDT PST PDT MST|90 80 80 80 70 80 70 70|010102304056565656565656565656565656565656565656565656565656565656565656565656565656565656567|-25TN0 1in0 1o10 13V0 Ser0 8x00 iz0 LCL0 1fA0 jrA0 fNd0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1z90|13e2\",\"America/Denver|MST MDT MWT MPT|70 60 60 60|01010101023010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-261r0 1nX0 11B0 1nX0 11B0 1qL0 WN0 mn0 Ord0 8x20 ix0 LCN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|26e5\",\"America/Detroit|LMT CST EST EWT EPT EDT|5w.b 60 50 40 40 40|0123425252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252|-2Cgir.N peqr.N 156L0 8x40 iv0 6fd0 11z0 JxX1 SMX 1cN0 1cL0 aW10 1cL0 s10 1Vz0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|37e5\",\"America/Edmonton|LMT MST MDT MWT MPT|7x.Q 70 60 60 60|0121212121212134121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2yd4q.8 shdq.8 1in0 17d0 hz0 2dB0 1fz0 1a10 11z0 1qN0 WL0 1qN0 11z0 IGN0 8x20 ix0 3NB0 11z0 XQp0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|10e5\",\"America/Eirunepe|LMT -05 -04|4D.s 50 40|0121212121212121212121212121212121|-2glvk.w HdLk.w 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 dPB0 On0 yTd0 d5X0|31e3\",\"America/El_Salvador|LMT CST CDT|5U.M 60 50|012121|-1XiG3.c 2Fvc3.c WL0 1qN0 WL0|11e5\",\"America/Tijuana|LMT MST PST PDT PWT PPT|7M.4 70 80 70 70 70|012123245232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232|-1UQE0 4PX0 8mM0 8lc0 SN0 1cL0 pHB0 83r0 zI0 5O10 1Rz0 cOO0 11A0 1o00 11A0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1o00 11A0 BUp0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 U10 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|20e5\",\"America/Fort_Nelson|PST PDT PWT PPT MST|80 70 70 70 70|01023010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010104|-25TO0 1in0 UGp0 8x10 iy0 3NB0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0|39e2\",\"America/Fort_Wayne|CST CDT CWT CPT EST EDT|60 50 50 50 50 40|010101023010101010101010101040454545454545454545454545454545454545454545454545454545454545454545454|-261s0 1nX0 11B0 1nX0 QI10 Db0 RB0 8x30 iw0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 5Tz0 1o10 qLb0 1cL0 1cN0 1cL0 1qhd0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/Fortaleza|LMT -03 -02|2y 30 20|0121212121212121212121212121212121212121|-2glxq HdLq 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 1EN0 FX0 1HB0 Lz0 nsp0 WL0 1tB0 5z0 2mN0 On0|34e5\",\"America/Glace_Bay|LMT AST ADT AWT APT|3X.M 40 30 30 30|012134121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2IsI0.c CwO0.c 1in0 UGp0 8x50 iu0 iq10 11z0 Jg10 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|19e3\",\"America/Godthab|LMT -03 -02|3q.U 30 20|0121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2a5Ux.4 2z5dx.4 19U0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|17e3\",\"America/Goose_Bay|NST NDT NST NDT NWT NPT AST ADT ADDT|3u.Q 2u.Q 3u 2u 2u 2u 40 30 20|010232323232323245232323232323232323232323232323232323232326767676767676767676767676767676767676767676768676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676|-25TSt.8 1in0 DXb0 2HbX.8 WL0 1qN0 WL0 1qN0 WL0 1tB0 TX0 1tB0 WL0 1qN0 WL0 1qN0 7UHu itu 1tB0 WL0 1qN0 WL0 1qN0 WL0 1qN0 WL0 1tB0 WL0 1ld0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 S10 g0u 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14n1 1lb0 14p0 1nW0 11C0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zcX Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|76e2\",\"America/Grand_Turk|KMT EST EDT AST|57.a 50 40 40|0121212121212121212121212121212121212121212121212121212121212121212121212132121212121212121212121212121212121212121|-2l1uQ.O 2HHBQ.O 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 7jA0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|37e2\",\"America/Guatemala|LMT CST CDT|62.4 60 50|0121212121|-24KhV.U 2efXV.U An0 mtd0 Nz0 ifB0 17b0 zDB0 11z0|13e5\",\"America/Guayaquil|QMT -05 -04|5e 50 40|0121|-1yVSK 2uILK rz0|27e5\",\"America/Guyana|LMT -04 -0345 -03|3Q.D 40 3J 30|01231|-2mf87.l 8Hc7.l 2r7bJ Ey0f|80e4\",\"America/Halifax|LMT AST ADT AWT APT|4e.o 40 30 30 30|0121212121212121212121212121212121212121212121212134121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2IsHJ.A xzzJ.A 1db0 3I30 1in0 3HX0 IL0 1E10 ML0 1yN0 Pb0 1Bd0 Mn0 1Bd0 Rz0 1w10 Xb0 1w10 LX0 1w10 Xb0 1w10 Lz0 1C10 Jz0 1E10 OL0 1yN0 Un0 1qp0 Xb0 1qp0 11X0 1w10 Lz0 1HB0 LX0 1C10 FX0 1w10 Xb0 1qp0 Xb0 1BB0 LX0 1td0 Xb0 1qp0 Xb0 Rf0 8x50 iu0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 3Qp0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 3Qp0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 6i10 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|39e4\",\"America/Havana|HMT CST CDT|5t.A 50 40|012121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-1Meuu.o 72zu.o ML0 sld0 An0 1Nd0 Db0 1Nd0 An0 6Ep0 An0 1Nd0 An0 JDd0 Mn0 1Ap0 On0 1fd0 11X0 1qN0 WL0 1wp0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 14n0 1ld0 14L0 1kN0 15b0 1kp0 1cL0 1cN0 1fz0 1a10 1fz0 1fB0 11z0 14p0 1nX0 11B0 1nX0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 14n0 1ld0 14n0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 1a10 1in0 1a10 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 17c0 1o00 11A0 1qM0 11A0 1o00 11A0 1o00 14o0 1lc0 14o0 1lc0 11A0 6i00 Rc0 1wo0 U00 1tA0 Rc0 1wo0 U00 1wo0 U00 1zc0 U00 1qM0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0|21e5\",\"America/Hermosillo|LMT MST CST PST MDT|7n.Q 70 60 80 60|0121212131414141|-1UQF0 deL0 8lc0 17c0 10M0 1dd0 otX0 gmN0 P2N0 13Vd0 1lb0 14p0 1lb0 14p0 1lb0|64e4\",\"America/Indiana/Knox|CST CDT CWT CPT EST|60 50 50 50 50|0101023010101010101010101010101010101040101010101010101010101010101010101010101010101010141010101010101010101010101010101010101010101010101010101010101010|-261s0 1nX0 11B0 1nX0 SgN0 8x30 iw0 3NB0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 1fz0 1cN0 1cL0 1cN0 11z0 1o10 11z0 1o10 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 3Cn0 8wp0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 z8o0 1o00 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/Indiana/Marengo|CST CDT CWT CPT EST EDT|60 50 50 50 50 40|0101023010101010101010104545454545414545454545454545454545454545454545454545454545454545454545454545454|-261s0 1nX0 11B0 1nX0 SgN0 8x30 iw0 dyN0 11z0 6fd0 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 jrz0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1VA0 LA0 1BX0 1e6p0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/Indiana/Petersburg|CST CDT CWT CPT EST EDT|60 50 50 50 50 40|01010230101010101010101010104010101010101010101010141014545454545454545454545454545454545454545454545454545454545454|-261s0 1nX0 11B0 1nX0 SgN0 8x30 iw0 njX0 WN0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 3Fb0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 19co0 1o00 Rd0 1zb0 Oo0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/Indiana/Tell_City|CST CDT CWT CPT EST EDT|60 50 50 50 50 40|01010230101010101010101010401054541010101010101010101010101010101010101010101010101010101010101010|-261s0 1nX0 11B0 1nX0 SgN0 8x30 iw0 njX0 WN0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 8wn0 1cN0 1cL0 1cN0 1cK0 1cN0 1cL0 1qhd0 1o00 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/Indiana/Vevay|CST CDT CWT CPT EST EDT|60 50 50 50 50 40|010102304545454545454545454545454545454545454545454545454545454545454545454545454|-261s0 1nX0 11B0 1nX0 SgN0 8x30 iw0 kPB0 Awn0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1lnd0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/Indiana/Vincennes|CST CDT CWT CPT EST EDT|60 50 50 50 50 40|01010230101010101010101010101010454541014545454545454545454545454545454545454545454545454545454545454|-261s0 1nX0 11B0 1nX0 SgN0 8x30 iw0 1o10 11z0 g0p0 11z0 1o10 11z0 1qL0 WN0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 1fz0 1cN0 WL0 1qN0 1cL0 1cN0 1cL0 1cN0 caL0 1cL0 1cN0 1cL0 1qhd0 1o00 Rd0 1zb0 Oo0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/Indiana/Winamac|CST CDT CWT CPT EST EDT|60 50 50 50 50 40|01010230101010101010101010101010101010454541054545454545454545454545454545454545454545454545454545454545454|-261s0 1nX0 11B0 1nX0 SgN0 8x30 iw0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 1fz0 1cN0 1cL0 1cN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 jrz0 1cL0 1cN0 1cL0 1qhd0 1o00 Rd0 1za0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/Inuvik|-00 PST PDDT MST MDT|0 80 60 70 60|0121343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343|-FnA0 tWU0 1fA0 wPe0 2pz0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|35e2\",\"America/Iqaluit|-00 EWT EPT EST EDDT EDT CST CDT|0 40 40 50 30 40 60 50|01234353535353535353535353535353535353535353567353535353535353535353535353535353535353535353535353535353535353535353535353|-16K00 7nX0 iv0 LCL0 1fA0 zgO0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11C0 1nX0 11A0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|67e2\",\"America/Jamaica|KMT EST EDT|57.a 50 40|0121212121212121212121|-2l1uQ.O 2uM1Q.O 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0|94e4\",\"America/Juneau|PST PWT PPT PDT YDT YST AKST AKDT|80 70 70 70 80 90 90 80|01203030303030303030303030403030356767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676|-17T20 8x10 iy0 Vo10 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cM0 1cM0 1cL0 1cN0 1fz0 1a10 1fz0 co0 10q0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|33e3\",\"America/Kentucky/Louisville|CST CDT CWT CPT EST EDT|60 50 50 50 50 40|0101010102301010101010101010101010101454545454545414545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454|-261s0 1nX0 11B0 1nX0 3Fd0 Nb0 LPd0 11z0 RB0 8x30 iw0 1nX1 e0X 9vd0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 xz0 gso0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1VA0 LA0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/Kentucky/Monticello|CST CDT CWT CPT EST EDT|60 50 50 50 50 40|0101023010101010101010101010101010101010101010101010101010101010101010101454545454545454545454545454545454545454545454545454545454545454545454545454|-261s0 1nX0 11B0 1nX0 SgN0 8x30 iw0 SWp0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11A0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/La_Paz|CMT BST -04|4w.A 3w.A 40|012|-1x37r.o 13b0|19e5\",\"America/Lima|LMT -05 -04|58.A 50 40|0121212121212121|-2tyGP.o 1bDzP.o zX0 1aN0 1cL0 1cN0 1cL0 1PrB0 zX0 1O10 zX0 6Gp0 zX0 98p0 zX0|11e6\",\"America/Los_Angeles|PST PDT PWT PPT|80 70 70 70|010102301010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-261q0 1nX0 11B0 1nX0 SgN0 8x10 iy0 5Wp1 1VaX 3dA0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1a00 1fA0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|15e6\",\"America/Maceio|LMT -03 -02|2m.Q 30 20|012121212121212121212121212121212121212121|-2glxB.8 HdLB.8 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 1EN0 FX0 1HB0 Lz0 dMN0 Lz0 8Q10 WL0 1tB0 5z0 2mN0 On0|93e4\",\"America/Managua|MMT CST EST CDT|5J.c 60 50 50|0121313121213131|-1quie.M 1yAMe.M 4mn0 9Up0 Dz0 1K10 Dz0 s3F0 1KH0 DB0 9In0 k8p0 19X0 1o30 11y0|22e5\",\"America/Manaus|LMT -04 -03|40.4 40 30|01212121212121212121212121212121|-2glvX.U HdKX.U 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 dPB0 On0|19e5\",\"America/Martinique|FFMT AST ADT|44.k 40 30|0121|-2mPTT.E 2LPbT.E 19X0|39e4\",\"America/Matamoros|LMT CST CDT|6E 60 50|0121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-1UQG0 2FjC0 1nX0 i6p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 1fB0 WL0 1fB0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 U10 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|45e4\",\"America/Mazatlan|LMT MST CST PST MDT|75.E 70 60 80 60|0121212131414141414141414141414141414141414141414141414141414141414141414141414141414141414141|-1UQF0 deL0 8lc0 17c0 10M0 1dd0 otX0 gmN0 P2N0 13Vd0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 1fB0 WL0 1fB0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0|44e4\",\"America/Menominee|CST CDT CWT CPT EST|60 50 50 50 50|01010230101041010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-261s0 1nX0 11B0 1nX0 SgN0 8x30 iw0 1o10 11z0 LCN0 1fz0 6410 9Jb0 1cM0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|85e2\",\"America/Merida|LMT CST EST CDT|5W.s 60 50 50|0121313131313131313131313131313131313131313131313131313131313131313131313131313131313131|-1UQG0 2q2o0 2hz0 wu30 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 1fB0 WL0 1fB0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0|11e5\",\"America/Metlakatla|PST PWT PPT PDT AKST AKDT|80 70 70 70 90 80|01203030303030303030303030303030304545450454545454545454545454545454545454545454|-17T20 8x10 iy0 Vo10 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1hU10 Rd0 1zb0 Op0 1zb0 Op0 1zb0 uM0 jB0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|14e2\",\"America/Mexico_City|LMT MST CST CDT CWT|6A.A 70 60 50 50|012121232324232323232323232323232323232323232323232323232323232323232323232323232323232323232323232|-1UQF0 deL0 8lc0 17c0 10M0 1dd0 gEn0 TX0 3xd0 Jb0 6zB0 SL0 e5d0 17b0 1Pff0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 1fB0 WL0 1fB0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0|20e6\",\"America/Miquelon|LMT AST -03 -02|3I.E 40 30 20|012323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232|-2mKkf.k 2LTAf.k gQ10 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|61e2\",\"America/Moncton|EST AST ADT AWT APT|50 40 30 30 30|012121212121212121212134121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2IsH0 CwN0 1in0 zAo0 An0 1Nd0 An0 1Nd0 An0 1Nd0 An0 1Nd0 An0 1Nd0 An0 1K10 Lz0 1zB0 NX0 1u10 Wn0 S20 8x50 iu0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 3Cp0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14n1 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 ReX 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|64e3\",\"America/Monterrey|LMT CST CDT|6F.g 60 50|0121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-1UQG0 2FjC0 1nX0 i6p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 1fB0 WL0 1fB0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0|41e5\",\"America/Montevideo|LMT MMT -04 -03 -0330 -0230 -02 -0130|3I.P 3I.P 40 30 3u 2u 20 1u|012343434343434343434343435353636353636375363636363636363636363636363636363636363636363|-2tRUf.9 sVc0 8jcf.9 1db0 1dcu 1cLu 1dcu 1cLu ircu 11zu 1o0u 11zu 1o0u 11zu 1o0u 11zu 1qMu WLu 1qMu WLu 1fAu 1cLu 1o0u 11zu NAu 3jXu zXu Dq0u 19Xu pcu jz0 cm10 19X0 6tB0 1fbu 3o0u jX0 4vB0 xz0 3Cp0 mmu 1a10 IMu Db0 4c10 uL0 1Nd0 An0 1SN0 uL0 mp0 28L0 iPB0 un0 1SN0 xz0 1zd0 Lz0 1zd0 Rb0 1zd0 On0 1wp0 Rb0 s8p0 1fB0 1ip0 11z0 1ld0 14n0 1o10 11z0 1o10 11z0 1o10 14n0 1ld0 14n0 1ld0 14n0 1o10 11z0 1o10 11z0 1o10 11z0|17e5\",\"America/Toronto|EST EDT EWT EPT|50 40 40 40|01010101010101010101010101010101010101010101012301010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-25TR0 1in0 11Wu 1nzu 1fD0 WJ0 1wr0 Nb0 1Ap0 On0 1zd0 On0 1wp0 TX0 1tB0 TX0 1tB0 TX0 1tB0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 4kM0 8x40 iv0 1o10 11z0 1nX0 11z0 1o10 11z0 1o10 1qL0 11D0 1nX0 11B0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|65e5\",\"America/New_York|EST EDT EWT EPT|50 40 40 40|01010101010101010101010101010101010101010101010102301010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-261t0 1nX0 11B0 1nX0 11B0 1qL0 1a10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 RB0 8x40 iv0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|21e6\",\"America/Nipigon|EST EDT EWT EPT|50 40 40 40|010123010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-25TR0 1in0 Rnb0 3je0 8x40 iv0 19yN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|16e2\",\"America/Nome|NST NWT NPT BST BDT YST AKST AKDT|b0 a0 a0 b0 a0 90 90 80|012034343434343434343434343434343456767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676767676|-17SX0 8wW0 iB0 Qlb0 52O0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 cl0 10q0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|38e2\",\"America/Noronha|LMT -02 -01|29.E 20 10|0121212121212121212121212121212121212121|-2glxO.k HdKO.k 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 1EN0 FX0 1HB0 Lz0 nsp0 WL0 1tB0 2L0 2pB0 On0|30e2\",\"America/North_Dakota/Beulah|MST MDT MWT MPT CST CDT|70 60 60 60 60 50|010102301010101010101010101010101010101010101010101010101010101010101010101010101010101010101014545454545454545454545454545454545454545454545454545454|-261r0 1nX0 11B0 1nX0 SgN0 8x20 ix0 QwN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Oo0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/North_Dakota/Center|MST MDT MWT MPT CST CDT|70 60 60 60 60 50|010102301010101010101010101010101010101010101010101010101014545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454|-261r0 1nX0 11B0 1nX0 SgN0 8x20 ix0 QwN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14o0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/North_Dakota/New_Salem|MST MDT MWT MPT CST CDT|70 60 60 60 60 50|010102301010101010101010101010101010101010101010101010101010101010101010101010101454545454545454545454545454545454545454545454545454545454545454545454|-261r0 1nX0 11B0 1nX0 SgN0 8x20 ix0 QwN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14o0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"America/Ojinaga|LMT MST CST CDT MDT|6V.E 70 60 50 60|0121212323241414141414141414141414141414141414141414141414141414141414141414141414141414141|-1UQF0 deL0 8lc0 17c0 10M0 1dd0 2zQN0 1lb0 14p0 1lb0 14q0 1lb0 14p0 1nX0 11B0 1nX0 1fB0 WL0 1fB0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 U10 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|23e3\",\"America/Pangnirtung|-00 AST AWT APT ADDT ADT EDT EST CST CDT|0 40 30 30 20 30 40 50 60 50|012314151515151515151515151515151515167676767689767676767676767676767676767676767676767676767676767676767676767676767676767|-1XiM0 PnG0 8x50 iu0 LCL0 1fA0 zgO0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1o00 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11C0 1nX0 11A0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|14e2\",\"America/Paramaribo|LMT PMT PMT -0330 -03|3E.E 3E.Q 3E.A 3u 30|01234|-2nDUj.k Wqo0.c qanX.I 1yVXN.o|24e4\",\"America/Port-au-Prince|PPMT EST EDT|4N 50 40|01212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-28RHb 2FnMb 19X0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14q0 1o00 11A0 1o00 11A0 1o00 14o0 1lc0 14o0 1lc0 14o0 1o00 11A0 1o00 11A0 1o00 14o0 1lc0 14o0 1lc0 i6n0 1nX0 11B0 1nX0 d430 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 3iN0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|23e5\",\"America/Rio_Branco|LMT -05 -04|4v.c 50 40|01212121212121212121212121212121|-2glvs.M HdLs.M 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 NBd0 d5X0|31e4\",\"America/Porto_Velho|LMT -04 -03|4f.A 40 30|012121212121212121212121212121|-2glvI.o HdKI.o 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0|37e4\",\"America/Punta_Arenas|SMT -05 -04 -03|4G.K 50 40 30|0102021212121212121232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323|-2q2jh.e fJAh.e 5knG.K 1Vzh.e jRAG.K 1pbh.e 11d0 1oL0 11d0 1oL0 11d0 1oL0 11d0 1pb0 11d0 nHX0 op0 blz0 ko0 Qeo0 WL0 1zd0 On0 1ip0 11z0 1o10 11z0 1qN0 WL0 1ld0 14n0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 WL0 1qN0 1cL0 1cN0 11z0 1o10 11z0 1qN0 WL0 1fB0 19X0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 17b0 1ip0 11z0 1ip0 1fz0 1fB0 11z0 1qN0 WL0 1qN0 WL0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 17b0 1ip0 11z0 1o10 19X0 1fB0 1nX0 G10 1EL0 Op0 1zb0 Rd0 1wn0 Rd0 46n0 Ap0|\",\"America/Rainy_River|CST CDT CWT CPT|60 50 50 50|010123010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-25TQ0 1in0 Rnb0 3je0 8x30 iw0 19yN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|842\",\"America/Rankin_Inlet|-00 CST CDDT CDT EST|0 60 40 50 50|012131313131313131313131313131313131313131313431313131313131313131313131313131313131313131313131313131313131313131313131|-vDc0 keu0 1fA0 zgO0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|26e2\",\"America/Recife|LMT -03 -02|2j.A 30 20|0121212121212121212121212121212121212121|-2glxE.o HdLE.o 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 1EN0 FX0 1HB0 Lz0 nsp0 WL0 1tB0 2L0 2pB0 On0|33e5\",\"America/Regina|LMT MST MDT MWT MPT CST|6W.A 70 60 60 60 60|012121212121212121212121341212121212121212121212121215|-2AD51.o uHe1.o 1in0 s2L0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 66N0 1cL0 1cN0 19X0 1fB0 1cL0 1fB0 1cL0 1cN0 1cL0 M30 8x20 ix0 1ip0 1cL0 1ip0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 3NB0 1cL0 1cN0|19e4\",\"America/Resolute|-00 CST CDDT CDT EST|0 60 40 50 50|012131313131313131313131313131313131313131313431313131313431313131313131313131313131313131313131313131313131313131313131|-SnA0 GWS0 1fA0 zgO0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|229\",\"America/Santarem|LMT -04 -03|3C.M 40 30|0121212121212121212121212121212|-2glwl.c HdLl.c 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 qe10 xb0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 NBd0|21e4\",\"America/Santiago|SMT -05 -04 -03|4G.K 50 40 30|010202121212121212321232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323|-2q2jh.e fJAh.e 5knG.K 1Vzh.e jRAG.K 1pbh.e 11d0 1oL0 11d0 1oL0 11d0 1oL0 11d0 1pb0 11d0 nHX0 op0 9Bz0 jb0 1oN0 ko0 Qeo0 WL0 1zd0 On0 1ip0 11z0 1o10 11z0 1qN0 WL0 1ld0 14n0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 WL0 1qN0 1cL0 1cN0 11z0 1o10 11z0 1qN0 WL0 1fB0 19X0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 17b0 1ip0 11z0 1ip0 1fz0 1fB0 11z0 1qN0 WL0 1qN0 WL0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 17b0 1ip0 11z0 1o10 19X0 1fB0 1nX0 G10 1EL0 Op0 1zb0 Rd0 1wn0 Rd0 46n0 Ap0 1Nb0 Ap0 1Nb0 Ap0 1zb0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 11B0 1nX0 11B0|62e5\",\"America/Santo_Domingo|SDMT EST EDT -0430 AST|4E 50 40 4u 40|01213131313131414|-1ttjk 1lJMk Mn0 6sp0 Lbu 1Cou yLu 1RAu wLu 1QMu xzu 1Q0u xXu 1PAu 13jB0 e00|29e5\",\"America/Sao_Paulo|LMT -03 -02|36.s 30 20|01212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2glwR.w HdKR.w 1cc0 1e10 1bX0 Ezd0 So0 1vA0 Mn0 1BB0 ML0 1BB0 zX0 pTd0 PX0 2ep0 nz0 1C10 zX0 1C10 LX0 1C10 Mn0 H210 Rb0 1tB0 IL0 1Fd0 FX0 1EN0 FX0 1HB0 Lz0 1EN0 Lz0 1C10 IL0 1HB0 Db0 1HB0 On0 1zd0 On0 1zd0 Lz0 1zd0 Rb0 1wN0 Wn0 1tB0 Rb0 1tB0 WL0 1tB0 Rb0 1zd0 On0 1HB0 FX0 1C10 Lz0 1Ip0 HX0 1zd0 On0 1HB0 IL0 1wp0 On0 1C10 Lz0 1C10 On0 1zd0 On0 1zd0 Rb0 1zd0 Lz0 1C10 Lz0 1C10 On0 1zd0 On0 1zd0 On0 1zd0 On0 1HB0 FX0|20e6\",\"America/Scoresbysund|LMT -02 -01 +00|1r.Q 20 10 0|0121323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232|-2a5Ww.8 2z5ew.8 1a00 1cK0 1cL0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|452\",\"America/Sitka|PST PWT PPT PDT YST AKST AKDT|80 70 70 70 90 90 80|01203030303030303030303030303030345656565656565656565656565656565656565656565656565656565656565656565656565656565656565656565656565656565656565|-17T20 8x10 iy0 Vo10 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 co0 10q0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|90e2\",\"America/St_Johns|NST NDT NST NDT NWT NPT NDDT|3u.Q 2u.Q 3u 2u 2u 2u 1u|01010101010101010101010101010101010102323232323232324523232323232323232323232323232323232323232323232323232323232323232323232323232323232326232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232|-28oit.8 14L0 1nB0 1in0 1gm0 Dz0 1JB0 1cL0 1cN0 1cL0 1fB0 19X0 1fB0 19X0 1fB0 19X0 1fB0 19X0 1fB0 1cL0 1cN0 1cL0 1fB0 19X0 1fB0 19X0 1fB0 19X0 1fB0 19X0 1fB0 1cL0 1fB0 19X0 1fB0 19X0 10O0 eKX.8 19X0 1iq0 WL0 1qN0 WL0 1qN0 WL0 1tB0 TX0 1tB0 WL0 1qN0 WL0 1qN0 7UHu itu 1tB0 WL0 1qN0 WL0 1qN0 WL0 1qN0 WL0 1tB0 WL0 1ld0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14n1 1lb0 14p0 1nW0 11C0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zcX Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|11e4\",\"America/Swift_Current|LMT MST MDT MWT MPT CST|7b.k 70 60 60 60 60|012134121212121212121215|-2AD4M.E uHdM.E 1in0 UGp0 8x20 ix0 1o10 17b0 1ip0 11z0 1o10 11z0 1o10 11z0 isN0 1cL0 3Cp0 1cL0 1cN0 11z0 1qN0 WL0 pMp0|16e3\",\"America/Tegucigalpa|LMT CST CDT|5M.Q 60 50|01212121|-1WGGb.8 2ETcb.8 WL0 1qN0 WL0 GRd0 AL0|11e5\",\"America/Thule|LMT AST ADT|4z.8 40 30|012121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2a5To.Q 31NBo.Q 1cL0 1cN0 1cL0 1fB0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|656\",\"America/Thunder_Bay|CST EST EWT EPT EDT|60 50 40 40 40|0123141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141|-2q5S0 1iaN0 8x40 iv0 XNB0 1cL0 1cN0 1fz0 1cN0 1cL0 3Cp0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|11e4\",\"America/Vancouver|PST PDT PWT PPT|80 70 70 70|0102301010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-25TO0 1in0 UGp0 8x10 iy0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|23e5\",\"America/Whitehorse|YST YDT YWT YPT YDDT PST PDT MST|90 80 80 80 70 80 70 70|010102304056565656565656565656565656565656565656565656565656565656565656565656565656565656567|-25TN0 1in0 1o10 13V0 Ser0 8x00 iz0 LCL0 1fA0 3NA0 vrd0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1z90|23e3\",\"America/Winnipeg|CST CDT CWT CPT|60 50 50 50|010101023010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2aIi0 WL0 3ND0 1in0 Jap0 Rb0 aCN0 8x30 iw0 1tB0 11z0 1ip0 11z0 1o10 11z0 1o10 11z0 1rd0 10L0 1op0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 1cL0 1cN0 11z0 6i10 WL0 6i10 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1a00 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1a00 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 14o0 1lc0 14o0 1o00 11A0 1o00 11A0 1o00 14o0 1lc0 14o0 1lc0 14o0 1o00 11A0 1o00 11A0 1o00 14o0 1lc0 14o0 1lc0 14o0 1lc0 14o0 1o00 11A0 1o00 11A0 1o00 14o0 1lc0 14o0 1lc0 14o0 1o00 11A0 1o00 11A0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|66e4\",\"America/Yakutat|YST YWT YPT YDT AKST AKDT|90 80 80 80 90 80|01203030303030303030303030303030304545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454|-17T10 8x00 iz0 Vo10 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 cn0 10q0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|642\",\"America/Yellowknife|-00 MST MWT MPT MDDT MDT|0 70 60 60 50 60|012314151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151|-1pdA0 hix0 8x20 ix0 LCL0 1fA0 zgO0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|19e3\",\"Antarctica/Casey|-00 +08 +11|0 -80 -b0|0121212121212|-2q00 1DjS0 T90 40P0 KL0 blz0 3m10 1o30 14k0 1kr0 12l0 1o01|10\",\"Antarctica/Davis|-00 +07 +05|0 -70 -50|01012121|-vyo0 iXt0 alj0 1D7v0 VB0 3Wn0 KN0|70\",\"Pacific/Port_Moresby|+10|-a0|0||25e4\",\"Antarctica/Macquarie|AEST AEDT -00|-a0 -b0 0|010201010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101|-29E80 1a00 4SK0 1ayy0 Lvs0 1cM0 1o00 Rc0 1wo0 Rc0 1wo0 U00 1wo0 LA0 1C00 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 11A0 1qM0 WM0 1qM0 Oo0 1zc0 Oo0 1zc0 Oo0 1wo0 WM0 1tA0 WM0 1tA0 U00 1tA0 U00 1tA0 11A0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 11A0 1o00 1io0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1cM0 1a00 1io0 1cM0 1cM0 1cM0 1cM0 3Co0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0|1\",\"Antarctica/Mawson|-00 +06 +05|0 -60 -50|012|-CEo0 2fyk0|60\",\"Pacific/Auckland|NZMT NZST NZST NZDT|-bu -cu -c0 -d0|01020202020202020202020202023232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323|-1GCVu Lz0 1tB0 11zu 1o0u 11zu 1o0u 11zu 1o0u 14nu 1lcu 14nu 1lcu 1lbu 11Au 1nXu 11Au 1nXu 11Au 1nXu 11Au 1nXu 11Au 1qLu WMu 1qLu 11Au 1n1bu IM0 1C00 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1qM0 14o0 1lc0 14o0 1lc0 14o0 1lc0 17c0 1io0 17c0 1io0 17c0 1io0 17c0 1lc0 14o0 1lc0 14o0 1lc0 17c0 1io0 17c0 1io0 17c0 1lc0 14o0 1lc0 14o0 1lc0 17c0 1io0 17c0 1io0 17c0 1io0 17c0 1io0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1io0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00|14e5\",\"Antarctica/Palmer|-00 -03 -04 -02|0 30 40 20|0121212121213121212121212121212121212121212121212121212121212121212121212121212121|-cao0 nD0 1vd0 SL0 1vd0 17z0 1cN0 1fz0 1cN0 1cL0 1cN0 asn0 Db0 jsN0 14N0 11z0 1o10 11z0 1qN0 WL0 1qN0 WL0 1qN0 1cL0 1cN0 11z0 1o10 11z0 1qN0 WL0 1fB0 19X0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 17b0 1ip0 11z0 1ip0 1fz0 1fB0 11z0 1qN0 WL0 1qN0 WL0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 17b0 1ip0 11z0 1o10 19X0 1fB0 1nX0 G10 1EL0 Op0 1zb0 Rd0 1wn0 Rd0 46n0 Ap0|40\",\"Antarctica/Rothera|-00 -03|0 30|01|gOo0|130\",\"Asia/Riyadh|LMT +03|-36.Q -30|01|-TvD6.Q|57e5\",\"Antarctica/Troll|-00 +00 +02|0 0 -20|01212121212121212121212121212121212121212121212121212121212121212121|1puo0 hd0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|40\",\"Antarctica/Vostok|-00 +06|0 -60|01|-tjA0|25\",\"Europe/Oslo|CET CEST|-10 -20|010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2awM0 Qm0 W6o0 5pf0 WM0 1fA0 1cM0 1cM0 1cM0 1cM0 wJc0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1qM0 WM0 zpc0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|62e4\",\"Asia/Almaty|LMT +05 +06 +07|-57.M -50 -60 -70|012323232323232323232321232323232323232323232323232|-1Pc57.M eUo7.M 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0|15e5\",\"Asia/Amman|LMT EET EEST|-2n.I -20 -30|0121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-1yW2n.I 1HiMn.I KL0 1oN0 11b0 1oN0 11b0 1pd0 1dz0 1cp0 11b0 1op0 11b0 fO10 1db0 1e10 1cL0 1cN0 1cL0 1cN0 1fz0 1pd0 10n0 1ld0 14n0 1hB0 15b0 1ip0 19X0 1cN0 1cL0 1cN0 17b0 1ld0 14o0 1lc0 17c0 1io0 17c0 1io0 17c0 1So0 y00 1fc0 1dc0 1co0 1dc0 1cM0 1cM0 1cM0 1o00 11A0 1lc0 17c0 1cM0 1cM0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 4bX0 Dd0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 LA0 1C00 LA0 1C00 Oo0 1zc0 Oo0 1C00 LA0 1C00 LA0 1C00 LA0 1C00 LA0 1C00 Oo0 1zc0 Oo0 1C00 LA0 1C00 LA0 1C00 LA0 1C00 LA0 1C00 Oo0 1C00 LA0 1C00|25e5\",\"Asia/Anadyr|LMT +12 +13 +14 +11|-bN.U -c0 -d0 -e0 -b0|01232121212121212121214121212121212121212121212121212121212141|-1PcbN.U eUnN.U 23CL0 1db0 2q10 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 2sp0 WM0|13e3\",\"Asia/Aqtau|LMT +04 +05 +06|-3l.4 -40 -50 -60|012323232323232323232123232312121212121212121212|-1Pc3l.4 eUnl.4 24PX0 2pX0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cN0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0|15e4\",\"Asia/Aqtobe|LMT +04 +05 +06|-3M.E -40 -50 -60|0123232323232323232321232323232323232323232323232|-1Pc3M.E eUnM.E 23CL0 3Db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0|27e4\",\"Asia/Ashgabat|LMT +04 +05 +06|-3R.w -40 -50 -60|0123232323232323232323212|-1Pc3R.w eUnR.w 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0|41e4\",\"Asia/Atyrau|LMT +03 +05 +06 +04|-3r.I -30 -50 -60 -40|01232323232323232323242323232323232324242424242|-1Pc3r.I eUor.I 24PW0 2pX0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 2sp0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0|\",\"Asia/Baghdad|BMT +03 +04|-2V.A -30 -40|012121212121212121212121212121212121212121212121212121|-26BeV.A 2ACnV.A 11b0 1cp0 1dz0 1dd0 1db0 1cN0 1cp0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1de0 1dc0 1dc0 1dc0 1cM0 1dc0 1cM0 1dc0 1cM0 1dc0 1dc0 1dc0 1cM0 1dc0 1cM0 1dc0 1cM0 1dc0 1dc0 1dc0 1cM0 1dc0 1cM0 1dc0 1cM0 1dc0 1dc0 1dc0 1cM0 1dc0 1cM0 1dc0 1cM0 1dc0|66e5\",\"Asia/Qatar|LMT +04 +03|-3q.8 -40 -30|012|-21Jfq.8 27BXq.8|96e4\",\"Asia/Baku|LMT +03 +04 +05|-3j.o -30 -40 -50|01232323232323232323232123232323232323232323232323232323232323232|-1Pc3j.o 1jUoj.o WCL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 1cM0 9Je0 1o00 11z0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00|27e5\",\"Asia/Bangkok|BMT +07|-6G.4 -70|01|-218SG.4|15e6\",\"Asia/Barnaul|LMT +06 +07 +08|-5z -60 -70 -80|0123232323232323232323212323232321212121212121212121212121212121212|-21S5z pCnz 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 p90 LE0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0 3rd0|\",\"Asia/Beirut|EET EEST|-20 -30|010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-21aq0 1on0 1410 1db0 19B0 1in0 1ip0 WL0 1lQp0 11b0 1oN0 11b0 1oN0 11b0 1pd0 11b0 1oN0 11b0 q6N0 En0 1oN0 11b0 1oN0 11b0 1oN0 11b0 1pd0 11b0 1oN0 11b0 1op0 11b0 dA10 17b0 1iN0 17b0 1iN0 17b0 1iN0 17b0 1vB0 SL0 1mp0 13z0 1iN0 17b0 1iN0 17b0 1jd0 12n0 1a10 1cL0 1cN0 1cL0 1cN0 1cL0 1fB0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0|22e5\",\"Asia/Bishkek|LMT +05 +06 +07|-4W.o -50 -60 -70|012323232323232323232321212121212121212121212121212|-1Pc4W.o eUnW.o 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2e00 1tX0 17b0 1ip0 17b0 1ip0 17b0 1ip0 17b0 1ip0 19X0 1cPu 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0|87e4\",\"Asia/Brunei|LMT +0730 +08|-7D.E -7u -80|012|-1KITD.E gDc9.E|42e4\",\"Asia/Kolkata|MMT IST +0630|-5l.a -5u -6u|012121|-2zOtl.a 1r2LP.a 1un0 HB0 7zX0|15e6\",\"Asia/Chita|LMT +08 +09 +10|-7x.Q -80 -90 -a0|012323232323232323232321232323232323232323232323232323232323232312|-21Q7x.Q pAnx.Q 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0 3re0|33e4\",\"Asia/Choibalsan|LMT +07 +08 +10 +09|-7C -70 -80 -a0 -90|0123434343434343434343434343434343434343434343424242|-2APHC 2UkoC cKn0 1da0 1dd0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1fB0 1cL0 1cN0 1cL0 1cN0 1cL0 6hD0 11z0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 3Db0 h1f0 1cJ0 1cP0 1cJ0|38e3\",\"Asia/Shanghai|CST CDT|-80 -90|01010101010101010101010101010|-23uw0 18n0 OjB0 Rz0 11d0 1wL0 A10 8HX0 1G10 Tz0 1ip0 1jX0 1cN0 11b0 1oN0 aL0 1tU30 Rb0 1o10 11z0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0|23e6\",\"Asia/Colombo|MMT +0530 +06 +0630|-5j.w -5u -60 -6u|01231321|-2zOtj.w 1rFbN.w 1zzu 7Apu 23dz0 11zu n3cu|22e5\",\"Asia/Dhaka|HMT +0630 +0530 +06 +07|-5R.k -6u -5u -60 -70|0121343|-18LFR.k 1unn.k HB0 m6n0 2kxbu 1i00|16e6\",\"Asia/Damascus|LMT EET EEST|-2p.c -20 -30|01212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-21Jep.c Hep.c 17b0 1ip0 17b0 1ip0 17b0 1ip0 19X0 1xRB0 11X0 1oN0 10L0 1pB0 11b0 1oN0 10L0 1mp0 13X0 1oN0 11b0 1pd0 11b0 1oN0 11b0 1oN0 11b0 1oN0 11b0 1pd0 11b0 1oN0 11b0 1oN0 11b0 1oN0 11b0 1pd0 11b0 1oN0 Nb0 1AN0 Nb0 bcp0 19X0 1gp0 19X0 3ld0 1xX0 Vd0 1Bz0 Sp0 1vX0 10p0 1dz0 1cN0 1cL0 1db0 1db0 1g10 1an0 1ap0 1db0 1fd0 1db0 1cN0 1db0 1dd0 1db0 1cp0 1dz0 1c10 1dX0 1cN0 1db0 1dd0 1db0 1cN0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1db0 1cN0 1db0 1cN0 19z0 1fB0 1qL0 11B0 1on0 Wp0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0|26e5\",\"Asia/Dili|LMT +08 +09|-8m.k -80 -90|01212|-2le8m.k 1dnXm.k 1nfA0 Xld0|19e4\",\"Asia/Dubai|LMT +04|-3F.c -40|01|-21JfF.c|39e5\",\"Asia/Dushanbe|LMT +05 +06 +07|-4z.c -50 -60 -70|012323232323232323232321|-1Pc4z.c eUnz.c 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2hB0|76e4\",\"Asia/Famagusta|LMT EET EEST +03|-2f.M -20 -30 -30|0121212121212121212121212121212121212121212121212121212121212121212121212121212121212312121212121212121212121212121212121212121|-1Vc2f.M 2a3cf.M 1cL0 1qp0 Xz0 19B0 19X0 1fB0 1db0 1cp0 1cL0 1fB0 19X0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1fB0 1cL0 1cN0 1cL0 1cN0 1o30 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 15U0 2Ks0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|\",\"Asia/Gaza|EET EEST IST IDT|-20 -30 -20 -30|010101010101010101010101010101010123232323232323232323232323232320101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-1c2o0 MM0 iM0 4JA0 10o0 1pA0 10M0 1pA0 16o0 1jA0 16o0 1jA0 pBa0 Vz0 1oN0 11b0 1oO0 10N0 1pz0 10N0 1pb0 10N0 1pb0 10N0 1pb0 10N0 1pz0 10N0 1pb0 10N0 1pb0 11d0 1oL0 dW0 hfB0 Db0 1fB0 Rb0 bXB0 gM0 8Q00 IM0 1wo0 TX0 1HB0 IL0 1s10 10n0 1o10 WL0 1zd0 On0 1ld0 11z0 1o10 14n0 1o10 14n0 1nd0 12n0 1nd0 Xz0 1q10 12n0 M10 C00 17c0 1io0 17c0 1io0 17c0 1o00 1cL0 1fB0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 17c0 1io0 18N0 1bz0 19z0 1gp0 1610 1iL0 11z0 1o10 14o0 1lA1 SKX 1xd1 MKX 1AN0 1a00 1fA0 1cL0 1cN0 1nX0 1210 1nA0 1210 1qL0 WN0 1qL0 WN0 1qL0 11c0 1on0 11B0 1o00 11A0 1qo0 Xc0 1qo0 Xc0 1qo0 1200 1nA0 1200 1qo0 Xc0 1qo0 Xc0 1qo0 Xc0 1qo0 Xc0 1qo0 1200 1nA0 1200 1qo0 Xc0 1qo0 Xc0 1qo0 Xc0 1qo0 Xc0 1qo0 1200 1qo0 Xc0 1qo0|18e5\",\"Asia/Hebron|EET EEST IST IDT|-20 -30 -20 -30|01010101010101010101010101010101012323232323232323232323232323232010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-1c2o0 MM0 iM0 4JA0 10o0 1pA0 10M0 1pA0 16o0 1jA0 16o0 1jA0 pBa0 Vz0 1oN0 11b0 1oO0 10N0 1pz0 10N0 1pb0 10N0 1pb0 10N0 1pb0 10N0 1pz0 10N0 1pb0 10N0 1pb0 11d0 1oL0 dW0 hfB0 Db0 1fB0 Rb0 bXB0 gM0 8Q00 IM0 1wo0 TX0 1HB0 IL0 1s10 10n0 1o10 WL0 1zd0 On0 1ld0 11z0 1o10 14n0 1o10 14n0 1nd0 12n0 1nd0 Xz0 1q10 12n0 M10 C00 17c0 1io0 17c0 1io0 17c0 1o00 1cL0 1fB0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 17c0 1io0 18N0 1bz0 19z0 1gp0 1610 1iL0 12L0 1mN0 14o0 1lc0 Tb0 1xd1 MKX bB0 cn0 1cN0 1a00 1fA0 1cL0 1cN0 1nX0 1210 1nA0 1210 1qL0 WN0 1qL0 WN0 1qL0 11c0 1on0 11B0 1o00 11A0 1qo0 Xc0 1qo0 Xc0 1qo0 1200 1nA0 1200 1qo0 Xc0 1qo0 Xc0 1qo0 Xc0 1qo0 Xc0 1qo0 1200 1nA0 1200 1qo0 Xc0 1qo0 Xc0 1qo0 Xc0 1qo0 Xc0 1qo0 1200 1qo0 Xc0 1qo0|25e4\",\"Asia/Ho_Chi_Minh|LMT PLMT +07 +08 +09|-76.E -76.u -70 -80 -90|0123423232|-2yC76.E bK00.a 1h7b6.u 5lz0 18o0 3Oq0 k5b0 aW00 BAM0|90e5\",\"Asia/Hong_Kong|LMT HKT HKST HKWT JST|-7A.G -80 -90 -8u -90|0123412121212121212121212121212121212121212121212121212121212121212121|-2CFH0 1taO0 Hc0 xUu 9tBu 11z0 1tDu Rc0 1wo0 11A0 1cM0 11A0 1o00 11A0 1o00 11A0 1o00 14o0 1o00 11A0 1nX0 U10 1tz0 U10 1wn0 Rd0 1wn0 U10 1tz0 U10 1tz0 U10 1tz0 U10 1wn0 Rd0 1wn0 Rd0 1wn0 U10 1tz0 U10 1tz0 17d0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 s10 1Vz0 1cN0 1cL0 1cN0 1cL0 6fd0 14n0|73e5\",\"Asia/Hovd|LMT +06 +07 +08|-66.A -60 -70 -80|012323232323232323232323232323232323232323232323232|-2APG6.A 2Uko6.A cKn0 1db0 1dd0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1fB0 1cL0 1cN0 1cL0 1cN0 1cL0 6hD0 11z0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 kEp0 1cJ0 1cP0 1cJ0|81e3\",\"Asia/Irkutsk|IMT +07 +08 +09|-6V.5 -70 -80 -90|01232323232323232323232123232323232323232323232323232323232323232|-21zGV.5 pjXV.5 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0|60e4\",\"Europe/Istanbul|IMT EET EEST +03 +04|-1U.U -20 -30 -30 -40|0121212121212121212121212121212121212121212121234312121212121212121212121212121212121212121212121212121212121212123|-2ogNU.U dzzU.U 11b0 8tB0 1on0 1410 1db0 19B0 1in0 3Rd0 Un0 1oN0 11b0 zSN0 CL0 mp0 1Vz0 1gN0 8yn0 1yp0 ML0 1kp0 17b0 1ip0 17b0 1fB0 19X0 1ip0 19X0 1ip0 17b0 qdB0 38L0 1jd0 Tz0 l6O0 11A0 WN0 1qL0 TB0 1tX0 U10 1tz0 11B0 1in0 17d0 z90 cne0 pb0 2Cp0 1800 14o0 1dc0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1a00 1fA0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WO0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 Xc0 1qo0 WM0 1qM0 11A0 1o00 1200 1nA0 11A0 1tA0 U00 15w0|13e6\",\"Asia/Jakarta|BMT +0720 +0730 +09 +08 WIB|-77.c -7k -7u -90 -80 -70|01232425|-1Q0Tk luM0 mPzO 8vWu 6kpu 4PXu xhcu|31e6\",\"Asia/Jayapura|LMT +09 +0930 WIT|-9m.M -90 -9u -90|0123|-1uu9m.M sMMm.M L4nu|26e4\",\"Asia/Jerusalem|JMT IST IDT IDDT|-2k.E -20 -30 -40|01212121212121321212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-26Bek.E SyOk.E MM0 iM0 4JA0 10o0 1pA0 10M0 1pA0 16o0 1jA0 16o0 1jA0 3LA0 Eo0 oo0 1co0 1dA0 16o0 10M0 1jc0 1tA0 14o0 1cM0 1a00 11A0 1Nc0 Ao0 1Nc0 Ao0 1Ko0 LA0 1o00 WM0 EQK0 Db0 1fB0 Rb0 bXB0 gM0 8Q00 IM0 1wo0 TX0 1HB0 IL0 1s10 10n0 1o10 WL0 1zd0 On0 1ld0 11z0 1o10 14n0 1o10 14n0 1nd0 12n0 1nd0 Xz0 1q10 12n0 1hB0 1dX0 1ep0 1aL0 1eN0 17X0 1nf0 11z0 1tB0 19W0 1e10 17b0 1ep0 1gL0 18N0 1fz0 1eN0 17b0 1gq0 1gn0 19d0 1dz0 1c10 17X0 1hB0 1gn0 19d0 1dz0 1c10 17X0 1kp0 1dz0 1c10 1aL0 1eN0 1oL0 10N0 1oL0 10N0 1oL0 10N0 1rz0 W10 1rz0 W10 1rz0 10N0 1oL0 10N0 1oL0 10N0 1rz0 W10 1rz0 W10 1rz0 10N0 1oL0 10N0 1oL0 10N0 1oL0 10N0 1rz0 W10 1rz0 W10 1rz0 10N0 1oL0 10N0 1oL0 10N0 1rz0 W10 1rz0 W10 1rz0 W10 1rz0 10N0 1oL0 10N0 1oL0|81e4\",\"Asia/Kabul|+04 +0430|-40 -4u|01|-10Qs0|46e5\",\"Asia/Kamchatka|LMT +11 +12 +13|-ay.A -b0 -c0 -d0|012323232323232323232321232323232323232323232323232323232323212|-1SLKy.A ivXy.A 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 2sp0 WM0|18e4\",\"Asia/Karachi|LMT +0530 +0630 +05 PKT PKST|-4s.c -5u -6u -50 -50 -60|012134545454|-2xoss.c 1qOKW.c 7zX0 eup0 LqMu 1fy00 1cL0 dK10 11b0 1610 1jX0|24e6\",\"Asia/Urumqi|LMT +06|-5O.k -60|01|-1GgtO.k|32e5\",\"Asia/Kathmandu|LMT +0530 +0545|-5F.g -5u -5J|012|-21JhF.g 2EGMb.g|12e5\",\"Asia/Khandyga|LMT +08 +09 +10 +11|-92.d -80 -90 -a0 -b0|0123232323232323232323212323232323232323232323232343434343434343432|-21Q92.d pAp2.d 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 qK0 yN0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 17V0 7zD0|66e2\",\"Asia/Krasnoyarsk|LMT +06 +07 +08|-6b.q -60 -70 -80|01232323232323232323232123232323232323232323232323232323232323232|-21Hib.q prAb.q 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0|10e5\",\"Asia/Kuala_Lumpur|SMT +07 +0720 +0730 +09 +08|-6T.p -70 -7k -7u -90 -80|0123435|-2Bg6T.p 17anT.p l5XE 17bO 8Fyu 1so1u|71e5\",\"Asia/Kuching|LMT +0730 +08 +0820 +09|-7l.k -7u -80 -8k -90|0123232323232323242|-1KITl.k gDbP.k 6ynu AnE 1O0k AnE 1NAk AnE 1NAk AnE 1NAk AnE 1O0k AnE 1NAk AnE pAk 8Fz0|13e4\",\"Asia/Macau|LMT CST +09 +10 CDT|-7y.a -80 -90 -a0 -90|012323214141414141414141414141414141414141414141414141414141414141414141|-2CFHy.a 1uqKy.a PX0 1kn0 15B0 11b0 4Qq0 1oM0 11c0 1ko0 1u00 11A0 1cM0 11c0 1o00 11A0 1o00 11A0 1oo0 1400 1o00 11A0 1o00 U00 1tA0 U00 1wo0 Rc0 1wru U10 1tz0 U10 1tz0 U10 1tz0 U10 1wn0 Rd0 1wn0 Rd0 1wn0 U10 1tz0 U10 1tz0 17d0 1cK0 1cO0 1cK0 1cO0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 s10 1Vz0 1cN0 1cL0 1cN0 1cL0 6fd0 14n0|57e4\",\"Asia/Magadan|LMT +10 +11 +12|-a3.c -a0 -b0 -c0|012323232323232323232321232323232323232323232323232323232323232312|-1Pca3.c eUo3.c 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0 3Cq0|95e3\",\"Asia/Makassar|LMT MMT +08 +09 WITA|-7V.A -7V.A -80 -90 -80|01234|-21JjV.A vfc0 myLV.A 8ML0|15e5\",\"Asia/Manila|PST PDT JST|-80 -90 -90|010201010|-1kJI0 AL0 cK10 65X0 mXB0 vX0 VK10 1db0|24e6\",\"Asia/Nicosia|LMT EET EEST|-2d.s -20 -30|01212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-1Vc2d.s 2a3cd.s 1cL0 1qp0 Xz0 19B0 19X0 1fB0 1db0 1cp0 1cL0 1fB0 19X0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1fB0 1cL0 1cN0 1cL0 1cN0 1o30 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|32e4\",\"Asia/Novokuznetsk|LMT +06 +07 +08|-5M.M -60 -70 -80|012323232323232323232321232323232323232323232323232323232323212|-1PctM.M eULM.M 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 2sp0 WM0|55e4\",\"Asia/Novosibirsk|LMT +06 +07 +08|-5v.E -60 -70 -80|0123232323232323232323212323212121212121212121212121212121212121212|-21Qnv.E pAFv.E 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 ml0 Os0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0 4eN0|15e5\",\"Asia/Omsk|LMT +05 +06 +07|-4R.u -50 -60 -70|01232323232323232323232123232323232323232323232323232323232323232|-224sR.u pMLR.u 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0|12e5\",\"Asia/Oral|LMT +03 +05 +06 +04|-3p.o -30 -50 -60 -40|01232323232323232424242424242424242424242424242|-1Pc3p.o eUop.o 23CK0 3Db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 2pB0 1cM0 1fA0 1cM0 1cM0 IM0 1EM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0|27e4\",\"Asia/Pontianak|LMT PMT +0730 +09 +08 WITA WIB|-7h.k -7h.k -7u -90 -80 -80 -70|012324256|-2ua7h.k XE00 munL.k 8Rau 6kpu 4PXu xhcu Wqnu|23e4\",\"Asia/Pyongyang|LMT KST JST KST|-8n -8u -90 -90|012313|-2um8n 97XR 1lTzu 2Onc0 6BA0|29e5\",\"Asia/Qostanay|LMT +04 +05 +06|-4e.s -40 -50 -60|012323232323232323232123232323232323232323232323|-1Pc4e.s eUoe.s 23CL0 3Db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0|\",\"Asia/Qyzylorda|LMT +04 +05 +06|-4l.Q -40 -50 -60|01232323232323232323232323232323232323232323232|-1Pc4l.Q eUol.Q 23CL0 3Db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 3ao0 1EM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 zQl0|73e4\",\"Asia/Rangoon|RMT +0630 +09|-6o.L -6u -90|0121|-21Jio.L SmnS.L 7j9u|48e5\",\"Asia/Sakhalin|LMT +09 +11 +12 +10|-9u.M -90 -b0 -c0 -a0|01232323232323232323232423232323232424242424242424242424242424242|-2AGVu.M 1BoMu.M 1qFa0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 2pB0 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0 3rd0|58e4\",\"Asia/Samarkand|LMT +04 +05 +06|-4r.R -40 -50 -60|01232323232323232323232|-1Pc4r.R eUor.R 23CL0 3Db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0|36e4\",\"Asia/Seoul|LMT KST JST KST KDT KDT|-8r.Q -8u -90 -90 -a0 -9u|012343434343151515151515134343|-2um8r.Q 97XV.Q 1m1zu 6CM0 Fz0 1kN0 14n0 1kN0 14L0 1zd0 On0 69B0 2I0u OL0 1FB0 Rb0 1qN0 TX0 1tB0 TX0 1tB0 TX0 1tB0 TX0 2ap0 12FBu 11A0 1o00 11A0|23e6\",\"Asia/Srednekolymsk|LMT +10 +11 +12|-ae.Q -a0 -b0 -c0|01232323232323232323232123232323232323232323232323232323232323232|-1Pcae.Q eUoe.Q 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0|35e2\",\"Asia/Taipei|CST JST CDT|-80 -90 -90|01020202020202020202020202020202020202020|-1iw80 joM0 1yo0 Tz0 1ip0 1jX0 1cN0 11b0 1oN0 11b0 1oN0 11b0 1oN0 11b0 10N0 1BX0 10p0 1pz0 10p0 1pz0 10p0 1db0 1dd0 1db0 1cN0 1db0 1cN0 1db0 1cN0 1db0 1BB0 ML0 1Bd0 ML0 uq10 1db0 1cN0 1db0 97B0 AL0|74e5\",\"Asia/Tashkent|LMT +05 +06 +07|-4B.b -50 -60 -70|012323232323232323232321|-1Pc4B.b eUnB.b 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0|23e5\",\"Asia/Tbilisi|TBMT +03 +04 +05|-2X.b -30 -40 -50|0123232323232323232323212121232323232323232323212|-1Pc2X.b 1jUnX.b WCL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 1cK0 1cL0 1cN0 1cL0 1cN0 2pz0 1cL0 1fB0 3Nz0 11B0 1nX0 11B0 1qL0 WN0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 An0 Os0 WM0|11e5\",\"Asia/Tehran|LMT TMT +0330 +04 +05 +0430|-3p.I -3p.I -3u -40 -50 -4u|01234325252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252|-2btDp.I 1d3c0 1huLT.I TXu 1pz0 sN0 vAu 1cL0 1dB0 1en0 pNB0 UL0 1cN0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cN0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cN0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cN0 1dz0 64p0 1dz0 1cN0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cN0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cN0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cN0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cN0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cN0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0 1cN0 1dz0 1cp0 1dz0 1cp0 1dz0 1cp0 1dz0|14e6\",\"Asia/Thimphu|LMT +0530 +06|-5W.A -5u -60|012|-Su5W.A 1BGMs.A|79e3\",\"Asia/Tokyo|JST JDT|-90 -a0|010101010|-QJJ0 Rc0 1lc0 14o0 1zc0 Oo0 1zc0 Oo0|38e6\",\"Asia/Tomsk|LMT +06 +07 +08|-5D.P -60 -70 -80|0123232323232323232323212323232323232323232323212121212121212121212|-21NhD.P pxzD.P 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 co0 1bB0 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0 3Qp0|10e5\",\"Asia/Ulaanbaatar|LMT +07 +08 +09|-77.w -70 -80 -90|012323232323232323232323232323232323232323232323232|-2APH7.w 2Uko7.w cKn0 1db0 1dd0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1fB0 1cL0 1cN0 1cL0 1cN0 1cL0 6hD0 11z0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 kEp0 1cJ0 1cP0 1cJ0|12e5\",\"Asia/Ust-Nera|LMT +08 +09 +12 +11 +10|-9w.S -80 -90 -c0 -b0 -a0|012343434343434343434345434343434343434343434343434343434343434345|-21Q9w.S pApw.S 23CL0 1d90 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 17V0 7zD0|65e2\",\"Asia/Vladivostok|LMT +09 +10 +11|-8L.v -90 -a0 -b0|01232323232323232323232123232323232323232323232323232323232323232|-1SJIL.v itXL.v 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0|60e4\",\"Asia/Yakutsk|LMT +08 +09 +10|-8C.W -80 -90 -a0|01232323232323232323232123232323232323232323232323232323232323232|-21Q8C.W pAoC.W 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0|28e4\",\"Asia/Yekaterinburg|LMT PMT +04 +05 +06|-42.x -3J.5 -40 -50 -60|012343434343434343434343234343434343434343434343434343434343434343|-2ag42.x 7mQh.s qBvJ.5 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0|14e5\",\"Asia/Yerevan|LMT +03 +04 +05|-2W -30 -40 -50|0123232323232323232323212121212323232323232323232323232323232|-1Pc2W 1jUnW WCL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 2pB0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 4RX0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0|13e5\",\"Atlantic/Azores|HMT -02 -01 +00 WET|1S.w 20 10 0 0|0121212121212121212121212121212121212121212123212321232123212121212121212121212121212121212121212121232323232323232323232323232323234323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232|-2ldW0 aPX0 Sp0 LX0 1vc0 Tc0 1uM0 SM0 1vc0 Tc0 1vc0 SM0 1vc0 6600 1co0 3E00 17c0 1fA0 1a00 1io0 1a00 1io0 17c0 3I00 17c0 1cM0 1cM0 3Fc0 1cM0 1a00 1fA0 1io0 17c0 1cM0 1cM0 1a00 1fA0 1io0 1qM0 Dc0 1tA0 1cM0 1dc0 1400 gL0 IM0 s10 U00 dX0 Rc0 pd0 Rc0 gL0 Oo0 pd0 Rc0 gL0 Oo0 pd0 14o0 1cM0 1cP0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 qIl0 1cM0 1fA0 1cM0 1cM0 1cN0 1cL0 1cN0 1cM0 1cM0 1cM0 1cM0 1cN0 1cL0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cL0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|25e4\",\"Atlantic/Bermuda|BMT BST AST ADT|4j.i 3j.i 40 30|010102323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232|-28p7E.G 1bb0 1i10 11X0 ru30 thbE.G 1PX0 11B0 1tz0 Rd0 1zb0 Op0 1zb0 3I10 Lz0 1EN0 FX0 1HB0 FX0 1Kp0 Db0 1Kp0 Db0 1Kp0 FX0 93d0 11z0 GAp0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|65e3\",\"Atlantic/Canary|LMT -01 WET WEST|11.A 10 0 -10|01232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232|-1UtaW.o XPAW.o 1lAK0 1a10 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|54e4\",\"Atlantic/Cape_Verde|LMT -02 -01|1y.4 20 10|01212|-2ldW0 1eEo0 7zX0 1djf0|50e4\",\"Atlantic/Faroe|LMT WET WEST|r.4 0 -10|01212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2uSnw.U 2Wgow.U 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|49e3\",\"Atlantic/Madeira|FMT -01 +00 +01 WET WEST|17.A 10 0 -10 0 -10|0121212121212121212121212121212121212121212123212321232123212121212121212121212121212121212121212121454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454|-2ldX0 aPX0 Sp0 LX0 1vc0 Tc0 1uM0 SM0 1vc0 Tc0 1vc0 SM0 1vc0 6600 1co0 3E00 17c0 1fA0 1a00 1io0 1a00 1io0 17c0 3I00 17c0 1cM0 1cM0 3Fc0 1cM0 1a00 1fA0 1io0 17c0 1cM0 1cM0 1a00 1fA0 1io0 1qM0 Dc0 1tA0 1cM0 1dc0 1400 gL0 IM0 s10 U00 dX0 Rc0 pd0 Rc0 gL0 Oo0 pd0 Rc0 gL0 Oo0 pd0 14o0 1cM0 1cP0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 qIl0 1cM0 1fA0 1cM0 1cM0 1cN0 1cL0 1cN0 1cM0 1cM0 1cM0 1cM0 1cN0 1cL0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|27e4\",\"Atlantic/Reykjavik|LMT -01 +00 GMT|1s 10 0 0|012121212121212121212121212121212121212121212121212121212121212121213|-2uWmw mfaw 1Bd0 ML0 1LB0 Cn0 1LB0 3fX0 C10 HrX0 1cO0 LB0 1EL0 LA0 1C00 Oo0 1wo0 Rc0 1wo0 Rc0 1wo0 Rc0 1zc0 Oo0 1zc0 14o0 1lc0 14o0 1lc0 14o0 1o00 11A0 1lc0 14o0 1o00 14o0 1lc0 14o0 1lc0 14o0 1lc0 14o0 1lc0 14o0 1o00 14o0 1lc0 14o0 1lc0 14o0 1lc0 14o0 1lc0 14o0 1lc0 14o0 1o00 14o0 1lc0 14o0 1lc0 14o0 1lc0 14o0 1lc0 14o0 1o00 14o0|12e4\",\"Atlantic/South_Georgia|-02|20|0||30\",\"Atlantic/Stanley|SMT -04 -03 -02|3P.o 40 30 20|012121212121212323212121212121212121212121212121212121212121212121212|-2kJw8.A 12bA8.A 19X0 1fB0 19X0 1ip0 19X0 1fB0 19X0 1fB0 19X0 1fB0 Cn0 1Cc10 WL0 1qL0 U10 1tz0 2mN0 WN0 1qL0 WN0 1qL0 WN0 1qL0 WN0 1tz0 U10 1tz0 WN0 1qL0 WN0 1qL0 WN0 1qL0 WN0 1qL0 WN0 1tz0 WN0 1qL0 WN0 1qL0 WN0 1qL0 WN0 1qL0 WN0 1qN0 U10 1wn0 Rd0 1wn0 U10 1tz0 U10 1tz0 U10 1tz0 U10 1tz0 U10 1wn0 U10 1tz0 U10 1tz0 U10|21e2\",\"Australia/Sydney|AEST AEDT|-a0 -b0|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101|-293k0 xc0 10jc0 yM0 1cM0 1cM0 1fA0 1a00 17c00 LA0 1C00 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 14o0 1o00 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 U00 1qM0 WM0 1tA0 WM0 1tA0 U00 1tA0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 11A0 1o00 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 11A0 1o00 WM0 1qM0 14o0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0|40e5\",\"Australia/Adelaide|ACST ACDT|-9u -au|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101|-293ju xc0 10jc0 yM0 1cM0 1cM0 1fA0 1a00 17c00 LA0 1C00 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 U00 1qM0 WM0 1tA0 WM0 1tA0 U00 1tA0 U00 1tA0 Oo0 1zc0 WM0 1qM0 Rc0 1zc0 U00 1tA0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 11A0 1o00 WM0 1qM0 14o0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0|11e5\",\"Australia/Brisbane|AEST AEDT|-a0 -b0|01010101010101010|-293k0 xc0 10jc0 yM0 1cM0 1cM0 1fA0 1a00 17c00 LA0 H1A0 Oo0 1zc0 Oo0 1zc0 Oo0|20e5\",\"Australia/Broken_Hill|ACST ACDT|-9u -au|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101|-293ju xc0 10jc0 yM0 1cM0 1cM0 1fA0 1a00 17c00 LA0 1C00 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 14o0 1o00 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 U00 1qM0 WM0 1tA0 WM0 1tA0 U00 1tA0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 11A0 1o00 WM0 1qM0 14o0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0|18e3\",\"Australia/Hobart|AEST AEDT|-a0 -b0|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101|-29E80 1a00 1qM0 Oo0 1zc0 Oo0 TAo0 yM0 1cM0 1cM0 1fA0 1a00 VfA0 1cM0 1o00 Rc0 1wo0 Rc0 1wo0 U00 1wo0 LA0 1C00 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 11A0 1qM0 WM0 1qM0 Oo0 1zc0 Oo0 1zc0 Oo0 1wo0 WM0 1tA0 WM0 1tA0 U00 1tA0 U00 1tA0 11A0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 11A0 1o00 1io0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1cM0 1a00 1io0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0|21e4\",\"Australia/Darwin|ACST ACDT|-9u -au|010101010|-293ju xc0 10jc0 yM0 1cM0 1cM0 1fA0 1a00|12e4\",\"Australia/Eucla|+0845 +0945|-8J -9J|0101010101010101010|-293iJ xc0 10jc0 yM0 1cM0 1cM0 1gSo0 Oo0 l5A0 Oo0 iJA0 G00 zU00 IM0 1qM0 11A0 1o00 11A0|368\",\"Australia/Lord_Howe|AEST +1030 +1130 +11|-a0 -au -bu -b0|0121212121313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313131313|raC0 1zdu Rb0 1zd0 On0 1zd0 On0 1zd0 On0 1zd0 TXu 1qMu WLu 1tAu WLu 1tAu TXu 1tAu Onu 1zcu Onu 1zcu Onu 1zcu Rbu 1zcu Onu 1zcu Onu 1zcu 11zu 1o0u 11zu 1o0u 11zu 1o0u 11zu 1qMu WLu 11Au 1nXu 1qMu 11zu 1o0u 11zu 1o0u 11zu 1qMu WLu 1qMu 11zu 1o0u WLu 1qMu 14nu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1fAu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1fAu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1fzu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1fAu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1cMu 1cLu 1fAu 1cLu 1cMu 1cLu 1cMu|347\",\"Australia/Lindeman|AEST AEDT|-a0 -b0|010101010101010101010|-293k0 xc0 10jc0 yM0 1cM0 1cM0 1fA0 1a00 17c00 LA0 H1A0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0|10\",\"Australia/Melbourne|AEST AEDT|-a0 -b0|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101|-293k0 xc0 10jc0 yM0 1cM0 1cM0 1fA0 1a00 17c00 LA0 1C00 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 U00 1qM0 WM0 1qM0 11A0 1tA0 U00 1tA0 U00 1tA0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 11A0 1o00 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 11A0 1o00 WM0 1qM0 14o0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0|39e5\",\"Australia/Perth|AWST AWDT|-80 -90|0101010101010101010|-293i0 xc0 10jc0 yM0 1cM0 1cM0 1gSo0 Oo0 l5A0 Oo0 iJA0 G00 zU00 IM0 1qM0 11A0 1o00 11A0|18e5\",\"CET|CET CEST|-10 -20|01010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2aFe0 11d0 1iO0 11A0 1o00 11A0 Qrc0 6i00 WM0 1fA0 1cM0 1cM0 1cM0 16M0 1gMM0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|\",\"Pacific/Easter|EMT -07 -06 -05|7h.s 70 60 50|012121212121212121212121212123232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323|-1uSgG.w 1s4IG.w WL0 1zd0 On0 1ip0 11z0 1o10 11z0 1qN0 WL0 1ld0 14n0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 WL0 1qN0 11z0 1o10 2pA0 11z0 1o10 11z0 1qN0 WL0 1qN0 WL0 1qN0 1cL0 1cN0 11z0 1o10 11z0 1qN0 WL0 1fB0 19X0 1qN0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 17b0 1ip0 11z0 1ip0 1fz0 1fB0 11z0 1qN0 WL0 1qN0 WL0 1qN0 WL0 1qN0 11z0 1o10 11z0 1o10 11z0 1qN0 WL0 1qN0 17b0 1ip0 11z0 1o10 19X0 1fB0 1nX0 G10 1EL0 Op0 1zb0 Rd0 1wn0 Rd0 46n0 Ap0 1Nb0 Ap0 1Nb0 Ap0 1zb0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1nX0 11B0 1qL0 WN0 1qL0 11B0 1nX0 11B0|30e2\",\"CST6CDT|CST CDT CWT CPT|60 50 50 50|010102301010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-261s0 1nX0 11B0 1nX0 SgN0 8x30 iw0 QwN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"EET|EET EEST|-20 -30|010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|hDB0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|\",\"Europe/Dublin|DMT IST GMT BST IST|p.l -y.D 0 -10 -10|01232323232324242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242424242|-2ax9y.D Rc0 1fzy.D 14M0 1fc0 1g00 1co0 1dc0 1co0 1oo0 1400 1dc0 19A0 1io0 1io0 WM0 1o00 14o0 1o00 17c0 1io0 17c0 1fA0 1a00 1lc0 17c0 1io0 17c0 1fA0 1a00 1io0 17c0 1io0 17c0 1fA0 1cM0 1io0 17c0 1fA0 1a00 1io0 17c0 1io0 17c0 1fA0 1a00 1io0 1qM0 Dc0 g600 14o0 1wo0 17c0 1io0 11A0 1o00 17c0 1fA0 1a00 1fA0 1cM0 1fA0 1a00 17c0 1fA0 1a00 1io0 17c0 1lc0 17c0 1fA0 1a00 1io0 17c0 1io0 17c0 1fA0 1a00 1a00 1qM0 WM0 1qM0 11A0 1o00 WM0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1tA0 IM0 90o0 U00 1tA0 U00 1tA0 U00 1tA0 U00 1tA0 WM0 1qM0 WM0 1qM0 WM0 1tA0 U00 1tA0 U00 1tA0 11z0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1o00 14o0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|12e5\",\"EST|EST|50|0||\",\"EST5EDT|EST EDT EWT EPT|50 40 40 40|010102301010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-261t0 1nX0 11B0 1nX0 SgN0 8x40 iv0 QwN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"Etc/GMT-0|GMT|0|0||\",\"Etc/GMT-1|+01|-10|0||\",\"Etc/GMT-11|+11|-b0|0||\",\"Pacific/Tarawa|+12|-c0|0||29e3\",\"Etc/GMT-13|+13|-d0|0||\",\"Etc/GMT-14|+14|-e0|0||\",\"Etc/GMT-2|+02|-20|0||\",\"Etc/GMT-3|+03|-30|0||\",\"Etc/GMT-4|+04|-40|0||\",\"Etc/GMT-5|+05|-50|0||\",\"Etc/GMT-6|+06|-60|0||\",\"Indian/Christmas|+07|-70|0||21e2\",\"Etc/GMT-8|+08|-80|0||\",\"Pacific/Palau|+09|-90|0||21e3\",\"Etc/GMT+1|-01|10|0||\",\"Etc/GMT+10|-10|a0|0||\",\"Etc/GMT+11|-11|b0|0||\",\"Etc/GMT+12|-12|c0|0||\",\"Etc/GMT+3|-03|30|0||\",\"Etc/GMT+4|-04|40|0||\",\"Etc/GMT+5|-05|50|0||\",\"Etc/GMT+6|-06|60|0||\",\"Etc/GMT+7|-07|70|0||\",\"Etc/GMT+8|-08|80|0||\",\"Etc/GMT+9|-09|90|0||\",\"Etc/UTC|UTC|0|0||\",\"Europe/Amsterdam|AMT NST +0120 +0020 CEST CET|-j.w -1j.w -1k -k -20 -10|010101010101010101010101010101010101010101012323234545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545|-2aFcj.w 11b0 1iP0 11A0 1io0 1cM0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1co0 1io0 1yo0 Pc0 1a00 1fA0 1Bc0 Mo0 1tc0 Uo0 1tA0 U00 1uo0 W00 1s00 VA0 1so0 Vc0 1sM0 UM0 1wo0 Rc0 1u00 Wo0 1rA0 W00 1s00 VA0 1sM0 UM0 1w00 fV0 BCX.w 1tA0 U00 1u00 Wo0 1sm0 601k WM0 1fA0 1cM0 1cM0 1cM0 16M0 1gMM0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|16e5\",\"Europe/Andorra|WET CET CEST|0 -10 -20|012121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-UBA0 1xIN0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|79e3\",\"Europe/Astrakhan|LMT +03 +04 +05|-3c.c -30 -40 -50|012323232323232323212121212121212121212121212121212121212121212|-1Pcrc.c eUMc.c 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 2pB0 1cM0 1fA0 1cM0 3Co0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0 3rd0|10e5\",\"Europe/Athens|AMT EET EEST CEST CET|-1y.Q -20 -30 -20 -10|012123434121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2a61x.Q CNbx.Q mn0 kU10 9b0 3Es0 Xa0 1fb0 1dd0 k3X0 Nz0 SCp0 1vc0 SO0 1cM0 1a00 1ao0 1fc0 1a10 1fG0 1cg0 1dX0 1bX0 1cQ0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|35e5\",\"Europe/London|GMT BST BDST|0 -10 -20|0101010101010101010101010101010101010101010101010121212121210101210101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2axa0 Rc0 1fA0 14M0 1fc0 1g00 1co0 1dc0 1co0 1oo0 1400 1dc0 19A0 1io0 1io0 WM0 1o00 14o0 1o00 17c0 1io0 17c0 1fA0 1a00 1lc0 17c0 1io0 17c0 1fA0 1a00 1io0 17c0 1io0 17c0 1fA0 1cM0 1io0 17c0 1fA0 1a00 1io0 17c0 1io0 17c0 1fA0 1a00 1io0 1qM0 Dc0 2Rz0 Dc0 1zc0 Oo0 1zc0 Rc0 1wo0 17c0 1iM0 FA0 xB0 1fA0 1a00 14o0 bb0 LA0 xB0 Rc0 1wo0 11A0 1o00 17c0 1fA0 1a00 1fA0 1cM0 1fA0 1a00 17c0 1fA0 1a00 1io0 17c0 1lc0 17c0 1fA0 1a00 1io0 17c0 1io0 17c0 1fA0 1a00 1a00 1qM0 WM0 1qM0 11A0 1o00 WM0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1tA0 IM0 90o0 U00 1tA0 U00 1tA0 U00 1tA0 U00 1tA0 WM0 1qM0 WM0 1qM0 WM0 1tA0 U00 1tA0 U00 1tA0 11z0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1o00 14o0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|10e6\",\"Europe/Belgrade|CET CEST|-10 -20|01010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-19RC0 3IP0 WM0 1fA0 1cM0 1cM0 1rc0 Qo0 1vmo0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|12e5\",\"Europe/Berlin|CET CEST CEMT|-10 -20 -30|01010101010101210101210101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2aFe0 11d0 1iO0 11A0 1o00 11A0 Qrc0 6i00 WM0 1fA0 1cM0 1cM0 1cM0 kL0 Nc0 m10 WM0 1ao0 1cp0 dX0 jz0 Dd0 1io0 17c0 1fA0 1a00 1ehA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|41e5\",\"Europe/Prague|CET CEST GMT|-10 -20 0|01010101010101010201010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2aFe0 11d0 1iO0 11A0 1o00 11A0 Qrc0 6i00 WM0 1fA0 1cM0 1cM0 1cM0 1cM0 1qM0 11c0 mp0 xA0 mn0 17c0 1io0 17c0 1fc0 1ao0 1bNc0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|13e5\",\"Europe/Brussels|WET CET CEST WEST|0 -10 -20 -10|0121212103030303030303030303030303030303030303030303212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2ehc0 3zX0 11c0 1iO0 11A0 1o00 11A0 my0 Ic0 1qM0 Rc0 1EM0 UM0 1u00 10o0 1io0 1io0 17c0 1a00 1fA0 1cM0 1cM0 1io0 17c0 1fA0 1a00 1io0 1a30 1io0 17c0 1fA0 1a00 1io0 17c0 1cM0 1cM0 1a00 1io0 1cM0 1cM0 1a00 1fA0 1io0 17c0 1cM0 1cM0 1a00 1fA0 1io0 1qM0 Dc0 y00 5Wn0 WM0 1fA0 1cM0 16M0 1iM0 16M0 1C00 Uo0 1eeo0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|21e5\",\"Europe/Bucharest|BMT EET EEST|-1I.o -20 -30|0121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-1xApI.o 20LI.o RA0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1Axc0 On0 1fA0 1a10 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cK0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cL0 1cN0 1cL0 1fB0 1nX0 11E0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|19e5\",\"Europe/Budapest|CET CEST|-10 -20|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2aFe0 11d0 1iO0 11A0 1o00 11A0 1oo0 11c0 1lc0 17c0 O1V0 3Nf0 WM0 1fA0 1cM0 1cM0 1oJ0 1dd0 1020 1fX0 1cp0 1cM0 1cM0 1cM0 1fA0 1a00 bhy0 Rb0 1wr0 Rc0 1C00 LA0 1C00 LA0 SNW0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cO0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|17e5\",\"Europe/Zurich|CET CEST|-10 -20|01010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-19Lc0 11A0 1o00 11A0 1xG10 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|38e4\",\"Europe/Chisinau|CMT BMT EET EEST CEST CET MSK MSD|-1T -1I.o -20 -30 -20 -10 -30 -40|012323232323232323234545467676767676767676767323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232323232|-26jdT wGMa.A 20LI.o RA0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 27A0 2en0 39g0 WM0 1fA0 1cM0 V90 1t7z0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 gL0 WO0 1cM0 1cM0 1cK0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1fB0 1nX0 11D0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|67e4\",\"Europe/Copenhagen|CET CEST|-10 -20|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2azC0 Tz0 VuO0 60q0 WM0 1fA0 1cM0 1cM0 1cM0 S00 1HA0 Nc0 1C00 Dc0 1Nc0 Ao0 1h5A0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|12e5\",\"Europe/Gibraltar|GMT BST BDST CET CEST|0 -10 -20 -10 -20|010101010101010101010101010101010101010101010101012121212121010121010101010101010101034343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343|-2axa0 Rc0 1fA0 14M0 1fc0 1g00 1co0 1dc0 1co0 1oo0 1400 1dc0 19A0 1io0 1io0 WM0 1o00 14o0 1o00 17c0 1io0 17c0 1fA0 1a00 1lc0 17c0 1io0 17c0 1fA0 1a00 1io0 17c0 1io0 17c0 1fA0 1cM0 1io0 17c0 1fA0 1a00 1io0 17c0 1io0 17c0 1fA0 1a00 1io0 1qM0 Dc0 2Rz0 Dc0 1zc0 Oo0 1zc0 Rc0 1wo0 17c0 1iM0 FA0 xB0 1fA0 1a00 14o0 bb0 LA0 xB0 Rc0 1wo0 11A0 1o00 17c0 1fA0 1a00 1fA0 1cM0 1fA0 1a00 17c0 1fA0 1a00 1io0 17c0 1lc0 17c0 1fA0 10Jz0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|30e3\",\"Europe/Helsinki|HMT EET EEST|-1D.N -20 -30|0121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-1WuND.N OULD.N 1dA0 1xGq0 1cM0 1cM0 1cM0 1cN0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|12e5\",\"Europe/Kaliningrad|CET CEST EET EEST MSK MSD +03|-10 -20 -20 -30 -30 -40 -30|01010101010101232454545454545454543232323232323232323232323232323232323232323262|-2aFe0 11d0 1iO0 11A0 1o00 11A0 Qrc0 6i00 WM0 1fA0 1cM0 1cM0 1cM0 390 7A0 1en0 12N0 1pbb0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cN0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0|44e4\",\"Europe/Kiev|KMT EET MSK CEST CET MSD EEST|-22.4 -20 -30 -20 -10 -40 -30|0123434252525252525252525256161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161|-1Pc22.4 eUo2.4 rnz0 2Hg0 WM0 1fA0 da0 1v4m0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 Db0 3220 1cK0 1cL0 1cN0 1cL0 1cN0 1cL0 1cQ0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|34e5\",\"Europe/Kirov|LMT +03 +04 +05|-3i.M -30 -40 -50|01232323232323232321212121212121212121212121212121212121212121|-22WM0 qH90 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 2pB0 1cM0 1fA0 1cM0 3Co0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0|48e4\",\"Europe/Lisbon|LMT WET WEST WEMT CET CEST|A.J 0 -10 -20 -10 -20|01212121212121212121212121212121212121212121232123212321232121212121212121212121212121212121212121214121212121212121212121212121212124545454212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2le00 aPX0 Sp0 LX0 1vc0 Tc0 1uM0 SM0 1vc0 Tc0 1vc0 SM0 1vc0 6600 1co0 3E00 17c0 1fA0 1a00 1io0 1a00 1io0 17c0 3I00 17c0 1cM0 1cM0 3Fc0 1cM0 1a00 1fA0 1io0 17c0 1cM0 1cM0 1a00 1fA0 1io0 1qM0 Dc0 1tA0 1cM0 1dc0 1400 gL0 IM0 s10 U00 dX0 Rc0 pd0 Rc0 gL0 Oo0 pd0 Rc0 gL0 Oo0 pd0 14o0 1cM0 1cP0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 pvy0 1cM0 1cM0 1fA0 1cM0 1cM0 1cN0 1cL0 1cN0 1cM0 1cM0 1cM0 1cM0 1cN0 1cL0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|27e5\",\"Europe/Luxembourg|LMT CET CEST WET WEST WEST WET|-o.A -10 -20 0 -10 -20 -10|0121212134343434343434343434343434343434343434343434565651212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2DG0o.A t6mo.A TB0 1nX0 Up0 1o20 11A0 rW0 CM0 1qP0 R90 1EO0 UK0 1u20 10m0 1ip0 1in0 17e0 19W0 1fB0 1db0 1cp0 1in0 17d0 1fz0 1a10 1in0 1a10 1in0 17f0 1fA0 1a00 1io0 17c0 1cM0 1cM0 1a00 1io0 1cM0 1cM0 1a00 1fA0 1io0 17c0 1cM0 1cM0 1a00 1fA0 1io0 1qM0 Dc0 vA0 60L0 WM0 1fA0 1cM0 17c0 1io0 16M0 1C00 Uo0 1eeo0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|54e4\",\"Europe/Madrid|WET WEST WEMT CET CEST|0 -10 -20 -10 -20|010101010101010101210343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343|-25Td0 19B0 1cL0 1dd0 b1z0 18p0 3HX0 17d0 1fz0 1a10 1io0 1a00 1in0 17d0 iIn0 Hd0 1cL0 bb0 1200 2s20 14n0 5aL0 Mp0 1vz0 17d0 1in0 17d0 1in0 17d0 1in0 17d0 6hX0 11B0 XHX0 1a10 1fz0 1a10 19X0 1cN0 1fz0 1a10 1fC0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|62e5\",\"Europe/Malta|CET CEST|-10 -20|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2arB0 Lz0 1cN0 1db0 1410 1on0 Wp0 1qL0 17d0 1cL0 M3B0 5M20 WM0 1fA0 1co0 17c0 1iM0 16m0 1de0 1lc0 14m0 1lc0 WO0 1qM0 GTW0 On0 1C10 LA0 1C00 LA0 1EM0 LA0 1C00 LA0 1zc0 Oo0 1C00 Oo0 1co0 1cM0 1lA0 Xc0 1qq0 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1o10 11z0 1iN0 19z0 1fB0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|42e4\",\"Europe/Minsk|MMT EET MSK CEST CET MSD EEST +03|-1O -20 -30 -20 -10 -40 -30 -30|01234343252525252525252525261616161616161616161616161616161616161617|-1Pc1O eUnO qNX0 3gQ0 WM0 1fA0 1cM0 Al0 1tsn0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 3Fc0 1cN0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0|19e5\",\"Europe/Monaco|PMT WET WEST WEMT CET CEST|-9.l 0 -10 -20 -10 -20|01212121212121212121212121212121212121212121212121232323232345454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454|-2n5c9.l cFX9.l HA0 19A0 1iM0 11c0 1oo0 Wo0 1rc0 QM0 1EM0 UM0 1u00 10o0 1io0 1wo0 Rc0 1a00 1fA0 1cM0 1cM0 1io0 17c0 1fA0 1a00 1io0 1a00 1io0 17c0 1fA0 1a00 1io0 17c0 1cM0 1cM0 1a00 1io0 1cM0 1cM0 1a00 1fA0 1io0 17c0 1cM0 1cM0 1a00 1fA0 1io0 1qM0 Df0 2RV0 11z0 11B0 1ze0 WM0 1fA0 1cM0 1fa0 1aq0 16M0 1ekn0 1cL0 1fC0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|38e3\",\"Europe/Moscow|MMT MMT MST MDST MSD MSK +05 EET EEST MSK|-2u.h -2v.j -3v.j -4v.j -40 -30 -50 -20 -30 -40|012132345464575454545454545454545458754545454545454545454545454545454545454595|-2ag2u.h 2pyW.W 1bA0 11X0 GN0 1Hb0 c4v.j ik0 3DA0 dz0 15A0 c10 2q10 iM10 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cN0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0|16e6\",\"Europe/Paris|PMT WET WEST CEST CET WEMT|-9.l 0 -10 -20 -10 -20|0121212121212121212121212121212121212121212121212123434352543434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434343434|-2nco9.l cNb9.l HA0 19A0 1iM0 11c0 1oo0 Wo0 1rc0 QM0 1EM0 UM0 1u00 10o0 1io0 1wo0 Rc0 1a00 1fA0 1cM0 1cM0 1io0 17c0 1fA0 1a00 1io0 1a00 1io0 17c0 1fA0 1a00 1io0 17c0 1cM0 1cM0 1a00 1io0 1cM0 1cM0 1a00 1fA0 1io0 17c0 1cM0 1cM0 1a00 1fA0 1io0 1qM0 Df0 Ik0 5M30 WM0 1fA0 1cM0 Vx0 hB0 1aq0 16M0 1ekn0 1cL0 1fC0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|11e6\",\"Europe/Riga|RMT LST EET MSK CEST CET MSD EEST|-1A.y -2A.y -20 -30 -20 -10 -40 -30|010102345454536363636363636363727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272727272|-25TzA.y 11A0 1iM0 ko0 gWm0 yDXA.y 2bX0 3fE0 WM0 1fA0 1cM0 1cM0 4m0 1sLy0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cN0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cN0 1o00 11A0 1o00 11A0 1qM0 3oo0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|64e4\",\"Europe/Rome|CET CEST|-10 -20|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2arB0 Lz0 1cN0 1db0 1410 1on0 Wp0 1qL0 17d0 1cL0 M3B0 5M20 WM0 1fA0 1cM0 16M0 1iM0 16m0 1de0 1lc0 14m0 1lc0 WO0 1qM0 GTW0 On0 1C10 LA0 1C00 LA0 1EM0 LA0 1C00 LA0 1zc0 Oo0 1C00 Oo0 1C00 LA0 1zc0 Oo0 1C00 LA0 1C00 LA0 1zc0 Oo0 1C00 Oo0 1zc0 Oo0 1fC0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|39e5\",\"Europe/Samara|LMT +03 +04 +05|-3k.k -30 -40 -50|0123232323232323232121232323232323232323232323232323232323212|-22WM0 qH90 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 2pB0 1cM0 1fA0 2y10 14m0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 2sp0 WM0|12e5\",\"Europe/Saratov|LMT +03 +04 +05|-34.i -30 -40 -50|012323232323232321212121212121212121212121212121212121212121212|-22WM0 qH90 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 2pB0 1cM0 1cM0 1cM0 1fA0 1cM0 3Co0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0 5810|\",\"Europe/Simferopol|SMT EET MSK CEST CET MSD EEST MSK|-2g -20 -30 -20 -10 -40 -30 -40|012343432525252525252525252161616525252616161616161616161616161616161616172|-1Pc2g eUog rEn0 2qs0 WM0 1fA0 1cM0 3V0 1u0L0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1Q00 4eL0 1cL0 1cN0 1cL0 1cN0 dX0 WL0 1cN0 1cL0 1fB0 1o30 11B0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11z0 1nW0|33e4\",\"Europe/Sofia|EET CET CEST EEST|-20 -10 -20 -30|01212103030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030303030|-168L0 WM0 1fA0 1cM0 1cM0 1cN0 1mKH0 1dd0 1fb0 1ap0 1fb0 1a20 1fy0 1a30 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cK0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1fB0 1nX0 11E0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|12e5\",\"Europe/Stockholm|CET CEST|-10 -20|01010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2azC0 TB0 2yDe0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|15e5\",\"Europe/Tallinn|TMT CET CEST EET MSK MSD EEST|-1D -10 -20 -20 -30 -40 -30|012103421212454545454545454546363636363636363636363636363636363636363636363636363636363636363636363636363636363636363636363|-26oND teD 11A0 1Ta0 4rXl KSLD 2FX0 2Jg0 WM0 1fA0 1cM0 18J0 1sTX0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cN0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o10 11A0 1qM0 5QM0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|41e4\",\"Europe/Tirane|LMT CET CEST|-1j.k -10 -20|01212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2glBj.k 14pcj.k 5LC0 WM0 4M0 1fCK0 10n0 1op0 11z0 1pd0 11z0 1qN0 WL0 1qp0 Xb0 1qp0 Xb0 1qp0 11z0 1lB0 11z0 1qN0 11z0 1iN0 16n0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|42e4\",\"Europe/Ulyanovsk|LMT +03 +04 +05 +02|-3d.A -30 -40 -50 -20|01232323232323232321214121212121212121212121212121212121212121212|-22WM0 qH90 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 2pB0 1cM0 1fA0 2pB0 IM0 rX0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0 3rd0|13e5\",\"Europe/Uzhgorod|CET CEST MSK MSD EET EEST|-10 -20 -30 -40 -20 -30|010101023232323232323232320454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454|-1cqL0 6i00 WM0 1fA0 1cM0 1ml0 1Cp0 1r3W0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1Q00 1Nf0 2pw0 1cL0 1cN0 1cL0 1cN0 1cL0 1cQ0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|11e4\",\"Europe/Vienna|CET CEST|-10 -20|0101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2aFe0 11d0 1iO0 11A0 1o00 11A0 3KM0 14o0 LA00 6i00 WM0 1fA0 1cM0 1cM0 1cM0 400 2qM0 1ao0 1co0 1cM0 1io0 17c0 1gHa0 19X0 1cP0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|18e5\",\"Europe/Vilnius|WMT KMT CET EET MSK CEST MSD EEST|-1o -1z.A -10 -20 -30 -20 -40 -30|012324525254646464646464646473737373737373737352537373737373737373737373737373737373737373737373737373737373737373737373|-293do 6ILM.o 1Ooz.A zz0 Mfd0 29W0 3is0 WM0 1fA0 1cM0 LV0 1tgL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cN0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11B0 1o00 11A0 1qM0 8io0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|54e4\",\"Europe/Volgograd|LMT +03 +04 +05|-2V.E -30 -40 -50|0123232323232323212121212121212121212121212121212121212121212121|-21IqV.E psLV.E 23CL0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 2pB0 1cM0 1cM0 1cM0 1fA0 1cM0 3Co0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 8Hz0 9Jd0 5gn0|10e5\",\"Europe/Warsaw|WMT CET CEST EET EEST|-1o -10 -20 -20 -30|012121234312121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121|-2ctdo 1LXo 11d0 1iO0 11A0 1o00 11A0 1on0 11A0 6zy0 HWP0 5IM0 WM0 1fA0 1cM0 1dz0 1mL0 1en0 15B0 1aq0 1nA0 11A0 1io0 17c0 1fA0 1a00 iDX0 LA0 1cM0 1cM0 1C00 Oo0 1cM0 1cM0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1C00 LA0 uso0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cN0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|17e5\",\"Europe/Zaporozhye|+0220 EET MSK CEST CET MSD EEST|-2k -20 -30 -20 -10 -40 -30|01234342525252525252525252526161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161|-1Pc2k eUok rdb0 2RE0 WM0 1fA0 8m0 1v9a0 1db0 1cN0 1db0 1cN0 1db0 1dd0 1cO0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cK0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cQ0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|77e4\",\"HST|HST|a0|0||\",\"Indian/Chagos|LMT +05 +06|-4N.E -50 -60|012|-2xosN.E 3AGLN.E|30e2\",\"Indian/Cocos|+0630|-6u|0||596\",\"Indian/Kerguelen|-00 +05|0 -50|01|-MG00|130\",\"Indian/Mahe|LMT +04|-3F.M -40|01|-2xorF.M|79e3\",\"Indian/Maldives|MMT +05|-4S -50|01|-olgS|35e4\",\"Indian/Mauritius|LMT +04 +05|-3O -40 -50|012121|-2xorO 34unO 14L0 12kr0 11z0|15e4\",\"Indian/Reunion|LMT +04|-3F.Q -40|01|-2mDDF.Q|84e4\",\"Pacific/Kwajalein|+11 +10 +09 -12 +12|-b0 -a0 -90 c0 -c0|012034|-1kln0 akp0 6Up0 12ry0 Wan0|14e3\",\"MET|MET MEST|-10 -20|01010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-2aFe0 11d0 1iO0 11A0 1o00 11A0 Qrc0 6i00 WM0 1fA0 1cM0 1cM0 1cM0 16M0 1gMM0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|\",\"MST|MST|70|0||\",\"MST7MDT|MST MDT MWT MPT|70 60 60 60|010102301010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-261r0 1nX0 11B0 1nX0 SgN0 8x20 ix0 QwN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"Pacific/Chatham|+1215 +1245 +1345|-cf -cJ -dJ|012121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212121212|-WqAf 1adef IM0 1C00 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Oo0 1zc0 Rc0 1zc0 Oo0 1qM0 14o0 1lc0 14o0 1lc0 14o0 1lc0 17c0 1io0 17c0 1io0 17c0 1io0 17c0 1lc0 14o0 1lc0 14o0 1lc0 17c0 1io0 17c0 1io0 17c0 1lc0 14o0 1lc0 14o0 1lc0 17c0 1io0 17c0 1io0 17c0 1io0 17c0 1io0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1io0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00|600\",\"Pacific/Apia|LMT -1130 -11 -10 +14 +13|bq.U bu b0 a0 -e0 -d0|01232345454545454545454545|-2nDMx.4 1yW03.4 2rRbu 1ff0 1a00 CI0 AQ0 1cM0 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1a00 1fA0 1cM0 1fA0 1a00 1fA0 1a00 1fA0|37e3\",\"Pacific/Bougainville|+10 +09 +11|-a0 -90 -b0|0102|-16Wy0 7CN0 2MQp0|18e4\",\"Pacific/Chuuk|+10 +09|-a0 -90|01010|-2ewy0 axB0 RVX0 axd0|49e3\",\"Pacific/Efate|LMT +11 +12|-bd.g -b0 -c0|012121212121212121212121|-2l9nd.g 2uNXd.g Dc0 n610 1cL0 1cN0 1cL0 1fB0 19X0 1fB0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1fB0 Lz0 1Nd0 An0|66e3\",\"Pacific/Enderbury|-00 -12 -11 +13|0 c0 b0 -d0|0123|-1iIo0 1GsA0 B7X0|1\",\"Pacific/Fakaofo|-11 +13|b0 -d0|01|1Gfn0|483\",\"Pacific/Fiji|LMT +12 +13|-bT.I -c0 -d0|01212121212121212121212121212121212121212121212121212121212121|-2bUzT.I 3m8NT.I LA0 1EM0 IM0 nJc0 LA0 1o00 Rc0 1wo0 Ao0 1Nc0 Ao0 1Q00 xz0 1SN0 uM0 1SM0 uM0 1VA0 s00 1VA0 s00 1VA0 s00 20o0 pc0 2hc0 bc0 4q00 pc0 20o0 pc0 20o0 pc0 20o0 s00 1VA0 s00 20o0 pc0 20o0 pc0 20o0 pc0 20o0 pc0 20o0 s00 20o0 pc0 20o0 pc0 20o0 pc0 20o0 pc0 20o0 s00 1VA0 s00|88e4\",\"Pacific/Galapagos|LMT -05 -06|5W.o 50 60|01212|-1yVS1.A 2dTz1.A gNd0 rz0|25e3\",\"Pacific/Gambier|LMT -09|8X.M 90|01|-2jof0.c|125\",\"Pacific/Guadalcanal|LMT +11|-aD.M -b0|01|-2joyD.M|11e4\",\"Pacific/Guam|GST +09 GDT ChST|-a0 -90 -b0 -a0|01020202020202020203|-18jK0 6pB0 AhB0 3QL0 g2p0 3p91 WOX rX0 1zd0 Rb0 1wp0 Rb0 5xd0 rX0 5sN0 zb1 1C0X On0 ULb0|17e4\",\"Pacific/Honolulu|HST HDT HWT HPT HST|au 9u 9u 9u a0|0102304|-1thLu 8x0 lef0 8wWu iAu 46p0|37e4\",\"Pacific/Kiritimati|-1040 -10 +14|aE a0 -e0|012|nIaE B7Xk|51e2\",\"Pacific/Kosrae|+11 +09 +10 +12|-b0 -90 -a0 -c0|01021030|-2ewz0 axC0 HBy0 akp0 axd0 WOK0 1bdz0|66e2\",\"Pacific/Majuro|+11 +09 +10 +12|-b0 -90 -a0 -c0|0102103|-2ewz0 axC0 HBy0 akp0 6RB0 12um0|28e3\",\"Pacific/Marquesas|LMT -0930|9i 9u|01|-2joeG|86e2\",\"Pacific/Pago_Pago|LMT SST|bm.M b0|01|-2nDMB.c|37e2\",\"Pacific/Nauru|LMT +1130 +09 +12|-b7.E -bu -90 -c0|01213|-1Xdn7.E QCnB.E 7mqu 1lnbu|10e3\",\"Pacific/Niue|LMT -1120 -11|bj.E bk b0|012|-FScE.k suo0.k|12e2\",\"Pacific/Norfolk|+1112 +1130 +1230 +11 +12|-bc -bu -cu -b0 -c0|012134343434343434343434343434343434343434|-Kgbc W01G Oo0 1COo0 9Jcu 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0|25e4\",\"Pacific/Noumea|LMT +11 +12|-b5.M -b0 -c0|01212121|-2l9n5.M 2EqM5.M xX0 1PB0 yn0 HeP0 Ao0|98e3\",\"Pacific/Pitcairn|-0830 -08|8u 80|01|18Vku|56\",\"Pacific/Pohnpei|+11 +09 +10|-b0 -90 -a0|010210|-2ewz0 axC0 HBy0 akp0 axd0|34e3\",\"Pacific/Rarotonga|LMT -1030 -0930 -10|aD.4 au 9u a0|0123232323232323232323232323|-FSdk.U 13tbO.U IL0 1zcu Onu 1zcu Onu 1zcu Rbu 1zcu Onu 1zcu Onu 1zcu Onu 1zcu Onu 1zcu Onu 1zcu Rbu 1zcu Onu 1zcu Onu 1zcu Onu|13e3\",\"Pacific/Tahiti|LMT -10|9W.g a0|01|-2joe1.I|18e4\",\"Pacific/Tongatapu|LMT +1220 +13 +14|-cj.c -ck -d0 -e0|01232323232|-XbMj.c BgLX.c 1yndk 15A0 1wo0 xz0 1Q10 xz0 zWN0 s00|75e3\",\"PST8PDT|PST PDT PWT PPT|80 70 70 70|010102301010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|-261q0 1nX0 11B0 1nX0 SgN0 8x10 iy0 QwN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1cN0 1cL0 1cN0 1cL0 s10 1Vz0 LB0 1BX0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 1cN0 1fz0 1a10 1fz0 1cN0 1cL0 1cN0 1cL0 1cN0 1cL0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 14p0 1lb0 14p0 1lb0 14p0 1nX0 11B0 1nX0 11B0 1nX0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Rd0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0 Op0 1zb0|\",\"WET|WET WEST|0 -10|010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010|hDB0 1a00 1fA0 1cM0 1cM0 1cM0 1fA0 1a00 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1cM0 1fA0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00 11A0 1qM0 WM0 1qM0 WM0 1qM0 WM0 1qM0 11A0 1o00 11A0 1o00|\"],\"links\":[\"Africa/Abidjan|Africa/Accra\",\"Africa/Abidjan|Africa/Bamako\",\"Africa/Abidjan|Africa/Banjul\",\"Africa/Abidjan|Africa/Conakry\",\"Africa/Abidjan|Africa/Dakar\",\"Africa/Abidjan|Africa/Freetown\",\"Africa/Abidjan|Africa/Lome\",\"Africa/Abidjan|Africa/Nouakchott\",\"Africa/Abidjan|Africa/Ouagadougou\",\"Africa/Abidjan|Africa/Timbuktu\",\"Africa/Abidjan|Atlantic/St_Helena\",\"Africa/Cairo|Egypt\",\"Africa/Johannesburg|Africa/Maseru\",\"Africa/Johannesburg|Africa/Mbabane\",\"Africa/Lagos|Africa/Bangui\",\"Africa/Lagos|Africa/Brazzaville\",\"Africa/Lagos|Africa/Douala\",\"Africa/Lagos|Africa/Kinshasa\",\"Africa/Lagos|Africa/Libreville\",\"Africa/Lagos|Africa/Luanda\",\"Africa/Lagos|Africa/Malabo\",\"Africa/Lagos|Africa/Niamey\",\"Africa/Lagos|Africa/Porto-Novo\",\"Africa/Maputo|Africa/Blantyre\",\"Africa/Maputo|Africa/Bujumbura\",\"Africa/Maputo|Africa/Gaborone\",\"Africa/Maputo|Africa/Harare\",\"Africa/Maputo|Africa/Kigali\",\"Africa/Maputo|Africa/Lubumbashi\",\"Africa/Maputo|Africa/Lusaka\",\"Africa/Nairobi|Africa/Addis_Ababa\",\"Africa/Nairobi|Africa/Asmara\",\"Africa/Nairobi|Africa/Asmera\",\"Africa/Nairobi|Africa/Dar_es_Salaam\",\"Africa/Nairobi|Africa/Djibouti\",\"Africa/Nairobi|Africa/Kampala\",\"Africa/Nairobi|Africa/Mogadishu\",\"Africa/Nairobi|Indian/Antananarivo\",\"Africa/Nairobi|Indian/Comoro\",\"Africa/Nairobi|Indian/Mayotte\",\"Africa/Tripoli|Libya\",\"America/Adak|America/Atka\",\"America/Adak|US/Aleutian\",\"America/Anchorage|US/Alaska\",\"America/Argentina/Buenos_Aires|America/Buenos_Aires\",\"America/Argentina/Catamarca|America/Argentina/ComodRivadavia\",\"America/Argentina/Catamarca|America/Catamarca\",\"America/Argentina/Cordoba|America/Cordoba\",\"America/Argentina/Cordoba|America/Rosario\",\"America/Argentina/Jujuy|America/Jujuy\",\"America/Argentina/Mendoza|America/Mendoza\",\"America/Chicago|US/Central\",\"America/Denver|America/Shiprock\",\"America/Denver|Navajo\",\"America/Denver|US/Mountain\",\"America/Detroit|US/Michigan\",\"America/Edmonton|Canada/Mountain\",\"America/Fort_Wayne|America/Indiana/Indianapolis\",\"America/Fort_Wayne|America/Indianapolis\",\"America/Fort_Wayne|US/East-Indiana\",\"America/Godthab|America/Nuuk\",\"America/Halifax|Canada/Atlantic\",\"America/Havana|Cuba\",\"America/Indiana/Knox|America/Knox_IN\",\"America/Indiana/Knox|US/Indiana-Starke\",\"America/Jamaica|Jamaica\",\"America/Kentucky/Louisville|America/Louisville\",\"America/Los_Angeles|US/Pacific\",\"America/Manaus|Brazil/West\",\"America/Mazatlan|Mexico/BajaSur\",\"America/Mexico_City|Mexico/General\",\"America/New_York|US/Eastern\",\"America/Noronha|Brazil/DeNoronha\",\"America/Panama|America/Atikokan\",\"America/Panama|America/Cayman\",\"America/Panama|America/Coral_Harbour\",\"America/Phoenix|America/Creston\",\"America/Phoenix|US/Arizona\",\"America/Puerto_Rico|America/Anguilla\",\"America/Puerto_Rico|America/Antigua\",\"America/Puerto_Rico|America/Aruba\",\"America/Puerto_Rico|America/Blanc-Sablon\",\"America/Puerto_Rico|America/Curacao\",\"America/Puerto_Rico|America/Dominica\",\"America/Puerto_Rico|America/Grenada\",\"America/Puerto_Rico|America/Guadeloupe\",\"America/Puerto_Rico|America/Kralendijk\",\"America/Puerto_Rico|America/Lower_Princes\",\"America/Puerto_Rico|America/Marigot\",\"America/Puerto_Rico|America/Montserrat\",\"America/Puerto_Rico|America/Port_of_Spain\",\"America/Puerto_Rico|America/St_Barthelemy\",\"America/Puerto_Rico|America/St_Kitts\",\"America/Puerto_Rico|America/St_Lucia\",\"America/Puerto_Rico|America/St_Thomas\",\"America/Puerto_Rico|America/St_Vincent\",\"America/Puerto_Rico|America/Tortola\",\"America/Puerto_Rico|America/Virgin\",\"America/Regina|Canada/Saskatchewan\",\"America/Rio_Branco|America/Porto_Acre\",\"America/Rio_Branco|Brazil/Acre\",\"America/Santiago|Chile/Continental\",\"America/Sao_Paulo|Brazil/East\",\"America/St_Johns|Canada/Newfoundland\",\"America/Tijuana|America/Ensenada\",\"America/Tijuana|America/Santa_Isabel\",\"America/Tijuana|Mexico/BajaNorte\",\"America/Toronto|America/Montreal\",\"America/Toronto|America/Nassau\",\"America/Toronto|Canada/Eastern\",\"America/Vancouver|Canada/Pacific\",\"America/Whitehorse|Canada/Yukon\",\"America/Winnipeg|Canada/Central\",\"Asia/Ashgabat|Asia/Ashkhabad\",\"Asia/Bangkok|Asia/Phnom_Penh\",\"Asia/Bangkok|Asia/Vientiane\",\"Asia/Dhaka|Asia/Dacca\",\"Asia/Dubai|Asia/Muscat\",\"Asia/Ho_Chi_Minh|Asia/Saigon\",\"Asia/Hong_Kong|Hongkong\",\"Asia/Jerusalem|Asia/Tel_Aviv\",\"Asia/Jerusalem|Israel\",\"Asia/Kathmandu|Asia/Katmandu\",\"Asia/Kolkata|Asia/Calcutta\",\"Asia/Kuala_Lumpur|Asia/Singapore\",\"Asia/Kuala_Lumpur|Singapore\",\"Asia/Macau|Asia/Macao\",\"Asia/Makassar|Asia/Ujung_Pandang\",\"Asia/Nicosia|Europe/Nicosia\",\"Asia/Qatar|Asia/Bahrain\",\"Asia/Rangoon|Asia/Yangon\",\"Asia/Riyadh|Antarctica/Syowa\",\"Asia/Riyadh|Asia/Aden\",\"Asia/Riyadh|Asia/Kuwait\",\"Asia/Seoul|ROK\",\"Asia/Shanghai|Asia/Chongqing\",\"Asia/Shanghai|Asia/Chungking\",\"Asia/Shanghai|Asia/Harbin\",\"Asia/Shanghai|PRC\",\"Asia/Taipei|ROC\",\"Asia/Tehran|Iran\",\"Asia/Thimphu|Asia/Thimbu\",\"Asia/Tokyo|Japan\",\"Asia/Ulaanbaatar|Asia/Ulan_Bator\",\"Asia/Urumqi|Asia/Kashgar\",\"Atlantic/Faroe|Atlantic/Faeroe\",\"Atlantic/Reykjavik|Iceland\",\"Atlantic/South_Georgia|Etc/GMT+2\",\"Australia/Adelaide|Australia/South\",\"Australia/Brisbane|Australia/Queensland\",\"Australia/Broken_Hill|Australia/Yancowinna\",\"Australia/Darwin|Australia/North\",\"Australia/Hobart|Australia/Currie\",\"Australia/Hobart|Australia/Tasmania\",\"Australia/Lord_Howe|Australia/LHI\",\"Australia/Melbourne|Australia/Victoria\",\"Australia/Perth|Australia/West\",\"Australia/Sydney|Australia/ACT\",\"Australia/Sydney|Australia/Canberra\",\"Australia/Sydney|Australia/NSW\",\"Etc/GMT-0|Etc/GMT\",\"Etc/GMT-0|Etc/GMT+0\",\"Etc/GMT-0|Etc/GMT0\",\"Etc/GMT-0|Etc/Greenwich\",\"Etc/GMT-0|GMT\",\"Etc/GMT-0|GMT+0\",\"Etc/GMT-0|GMT-0\",\"Etc/GMT-0|GMT0\",\"Etc/GMT-0|Greenwich\",\"Etc/UTC|Etc/UCT\",\"Etc/UTC|Etc/Universal\",\"Etc/UTC|Etc/Zulu\",\"Etc/UTC|UCT\",\"Etc/UTC|UTC\",\"Etc/UTC|Universal\",\"Etc/UTC|Zulu\",\"Europe/Belgrade|Europe/Ljubljana\",\"Europe/Belgrade|Europe/Podgorica\",\"Europe/Belgrade|Europe/Sarajevo\",\"Europe/Belgrade|Europe/Skopje\",\"Europe/Belgrade|Europe/Zagreb\",\"Europe/Chisinau|Europe/Tiraspol\",\"Europe/Dublin|Eire\",\"Europe/Helsinki|Europe/Mariehamn\",\"Europe/Istanbul|Asia/Istanbul\",\"Europe/Istanbul|Turkey\",\"Europe/Lisbon|Portugal\",\"Europe/London|Europe/Belfast\",\"Europe/London|Europe/Guernsey\",\"Europe/London|Europe/Isle_of_Man\",\"Europe/London|Europe/Jersey\",\"Europe/London|GB\",\"Europe/London|GB-Eire\",\"Europe/Moscow|W-SU\",\"Europe/Oslo|Arctic/Longyearbyen\",\"Europe/Oslo|Atlantic/Jan_Mayen\",\"Europe/Prague|Europe/Bratislava\",\"Europe/Rome|Europe/San_Marino\",\"Europe/Rome|Europe/Vatican\",\"Europe/Warsaw|Poland\",\"Europe/Zurich|Europe/Busingen\",\"Europe/Zurich|Europe/Vaduz\",\"Indian/Christmas|Etc/GMT-7\",\"Pacific/Auckland|Antarctica/McMurdo\",\"Pacific/Auckland|Antarctica/South_Pole\",\"Pacific/Auckland|NZ\",\"Pacific/Chatham|NZ-CHAT\",\"Pacific/Chuuk|Pacific/Truk\",\"Pacific/Chuuk|Pacific/Yap\",\"Pacific/Easter|Chile/EasterIsland\",\"Pacific/Enderbury|Pacific/Kanton\",\"Pacific/Guam|Pacific/Saipan\",\"Pacific/Honolulu|Pacific/Johnston\",\"Pacific/Honolulu|US/Hawaii\",\"Pacific/Kwajalein|Kwajalein\",\"Pacific/Pago_Pago|Pacific/Midway\",\"Pacific/Pago_Pago|Pacific/Samoa\",\"Pacific/Pago_Pago|US/Samoa\",\"Pacific/Palau|Etc/GMT-9\",\"Pacific/Pohnpei|Pacific/Ponape\",\"Pacific/Port_Moresby|Antarctica/DumontDUrville\",\"Pacific/Port_Moresby|Etc/GMT-10\",\"Pacific/Tarawa|Etc/GMT-12\",\"Pacific/Tarawa|Pacific/Funafuti\",\"Pacific/Tarawa|Pacific/Wake\",\"Pacific/Tarawa|Pacific/Wallis\"],\"countries\":[\"AD|Europe/Andorra\",\"AE|Asia/Dubai\",\"AF|Asia/Kabul\",\"AG|America/Port_of_Spain America/Antigua\",\"AI|America/Port_of_Spain America/Anguilla\",\"AL|Europe/Tirane\",\"AM|Asia/Yerevan\",\"AO|Africa/Lagos Africa/Luanda\",\"AQ|Antarctica/Casey Antarctica/Davis Antarctica/DumontDUrville Antarctica/Mawson Antarctica/Palmer Antarctica/Rothera Antarctica/Syowa Antarctica/Troll Antarctica/Vostok Pacific/Auckland Antarctica/McMurdo\",\"AR|America/Argentina/Buenos_Aires America/Argentina/Cordoba America/Argentina/Salta America/Argentina/Jujuy America/Argentina/Tucuman America/Argentina/Catamarca America/Argentina/La_Rioja America/Argentina/San_Juan America/Argentina/Mendoza America/Argentina/San_Luis America/Argentina/Rio_Gallegos America/Argentina/Ushuaia\",\"AS|Pacific/Pago_Pago\",\"AT|Europe/Vienna\",\"AU|Australia/Lord_Howe Antarctica/Macquarie Australia/Hobart Australia/Melbourne Australia/Sydney Australia/Broken_Hill Australia/Brisbane Australia/Lindeman Australia/Adelaide Australia/Darwin Australia/Perth Australia/Eucla\",\"AW|America/Curacao America/Aruba\",\"AX|Europe/Helsinki Europe/Mariehamn\",\"AZ|Asia/Baku\",\"BA|Europe/Belgrade Europe/Sarajevo\",\"BB|America/Barbados\",\"BD|Asia/Dhaka\",\"BE|Europe/Brussels\",\"BF|Africa/Abidjan Africa/Ouagadougou\",\"BG|Europe/Sofia\",\"BH|Asia/Qatar Asia/Bahrain\",\"BI|Africa/Maputo Africa/Bujumbura\",\"BJ|Africa/Lagos Africa/Porto-Novo\",\"BL|America/Port_of_Spain America/St_Barthelemy\",\"BM|Atlantic/Bermuda\",\"BN|Asia/Brunei\",\"BO|America/La_Paz\",\"BQ|America/Curacao America/Kralendijk\",\"BR|America/Noronha America/Belem America/Fortaleza America/Recife America/Araguaina America/Maceio America/Bahia America/Sao_Paulo America/Campo_Grande America/Cuiaba America/Santarem America/Porto_Velho America/Boa_Vista America/Manaus America/Eirunepe America/Rio_Branco\",\"BS|America/Nassau\",\"BT|Asia/Thimphu\",\"BW|Africa/Maputo Africa/Gaborone\",\"BY|Europe/Minsk\",\"BZ|America/Belize\",\"CA|America/St_Johns America/Halifax America/Glace_Bay America/Moncton America/Goose_Bay America/Blanc-Sablon America/Toronto America/Nipigon America/Thunder_Bay America/Iqaluit America/Pangnirtung America/Atikokan America/Winnipeg America/Rainy_River America/Resolute America/Rankin_Inlet America/Regina America/Swift_Current America/Edmonton America/Cambridge_Bay America/Yellowknife America/Inuvik America/Creston America/Dawson_Creek America/Fort_Nelson America/Whitehorse America/Dawson America/Vancouver\",\"CC|Indian/Cocos\",\"CD|Africa/Maputo Africa/Lagos Africa/Kinshasa Africa/Lubumbashi\",\"CF|Africa/Lagos Africa/Bangui\",\"CG|Africa/Lagos Africa/Brazzaville\",\"CH|Europe/Zurich\",\"CI|Africa/Abidjan\",\"CK|Pacific/Rarotonga\",\"CL|America/Santiago America/Punta_Arenas Pacific/Easter\",\"CM|Africa/Lagos Africa/Douala\",\"CN|Asia/Shanghai Asia/Urumqi\",\"CO|America/Bogota\",\"CR|America/Costa_Rica\",\"CU|America/Havana\",\"CV|Atlantic/Cape_Verde\",\"CW|America/Curacao\",\"CX|Indian/Christmas\",\"CY|Asia/Nicosia Asia/Famagusta\",\"CZ|Europe/Prague\",\"DE|Europe/Zurich Europe/Berlin Europe/Busingen\",\"DJ|Africa/Nairobi Africa/Djibouti\",\"DK|Europe/Copenhagen\",\"DM|America/Port_of_Spain America/Dominica\",\"DO|America/Santo_Domingo\",\"DZ|Africa/Algiers\",\"EC|America/Guayaquil Pacific/Galapagos\",\"EE|Europe/Tallinn\",\"EG|Africa/Cairo\",\"EH|Africa/El_Aaiun\",\"ER|Africa/Nairobi Africa/Asmara\",\"ES|Europe/Madrid Africa/Ceuta Atlantic/Canary\",\"ET|Africa/Nairobi Africa/Addis_Ababa\",\"FI|Europe/Helsinki\",\"FJ|Pacific/Fiji\",\"FK|Atlantic/Stanley\",\"FM|Pacific/Chuuk Pacific/Pohnpei Pacific/Kosrae\",\"FO|Atlantic/Faroe\",\"FR|Europe/Paris\",\"GA|Africa/Lagos Africa/Libreville\",\"GB|Europe/London\",\"GD|America/Port_of_Spain America/Grenada\",\"GE|Asia/Tbilisi\",\"GF|America/Cayenne\",\"GG|Europe/London Europe/Guernsey\",\"GH|Africa/Accra\",\"GI|Europe/Gibraltar\",\"GL|America/Nuuk America/Danmarkshavn America/Scoresbysund America/Thule\",\"GM|Africa/Abidjan Africa/Banjul\",\"GN|Africa/Abidjan Africa/Conakry\",\"GP|America/Port_of_Spain America/Guadeloupe\",\"GQ|Africa/Lagos Africa/Malabo\",\"GR|Europe/Athens\",\"GS|Atlantic/South_Georgia\",\"GT|America/Guatemala\",\"GU|Pacific/Guam\",\"GW|Africa/Bissau\",\"GY|America/Guyana\",\"HK|Asia/Hong_Kong\",\"HN|America/Tegucigalpa\",\"HR|Europe/Belgrade Europe/Zagreb\",\"HT|America/Port-au-Prince\",\"HU|Europe/Budapest\",\"ID|Asia/Jakarta Asia/Pontianak Asia/Makassar Asia/Jayapura\",\"IE|Europe/Dublin\",\"IL|Asia/Jerusalem\",\"IM|Europe/London Europe/Isle_of_Man\",\"IN|Asia/Kolkata\",\"IO|Indian/Chagos\",\"IQ|Asia/Baghdad\",\"IR|Asia/Tehran\",\"IS|Atlantic/Reykjavik\",\"IT|Europe/Rome\",\"JE|Europe/London Europe/Jersey\",\"JM|America/Jamaica\",\"JO|Asia/Amman\",\"JP|Asia/Tokyo\",\"KE|Africa/Nairobi\",\"KG|Asia/Bishkek\",\"KH|Asia/Bangkok Asia/Phnom_Penh\",\"KI|Pacific/Tarawa Pacific/Enderbury Pacific/Kiritimati\",\"KM|Africa/Nairobi Indian/Comoro\",\"KN|America/Port_of_Spain America/St_Kitts\",\"KP|Asia/Pyongyang\",\"KR|Asia/Seoul\",\"KW|Asia/Riyadh Asia/Kuwait\",\"KY|America/Panama America/Cayman\",\"KZ|Asia/Almaty Asia/Qyzylorda Asia/Qostanay Asia/Aqtobe Asia/Aqtau Asia/Atyrau Asia/Oral\",\"LA|Asia/Bangkok Asia/Vientiane\",\"LB|Asia/Beirut\",\"LC|America/Port_of_Spain America/St_Lucia\",\"LI|Europe/Zurich Europe/Vaduz\",\"LK|Asia/Colombo\",\"LR|Africa/Monrovia\",\"LS|Africa/Johannesburg Africa/Maseru\",\"LT|Europe/Vilnius\",\"LU|Europe/Luxembourg\",\"LV|Europe/Riga\",\"LY|Africa/Tripoli\",\"MA|Africa/Casablanca\",\"MC|Europe/Monaco\",\"MD|Europe/Chisinau\",\"ME|Europe/Belgrade Europe/Podgorica\",\"MF|America/Port_of_Spain America/Marigot\",\"MG|Africa/Nairobi Indian/Antananarivo\",\"MH|Pacific/Majuro Pacific/Kwajalein\",\"MK|Europe/Belgrade Europe/Skopje\",\"ML|Africa/Abidjan Africa/Bamako\",\"MM|Asia/Yangon\",\"MN|Asia/Ulaanbaatar Asia/Hovd Asia/Choibalsan\",\"MO|Asia/Macau\",\"MP|Pacific/Guam Pacific/Saipan\",\"MQ|America/Martinique\",\"MR|Africa/Abidjan Africa/Nouakchott\",\"MS|America/Port_of_Spain America/Montserrat\",\"MT|Europe/Malta\",\"MU|Indian/Mauritius\",\"MV|Indian/Maldives\",\"MW|Africa/Maputo Africa/Blantyre\",\"MX|America/Mexico_City America/Cancun America/Merida America/Monterrey America/Matamoros America/Mazatlan America/Chihuahua America/Ojinaga America/Hermosillo America/Tijuana America/Bahia_Banderas\",\"MY|Asia/Kuala_Lumpur Asia/Kuching\",\"MZ|Africa/Maputo\",\"NA|Africa/Windhoek\",\"NC|Pacific/Noumea\",\"NE|Africa/Lagos Africa/Niamey\",\"NF|Pacific/Norfolk\",\"NG|Africa/Lagos\",\"NI|America/Managua\",\"NL|Europe/Amsterdam\",\"NO|Europe/Oslo\",\"NP|Asia/Kathmandu\",\"NR|Pacific/Nauru\",\"NU|Pacific/Niue\",\"NZ|Pacific/Auckland Pacific/Chatham\",\"OM|Asia/Dubai Asia/Muscat\",\"PA|America/Panama\",\"PE|America/Lima\",\"PF|Pacific/Tahiti Pacific/Marquesas Pacific/Gambier\",\"PG|Pacific/Port_Moresby Pacific/Bougainville\",\"PH|Asia/Manila\",\"PK|Asia/Karachi\",\"PL|Europe/Warsaw\",\"PM|America/Miquelon\",\"PN|Pacific/Pitcairn\",\"PR|America/Puerto_Rico\",\"PS|Asia/Gaza Asia/Hebron\",\"PT|Europe/Lisbon Atlantic/Madeira Atlantic/Azores\",\"PW|Pacific/Palau\",\"PY|America/Asuncion\",\"QA|Asia/Qatar\",\"RE|Indian/Reunion\",\"RO|Europe/Bucharest\",\"RS|Europe/Belgrade\",\"RU|Europe/Kaliningrad Europe/Moscow Europe/Simferopol Europe/Kirov Europe/Volgograd Europe/Astrakhan Europe/Saratov Europe/Ulyanovsk Europe/Samara Asia/Yekaterinburg Asia/Omsk Asia/Novosibirsk Asia/Barnaul Asia/Tomsk Asia/Novokuznetsk Asia/Krasnoyarsk Asia/Irkutsk Asia/Chita Asia/Yakutsk Asia/Khandyga Asia/Vladivostok Asia/Ust-Nera Asia/Magadan Asia/Sakhalin Asia/Srednekolymsk Asia/Kamchatka Asia/Anadyr\",\"RW|Africa/Maputo Africa/Kigali\",\"SA|Asia/Riyadh\",\"SB|Pacific/Guadalcanal\",\"SC|Indian/Mahe\",\"SD|Africa/Khartoum\",\"SE|Europe/Stockholm\",\"SG|Asia/Singapore\",\"SH|Africa/Abidjan Atlantic/St_Helena\",\"SI|Europe/Belgrade Europe/Ljubljana\",\"SJ|Europe/Oslo Arctic/Longyearbyen\",\"SK|Europe/Prague Europe/Bratislava\",\"SL|Africa/Abidjan Africa/Freetown\",\"SM|Europe/Rome Europe/San_Marino\",\"SN|Africa/Abidjan Africa/Dakar\",\"SO|Africa/Nairobi Africa/Mogadishu\",\"SR|America/Paramaribo\",\"SS|Africa/Juba\",\"ST|Africa/Sao_Tome\",\"SV|America/El_Salvador\",\"SX|America/Curacao America/Lower_Princes\",\"SY|Asia/Damascus\",\"SZ|Africa/Johannesburg Africa/Mbabane\",\"TC|America/Grand_Turk\",\"TD|Africa/Ndjamena\",\"TF|Indian/Reunion Indian/Kerguelen\",\"TG|Africa/Abidjan Africa/Lome\",\"TH|Asia/Bangkok\",\"TJ|Asia/Dushanbe\",\"TK|Pacific/Fakaofo\",\"TL|Asia/Dili\",\"TM|Asia/Ashgabat\",\"TN|Africa/Tunis\",\"TO|Pacific/Tongatapu\",\"TR|Europe/Istanbul\",\"TT|America/Port_of_Spain\",\"TV|Pacific/Funafuti\",\"TW|Asia/Taipei\",\"TZ|Africa/Nairobi Africa/Dar_es_Salaam\",\"UA|Europe/Simferopol Europe/Kiev Europe/Uzhgorod Europe/Zaporozhye\",\"UG|Africa/Nairobi Africa/Kampala\",\"UM|Pacific/Pago_Pago Pacific/Wake Pacific/Honolulu Pacific/Midway\",\"US|America/New_York America/Detroit America/Kentucky/Louisville America/Kentucky/Monticello America/Indiana/Indianapolis America/Indiana/Vincennes America/Indiana/Winamac America/Indiana/Marengo America/Indiana/Petersburg America/Indiana/Vevay America/Chicago America/Indiana/Tell_City America/Indiana/Knox America/Menominee America/North_Dakota/Center America/North_Dakota/New_Salem America/North_Dakota/Beulah America/Denver America/Boise America/Phoenix America/Los_Angeles America/Anchorage America/Juneau America/Sitka America/Metlakatla America/Yakutat America/Nome America/Adak Pacific/Honolulu\",\"UY|America/Montevideo\",\"UZ|Asia/Samarkand Asia/Tashkent\",\"VA|Europe/Rome Europe/Vatican\",\"VC|America/Port_of_Spain America/St_Vincent\",\"VE|America/Caracas\",\"VG|America/Port_of_Spain America/Tortola\",\"VI|America/Port_of_Spain America/St_Thomas\",\"VN|Asia/Bangkok Asia/Ho_Chi_Minh\",\"VU|Pacific/Efate\",\"WF|Pacific/Wallis\",\"WS|Pacific/Apia\",\"YE|Asia/Riyadh Asia/Aden\",\"YT|Africa/Nairobi Indian/Mayotte\",\"ZA|Africa/Johannesburg\",\"ZM|Africa/Maputo Africa/Lusaka\",\"ZW|Africa/Maputo Africa/Harare\"]}");
 
 /***/ }),
-/* 423 */
-/***/ (function(module) {
-
-module.exports = JSON.parse("{\"Home\":{\"home\":\"Home\",\"contact\":\"Contact us\",\"about\":\"About us\"},\"Menubar\":{\"nav-menu\":{\"sign in\":\"SIGN IN\",\"translate\":\"Translate\",\"new-activity\":\"News\",\"bussiness\":\"About us\"},\"Packages\":[{\"header\":\"Packages\",\"subheader\":[{\"text\":\"Prepaid Package\",\"mymenu\":[{\"menu\":\"Recommended packages\",\"to\":\"packages-index\"}]},{\"text\":\"Postpaid Package\",\"mymenu\":[{\"menu\":\"Recommended packages\",\"to\":\"packages-index-postpaid\"}]},{\"text\":\"Sim Net Package\",\"mymenu\":[{\"menu\":\"Sim net packages\",\"to\":\"packages-index-simnet\"}]}]},{\"header\":\"Products\",\"subheader\":[{\"text\":\"Hardware\",\"mymenu\":[{\"menu\":\"Phone Number\",\"to\":\"new-number-sim\"},{\"menu\":\"Nice number\",\"to\":\"new-number-sim\"}]},{\"text\":\"TPlus Apps\",\"mymenu\":[{\"menu\":\"Ez-Load\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US\",\"target\":\"_blank\"},{\"menu\":\"MY TPLUS\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US\",\"target\":\"_blank\"}]}]},{\"header\":\"Services\",\"subheader\":[{\"text\":\"Services\",\"mymenu\":[{\"menu\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"menu\":\"Prepaid Phone number\",\"to\":\"new-number-sim\"},{\"menu\":\"Balance Transfer\",\"to\":\"refill-transfer\"}]},{\"text\":\"Add-On Services\",\"mymenu\":[{\"menu\":\"International Call\",\"to\":\"call-abroad\"},{\"menu\":\"Roaming Abroad\",\"to\":\"roaming\"},{\"menu\":\"Roaming in Laos\",\"to\":\"roaming-roaming-in-laos\"},{\"menu\":\"Play Games\",\"href\":\"https://www.codashop.com/lo-la/\",\"target\":\"_blank\"}]}]}]},\"MainMenu\":[{\"text\":\"Refill balance\",\"icon\":\"fas fa-phone-alt\",\"to\":\"refill-refill-by-card\"},{\"text\":\"SIM\",\"icon\":\"fas fa-sim-card\",\"to\":\"new-number-sim\"},{\"text\":\"Packages\",\"icon\":\"fas fa-gift\",\"to\":\"packages-index\"},{\"text\":\"Play Games\",\"icon\":\"fas fa-gamepad-alt\",\"href\":\"https://www.codashop.com/lo-la/\"},{\"text\":\"Promotion\",\"icon\":\"far fa-calendar-star\",\"to\":\"activity\"}],\"AboutMe\":{\"title\":\"About me\",\"mymenu\":[{\"icon\":\"fas fa-info-circle\",\"text\":\"Help\",\"to\":\"help\"}],\"logout\":\"Logout\"},\"Packages\":{\"category\":\"Package Categories\",\"Tab\":[{\"text\":\"Prepaid Packages\",\"to\":\"index\"},{\"text\":\"Postpaid Packages\",\"to\":\"index-postpaid\"},{\"text\":\"Sim Net Packages\",\"to\":\"index-simnet\"}],\"all-packages\":{\"tab\":[{\"text\":\"Prepaid Packages\",\"to\":\"packages-index\"},{\"text\":\"Postpaid Packages\",\"to\":\"packages-index-postpaid\"},{\"text\":\"Sim Net Packages\",\"to\":\"packages-index-simnet\"}],\"table\":{\"search\":\"Search...\",\"headers\":[{\"text\":\"No\",\"value\":\"No\",\"sortable\":false},{\"text\":\"Package Name\",\"value\":\"title\",\"sortable\":true},{\"text\":\"Date of Use\",\"value\":\"day\",\"sortable\":true},{\"text\":\"Price (LAK)\",\"value\":\"price\",\"sortable\":true},{\"text\":\"Register Package\",\"value\":\"register\",\"sortable\":false}]}}},\"Login\":{\"title\":\"Welcome to TPLUS\",\"phone\":\"Phone Number\",\"password\":\"Password\",\"button\":\"Login\",\"forgetPass\":\"Forgot Password\",\"registerhere\":\"Register here\",\"require\":\"Enter your registered phone number.\",\"note\":\"* Note: You will receive an OTP verification code via SMS.\",\"cancel\":\"Cancel\",\"submit\":\"Submit\",\"reset\":\"Reset your New Password\",\"otp\":\"OTP Code\"},\"Register\":{\"title\":\"Register\",\"name\":\"Name\",\"surname\":\"Surname\",\"password\":\"Password\",\"button\":\"Register\",\"back\":\"Back\"},\"Refill\":{\"tab\":[{\"text\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Transfer balance\",\"to\":\"refill-transfer\"}],\"content\":{\"title\":\"Fill Amount\",\"enterAmount\":\"Enter Number\",\"amount\":\"Enter amount\",\"codeNumber\":\"Enter your number code\",\"policy\":\"I accept the terms and conditions.\",\"button\":\"Submit\",\"history\":\"History of fill\",\"transferAmount\":\"Enter Amount\",\"phoneend\":\"Phone number end\",\"transfer\":\"Transfer\"}},\"Footer\":{\"slogan\":\"Teen People Like Us\",\"download\":\"Download apps\",\"tpus-queue\":\"TPLUS Queue \",\"policy\":\"Privacy Policy\",\"contact\":\"Contact us\",\"footerMenu\":[{\"title\":\"Services\",\"menu\":[{\"text\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Packages\",\"to\":\"packages-index\"},{\"text\":\"New Number\",\"to\":\"new-number-sim\"},{\"text\":\"International Service\",\"to\":\"call-abroad\"}]},{\"title\":\"About us\",\"menu\":[{\"text\":\"History\",\"to\":\"tplus-about-us\"},{\"text\":\"Product\",\"to\":\"new-number-sim\"}]}]},\"Validator\":{\"require\":\"Please enter information\",\"email\":\"Email must be valid\",\"password\":\"Password must contain at least lowercase letter, one number, a special character and one uppercase letter\",\"allowPolicy\":\"You must agree to continue\",\"maxLength\":\"Password must be at least 8 characters long.\"},\"Notific\":{\"422\":\"Data is invalid. please check again\",\"500\":\"An error occurred. Please try again\",\"success\":\"Completed\",\"warning\":\"Please check again\",\"error\":\"Not completed\",\"logged\":\"You have successfully logged in\",\"logout\":\"You have successfully logged out\",\"preorderSucc\":\"Booking completed\",\"preorderErr\":\"Booking not completed\",\"Otperror\":\"Your phone number is blocked!!\",\"already\":\"Sorry...Your phone number is already\",\"loggin\":{\"401\":\"Phone or Password is is not correct\",\"404\":\"User not found please register account\",\"422\":\"Your phone number is invalid. please check again\"},\"packageRegis\":{\"200\":\"You have successfully registered the package.\",\"400\":\"Sorry...Your balance is not enough. Please try again\",\"401\":\"Data package not found\",\"408\":\"Sorry...Something went wrong with package register\",\"422\":\"Your phone number is invalid. please check again\"},\"refill\":{\"200\":\"You have successfully refill balance\",\"422\":\"Data is invalid. please check again\"},\"transfer\":{\"200\":\"You have successfully transfer balance\"}},\"More\":{\"more\":\"Show all\"},\"Main\":{\"package\":{\"title\":\"Recommended Packages\"},\"simcard\":{\"title\":\"SIM Card \"},\"activity\":{\"title\":\"Activities for you\"},\"promotion\":\"Promotion exculsive\"},\"CallAbroad\":{\"title\":\"International Call\",\"National\":\"Select Conntry\",\"dataNation\":{\"country\":\"Country name\",\"countryCode\":\"Country Code\",\"Callprice\":\"Price per minute\",\"zone\":\"Zone number\"},\"howto\":\"How to call to National country easy\"},\"Subscribe\":{\"back\":\"Back\",\"content\":{\"name\":\"Package Name\",\"register\":\"Package Code\",\"capacity\":\"Data\",\"date\":\"Date\",\"price\":\"Package Price\",\"onlineRegister\":\"Register package online\",\"note\":\"*Note: You will receive a confirmation SMS once the package is completed.\",\"button\":\"Register\"}},\"Search\":{\"search\":\"Search...\"},\"News\":{\"title\":\"News for you\",\"Postdate\":\"Post date\"},\"SimCard\":{\"title\":\"Search new number\",\"enterNumber\":\"specify the desired numbers\",\"type\":\"Type Of number\",\"reset\":\"Reset\",\"simAll\":\"All SIM Cards\",\"simCard\":\"Phone Number\",\"buySIM\":{\"title\":\"Enter information to booking a SIM card.\",\"number\":\"Your Booking number\",\"name\":\"Your name\",\"submit\":\"Submit\",\"cancel\":\"Cancel\"},\"typeNumber\":[{\"text\":\"General SIM\",\"to\":\"new-number-sim\"},{\"text\":\"Nice SIM\",\"to\":\"new-number-sim-excusive\"}]},\"Apply\":{\"title\":\"Job application form\",\"form\":{\"name\":\"Name\",\"surname\":\"Last name\",\"phone\":\"Tel\",\"email\":\"Email\",\"position\":\"Position\",\"file\":\"Upload files (Resume/CV)\",\"cancel\":\"Cancel\",\"apply\":\"Apply\"}},\"Help\":{\"title\":\"TPLUS  Welcome to help you\",\"subtitle\":\"Contacts and Problems\",\"contact\":{\"callcenter\":\"Contact Center call 123 for 24 hours\",\"button\":\"Call now\",\"social\":\"Can you contact to TPLUS to Social Media\",\"chatTitle\":\"Inquire about TPLUS online\",\"onlineChat\":\"can ask questions with chat by TPlus team for 24 hours a day\",\"chatbutton\":\"Chat now\",\"faq\":\"Find questions by yourself (FAQ)\",\"locationTitle\":\"TPLUS Address (Head office)\",\"location\":\"Saysettha Rd, Nongbone, Saysettha, Vientiane, Laos\"},\"contactForm\":{\"title\":\"More Infomation contact\",\"name\":\"Name\",\"email\":\"Email\",\"topping\":\"Title\",\"description\":\"Description\",\"button\":\"Submit\"}},\"Activity\":{\"description\":\"Descriptions\",\"endDate\":\"End Date\"},\"About-Us\":{\"title\":\"About Us\",\"subtitle\":\"TPLUS Digital Sole Co, Ltd \",\"background\":{\"title\":\"TPLUS Profiles \",\"subtitle\":\"Background\",\"paragraph1\":\"TPLUS Digital Sole Co, Ltd formerly known as VimpelcomLao Co, Ltd. officially on July, 13, 2019 announced as TPLUS Digital Co, Ltd is one of the world’s largest integrated telecommunications services operators providing voice and data services through a range of traditional and broadband mobile and fixed technologies and TPLUS Digital Co, Ltd 100 % is owned by the Telecommunication Public Company \",\"paragraph2\":\"TPLUS has been developed and remains an important part of VimpelCom’s board Management expansion strategy or a leading international provider of telecommunications completed its acquisition of Millicom Laos Co., Ltd (CELLULAR S.A) at Sweden and The Company started as a contract with the Government of Lao PDR on August 9, 1999. In period of 2002, the company was named Millicom Laos Co., Ltd. We have created a fundamentally constructed base to prepare the capital of financial, which has the integrity of which is to be provided for the purpose of privatization, Equipment for networking, including business plans related to trade and marketing meanwhile, there is a survey of social needs in the Laos PDR about the value of using the phone with the system GSM 900-1.800 MHZ. \",\"paragraph3\":\"In 2002, the Government of Lao PDR had an agreement approving the company to have a contract with Millicom Lao Co., Ltd and The Investment Agreement between the Government of Lao PDR and Millicom Laos Co., Ltd. of Sweden, dated 23 January 2002 at Vientiane Capital 20 years investment plan. 2011, Vimpelcom (Beeline) has businesses in Laos, replacing Millicom Laos Co., Ltd, which includes many services such as: Mobile communication, internet fiber, wireless internet, Postpaid and act… \",\"paragraph4\":\"Beeline, a Russian mark was established in 1992 and headquartered base in Russia. VimpelcomLao Co, Ltd is one of the world's leading providers of mobile phone communications, basic phone, constant telecommunication and communications technology in Russia., Italy, Ukraine, Kazakhstan, Uzbekistan, Tajikistan, Armenia, Georgia, Kyrgyzstan, Laos, Algeria, Bangladesh and Pakistan. The Global Compact Operation, which covers a total of 782 million people. VimpelcomLao offers network services under the name as: Beeline\",\"paragraph5\":\"March 31, 2012, VimpelcomLao has a total of 205 million registered mobile phone in worldwide. In addition, VimpelcomLao conducts stock trading on the New York Stock Exchange under the sign VIP...\",\"paragraph6\":\"On October 27, 2017, the Government of the Lao PDR acquired 100% of all shares holder in VimpelcomLao Co., Ltd. Later, all shares were transferred to the Lao Telecommunication Public Company on 16 January 2019 and changed the company name from VimpelComLao to be TPLUS Digital Co., Ltd then changed to be TPLUS Digital Sole Co., Ltd on 10 September 2020 nowadays.\"},\"sumerize\":{\"title\":\"Briefing information of TPLUS Digital Sole Co., Limited \",\"section1\":{\"title\":\"Company name \",\"name\":\"Name: TPLUS Digital Sole Co., Ltd \"},\"section2\":{\"title\":\"Location\",\"road\":\"Head office: 23 Singha Rd, Village: Nongbone, District: Saysettha \",\"tel\":\"Tel: +856(0)20 7780 0700 \",\"post-box\":\"P.O Box 4693, Vientiane Capital, LAOS PDR \"},\"section3\":{\"title\":\"Business Model \",\"p1\":\"A limited company, and Lao Telecommunication \",\"p2\":\"Public Company holding share of 100% \"},\"section4\":{\"title\":\"Actual staffs \",\"lao-employee\":\"Permanent: 172 Persons\",\"contract-employee\":\"Service Provider: 92 Persons \",\"all\":\"Total: 264 Persons \"}},\"goal\":{\"title\":\"Purpose of establishing Company \",\"point1\":\"1) To support the economic and social development of the state, the economy of the country will gradually improve by step. \",\"point2\":\"2) To support to meet the demands of the domestic market, the increasing number of telecom and has become increasingly competitive. \",\"point3\":\"3) To facilitate communication in all groups of people. \",\"point4\":\"4) To expansion the network of TPLUS Digital Sole Companies Limited \",\"point5\":\"5) To be created the job, provides a stable career for people and earn money for better life. \"},\"bussiness-structure\":{\"title\":\"Organizational structure\"},\"mission\":{\"title\":\"Tasks and responsibilities of each department \",\"paragraph\":\"TPLUS Digital Sole Company Limited is the big Company and accepted in Telecommunications therefore, the task of duty must clearly distinguish tasks and responsibilities to allocate the function of the task properly based on the capacity of the personnel, then work according to the knowledge that has been learned. It also makes the company work within system and without any problems, each department has its role, but it has been linked to all sections.\"}},\"Social-Sharing\":{\"quote\":\"TPlus Teen People Like Us\"},\"OTP\":{\"title\":\"The code will be sent via SMS via phone number.\",\"confirm\":\"Confirm\"},\"Roaming\":{\"typeOfsim\":[\"Postpaid SIM\",\"Prepaid SIM\"],\"header\":\"Roaming Abroad Service\",\"service\":\"check service of fee\",\"country\":\"Select Country\",\"type\":\"Select type of SIM\",\"title\":\"Package for TPlus customers\",\"select_network\":\"Select Network\",\"select_net_code\":\"Select Network Code\",\"call\":\"Call\",\"domestic_call\":\"Domestic Call\",\"call_back_laos\":\"Call Back Laos\",\"international_call\":\"International Call\",\"receive_call\":\"Receive Call\",\"more\":\"More\",\"sms\":\"SMS\",\"internet\":\"Internet\"},\"Roaming_inLaos\":{\"header\":\"Roaming in laos Service\",\"service\":\"check service of fee\",\"country\":\"Select Country\",\"type\":\"Select type of SIM\",\"title\":\"Package for TPlus customers\",\"select_network\":\"Select Network\",\"select_net_code\":\"Select Network Code\",\"call\":\"Call\",\"domestic_call\":\"Domestic Call\",\"call_back_laos\":\"Call Back Laos\",\"international_call\":\"International Call\",\"receive_call\":\"Receive Call\",\"more\":\"More\",\"sms\":\"SMS\",\"internet\":\"Internet\",\"call_back_home\":\"Call Back Home\"}}");
-
-/***/ }),
-/* 424 */
-/***/ (function(module) {
-
-module.exports = JSON.parse("{\"Home\":{\"home\":\"ໜ້າຫຼັກ\",\"contact\":\"ຕິດຕໍ່ພວກເຮົາ\",\"about\":\"ກ່ຽວກັບພວກເຮົາ\"},\"Menubar\":{\"nav-menu\":{\"sign in\":\"ເຂົ້າສູ່ລະບົບ\",\"translate\":\"ເລືອກພາສາ\",\"new-activity\":\"ຂ່າວສານ\",\"bussiness\":\"ກ່ຽວກັບອົງກອນ\"},\"Packages\":[{\"header\":\"ແພັກເກັດ\",\"subheader\":[{\"text\":\"ແພັກເກັດເບີຕື່ມເງິນ\",\"mymenu\":[{\"menu\":\"ແພັກເກັດເບີຕື່ມເງິນ\",\"to\":\"packages-index\"}]},{\"text\":\"ແພັກເກັດເບີລາຍເດືອນ\",\"mymenu\":[{\"menu\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"packages-index-postpaid\"}]},{\"text\":\"ແພັກເກັດຊິມເນັດ\",\"mymenu\":[{\"menu\":\"ແພັກເກັດຊິມເນັດ\",\"to\":\"packages-index-simnet\"}]}]},{\"header\":\"ຜະລິດຕະພັນ\",\"subheader\":[{\"text\":\"ອຸປະກອນ\",\"mymenu\":[{\"menu\":\"ເບີທຳມະດາ\",\"to\":\"new-number-sim\"},{\"menu\":\"ເບີງາມ\",\"to\":\"new-number-sim\"}]},{\"text\":\"TPlus Apps\",\"mymenu\":[{\"menu\":\"Ez-Load\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US\",\"target\":\"_blank\"},{\"menu\":\"MY TPLUS\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US\",\"target\":\"_blank\"}]}]},{\"header\":\"ບໍລິການ\",\"subheader\":[{\"text\":\"ບໍລິການ\",\"mymenu\":[{\"menu\":\"ຕື່ມມູນຄ່າໂທ\",\"to\":\"refill-refill-by-card\"},{\"menu\":\"ເປີດເບີໃໝ່\",\"to\":\"new-number-sim\"},{\"menu\":\"ໂອນເງິນ\",\"to\":\"refill-transfer\"}]},{\"text\":\"ບໍລິການເສີມ\",\"mymenu\":[{\"menu\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"to\":\"call-abroad\"},{\"menu\":\"ບໍລິການ Roaming ຕ່າງປະເທດ\",\"to\":\"roaming\"},{\"menu\":\"ບໍລິການ Roaming ໃນປະເທດລາວ\",\"to\":\"roaming-roaming-in-laos\"},{\"menu\":\"ຕື່ມເກມ\",\"href\":\"https://www.codashop.com/lo-la/\",\"target\":\"_blank\"}]}]}]},\"AboutMe\":{\"title\":\"ກ່ຽວກັບຂ້ອຍ\",\"mymenu\":[{\"icon\":\"fas fa-info-circle\",\"text\":\"ຊ່ວຍເຫຼືອ\",\"to\":\"help\"}],\"logout\":\"ອອກຈາກລະບົບ\"},\"MainMenu\":[{\"text\":\"ຕື່ມມູນຄ່າໂທ\",\"icon\":\"fas fa-phone-alt\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ເບີງາມ\",\"icon\":\"fas fa-sim-card\",\"to\":\"new-number-sim\"},{\"text\":\"ແພັກເກັດ\",\"icon\":\"fas fa-gift\",\"to\":\"packages-index\"},{\"text\":\"ຕື່ມເກມ\",\"icon\":\"fas fa-gamepad-alt\",\"href\":\"https://www.codashop.com/lo-la/\"},{\"text\":\"ໂປຣໂມຊັ້ນ\",\"icon\":\"far fa-calendar-star\",\"to\":\"activity\"}],\"Packages\":{\"category\":\"ໜວດໝູ່ແພັກເກັດ\",\"Tab\":[{\"text\":\"ແພັກເກັດຕື່ມເງິນ\",\"to\":\"index\"},{\"text\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"index-postpaid\"},{\"text\":\"ແພັກເກັດຊິມເນັດ\",\"to\":\"index-simnet\"}],\"all-packages\":{\"tab\":[{\"text\":\"ແພັກເກັດຕື່ມເງິນ\",\"to\":\"packages-index\"},{\"text\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"packages-index-postpaid\"},{\"text\":\"ແພັກເກັດຊິມເນັດ\",\"to\":\"packages-index-simnet\"}],\"table\":{\"search\":\"ຄົ້ນຫາ...\",\"headers\":[{\"text\":\"ລຳດັບ\",\"value\":\"No\",\"sortable\":false},{\"text\":\"ຊື່ແພັກເກັດ\",\"value\":\"title\",\"sortable\":true},{\"text\":\"ອາຍຸໃຊ້ງານ\",\"value\":\"day\",\"sortable\":true},{\"text\":\"ລາຄາ (LAK)\",\"value\":\"price\",\"sortable\":true},{\"text\":\"ນຳໃຊ້ແພັກເກັດ\",\"value\":\"register\",\"sortable\":false}]}}},\"Login\":{\"title\":\"TPLUS ຍິນດີຕ້ອນຮັບ\",\"phone\":\"ເບີໂທລະສັບ\",\"password\":\"ລະຫັດຜ່ານ\",\"button\":\"ເຂົ້າສູ່ລະບົບ\",\"forgetPass\":\"ຂ້ອຍລືມລະຫັດຜ່ານ\",\"registerhere\":\"ລົງທະບຽນທີ່ນີ້\",\"require\":\"ປ້ອນເບີໂທລະສັບຂອງທ່ານທີ່ໃຊ້ລົງທະບຽນ\",\"note\":\"*ໝາຍເຫດ: ທ່ານຈະໄດ້ຮັບລະຫັດ OTP ຢືນຢັນຜ່ານທາງ SMS \",\"cancel\":\"ຍົກເລີກ\",\"submit\":\"ສົ່ງ\",\"reset\":\"ຣີເຊັດລະຫັດຜ່ານໃໝ່\",\"otp\":\"ລະຫັດ OTP\"},\"Register\":{\"title\":\"ລົງທະບຽນ\",\"name\":\"ຊື່\",\"surname\":\"ນາມສະກຸນ\",\"password\":\"ລະຫັດຜ່ານ\",\"button\":\"ລົງທະບຽນ\",\"back\":\"ກັບຄືນ\"},\"Refill\":{\"tab\":[{\"text\":\"ຕື່ມມູນຄ່າໂທ\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ໂອນເງີນ\",\"to\":\"refill-transfer\"}],\"content\":{\"title\":\"ຈຳນວນທີ່ຕ້ອງການຕື່ມ\",\"enterAmount\":\"ລະບຸຈຳນວນ\",\"amount\":\"ປ້ອນຈຳນວນເງີນ\",\"policy\":\"ຂ້ອຍຍອມຮັບ ຂໍ້ຕົກລົງ ແລະ ເງືອນໄຂບໍລິການ\",\"button\":\"ຕື່ມມູນຄ່າໂທ\",\"history\":\"ປະຫວັດການເຕີມເງິນ\",\"codeNumber\":\"ລະຫັດບັດຕື່ມເງີນ\",\"transferAmount\":\"ຈຳນວນທີ່ຕ້ອງການໂອນ\",\"phoneend\":\"ໝາຍເລກໂທລະສັບປາຍທາງ\",\"transfer\":\"ໂອນເງີນ\"}},\"Footer\":{\"slogan\":\"TPLUS ທີ 1 ໃນໃຈໄວລຸ້ນ\",\"download\":\"ດາວໂຫຼດແອບ TPLUS\",\"tpus-queue\":\"ດາວໂຫຼດແອບທີພລັດຄິວ\",\"policy\":\"ນະໂຍບາຍຄວາມເປັນສ່ວນໂຕ\",\"contact\":\"ຕິດຕໍ່ພວກເຮົາ\",\"footerMenu\":[{\"title\":\"ບໍລິການ\",\"menu\":[{\"text\":\"ຕື່ມເງິນ\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ແພັກເກັດ\",\"to\":\"packages-index\"},{\"text\":\"ເປີດເບີໃໝ່\",\"to\":\"new-number-sim\"},{\"text\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"to\":\"call-abroad\"}]},{\"title\":\"ກ່ຽວກັບພວກເຮົາ\",\"menu\":[{\"text\":\"ຄວາມເປັນມາ\",\"to\":\"tplus-about-us\"},{\"text\":\"ຜະລິດຕະພັນ\",\"to\":\"new-number-sim\"}]}]},\"Validator\":{\"require\":\"ກະລຸນາປ້ອນຂໍ້ມູນ\",\"email\":\"ອີເມວຕ້ອງຖືກຕ້ອງ\",\"password\":\"ລະຫັດຜ່ານຕ້ອງມີຕົວພິມນ້ອຍຢ່າງໜ້ອຍໜຶ່ງຕົວເລກ, ຕົວອັກສອນພິເສດ ແລະ ຕົວອັກສອນຕົວພິມໃຫຍ່ໜຶ່ງຕົວ\",\"allowPolicy\":\"ທ່ານຕ້ອງຍອມຮັບຂໍ້ຕົກລົງຈື່ງສາມາດດຳເນີນການຕໍ່\",\"maxLength\":\"ຕ້ອງປ້ອນລະຫັດຜ່ານ 8 ຕົວອັກສອນຂື້ນໄປ\"},\"Notific\":{\"422\":\"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\",\"500\":\"ມີບາງຢ່າງຜິດພາດ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ\",\"success\":\"ສຳເລັດແລ້ວ\",\"warning\":\"ກະລຸນາກວດສອບຄືນໃໝ່\",\"error\":\"ບໍ່ສຳເລັດ\",\"logged\":\"ທ່ານເຂົ້າສູ່ລະບົບສຳເລັດ\",\"logout\":\"ທ່ານອອກຈາກລະບົບສຳເລັດ\",\"preorderSucc\":\"ສັ່ງຈອງສຳແລ້ວ\",\"preorderErr\":\"ສັ່ງຈອງບໍ່ສຳເລັດ\",\"Otperror\":\"ເບີຂອງທ່ານໄດ້ຖືກບລ໊ອກແລ້ວ !!\",\"already\":\"ຂໍອະໄພ...ເບີຂອງທ່ານໄດ້ຖືກລົງທະບຽນແລ້ວ\",\"loggin\":{\"401\":\"ເບີໂທ ຫຼື ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ\",\"404\":\"ບໍ່ພົບຜູ້ໃຊ້ນີ້ ກະລຸນາລົງທະບຽນເພື່ອເຂົ້າສູ່ລະບົບ\",\"422\":\"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"packageRegis\":{\"200\":\"ທ່ານລົງທະບຽນນຳໃຊ້ແພັກເກັດສຳເລັດແລ້ວ\",\"400\":\"ຂໍອະໄພ...ຍອດເງິນຂອງທ່ານບໍ່ພຽງພໍ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ\",\"401\":\"ບໍ່ມີຂໍ້ມູນແພັກເກັດ\",\"408\":\"ຂໍອະໄພ...ມີບາງຢ່າງຜິດພາດກັບການລົງທະບຽນແພັກເກດ\",\"422\":\"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"refill\":{\"200\":\"ທ່ານຕື່ມມູນຄ່າໂທສຳເລັດແລ້ວ\",\"422\":\"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"transfer\":{\"200\":\"ທ່ານໂອນເງິນສຳເລັດແລ້ວ\"}},\"More\":{\"more\":\"ສະແດງທັງໝົດ\"},\"Main\":{\"package\":{\"title\":\"ແພັດເກັດທີ່ໜ້າສົນໃຈ\"},\"simcard\":{\"title\":\"ຊິມກາດສຸດຄຸ້ມ\"},\"activity\":{\"title\":\"ກິດຈະກຳທີ່ໜ້າສົນໃຈ\"},\"promotion\":\"ໂປຣໂມຊັ້ນທີ່ໜ້າສົນໃຈ\"},\"CallAbroad\":{\"title\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"National\":\"ເລືອກປະເທດ\",\"dataNation\":{\"country\":\"ຊື່ປະເທດ\",\"countryCode\":\"ລະຫັດ\",\"Callprice\":\"ລາຄາ/ນາທີ\",\"zone\":\"ເຂດທີ\"},\"howto\":\"ວິທີໂທທາງໄກງ່າຍໆ ຈາກເບີ TPlus ດ້ວຍຕົນເອງ\"},\"Subscribe\":{\"back\":\"ກັບຄືນ\",\"content\":{\"name\":\"ຊື່ແພັກເກັດ\",\"register\":\"ລະຫັດແພັກເກັດ\",\"capacity\":\"ຄວາມຈຸ\",\"date\":\"ອາຍຸການໃຊ້ງານ\",\"price\":\"ລາຄາແພັກເກັດ\",\"onlineRegister\":\"ສະໝັກແພັກເກັດອອນລາຍ\",\"note\":\"*ໝາຍເຫດ: ທ່ານຈະໄດ້ຮັບ SMS ຢືນຢັນເມື່ອສະໝັກແພັກເກັດສຳເລັດ\",\"button\":\"ລົງທະບຽນ\"}},\"Search\":{\"search\":\"ຄົ້ນຫາ...\"},\"News\":{\"title\":\"ຂ່າວສານທີ່ໜ້າສົນໃຈ\",\"Postdate\":\"ໂພສດເມື່ອ\"},\"SimCard\":{\"title\":\"ຄົ້ນຫາເບີງາມ\",\"enterNumber\":\"ລະບຸຕົວເລກທີ່ຕ້ອງການ\",\"type\":\"ລັກສະນະເບີງາມ\",\"reset\":\"ຣີເຊັດ\",\"simAll\":\"ເບີງາມທັງໝົດ\",\"simCard\":\"ເບີໂທລະສັບ\",\"buySIM\":{\"title\":\"ປ້ອນຂໍ້ມູນຂອງທ່ານເພື່ອສັ່ງຈອງ SIM Card\",\"number\":\"ເບີທີ່ທ່ານສັ່ງຈອງ\",\"name\":\"ຊື່ຂອງທ່ານ\",\"submit\":\"ສັ່ງຈອງ\",\"cancel\":\"ຍົກເລີກ\"},\"typeNumber\":[{\"text\":\"ເບີທຳມະດາ\",\"to\":\"new-number-sim\"},{\"text\":\"ເບີງາມ\",\"to\":\"new-number-sim-excusive\"}]},\"Apply\":{\"title\":\"ແບບຟອມສະໝັກວຽກ\",\"form\":{\"name\":\"ຊື່\",\"surname\":\"ນາມສະກຸນ\",\"phone\":\"ເບີໂທລະສັບ\",\"email\":\"ອີເມວ\",\"position\":\"ຕຳແໜ່ງ\",\"file\":\"ອັບໂຫຼດໄຟ໌ (Resume/CV)\",\"cancel\":\"ຍົກເລີກ\",\"apply\":\"ສະໝັກ\"}},\"Help\":{\"title\":\"TPLUS  ຍິນດີຊ່ວຍທ່ານ\",\"subtitle\":\"ຊ່ອງທາງການຕິດຕໍ່ ແລະ ສອບຖາມບັນຫາ\",\"contact\":{\"callcenter\":\"ຕິດຕໍ່ໂທ *123# ແລ້ວໂທອອກ ສາມາດຕິດຕໍ່ສອບຖາມ Call Center ໄດ້ຕະຫຼອດ 24 ຊົ່ວໂມງ\",\"button\":\"ໂທເລີຍຕອນນີ້\",\"social\":\"ສາມາດຕິດຕໍ່ສອບຖາມ ການໃຫ້ບໍລິການຂອງ TPLUS ຜ່ານທາງ Social Media\",\"chatTitle\":\"ສອບຖາມບັນຫາກັບ TPLUS ແບບອອນລາຍ\",\"onlineChat\":\"ສາມາດສອບຖາມບັນຫາດ້ວຍການແຊັດ ກັບທີມງານຂອງພວກເຮົາ ທີ່ພ້ອມໃຫ້ ຄວາມຊ່ວຍເຫຼືອແກ່ລູກຄ້າ ຕະຫຼອດ 24 ຊົ່ວໂມງ\",\"chatbutton\":\"ແຊັດເລີຍຕອນນີ້\",\"faq\":\"ຊ່ອງທາງການຄົ້ນຫາຄຳຕອບດ້ວຍຕົນເອງ (FAQ)\",\"locationTitle\":\"ທີ່ຢູ່ TPLUS (ສຳນັກງານໃຫຍ່)\",\"location\":\"ຖະໜົນໄຊເສດຖາ ບ້ານໜອງບອນ ເມືອງໄຊເສດຖາ ນະຄອນຫຼວງວຽງຈັນເບີໂທ 2074443222\"},\"contactForm\":{\"title\":\"ສອບຖາມຂໍ້ມູນເພີ່ມເຕີມ\",\"name\":\"ຊື່\",\"email\":\"ອີເມວ\",\"topping\":\"ຫົວຂໍ້\",\"description\":\"ລາຍລະອຽດ\",\"button\":\"ສົ່ງ\"}},\"Activity\":{\"description\":\"ລາຍລະອຽດ\",\"endDate\":\"ໝົດເຂດວັນທີ\"},\"About-Us\":{\"title\":\"ກ່ຽວກັບພວກເຮົາ\",\"subtitle\":\"ບໍລິສັດ ທີພລັດ ດິຈິຕອນຈໍາກັດຜູ້ດຽວ\",\"background\":{\"title\":\"ສະພາບທົ່ວໄປຂອງບໍລິສັດ ທີພລັດດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\",\"subtitle\":\"ຄວາມເປັນມາຂອງບໍລິສັດ ທີພລັດ ດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\",\"paragraph1\":\"ບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດເດີມຊື່ວ່າ ບໍລິສັດວິມເປວຄອມລາວ ຈຳກັດໃນວັນທີ13 ກໍລະກົດ 2019 ໄດ້ປະກາດເປັນ ບໍລິສັດທີພລັດ ດີຈີຕອນຈໍາກັດ ຢ່າງເປັນທາງການແລະເປັນໜຶ່ງໃນບໍລິສັດຊັ້ນນຳໃນການໃຫ້ບໍລິການໂທລະຄົມ. ບໍລິສັດທີພລັດດີຈີຕອນແມ່ນບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ ມະຫາຊົນ ຖືຫຸ້ນ 100%\",\"paragraph2\":\"ທີພລັດດີຈີຕອນ ໄດ້ສືບທອດພື້ນຖານໂຄງລ່າງກຽ່ວກັບບັນດາວັດຖຸອົງປະກອບທາງດ້ານເທັກໂນໂລຊີ,ບັນດານັກວິຊາການ, ຄະນະບໍລິຫານງານທັງໝົດມາຈາກບໍລິສັດ ວິມເປວຄອມລາວຈຳກັດ ຫຼືອີກພື້ນຖານໜຶ່ງກໍ່ແມ່ນບໍລິສັດ MILLICOM INTERNATIONAL CELLULAR S.A. ຂອງປະເທດສະວີເດັນເຊິ່ງບໍລິສັດດັ່ງກ່າວໄດ້ເລີ່ມເຊັ່ນສັນຍາກັບລັດຖະບານແຫ່ງ ສປປ ລາວ ໃນວັນທີ 9 ສິງຫາ 1999. ຢູ່ໃນໄລຍະນີ້ຫາປີ 2002 ບໍໍລິສັດແມ່ນມີຊື່ວ່າ ມີລີຄອມລາວຈຳກັດ ແລະ ພວກເຮົາກໍ່ໄດ້ມີຄວາມອົດທົນພະຍາຍາມກໍ່ສ້າງພື້ນຖານໂຄງລ່າງເພື່ອກະກຽມທຶນຮອນປະຖົມປັດໃຈທີ່ເປັນທ່າແຮງໃນການກຽມພ້ອມເພື່ອບຸກເບີກຈິດໃຈ, ອຸປະກອນທີ່ຈະປຸກສ້າງບັນດາເຄືອຄ່າຍພ້ອມທັງບັນດາແຜນການປະຕິບັດງານກຽ່ວກັບວຽກງານດ້ານການຄ້າ ແລະການຕະຫຼາດພ້ອມກັນນີ້ກໍ່ໄດ້ມີການສຶກສາສຳຫຼວດຄົ້ນຄວ້າຫາຄວາມຮຽກຮ້ອງຕ້ອງການຂອງສັງຄົມຢູ່ໃນ ສປປ ລາວ ກ່ຽວກັບຄ່ານິຍົມໃນການນຳໃຊ້ໂທລະສັບທີ່ມີລະບົບ GSM 900-1.800 MHZ.\",\"paragraph3\":\"ມາເຖິງປີ 2002 ລັດຖະບານແຫ່ງ ສປປ ລາວ ໄດ້ມີຂໍ້ຕົກລົງອະນຸມັດໃຫ້ ບໍລິສັດ ມີລີຄອມລາວ ຈຳກັດ ເຊັນສັນຍາແມ່ ແລະ ສັນຍາຮວ່ມມືໃນການລົງທຶນ ລະຫວ່າງລັດຖະບານແຫ່ງ ສ.ປ.ປ ລາວ ແລະ ບໍລິສັດ ມີລີຄອມລາວ ອີນເຕີເນເຊີນນໍ ເຊວລູລາ ເອສເອ ຂອງປະເທດສະວີເດັນ ໃນວັນທີ 23 ມັງກອນ ປີ 2002, ທີ່ນະຄອນຫຼວງວຽງຈັນ ມີກຳນົົດໃນການລົງທຶນໄລຍະເວລາ 20ປີ, ການເຊັ່ນສັນຍາແມ່ນສັນຍາຮ່ວມທຶນກັບລັດຖະບານແຫ່ງ ສ.ປ.ປ ລາວ ແລ້ວມາຮອດປີ2011 ວິມເປວຄອມ (Beeline) ໄດ້ເຂົ້າມາເຮັດທຸລະກິດໃນປະເທດລາວເຊິ່ງເຂົ້າມາແທນທີ່ ບໍລິສັດ ມີລີຄອມ ລາວຈຳກັດ ລວມມີການບໍລິການຫຼາຍຢ່າງເຊັ່ນ: ດ້ານການສື່ສານດ້ວຍໂທລະສັບມືຖື, ອິນເຕີເນັດບ້ານ, ອິນເຕີເນັດໄຮ້ສາຍ, ເບີລາຍເດືອນ ແລະ ອື່ນໆ.\",\"paragraph4\":\"ສຳລັບບີລາຍ (Beeline) ແມ່ນເຄື່ອງໝາຍການຄ້າຂອງປະເທດລັດເຊຍໄດ້ສ້າງຂຶ້ນໃນປີ1992 ແລະມີສໍານັກງານໃຫຍ່ຢູ່ ປະເທດລັດເຊຍ. ວິມເປວຄອມ ແມ່ນໜຶ່ງໃນບໍລິສັດໃຫຍ່ໃນໂລກ ທີ່ໃຫ້ບໍລິການດ້ານການສື່ສານດ້ວຍໂທລະສັບມືຖື, ໂທລະສັບພື້ນຖານແບບດັ່ງເດີມ, ການສື່ສານໂທລະຄົມ ແລະ ເທັກໂນໂລຢີຄົງທີ່ໃນປະເທດລັດເຊຍ, ອີຕາລີ, ຢູເຄນ, ກາຊັກສະຖານ, ອຸເບກລິຖານ, ທາຈິກິດສະຖານ, ອາມາເນຍ, ຈໍເຈຍ, ເຄກິດຖານ, ລາວ, ອານຈີເລຍ, ບັງກະລາເທດ ແລະ ປາກິດສຖານ.ການດຳເນີນງານຂອງວິມເປວຄອມ ຄວບຄຸມທົ່ວໂລກເຊິ່ງກວມເອົາປະຊາກອນທັງໝົດ 782 ລ້ານຄົນ. ວິມເປວຄອມສະໜອງການບໍລິການເຄືອຂ່າຍພາຍໃຕ້ຊື່: Beeline\",\"paragraph5\":\"ໃນວັນທີ່ 31 ມີນາ 2012 ວິມເປວຄອມ ມີຕົວເລກການລົງທະບຽນນໍາໃຊ້ເຄຶອຄ່າຍມືຖືຂອງຕົນລວມກັນທັງໝົດທົ່ວໂລກຈຳນວນ 205 ລ້ານລາຍການ.ນອກຈາກນັ້ນວິມເປວຄອມດຳເນີນການຊື້-ຂາຍຮຸ້ນໃນຕະຫຼາດຫຼັກຊັບນິວຢອກພາຍໃຕ້ສັນຍາລັກ VIP .\",\"paragraph6\":\"ໃນວັນທີ 27 ຕຸລາ 2017 ລັດຖະບານ ສ.ປ.ປ ລາວ ໄດ້ຖຶຫຸ້ນ 100% ຂອງຫຸ້ນທັງໝົດໃນ ບໍລິສັດ ວິມເປວຄອມລາວ ຈໍາກັດ. ຕໍ່ມາ ຫຸ້ນທັງໝົດກໍ່ໄດ້ໂອນກໍາມະສິດໃຫ້ກັບບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ ມະຫາຊົນໃນວັນທີ 16 ມັງກອນ 2019 ແລະ ໄດ້ປ່ຽນຊື່ບໍລິສັດຈາກ ວິມເປວຄອມລາວ ມາເປັນ ທີພຣັດສດີຈີຕອນ ແລະ ປ່ຽນເປັນ ທີພລັດ ດີຈີຕອນ ຈໍາກັດຜູ້ດຽວ ໃນວັນທີ 10 ກັນຍາ 2020\"},\"sumerize\":{\"title\":\"ຂໍ້ມູນສະຫລຸບໂດຍຫຍໍ້ຂອງບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈໍາກັດຜູ້ດຽວ\",\"section1\":{\"title\":\"ຊື່ຂອງບໍລິສັດ\",\"name\":\"ຊື່ບໍລິສັດເປັນພາສາລາວ : ທີພລັດ ດິຈິຕອນ ຈໍາກັດຜູ້ດຽວ\"},\"section2\":{\"title\":\"ທີ່ຕັ້ງຂອງບໍລິສັດ\",\"road\":\"ຖະໜົນ 23 ສິງຫາ, ບ້ານ ໜອງບອນ, ເມືອງ ໄຊເສດຖາ\",\"tel\":\"ເບີໂທລະສັບ : +856(0)20 7780 0700\",\"post-box\":\"ຕູ້ ປ.ນ 4693, ນະຄອນຫຼວງວຽງຈັນ, ສ.ປ.ປລາວ.\"},\"section3\":{\"title\":\"ຮູບແບບຂອງທຸລະກິດ\",\"p1\":\"ເປັນ ບໍລິສັດ ຈໍາກັດຜູ້ດຽວ ເຊີ່ງບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ\",\"p2\":\"ມະຫາຊົນ ຖືຫຸ້ນ 100%\"},\"section4\":{\"title\":\"ຈໍານວນບຸກຄະລາກອນປະຈຸບັນ (ພະນັກງານທັງໝົດ)\",\"lao-employee\":\"ພະນັກງານທີ່ເປັນຄົນລາວ : 172 ຄົນ\",\"contract-employee\":\"ພະນັກງານສັນຍາຈ້າງ : 92 ຄົນ\",\"all\":\"ລວມທັງໝົດ : 264 ຄົນ\"}},\"goal\":{\"title\":\"ຈຸດປະສົງຂອງການສ້າງຕັ້ງບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ\",\"point1\":\"1) ເພື່ອເປັນການປະກອບສ່ວນເຂົ້າໃນການສ້າງສາພັດທະນາເສດຖະກິດ-ສັງຄົມໃຫ້ແກ່ລັດກໍ່ຄືການພັດທະນາເສດຖະກິດຂອງຊາດດີຂື້ນເທື່ອລະກ້າວ.\",\"point2\":\"2) ເພື່ອເປັນການຕອບສະໜອງຄວາມຮຽກຮ້ອງຕ້ອງການຂອງຕະຫລາດພາຍໃນທີ່ນັບມື້ນັບສູງຂື້ນໂດຍສະເພາະແມ່ນການຂະຫຍາຍຕົວທາງດ້ານໂທລະຄົມ-ມະນາຄົມທີ່ນັບມື້ນັບມີການແຂ່ງຂັນສູງຂື້ນ.\",\"point3\":\"3) ເພື່ອສ້າງຄວາມສະດວກສະບາຍໃນການສື່ສານໃຫ້ທຸກກຸ່ມຄົນ\",\"point4\":\"4) ເພື່ອເປັນການຂະຫຍາຍເຄືອຄ່າຍຂອງກຸ່ມ ບໍລິສັດ ທີພຣັດສ ໃຫ້ນັບມື້ນັບຫຼາຍຂຶ້ນ.\",\"point5\":\"5) ເພື່ອເປັນການສ້າງວຽກເຮັດງານທໍາໃຫ້ກັບປະຊາຊົນ, ປັນຍາຊົນໃຫ້ມີອາຊີບທີ່ໝັ້ນຄົງແລະ ມີລາຍຮັບເພື່ອເຮັດໃຫ້ຊີວິດການເປັນຢູ່ດີຂື້ນ.\"},\"bussiness-structure\":{\"title\":\"ໂຄງຮ່າງການຈັດຕັ້ງຂອງບໍລິສັດ ທີພລັດ ດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\"},\"mission\":{\"title\":\"ວຽກແລະຫນ້າທີ່ຮັບຜິດຊອບຂອງແຕ່ລະພະແນກໃນບໍລິສັດ ທີພລັດ ດີຈີຕອນຈຳກັດຜູ້ດຽວ\",\"paragraph\":\"ບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ ເປັນບໍລິສັດໜຶ່ງທີ່ຖືວ່າເປັນບໍລິສັດໃຫຍ່ ແລະ ເປັນທີ່ຍອມຮັບໃນເລື່ອງການໂທລະຄົມມະນາຄົມ, ສະນັ້ນການປະຕິບັດໜ້າທີ່ວຽກງານຈະຕ້ອງໄດ້ແບ່ງວຽກ ແລະ ໜ້າທີ່ຮັບຜິດຊອບໄວ້ຢ່າງຊັດເຈນເພື່ອຈັດສັນໜ້າທີ່ວຽກງານໃຫ້ຖືກຕ້ອງຕາມຄວາມສາມາດຂອງບຸກຄະລະກອນແລ້ວເຮັດວຽກຕາມຄວາມຮູ້ທີ່ໄດ້ສຶກສາມາ, ແລ້ວຍັງເຮັດໃຫ້ວຽກງານຂອງບໍລິສັດດຳເນີນໄປຕາມລະບົບ ແລະ ບໍ່ມີບັນນຫາຫຍັງ, ແຕ່ລະພະແນກໄດ້ມີພາລະບົດບາດຂອງໃຜມັນແຕ່ວ່າວຽກງານດັ່ງກ່າວໄດ້ມີການກ່ຽວຂ້ອງກັນໝົດທຸກສາຍງານ ສຳລັບບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ.\"}},\"Social-Sharing\":{\"quote\":\"ທີພລັດ ທີໜື່ງໃນໃຈໄວລຸ້ນ\"},\"OTP\":{\"title\":\"ລະຫັດຈະຖືກສົ່ງໄປທາງ SMS ຜ່ານເບີໂທ\",\"confirm\":\"ຢືນຢັນ\"},\"Roaming\":{\"typeOfsim\":[\"ເບີລາຍເດືອນ\",\"ເບີຕື່ມເງິນ\"],\"header\":\"ບໍລິການ Roaming ນອກປະເທດ\",\"service\":\"ກວດສອບຄ່າບໍລິການ\",\"country\":\"ເລືອກປະເທດ\",\"type\":\"ເລືອກປະເພດເບີ\",\"title\":\"ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ\",\"select_network\":\"ເລືອກເຄືອຂ່າຍ\",\"select_net_code\":\"ເລືອກລະຫັດເຄືອຂ່າຍ\",\"call\":\"ໂທ\",\"domestic_call\":\"ໂທພາຍໃນປະເທດ\",\"call_back_laos\":\"ໂທກັບປະເທດລາວ\",\"international_call\":\"ໂທໄປຕ່າງປະເທດ\",\"receive_call\":\"ຮັບສາຍ\",\"more\":\"ອຶ່ນໆ\",\"sms\":\"ຂໍ້ຄວາມ\",\"internet\":\"ອິນເຕີເນັດ\"},\"Roaming_inLaos\":{\"header\":\"ບໍລິການ Roaming ໃນປະເທດລາວ\",\"service\":\"ກວດສອບຄ່າບໍລິການ\",\"country\":\"ເລືອກປະເທດ\",\"type\":\"ເລືອກປະເພດເບີ\",\"title\":\"ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ\",\"select_network\":\"ເລືອກເຄືອຂ່າຍ\",\"select_net_code\":\"ເລືອກລະຫັດເຄືອຂ່າຍ\",\"call\":\"ໂທ\",\"domestic_call\":\"ໂທພາຍໃນປະເທດ\",\"call_back_laos\":\"ໂທກັບປະເທດລາວ\",\"international_call\":\"ໂທໄປຕ່າງປະເທດ\",\"receive_call\":\"ຮັບສາຍ\",\"more\":\"ອຶ່ນໆ\",\"sms\":\"ຂໍ້ຄວາມ\",\"internet\":\"ອິນເຕີເນັດ\",\"call_back_home\":\"ໂທກັບປະເທດ\"}}");
-
-/***/ }),
 /* 425 */
+/***/ (function(module) {
+
+module.exports = JSON.parse("{\"Home\":{\"home\":\"Home\",\"contact\":\"Contact us\",\"about\":\"About us\"},\"Menubar\":{\"nav-menu\":{\"sign in\":\"SIGN IN\",\"translate\":\"Translate\",\"new-activity\":\"News\",\"bussiness\":\"About us\"},\"Packages\":[{\"header\":\"Packages\",\"subheader\":[{\"mymenu\":[{\"menu\":\"Prepaid Package\",\"to\":\"packages-index\"}]},{\"mymenu\":[{\"menu\":\"Postpaid Package\",\"to\":\"packages-index-postpaid\"}]}]},{\"header\":\"Products\",\"subheader\":[{\"mymenu\":[{\"menu\":\"Phone Number\",\"to\":\"new-number-sim\"},{\"menu\":\"Nice number\",\"to\":\"new-number-sim\"}]},{\"mymenu\":[{\"menu\":\"My Ez-Load\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US\",\"target\":\"_blank\"},{\"menu\":\"MY TPLUS\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US\",\"target\":\"_blank\"}]}]},{\"header\":\"Services\",\"subheader\":[{\"text\":\"Services\",\"mymenu\":[{\"menu\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"menu\":\"Prepaid Phone number\",\"to\":\"new-number-sim\"},{\"menu\":\"Balance Transfer\",\"to\":\"refill-transfer\"}]},{\"text\":\"Add-On Services\",\"mymenu\":[{\"menu\":\"International Call\",\"to\":\"call-abroad\"},{\"menu\":\"Roaming Abroad\",\"to\":\"roaming\"},{\"menu\":\"Roaming in Laos\",\"to\":\"roaming-roaming-in-laos\"},{\"menu\":\"Play Games\",\"href\":\"https://www.codashop.com/lo-la/\",\"target\":\"_blank\"}]}]}]},\"MainMenu\":[{\"text\":\"Refill balance\",\"icon\":\"fas fa-phone-alt\",\"to\":\"refill-refill-by-card\"},{\"text\":\"SIM\",\"icon\":\"fas fa-sim-card\",\"to\":\"new-number-sim\"},{\"text\":\"Packages\",\"icon\":\"fas fa-gift\",\"to\":\"packages-index\"},{\"text\":\"Play Games\",\"icon\":\"fas fa-gamepad-alt\",\"href\":\"https://www.codashop.com/lo-la/\"},{\"text\":\"Promotion\",\"icon\":\"far fa-calendar-star\",\"to\":\"activity\"}],\"AboutMe\":{\"title\":\"About me\",\"mymenu\":[{\"icon\":\"fas fa-info-circle\",\"text\":\"Help\",\"to\":\"help\"}],\"logout\":\"Logout\"},\"Packages\":{\"category\":\"Package Categories\",\"Tab\":[{\"text\":\"Prepaid Packages\",\"to\":\"index\"},{\"text\":\"Postpaid Packages\",\"to\":\"index-postpaid\"}],\"all-packages\":{\"tab\":[{\"text\":\"Prepaid Packages\",\"to\":\"packages-index\"},{\"text\":\"Postpaid Packages\",\"to\":\"packages-index-postpaid\"}],\"table\":{\"search\":\"Search...\",\"headers\":[{\"text\":\"Package Name\",\"value\":\"title\",\"sortable\":false},{\"text\":\"Capacity\",\"value\":\"capacity\",\"sortable\":true},{\"text\":\"Date of Use\",\"value\":\"day\",\"sortable\":true},{\"text\":\"Price (LAK)\",\"value\":\"price\",\"sortable\":true},{\"text\":\"Register Package\",\"value\":\"register\",\"sortable\":false}]}}},\"Login\":{\"title\":\"Welcome to TPLUS\",\"phone\":\"Phone Number\",\"password\":\"Password\",\"button\":\"Login\",\"forgetPass\":\"Forgot Password\",\"registerhere\":\"Register here\",\"require\":\"Enter your registered phone number.\",\"note\":\"* Note: You will receive an OTP verification code via SMS.\",\"cancel\":\"Cancel\",\"submit\":\"Submit\",\"reset\":\"Reset your New Password\",\"otp\":\"OTP Code\"},\"Register\":{\"title\":\"Register\",\"name\":\"Name\",\"surname\":\"Surname\",\"password\":\"Password\",\"button\":\"Register\",\"back\":\"Back\"},\"Refill\":{\"tab\":[{\"text\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Transfer balance\",\"to\":\"refill-transfer\"}],\"content\":{\"title\":\"Fill Amount\",\"enterAmount\":\"Enter Number\",\"amount\":\"Enter amount\",\"codeNumber\":\"Enter your number code\",\"policy\":\"I accept the terms and conditions.\",\"button\":\"Submit\",\"history\":\"History of fill\",\"transferAmount\":\"Enter Amount\",\"phoneend\":\"Phone number end\",\"transfer\":\"Transfer\"}},\"Footer\":{\"slogan\":\"Teen People Like Us\",\"download\":\"Download apps\",\"tpus-queue\":\"TPLUS Queue \",\"policy\":\"Privacy Policy\",\"contact\":\"Contact us\",\"footerMenu\":[{\"title\":\"Services\",\"menu\":[{\"text\":\"Refill balance\",\"to\":\"refill-refill-by-card\"},{\"text\":\"Packages\",\"to\":\"packages-index\"},{\"text\":\"New Number\",\"to\":\"new-number-sim\"},{\"text\":\"International Service\",\"to\":\"call-abroad\"}]},{\"title\":\"About us\",\"menu\":[{\"text\":\"About us\",\"to\":\"tplus-about-us\"},{\"text\":\"Product\",\"to\":\"new-number-sim\"}]}]},\"Validator\":{\"require\":\"Please enter information\",\"email\":\"Email must be valid\",\"password\":\"Password must contain at least lowercase letter, one number, a special character and one uppercase letter\",\"allowPolicy\":\"You must agree to continue\",\"maxLength\":\"Password must be at least 8 characters long.\"},\"Notific\":{\"422\":\"Data is invalid. please check again\",\"500\":\"An error occurred. Please try again\",\"success\":\"Completed\",\"warning\":\"Please check again\",\"error\":\"Not completed\",\"logged\":\"You have successfully logged in\",\"logout\":\"You have successfully logged out\",\"preorderSucc\":\"Booking completed\",\"preorderErr\":\"Booking not completed\",\"Otperror\":\"Your phone number is blocked!!\",\"already\":\"Sorry...Your phone number is already\",\"loggin\":{\"401\":\"Phone or Password is is not correct\",\"404\":\"User not found please register account\",\"422\":\"Your phone number is invalid. please check again\"},\"packageRegis\":{\"200\":\"You have successfully registered the package.\",\"400\":\"Sorry...Your balance is not enough. Please try again\",\"401\":\"Data package not found\",\"408\":\"Sorry...Something went wrong with package register\",\"422\":\"Your phone number is invalid. please check again\"},\"refill\":{\"200\":\"You have successfully refill balance\",\"422\":\"Data is invalid. please check again\"},\"transfer\":{\"200\":\"You have successfully transfer balance\"}},\"More\":{\"more\":\"Show all\"},\"Main\":{\"package\":{\"title\":\"Recommended Packages\"},\"simcard\":{\"title\":\"SIM Card \"},\"activity\":{\"title\":\"Activities for you\"},\"promotion\":\"Promotion exculsive\"},\"CallAbroad\":{\"title\":\"International Call\",\"National\":\"Select Conntry\",\"dataNation\":{\"country\":\"Country name\",\"countryCode\":\"Country Code\",\"Callprice\":\"Price per minute\",\"zone\":\"Zone number\"},\"howto\":\"How to call to National country easy\"},\"Subscribe\":{\"back\":\"Back\",\"content\":{\"name\":\"Package Name\",\"register\":\"Package Code\",\"capacity\":\"Data\",\"date\":\"Date\",\"price\":\"Package Price\",\"onlineRegister\":\"Register package online\",\"note\":\"*Note: You will receive a confirmation SMS once the package is completed.\",\"button\":\"Register\"}},\"Search\":{\"search\":\"Search...\"},\"News\":{\"title\":\"News for you\",\"Postdate\":\"Post date\"},\"SimCard\":{\"title\":\"Search new number\",\"enterNumber\":\"specify the desired numbers\",\"type\":\"Type Of number\",\"reset\":\"Reset\",\"simAll\":\"All SIM Cards\",\"simCard\":\"Phone Number\",\"buySIM\":{\"title\":\"Enter information to booking a SIM card.\",\"number\":\"Your Booking number\",\"name\":\"Your name\",\"submit\":\"Submit\",\"cancel\":\"Cancel\"},\"typeNumber\":[{\"text\":\"General SIM\",\"to\":\"new-number-sim\"},{\"text\":\"Nice SIM\",\"to\":\"new-number-sim-excusive\"}]},\"Apply\":{\"title\":\"Job application form\",\"form\":{\"name\":\"Name\",\"surname\":\"Last name\",\"phone\":\"Tel\",\"email\":\"Email\",\"position\":\"Position\",\"file\":\"Upload files (Resume/CV)\",\"cancel\":\"Cancel\",\"apply\":\"Apply\"}},\"Help\":{\"title\":\"Welcome to TPLUS Service center\",\"subtitle\":\"Contacts and Problems\",\"contact\":{\"callcenter\":\"Contact Center call 123 for 24 hours\",\"button\":\"Call now\",\"social\":\"TPLUS Social Media\",\"chatTitle\":\"Inquire about TPLUS online\",\"onlineChat\":\"can ask questions with chat by TPlus team for 24 hours a day\",\"chatbutton\":\"Chat now\",\"faq\":\"Find questions by yourself (FAQ)\",\"locationTitle\":\"TPLUS Address (Head office)\",\"location\":\"Saysettha Rd, Nongbone, Saysettha, Vientiane, Laos\"},\"contactForm\":{\"title\":\"More Infomation contact\",\"name\":\"Name\",\"email\":\"Email\",\"topping\":\"Title\",\"description\":\"Description\",\"button\":\"Submit\"}},\"Activity\":{\"description\":\"Descriptions\",\"endDate\":\"End Date\"},\"About-Us\":{\"title\":\"About Us\",\"subtitle\":\"TPLUS Digital Sole Co, Ltd \",\"background\":{\"title\":\"TPLUS Profiles \",\"subtitle\":\"Background\",\"paragraph1\":\"TPLUS Digital Sole Co, Ltd formerly known as VimpelcomLao Co, Ltd. officially on July, 13, 2019 announced as TPLUS Digital Co, Ltd is one of the world’s largest integrated telecommunications services operators providing voice and data services through a range of traditional and broadband mobile and fixed technologies and TPLUS Digital Co, Ltd 100 % is owned by the Telecommunication Public Company \",\"paragraph2\":\"TPLUS has been developed and remains an important part of VimpelCom’s board Management expansion strategy or a leading international provider of telecommunications completed its acquisition of Millicom Laos Co., Ltd (CELLULAR S.A) at Sweden and The Company started as a contract with the Government of Lao PDR on August 9, 1999. In period of 2002, the company was named Millicom Laos Co., Ltd. We have created a fundamentally constructed base to prepare the capital of financial, which has the integrity of which is to be provided for the purpose of privatization, Equipment for networking, including business plans related to trade and marketing meanwhile, there is a survey of social needs in the Laos PDR about the value of using the phone with the system GSM 900-1.800 MHZ. \",\"paragraph3\":\"In 2002, the Government of Lao PDR had an agreement approving the company to have a contract with Millicom Lao Co., Ltd and The Investment Agreement between the Government of Lao PDR and Millicom Laos Co., Ltd. of Sweden, dated 23 January 2002 at Vientiane Capital 20 years investment plan. 2011, Vimpelcom (Beeline) has businesses in Laos, replacing Millicom Laos Co., Ltd, which includes many services such as: Mobile communication, internet fiber, wireless internet, Postpaid and act… \",\"paragraph4\":\"Beeline, a Russian mark was established in 1992 and headquartered base in Russia. VimpelcomLao Co, Ltd is one of the world's leading providers of mobile phone communications, basic phone, constant telecommunication and communications technology in Russia., Italy, Ukraine, Kazakhstan, Uzbekistan, Tajikistan, Armenia, Georgia, Kyrgyzstan, Laos, Algeria, Bangladesh and Pakistan. The Global Compact Operation, which covers a total of 782 million people. VimpelcomLao offers network services under the name as: Beeline\",\"paragraph5\":\"March 31, 2012, VimpelcomLao has a total of 205 million registered mobile phone in worldwide. In addition, VimpelcomLao conducts stock trading on the New York Stock Exchange under the sign VIP...\",\"paragraph6\":\"On October 27, 2017, the Government of the Lao PDR acquired 100% of all shares holder in VimpelcomLao Co., Ltd. Later, all shares were transferred to the Lao Telecommunication Public Company on 16 January 2019 and changed the company name from VimpelComLao to be TPLUS Digital Co., Ltd then changed to be TPLUS Digital Sole Co., Ltd on 10 September 2020 nowadays.\"},\"sumerize\":{\"title\":\"Briefing information of TPLUS Digital Sole Co., Limited \",\"section1\":{\"title\":\"Company name \",\"name\":\"Name: TPLUS Digital Sole Co., Ltd \"},\"section2\":{\"title\":\"Location\",\"road\":\"Head office: Sailom Village, Chanthabouly District, Vientiane Capital.\",\"tel\":\"Tel: +856(0)20 7780 0700 \",\"post-box\":\"P.O Box 4693, Vientiane Capital, LAOS PDR \"},\"section3\":{\"title\":\"Business Model \",\"p1\":\"A limited company, and Lao Telecommunication \",\"p2\":\"Public Company holding share of 100% \"},\"section4\":{\"title\":\"Actual staffs \",\"lao-employee\":\"Permanent: 172 Persons\",\"contract-employee\":\"Service Provider: 92 Persons \",\"all\":\"Total: 264 Persons \"}},\"goal\":{\"title\":\"Purpose of establishing Company \",\"point1\":\"1) To support the economic and social development of the state, the economy of the country will gradually improve by step. \",\"point2\":\"2) To support to meet the demands of the domestic market, the increasing number of telecom and has become increasingly competitive. \",\"point3\":\"3) To facilitate communication in all groups of people. \",\"point4\":\"4) To expansion the network of TPLUS Digital Sole Companies Limited \",\"point5\":\"5) To be created the job, provides a stable career for people and earn money for better life. \"},\"bussiness-structure\":{\"title\":\"Organizational structure\"},\"mission\":{\"title\":\"Tasks and responsibilities of each department \",\"paragraph\":\"TPLUS Digital Sole Company Limited is the big Company and accepted in Telecommunications therefore, the task of duty must clearly distinguish tasks and responsibilities to allocate the function of the task properly based on the capacity of the personnel, then work according to the knowledge that has been learned. It also makes the company work within system and without any problems, each department has its role, but it has been linked to all sections.\"}},\"Social-Sharing\":{\"quote\":\"TPlus Teen People Like Us\"},\"OTP\":{\"title\":\"The code will be sent via SMS via phone number.\",\"confirm\":\"Confirm\"},\"Roaming\":{\"typeOfsim\":[\"Postpaid SIM\",\"Prepaid SIM\"],\"header\":\"Roaming Abroad Service\",\"service\":\"check service of fee\",\"country\":\"Select Country\",\"type\":\"Select type of SIM\",\"title\":\"Package for TPlus customers\",\"select_network\":\"Select Network\",\"select_net_code\":\"Select Network Code\",\"call\":\"Call\",\"domestic_call\":\"Domestic Call\",\"call_back_laos\":\"Call Back Laos\",\"international_call\":\"International Call\",\"receive_call\":\"Receive Call\",\"more\":\"More\",\"sms\":\"SMS\",\"internet\":\"Internet\",\"standard_rate\":\"Standard Rate\"},\"Roaming_inLaos\":{\"header\":\"Roaming in laos Service\",\"service\":\"check service of fee\",\"country\":\"Select Country\",\"type\":\"Select type of SIM\",\"title\":\"Package for TPlus customers\",\"select_network\":\"Select Network\",\"select_net_code\":\"Select Network Code\",\"call\":\"Call\",\"domestic_call\":\"Domestic Call\",\"call_back_laos\":\"Call Back Laos\",\"international_call\":\"International Call\",\"receive_call\":\"Receive Call\",\"more\":\"More\",\"sms\":\"SMS\",\"internet\":\"Internet\",\"call_back_home\":\"Call Back Home\"},\"Empty\":{\"message\":\"Data is empty\"}}");
+
+/***/ }),
+/* 426 */
+/***/ (function(module) {
+
+module.exports = JSON.parse("{\"Home\":{\"home\":\"ໜ້າຫຼັກ\",\"contact\":\"ຕິດຕໍ່ພວກເຮົາ\",\"about\":\"ກ່ຽວກັບພວກເຮົາ\"},\"Menubar\":{\"nav-menu\":{\"sign in\":\"ເຂົ້າສູ່ລະບົບ\",\"translate\":\"ເລືອກພາສາ\",\"new-activity\":\"ຂ່າວສານ\",\"bussiness\":\"ກ່ຽວກັບພວກເຮົາ\"},\"Packages\":[{\"header\":\"ແພັກເກັດ\",\"subheader\":[{\"mymenu\":[{\"menu\":\"ແພັກເກັດເບີຕື່ມເງິນ\",\"to\":\"packages-index\"}]},{\"mymenu\":[{\"menu\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"packages-index-postpaid\"}]}]},{\"header\":\"ຜະລິດຕະພັນ\",\"subheader\":[{\"mymenu\":[{\"menu\":\"ເບີທຳມະດາ\",\"to\":\"new-number-sim\"},{\"menu\":\"ເບີງາມ\",\"to\":\"new-number-sim\"}]},{\"mymenu\":[{\"menu\":\"My Ez-Load\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US\",\"target\":\"_blank\"},{\"menu\":\"MY TPLUS\",\"href\":\"https://play.google.com/store/apps/details?id=la.tplus.mobile&hl=en&gl=US\",\"target\":\"_blank\"}]}]},{\"header\":\"ບໍລິການ\",\"subheader\":[{\"text\":\"ບໍລິການ\",\"mymenu\":[{\"menu\":\"ຕື່ມມູນຄ່າໂທ\",\"to\":\"refill-refill-by-card\"},{\"menu\":\"ເປີດເບີໃໝ່\",\"to\":\"new-number-sim\"},{\"menu\":\"ໂອນເງິນ\",\"to\":\"refill-transfer\"}]},{\"text\":\"ບໍລິການເສີມ\",\"mymenu\":[{\"menu\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"to\":\"call-abroad\"},{\"menu\":\"ບໍລິການ Roaming ຕ່າງປະເທດ\",\"to\":\"roaming\"},{\"menu\":\"ບໍລິການ Roaming ໃນປະເທດລາວ\",\"to\":\"roaming-roaming-in-laos\"},{\"menu\":\"ຕື່ມເກມ\",\"href\":\"https://www.codashop.com/lo-la/\",\"target\":\"_blank\"}]}]}]},\"AboutMe\":{\"title\":\"ກ່ຽວກັບຂ້ອຍ\",\"mymenu\":[{\"icon\":\"fas fa-info-circle\",\"text\":\"ຊ່ວຍເຫຼືອ\",\"to\":\"help\"}],\"logout\":\"ອອກຈາກລະບົບ\"},\"MainMenu\":[{\"text\":\"ຕື່ມມູນຄ່າໂທ\",\"icon\":\"fas fa-phone-alt\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ເບີງາມ\",\"icon\":\"fas fa-sim-card\",\"to\":\"new-number-sim\"},{\"text\":\"ແພັກເກັດ\",\"icon\":\"fas fa-gift\",\"to\":\"packages-index\"},{\"text\":\"ຕື່ມເກມ\",\"icon\":\"fas fa-gamepad-alt\",\"href\":\"https://www.codashop.com/lo-la/\"},{\"text\":\"ໂປຣໂມຊັ້ນ\",\"icon\":\"far fa-calendar-star\",\"to\":\"activity\"}],\"Packages\":{\"category\":\"ໜວດໝູ່ແພັກເກັດ\",\"Tab\":[{\"text\":\"ແພັກເກັດຕື່ມເງິນ\",\"to\":\"index\"},{\"text\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"index-postpaid\"}],\"all-packages\":{\"tab\":[{\"text\":\"ແພັກເກັດຕື່ມເງິນ\",\"to\":\"packages-index\"},{\"text\":\"ແພັກເກັດລາຍເດືອນ\",\"to\":\"packages-index-postpaid\"}],\"table\":{\"search\":\"ຄົ້ນຫາ...\",\"headers\":[{\"text\":\"ຊື່ແພັກເກັດ\",\"value\":\"title\",\"sortable\":false},{\"text\":\"ຄວາມຈຸ\",\"value\":\"capacity\",\"sortable\":true},{\"text\":\"ອາຍຸໃຊ້ງານ\",\"value\":\"day\",\"sortable\":true},{\"text\":\"ລາຄາ (LAK)\",\"value\":\"price\",\"sortable\":true},{\"text\":\"ນຳໃຊ້ແພັກເກັດ\",\"value\":\"register\",\"sortable\":false}]}}},\"Login\":{\"title\":\"TPLUS ຍິນດີຕ້ອນຮັບ\",\"phone\":\"ເບີໂທລະສັບ\",\"password\":\"ລະຫັດຜ່ານ\",\"button\":\"ເຂົ້າສູ່ລະບົບ\",\"forgetPass\":\"ຂ້ອຍລືມລະຫັດຜ່ານ\",\"registerhere\":\"ລົງທະບຽນທີ່ນີ້\",\"require\":\"ປ້ອນເບີໂທລະສັບຂອງທ່ານທີ່ໃຊ້ລົງທະບຽນ\",\"note\":\"*ໝາຍເຫດ: ທ່ານຈະໄດ້ຮັບລະຫັດ OTP ຢືນຢັນຜ່ານທາງ SMS \",\"cancel\":\"ຍົກເລີກ\",\"submit\":\"ສົ່ງ\",\"reset\":\"ຣີເຊັດລະຫັດຜ່ານໃໝ່\",\"otp\":\"ລະຫັດ OTP\"},\"Register\":{\"title\":\"ລົງທະບຽນ\",\"name\":\"ຊື່\",\"surname\":\"ນາມສະກຸນ\",\"password\":\"ລະຫັດຜ່ານ\",\"button\":\"ລົງທະບຽນ\",\"back\":\"ກັບຄືນ\"},\"Refill\":{\"tab\":[{\"text\":\"ຕື່ມມູນຄ່າໂທ\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ໂອນເງີນ\",\"to\":\"refill-transfer\"}],\"content\":{\"title\":\"ຈຳນວນທີ່ຕ້ອງການຕື່ມ\",\"enterAmount\":\"ລະບຸຈຳນວນ\",\"amount\":\"ປ້ອນຈຳນວນເງີນ\",\"policy\":\"ຂ້ອຍຍອມຮັບ ຂໍ້ຕົກລົງ ແລະ ເງືອນໄຂບໍລິການ\",\"button\":\"ຕື່ມມູນຄ່າໂທ\",\"history\":\"ປະຫວັດການເຕີມເງິນ\",\"codeNumber\":\"ລະຫັດບັດຕື່ມເງີນ\",\"transferAmount\":\"ຈຳນວນທີ່ຕ້ອງການໂອນ\",\"phoneend\":\"ໝາຍເລກໂທລະສັບປາຍທາງ\",\"transfer\":\"ໂອນເງີນ\"}},\"Footer\":{\"slogan\":\"TPLUS ທີ 1 ໃນໃຈໄວລຸ້ນ\",\"download\":\"ດາວໂຫຼດແອບ TPLUS\",\"tpus-queue\":\"ດາວໂຫຼດແອບທີພລັດຄິວ\",\"policy\":\"ນະໂຍບາຍຄວາມເປັນສ່ວນໂຕ\",\"contact\":\"ຕິດຕໍ່ພວກເຮົາ\",\"footerMenu\":[{\"title\":\"ບໍລິການ\",\"menu\":[{\"text\":\"ຕື່ມເງິນ\",\"to\":\"refill-refill-by-card\"},{\"text\":\"ແພັກເກັດ\",\"to\":\"packages-index\"},{\"text\":\"ເປີດເບີໃໝ່\",\"to\":\"new-number-sim\"},{\"text\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"to\":\"call-abroad\"}]},{\"title\":\"ກ່ຽວກັບພວກເຮົາ\",\"menu\":[{\"text\":\"ກ່ຽວກັບພວກເຮົາ\",\"to\":\"tplus-about-us\"},{\"text\":\"ຜະລິດຕະພັນ\",\"to\":\"new-number-sim\"}]}]},\"Validator\":{\"require\":\"ກະລຸນາປ້ອນຂໍ້ມູນ\",\"email\":\"ອີເມວຕ້ອງຖືກຕ້ອງ\",\"password\":\"ລະຫັດຜ່ານຕ້ອງມີຕົວພິມນ້ອຍຢ່າງໜ້ອຍໜຶ່ງຕົວເລກ, ຕົວອັກສອນພິເສດ ແລະ ຕົວອັກສອນຕົວພິມໃຫຍ່ໜຶ່ງຕົວ\",\"allowPolicy\":\"ທ່ານຕ້ອງຍອມຮັບຂໍ້ຕົກລົງຈື່ງສາມາດດຳເນີນການຕໍ່\",\"maxLength\":\"ຕ້ອງປ້ອນລະຫັດຜ່ານ 8 ຕົວອັກສອນຂື້ນໄປ\"},\"Notific\":{\"422\":\"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\",\"500\":\"ມີບາງຢ່າງຜິດພາດ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ\",\"success\":\"ສຳເລັດແລ້ວ\",\"warning\":\"ກະລຸນາກວດສອບຄືນໃໝ່\",\"error\":\"ບໍ່ສຳເລັດ\",\"logged\":\"ທ່ານເຂົ້າສູ່ລະບົບສຳເລັດ\",\"logout\":\"ທ່ານອອກຈາກລະບົບສຳເລັດ\",\"preorderSucc\":\"ສັ່ງຈອງສຳແລ້ວ\",\"preorderErr\":\"ສັ່ງຈອງບໍ່ສຳເລັດ\",\"Otperror\":\"ເບີຂອງທ່ານໄດ້ຖືກບລ໊ອກແລ້ວ !!\",\"already\":\"ຂໍອະໄພ...ເບີຂອງທ່ານໄດ້ຖືກລົງທະບຽນແລ້ວ\",\"loggin\":{\"401\":\"ເບີໂທ ຫຼື ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ\",\"404\":\"ບໍ່ພົບຜູ້ໃຊ້ນີ້ ກະລຸນາລົງທະບຽນເພື່ອເຂົ້າສູ່ລະບົບ\",\"422\":\"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"packageRegis\":{\"200\":\"ທ່ານລົງທະບຽນນຳໃຊ້ແພັກເກັດສຳເລັດແລ້ວ\",\"400\":\"ຂໍອະໄພ...ຍອດເງິນຂອງທ່ານບໍ່ພຽງພໍ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ\",\"401\":\"ບໍ່ມີຂໍ້ມູນແພັກເກັດ\",\"408\":\"ຂໍອະໄພ...ມີບາງຢ່າງຜິດພາດກັບການລົງທະບຽນແພັກເກດ\",\"422\":\"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"refill\":{\"200\":\"ທ່ານຕື່ມມູນຄ່າໂທສຳເລັດແລ້ວ\",\"422\":\"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່\"},\"transfer\":{\"200\":\"ທ່ານໂອນເງິນສຳເລັດແລ້ວ\"}},\"More\":{\"more\":\"ສະແດງທັງໝົດ\"},\"Main\":{\"package\":{\"title\":\"ແພັດເກັດທີ່ໜ້າສົນໃຈ\"},\"simcard\":{\"title\":\"ຊິມກາດສຸດຄຸ້ມ\"},\"activity\":{\"title\":\"ກິດຈະກຳທີ່ໜ້າສົນໃຈ\"},\"promotion\":\"ໂປຣໂມຊັ້ນທີ່ໜ້າສົນໃຈ\"},\"CallAbroad\":{\"title\":\"ບໍລິການໂທໄປຕ່າງປະເທດ\",\"National\":\"ເລືອກປະເທດ\",\"dataNation\":{\"country\":\"ຊື່ປະເທດ\",\"countryCode\":\"ລະຫັດ\",\"Callprice\":\"ລາຄາ/ນາທີ\",\"zone\":\"ເຂດທີ\"},\"howto\":\"ວິທີໂທທາງໄກງ່າຍໆ ຈາກເບີ TPlus ດ້ວຍຕົນເອງ\"},\"Subscribe\":{\"back\":\"ກັບຄືນ\",\"content\":{\"name\":\"ຊື່ແພັກເກັດ\",\"register\":\"ລະຫັດແພັກເກັດ\",\"capacity\":\"ຄວາມຈຸ\",\"date\":\"ອາຍຸການໃຊ້ງານ\",\"price\":\"ລາຄາແພັກເກັດ\",\"onlineRegister\":\"ສະໝັກແພັກເກັດອອນລາຍ\",\"note\":\"*ໝາຍເຫດ: ທ່ານຈະໄດ້ຮັບ SMS ຢືນຢັນເມື່ອສະໝັກແພັກເກັດສຳເລັດ\",\"button\":\"ລົງທະບຽນ\"}},\"Search\":{\"search\":\"ຄົ້ນຫາ...\"},\"News\":{\"title\":\"ຂ່າວສານທີ່ໜ້າສົນໃຈ\",\"Postdate\":\"ໂພສດເມື່ອ\"},\"SimCard\":{\"title\":\"ຄົ້ນຫາເບີງາມ\",\"enterNumber\":\"ລະບຸຕົວເລກທີ່ຕ້ອງການ\",\"type\":\"ລັກສະນະເບີງາມ\",\"reset\":\"ຣີເຊັດ\",\"simAll\":\"ເບີງາມທັງໝົດ\",\"simCard\":\"ເບີໂທລະສັບ\",\"buySIM\":{\"title\":\"ປ້ອນຂໍ້ມູນຂອງທ່ານເພື່ອສັ່ງຈອງ SIM Card\",\"number\":\"ເບີທີ່ທ່ານສັ່ງຈອງ\",\"name\":\"ຊື່ຂອງທ່ານ\",\"submit\":\"ສັ່ງຈອງ\",\"cancel\":\"ຍົກເລີກ\"},\"typeNumber\":[{\"text\":\"ເບີທຳມະດາ\",\"to\":\"new-number-sim\"},{\"text\":\"ເບີງາມ\",\"to\":\"new-number-sim-excusive\"}]},\"Apply\":{\"title\":\"ແບບຟອມສະໝັກວຽກ\",\"form\":{\"name\":\"ຊື່\",\"surname\":\"ນາມສະກຸນ\",\"phone\":\"ເບີໂທລະສັບ\",\"email\":\"ອີເມວ\",\"position\":\"ຕຳແໜ່ງ\",\"file\":\"ອັບໂຫຼດໄຟ໌ (Resume/CV)\",\"cancel\":\"ຍົກເລີກ\",\"apply\":\"ສະໝັກ\"}},\"Help\":{\"title\":\"TPLUS  ຍິນດີຊ່ວຍທ່ານ\",\"subtitle\":\"ຊ່ອງທາງການຕິດຕໍ່ ແລະ ສອບຖາມບັນຫາ\",\"contact\":{\"callcenter\":\"ຕິດຕໍ່ໂທ *123# ແລ້ວໂທອອກ ສາມາດຕິດຕໍ່ສອບຖາມ Call Center ໄດ້ຕະຫຼອດ 24 ຊົ່ວໂມງ\",\"button\":\"ໂທເລີຍຕອນນີ້\",\"social\":\"ສາມາດຕິດຕໍ່ສອບຖາມ ການໃຫ້ບໍລິການຂອງ TPLUS ຜ່ານທາງ Social Media\",\"chatTitle\":\"ສອບຖາມບັນຫາກັບ TPLUS ແບບອອນລາຍ\",\"onlineChat\":\"ສາມາດສອບຖາມບັນຫາດ້ວຍການແຊັດ ກັບທີມງານຂອງພວກເຮົາ ທີ່ພ້ອມໃຫ້ ຄວາມຊ່ວຍເຫຼືອແກ່ລູກຄ້າ ຕະຫຼອດ 24 ຊົ່ວໂມງ\",\"chatbutton\":\"ແຊັດເລີຍຕອນນີ້\",\"faq\":\"ຊ່ອງທາງການຄົ້ນຫາຄຳຕອບດ້ວຍຕົນເອງ (FAQ)\",\"locationTitle\":\"ທີ່ຢູ່ TPLUS (ສຳນັກງານໃຫຍ່)\",\"location\":\"ຖະໜົນໄຊເສດຖາ ບ້ານໜອງບອນ ເມືອງໄຊເສດຖາ ນະຄອນຫຼວງວຽງຈັນເບີໂທ 2074443222\"},\"contactForm\":{\"title\":\"ສອບຖາມຂໍ້ມູນເພີ່ມເຕີມ\",\"name\":\"ຊື່\",\"email\":\"ອີເມວ\",\"topping\":\"ຫົວຂໍ້\",\"description\":\"ລາຍລະອຽດ\",\"button\":\"ສົ່ງ\"}},\"Activity\":{\"description\":\"ລາຍລະອຽດ\",\"endDate\":\"ໝົດເຂດວັນທີ\"},\"About-Us\":{\"title\":\"ກ່ຽວກັບພວກເຮົາ\",\"subtitle\":\"ບໍລິສັດ ທີພລັດ ດິຈິຕອນຈໍາກັດຜູ້ດຽວ\",\"background\":{\"title\":\"ສະພາບທົ່ວໄປຂອງບໍລິສັດ ທີພລັດດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\",\"subtitle\":\"ຄວາມເປັນມາຂອງບໍລິສັດ ທີພລັດ ດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\",\"paragraph1\":\"ບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດເດີມຊື່ວ່າ ບໍລິສັດວິມເປວຄອມລາວ ຈຳກັດໃນວັນທີ13 ກໍລະກົດ 2019 ໄດ້ປະກາດເປັນ ບໍລິສັດທີພລັດ ດີຈີຕອນຈໍາກັດ ຢ່າງເປັນທາງການແລະເປັນໜຶ່ງໃນບໍລິສັດຊັ້ນນຳໃນການໃຫ້ບໍລິການໂທລະຄົມ. ບໍລິສັດທີພລັດດີຈີຕອນແມ່ນບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ ມະຫາຊົນ ຖືຫຸ້ນ 100%\",\"paragraph2\":\"ທີພລັດດີຈີຕອນ ໄດ້ສືບທອດພື້ນຖານໂຄງລ່າງກຽ່ວກັບບັນດາວັດຖຸອົງປະກອບທາງດ້ານເທັກໂນໂລຊີ,ບັນດານັກວິຊາການ, ຄະນະບໍລິຫານງານທັງໝົດມາຈາກບໍລິສັດ ວິມເປວຄອມລາວຈຳກັດ ຫຼືອີກພື້ນຖານໜຶ່ງກໍ່ແມ່ນບໍລິສັດ MILLICOM INTERNATIONAL CELLULAR S.A. ຂອງປະເທດສະວີເດັນເຊິ່ງບໍລິສັດດັ່ງກ່າວໄດ້ເລີ່ມເຊັ່ນສັນຍາກັບລັດຖະບານແຫ່ງ ສປປ ລາວ ໃນວັນທີ 9 ສິງຫາ 1999. ຢູ່ໃນໄລຍະນີ້ຫາປີ 2002 ບໍໍລິສັດແມ່ນມີຊື່ວ່າ ມີລີຄອມລາວຈຳກັດ ແລະ ພວກເຮົາກໍ່ໄດ້ມີຄວາມອົດທົນພະຍາຍາມກໍ່ສ້າງພື້ນຖານໂຄງລ່າງເພື່ອກະກຽມທຶນຮອນປະຖົມປັດໃຈທີ່ເປັນທ່າແຮງໃນການກຽມພ້ອມເພື່ອບຸກເບີກຈິດໃຈ, ອຸປະກອນທີ່ຈະປຸກສ້າງບັນດາເຄືອຄ່າຍພ້ອມທັງບັນດາແຜນການປະຕິບັດງານກຽ່ວກັບວຽກງານດ້ານການຄ້າ ແລະການຕະຫຼາດພ້ອມກັນນີ້ກໍ່ໄດ້ມີການສຶກສາສຳຫຼວດຄົ້ນຄວ້າຫາຄວາມຮຽກຮ້ອງຕ້ອງການຂອງສັງຄົມຢູ່ໃນ ສປປ ລາວ ກ່ຽວກັບຄ່ານິຍົມໃນການນຳໃຊ້ໂທລະສັບທີ່ມີລະບົບ GSM 900-1.800 MHZ.\",\"paragraph3\":\"ມາເຖິງປີ 2002 ລັດຖະບານແຫ່ງ ສປປ ລາວ ໄດ້ມີຂໍ້ຕົກລົງອະນຸມັດໃຫ້ ບໍລິສັດ ມີລີຄອມລາວ ຈຳກັດ ເຊັນສັນຍາແມ່ ແລະ ສັນຍາຮວ່ມມືໃນການລົງທຶນ ລະຫວ່າງລັດຖະບານແຫ່ງ ສ.ປ.ປ ລາວ ແລະ ບໍລິສັດ ມີລີຄອມລາວ ອີນເຕີເນເຊີນນໍ ເຊວລູລາ ເອສເອ ຂອງປະເທດສະວີເດັນ ໃນວັນທີ 23 ມັງກອນ ປີ 2002, ທີ່ນະຄອນຫຼວງວຽງຈັນ ມີກຳນົົດໃນການລົງທຶນໄລຍະເວລາ 20ປີ, ການເຊັ່ນສັນຍາແມ່ນສັນຍາຮ່ວມທຶນກັບລັດຖະບານແຫ່ງ ສ.ປ.ປ ລາວ ແລ້ວມາຮອດປີ2011 ວິມເປວຄອມ (Beeline) ໄດ້ເຂົ້າມາເຮັດທຸລະກິດໃນປະເທດລາວເຊິ່ງເຂົ້າມາແທນທີ່ ບໍລິສັດ ມີລີຄອມ ລາວຈຳກັດ ລວມມີການບໍລິການຫຼາຍຢ່າງເຊັ່ນ: ດ້ານການສື່ສານດ້ວຍໂທລະສັບມືຖື, ອິນເຕີເນັດບ້ານ, ອິນເຕີເນັດໄຮ້ສາຍ, ເບີລາຍເດືອນ ແລະ ອື່ນໆ.\",\"paragraph4\":\"ສຳລັບບີລາຍ (Beeline) ແມ່ນເຄື່ອງໝາຍການຄ້າຂອງປະເທດລັດເຊຍໄດ້ສ້າງຂຶ້ນໃນປີ1992 ແລະມີສໍານັກງານໃຫຍ່ຢູ່ ປະເທດລັດເຊຍ. ວິມເປວຄອມ ແມ່ນໜຶ່ງໃນບໍລິສັດໃຫຍ່ໃນໂລກ ທີ່ໃຫ້ບໍລິການດ້ານການສື່ສານດ້ວຍໂທລະສັບມືຖື, ໂທລະສັບພື້ນຖານແບບດັ່ງເດີມ, ການສື່ສານໂທລະຄົມ ແລະ ເທັກໂນໂລຢີຄົງທີ່ໃນປະເທດລັດເຊຍ, ອີຕາລີ, ຢູເຄນ, ກາຊັກສະຖານ, ອຸເບກລິຖານ, ທາຈິກິດສະຖານ, ອາມາເນຍ, ຈໍເຈຍ, ເຄກິດຖານ, ລາວ, ອານຈີເລຍ, ບັງກະລາເທດ ແລະ ປາກິດສຖານ.ການດຳເນີນງານຂອງວິມເປວຄອມ ຄວບຄຸມທົ່ວໂລກເຊິ່ງກວມເອົາປະຊາກອນທັງໝົດ 782 ລ້ານຄົນ. ວິມເປວຄອມສະໜອງການບໍລິການເຄືອຂ່າຍພາຍໃຕ້ຊື່: Beeline\",\"paragraph5\":\"ໃນວັນທີ່ 31 ມີນາ 2012 ວິມເປວຄອມ ມີຕົວເລກການລົງທະບຽນນໍາໃຊ້ເຄຶອຄ່າຍມືຖືຂອງຕົນລວມກັນທັງໝົດທົ່ວໂລກຈຳນວນ 205 ລ້ານລາຍການ.ນອກຈາກນັ້ນວິມເປວຄອມດຳເນີນການຊື້-ຂາຍຮຸ້ນໃນຕະຫຼາດຫຼັກຊັບນິວຢອກພາຍໃຕ້ສັນຍາລັກ VIP .\",\"paragraph6\":\"ໃນວັນທີ 27 ຕຸລາ 2017 ລັດຖະບານ ສ.ປ.ປ ລາວ ໄດ້ຖຶຫຸ້ນ 100% ຂອງຫຸ້ນທັງໝົດໃນ ບໍລິສັດ ວິມເປວຄອມລາວ ຈໍາກັດ. ຕໍ່ມາ ຫຸ້ນທັງໝົດກໍ່ໄດ້ໂອນກໍາມະສິດໃຫ້ກັບບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ ມະຫາຊົນໃນວັນທີ 16 ມັງກອນ 2019 ແລະ ໄດ້ປ່ຽນຊື່ບໍລິສັດຈາກ ວິມເປວຄອມລາວ ມາເປັນ ທີພຣັດສດີຈີຕອນ ແລະ ປ່ຽນເປັນ ທີພລັດ ດີຈີຕອນ ຈໍາກັດຜູ້ດຽວ ໃນວັນທີ 10 ກັນຍາ 2020\"},\"sumerize\":{\"title\":\"ຂໍ້ມູນສະຫລຸບໂດຍຫຍໍ້ຂອງບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈໍາກັດຜູ້ດຽວ\",\"section1\":{\"title\":\"ຊື່ຂອງບໍລິສັດ\",\"name\":\"ຊື່ບໍລິສັດເປັນພາສາລາວ : ທີພລັດ ດິຈິຕອນ ຈໍາກັດຜູ້ດຽວ\"},\"section2\":{\"title\":\"ທີ່ຕັ້ງຂອງບໍລິສັດ\",\"road\":\"ຖະໜົນ 23 ສິງຫາ, ບ້ານ ໜອງບອນ, ເມືອງ ໄຊເສດຖາ\",\"tel\":\"ເບີໂທລະສັບ : +856(0)20 7780 0700\",\"post-box\":\"ຕູ້ ປ.ນ 4693, ນະຄອນຫຼວງວຽງຈັນ, ສ.ປ.ປລາວ.\"},\"section3\":{\"title\":\"ຮູບແບບຂອງທຸລະກິດ\",\"p1\":\"ເປັນ ບໍລິສັດ ຈໍາກັດຜູ້ດຽວ ເຊີ່ງບໍລິສັດ ລາວໂທລະຄົມມະນາຄົມ\",\"p2\":\"ມະຫາຊົນ ຖືຫຸ້ນ 100%\"},\"section4\":{\"title\":\"ຈໍານວນບຸກຄະລາກອນປະຈຸບັນ (ພະນັກງານທັງໝົດ)\",\"lao-employee\":\"ພະນັກງານທີ່ເປັນຄົນລາວ : 172 ຄົນ\",\"contract-employee\":\"ພະນັກງານສັນຍາຈ້າງ : 92 ຄົນ\",\"all\":\"ລວມທັງໝົດ : 264 ຄົນ\"}},\"goal\":{\"title\":\"ຈຸດປະສົງຂອງການສ້າງຕັ້ງບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ\",\"point1\":\"1) ເພື່ອເປັນການປະກອບສ່ວນເຂົ້າໃນການສ້າງສາພັດທະນາເສດຖະກິດ-ສັງຄົມໃຫ້ແກ່ລັດກໍ່ຄືການພັດທະນາເສດຖະກິດຂອງຊາດດີຂື້ນເທື່ອລະກ້າວ.\",\"point2\":\"2) ເພື່ອເປັນການຕອບສະໜອງຄວາມຮຽກຮ້ອງຕ້ອງການຂອງຕະຫລາດພາຍໃນທີ່ນັບມື້ນັບສູງຂື້ນໂດຍສະເພາະແມ່ນການຂະຫຍາຍຕົວທາງດ້ານໂທລະຄົມ-ມະນາຄົມທີ່ນັບມື້ນັບມີການແຂ່ງຂັນສູງຂື້ນ.\",\"point3\":\"3) ເພື່ອສ້າງຄວາມສະດວກສະບາຍໃນການສື່ສານໃຫ້ທຸກກຸ່ມຄົນ\",\"point4\":\"4) ເພື່ອເປັນການຂະຫຍາຍເຄືອຄ່າຍຂອງກຸ່ມ ບໍລິສັດ ທີພຣັດສ ໃຫ້ນັບມື້ນັບຫຼາຍຂຶ້ນ.\",\"point5\":\"5) ເພື່ອເປັນການສ້າງວຽກເຮັດງານທໍາໃຫ້ກັບປະຊາຊົນ, ປັນຍາຊົນໃຫ້ມີອາຊີບທີ່ໝັ້ນຄົງແລະ ມີລາຍຮັບເພື່ອເຮັດໃຫ້ຊີວິດການເປັນຢູ່ດີຂື້ນ.\"},\"bussiness-structure\":{\"title\":\"ໂຄງຮ່າງການຈັດຕັ້ງຂອງບໍລິສັດ ທີພລັດ ດິຈິຕອນ ຈຳກັດຜູ້ດຽວ\"},\"mission\":{\"title\":\"ວຽກແລະຫນ້າທີ່ຮັບຜິດຊອບຂອງແຕ່ລະພະແນກໃນບໍລິສັດ ທີພລັດ ດີຈີຕອນຈຳກັດຜູ້ດຽວ\",\"paragraph\":\"ບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ ເປັນບໍລິສັດໜຶ່ງທີ່ຖືວ່າເປັນບໍລິສັດໃຫຍ່ ແລະ ເປັນທີ່ຍອມຮັບໃນເລື່ອງການໂທລະຄົມມະນາຄົມ, ສະນັ້ນການປະຕິບັດໜ້າທີ່ວຽກງານຈະຕ້ອງໄດ້ແບ່ງວຽກ ແລະ ໜ້າທີ່ຮັບຜິດຊອບໄວ້ຢ່າງຊັດເຈນເພື່ອຈັດສັນໜ້າທີ່ວຽກງານໃຫ້ຖືກຕ້ອງຕາມຄວາມສາມາດຂອງບຸກຄະລະກອນແລ້ວເຮັດວຽກຕາມຄວາມຮູ້ທີ່ໄດ້ສຶກສາມາ, ແລ້ວຍັງເຮັດໃຫ້ວຽກງານຂອງບໍລິສັດດຳເນີນໄປຕາມລະບົບ ແລະ ບໍ່ມີບັນນຫາຫຍັງ, ແຕ່ລະພະແນກໄດ້ມີພາລະບົດບາດຂອງໃຜມັນແຕ່ວ່າວຽກງານດັ່ງກ່າວໄດ້ມີການກ່ຽວຂ້ອງກັນໝົດທຸກສາຍງານ ສຳລັບບໍລິສັດ ທີພລັດ ດີຈີຕອນ ຈຳກັດຜູ້ດຽວ.\"}},\"Social-Sharing\":{\"quote\":\"ທີພລັດ ທີໜື່ງໃນໃຈໄວລຸ້ນ\"},\"OTP\":{\"title\":\"ລະຫັດຈະຖືກສົ່ງໄປທາງ SMS ຜ່ານເບີໂທ\",\"confirm\":\"ຢືນຢັນ\"},\"Roaming\":{\"typeOfsim\":[\"ເບີລາຍເດືອນ\",\"ເບີຕື່ມເງິນ\"],\"header\":\"ບໍລິການ Roaming ນອກປະເທດ\",\"service\":\"ກວດສອບຄ່າບໍລິການ\",\"country\":\"ເລືອກປະເທດ\",\"type\":\"ເລືອກປະເພດເບີ\",\"title\":\"ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ\",\"select_network\":\"ເລືອກເຄືອຂ່າຍ\",\"select_net_code\":\"ເລືອກລະຫັດເຄືອຂ່າຍ\",\"call\":\"ໂທ\",\"domestic_call\":\"ໂທພາຍໃນປະເທດ\",\"call_back_laos\":\"ໂທກັບປະເທດລາວ\",\"international_call\":\"ໂທໄປຕ່າງປະເທດ\",\"receive_call\":\"ຮັບສາຍ\",\"more\":\"ອຶ່ນໆ\",\"sms\":\"ຂໍ້ຄວາມ\",\"internet\":\"ອິນເຕີເນັດ\",\"standard_rate\":\"ຄ່າບໍລິການມາດຕະຖານ\"},\"Roaming_inLaos\":{\"header\":\"ບໍລິການ Roaming ໃນປະເທດລາວ\",\"service\":\"ກວດສອບຄ່າບໍລິການ\",\"country\":\"ເລືອກປະເທດ\",\"type\":\"ເລືອກປະເພດເບີ\",\"title\":\"ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ\",\"select_network\":\"ເລືອກເຄືອຂ່າຍ\",\"select_net_code\":\"ເລືອກລະຫັດເຄືອຂ່າຍ\",\"call\":\"ໂທ\",\"domestic_call\":\"ໂທພາຍໃນປະເທດ\",\"call_back_laos\":\"ໂທກັບປະເທດລາວ\",\"international_call\":\"ໂທໄປຕ່າງປະເທດ\",\"receive_call\":\"ຮັບສາຍ\",\"more\":\"ອຶ່ນໆ\",\"sms\":\"ຂໍ້ຄວາມ\",\"internet\":\"ອິນເຕີເນັດ\",\"call_back_home\":\"ໂທກັບປະເທດ\"},\"Empty\":{\"message\":\"ບໍ່ມີຂໍ້ມູນ\"}}");
+
+/***/ }),
+/* 427 */
 /***/ (function(module, exports) {
 
 // This file is intentionally left empty for noop aliases
 
 /***/ }),
-/* 426 */
+/* 428 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -49168,6 +49213,7 @@ __webpack_require__.d(components_namespaceObject, "Loading", function() { return
 __webpack_require__.d(components_namespaceObject, "MainCarousel", function() { return MainCarousel; });
 __webpack_require__.d(components_namespaceObject, "Menubar", function() { return Menubar; });
 __webpack_require__.d(components_namespaceObject, "Navbar", function() { return components_Navbar; });
+__webpack_require__.d(components_namespaceObject, "RoamingBanner", function() { return RoamingBanner; });
 __webpack_require__.d(components_namespaceObject, "Tab", function() { return Tab; });
 __webpack_require__.d(components_namespaceObject, "CardsActivity", function() { return CardsActivity; });
 __webpack_require__.d(components_namespaceObject, "CardsCardMenu", function() { return CardsCardMenu; });
@@ -49193,7 +49239,7 @@ var vue_runtime_common_default = /*#__PURE__*/__webpack_require__.n(vue_runtime_
 var dist = __webpack_require__(16);
 
 // EXTERNAL MODULE: ./node_modules/node-fetch/lib/index.js
-var lib = __webpack_require__(194);
+var lib = __webpack_require__(195);
 var lib_default = /*#__PURE__*/__webpack_require__.n(lib);
 
 // CONCATENATED MODULE: ./.nuxt/middleware.js
@@ -49889,19 +49935,19 @@ var vuex_common = __webpack_require__(22);
 var vuex_common_default = /*#__PURE__*/__webpack_require__.n(vuex_common);
 
 // EXTERNAL MODULE: ./node_modules/vue-meta/dist/vue-meta.common.js
-var vue_meta_common = __webpack_require__(195);
+var vue_meta_common = __webpack_require__(196);
 var vue_meta_common_default = /*#__PURE__*/__webpack_require__.n(vue_meta_common);
 
 // EXTERNAL MODULE: ./node_modules/vue-client-only/dist/vue-client-only.common.js
-var vue_client_only_common = __webpack_require__(123);
+var vue_client_only_common = __webpack_require__(124);
 var vue_client_only_common_default = /*#__PURE__*/__webpack_require__.n(vue_client_only_common);
 
 // EXTERNAL MODULE: ./node_modules/vue-no-ssr/dist/vue-no-ssr.common.js
-var vue_no_ssr_common = __webpack_require__(88);
+var vue_no_ssr_common = __webpack_require__(90);
 var vue_no_ssr_common_default = /*#__PURE__*/__webpack_require__.n(vue_no_ssr_common);
 
 // EXTERNAL MODULE: ./node_modules/vue-router/dist/vue-router.common.js
-var vue_router_common = __webpack_require__(124);
+var vue_router_common = __webpack_require__(125);
 var vue_router_common_default = /*#__PURE__*/__webpack_require__.n(vue_router_common);
 
 // CONCATENATED MODULE: ./.nuxt/router.scrollBehavior.js
@@ -49981,71 +50027,73 @@ function shouldScrollToTop(route) {
 
 
 
-const _0c3ce69b = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/index */ 21).then(__webpack_require__.bind(null, 717)));
+const _0c3ce69b = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/index */ 22).then(__webpack_require__.bind(null, 720)));
 
-const _50686c8c = () => interopDefault(__webpack_require__.e(/* import() | pages/call-abroad/index */ 22).then(__webpack_require__.bind(null, 718)));
+const _50686c8c = () => interopDefault(__webpack_require__.e(/* import() | pages/call-abroad/index */ 23).then(__webpack_require__.bind(null, 721)));
 
-const _de11084a = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/index */ 19).then(__webpack_require__.bind(null, 719)));
+const _de11084a = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/index */ 20).then(__webpack_require__.bind(null, 722)));
 
-const _e98231ae = () => interopDefault(__webpack_require__.e(/* import() | pages/help/index */ 23).then(__webpack_require__.bind(null, 715)));
+const _e98231ae = () => interopDefault(__webpack_require__.e(/* import() | pages/help/index */ 24).then(__webpack_require__.bind(null, 718)));
 
-const _05ccc752 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/index */ 37).then(__webpack_require__.bind(null, 720)));
+const _05ccc752 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/index */ 38).then(__webpack_require__.bind(null, 723)));
 
-const _a5436406 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index */ 39).then(__webpack_require__.bind(null, 721)));
+const _a5436406 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index */ 40).then(__webpack_require__.bind(null, 724)));
 
-const _d9868036 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/index */ 40).then(__webpack_require__.bind(null, 722)));
+const _d9868036 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/index */ 43).then(__webpack_require__.bind(null, 725)));
 
-const _292df4a9 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/postpaid */ 41).then(__webpack_require__.bind(null, 723)));
+const _292df4a9 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/postpaid */ 44).then(__webpack_require__.bind(null, 726)));
 
-const _3f986a3a = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/simnet */ 42).then(__webpack_require__.bind(null, 724)));
+const _4865513e = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/category/_cateId */ 41).then(__webpack_require__.bind(null, 727)));
 
-const _038d18a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill */ 43).then(__webpack_require__.bind(null, 725)));
+const _7d7a6dcf = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/index/category/_postId */ 42).then(__webpack_require__.bind(null, 728)));
 
-const _042e0114 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/index */ 44).then(__webpack_require__.bind(null, 726)));
+const _038d18a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill */ 45).then(__webpack_require__.bind(null, 729)));
 
-const _ff389c46 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/refill-by-card */ 45).then(__webpack_require__.bind(null, 727)));
+const _042e0114 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/index */ 46).then(__webpack_require__.bind(null, 730)));
 
-const _55f9b3ce = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/transfer */ 46).then(__webpack_require__.bind(null, 728)));
+const _ff389c46 = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/refill-by-card */ 47).then(__webpack_require__.bind(null, 731)));
 
-const _b79ae9de = () => interopDefault(__webpack_require__.e(/* import() | pages/roaming/index */ 47).then(__webpack_require__.bind(null, 729)));
+const _55f9b3ce = () => interopDefault(__webpack_require__.e(/* import() | pages/refill/transfer */ 48).then(__webpack_require__.bind(null, 732)));
 
-const _02f91262 = () => interopDefault(__webpack_require__.e(/* import() | pages/search/index */ 49).then(__webpack_require__.bind(null, 730)));
+const _b79ae9de = () => interopDefault(__webpack_require__.e(/* import() | pages/roaming/index */ 49).then(__webpack_require__.bind(null, 733)));
 
-const _3ce23828 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/forgetpassword */ 28).then(__webpack_require__.bind(null, 731)));
+const _02f91262 = () => interopDefault(__webpack_require__.e(/* import() | pages/search/index */ 51).then(__webpack_require__.bind(null, 734)));
 
-const _c7fe9b0e = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/login */ 29).then(__webpack_require__.bind(null, 732)));
+const _3ce23828 = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/forgetpassword */ 29).then(__webpack_require__.bind(null, 735)));
 
-const _191bb07a = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/register */ 30).then(__webpack_require__.bind(null, 733)));
+const _c7fe9b0e = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/login */ 30).then(__webpack_require__.bind(null, 736)));
 
-const _ccee890c = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/resetpassword */ 31).then(__webpack_require__.bind(null, 734)));
+const _191bb07a = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/register */ 31).then(__webpack_require__.bind(null, 737)));
 
-const _8581ac1c = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/buy-sim */ 32).then(__webpack_require__.bind(null, 735)));
+const _ccee890c = () => interopDefault(__webpack_require__.e(/* import() | pages/login-form/resetpassword */ 32).then(__webpack_require__.bind(null, 738)));
 
-const _30956339 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim */ 33).then(__webpack_require__.bind(null, 736)));
+const _8581ac1c = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/buy-sim */ 33).then(__webpack_require__.bind(null, 739)));
 
-const _259a8f29 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/index */ 35).then(__webpack_require__.bind(null, 737)));
+const _30956339 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim */ 34).then(__webpack_require__.bind(null, 740)));
 
-const _2810b1e3 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/excusive */ 34).then(__webpack_require__.bind(null, 738)));
+const _259a8f29 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/index */ 36).then(__webpack_require__.bind(null, 741)));
 
-const _7583d7e8 = () => interopDefault(__webpack_require__.e(/* import() | pages/roaming/roaming-in-laos */ 48).then(__webpack_require__.bind(null, 739)));
+const _2810b1e3 = () => interopDefault(__webpack_require__.e(/* import() | pages/new-number/sim/excusive */ 35).then(__webpack_require__.bind(null, 742)));
 
-const _7ce8b1a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/about-us */ 50).then(__webpack_require__.bind(null, 740)));
+const _7583d7e8 = () => interopDefault(__webpack_require__.e(/* import() | pages/roaming/roaming-in-laos */ 50).then(__webpack_require__.bind(null, 743)));
 
-const _1d4433b7 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/_activity */ 20).then(__webpack_require__.bind(null, 741)));
+const _7ce8b1a4 = () => interopDefault(__webpack_require__.e(/* import() | pages/tplus/about-us */ 52).then(__webpack_require__.bind(null, 744)));
 
-const _e0cec394 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/_apply */ 18).then(__webpack_require__.bind(null, 716)));
+const _1d4433b7 = () => interopDefault(__webpack_require__.e(/* import() | pages/activity/_activity */ 21).then(__webpack_require__.bind(null, 745)));
 
-const _51019f12 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/_newsID */ 36).then(__webpack_require__.bind(null, 742)));
+const _e0cec394 = () => interopDefault(__webpack_require__.e(/* import() | pages/FindJobs/_apply */ 19).then(__webpack_require__.bind(null, 719)));
 
-const _a8b0a696 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/_slug */ 38).then(__webpack_require__.bind(null, 743)));
+const _51019f12 = () => interopDefault(__webpack_require__.e(/* import() | pages/news/_newsID */ 37).then(__webpack_require__.bind(null, 746)));
 
-const _d5f166ec = () => interopDefault(__webpack_require__.e(/* import() | pages/index */ 24).then(__webpack_require__.bind(null, 744)));
+const _a8b0a696 = () => interopDefault(__webpack_require__.e(/* import() | pages/packages/_slug */ 39).then(__webpack_require__.bind(null, 747)));
 
-const _3fc08e90 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/index */ 25).then(__webpack_require__.bind(null, 745)));
+const _d5f166ec = () => interopDefault(__webpack_require__.e(/* import() | pages/index */ 25).then(__webpack_require__.bind(null, 748)));
 
-const _ebb03214 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/postpaid */ 26).then(__webpack_require__.bind(null, 746)));
+const _3fc08e90 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/index */ 26).then(__webpack_require__.bind(null, 749)));
 
-const _2fafec70 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/simnet */ 27).then(__webpack_require__.bind(null, 747)));
+const _ebb03214 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/postpaid */ 27).then(__webpack_require__.bind(null, 750)));
+
+const _2fafec70 = () => interopDefault(__webpack_require__.e(/* import() | pages/index/simnet */ 28).then(__webpack_require__.bind(null, 751)));
 
 const emptyFn = () => {};
 
@@ -50088,9 +50136,13 @@ const routerOptions = {
       component: _292df4a9,
       name: "packages-index-postpaid"
     }, {
-      path: "simnet",
-      component: _3f986a3a,
-      name: "packages-index-simnet"
+      path: "category/:cateId?",
+      component: _4865513e,
+      name: "packages-index-category-cateId"
+    }, {
+      path: "category/:postId?",
+      component: _7d7a6dcf,
+      name: "packages-index-category-postId"
     }]
   }, {
     path: "/refill",
@@ -50439,7 +50491,7 @@ var mixins = __webpack_require__(2);
 
 }));
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VImg/VImg.js + 2 modules
-var VImg = __webpack_require__(87);
+var VImg = __webpack_require__(89);
 
 // CONCATENATED MODULE: ./layouts/error.vue
 
@@ -50794,7 +50846,7 @@ var defaultvue_type_template_id_d1a0b5bc_staticRenderFns = []
 // CONCATENATED MODULE: ./layouts/default.vue?vue&type=template&id=d1a0b5bc&
 
 // EXTERNAL MODULE: ./components/Notification/Modal.vue + 5 modules
-var Modal = __webpack_require__(86);
+var Modal = __webpack_require__(87);
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./layouts/default.vue?vue&type=script&lang=js&
 //
@@ -50964,21 +51016,24 @@ var home_component = Object(componentNormalizer["a" /* default */])(
 
 installComponents_default()(home_component, {VApp: VApp_VApp,VMain: VMain_VMain})
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./layouts/public.vue?vue&type=template&id=4456a31d&scoped=true&
-var publicvue_type_template_id_4456a31d_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('v-app',[_c('Navbar'),_vm._v(" "),_c('div',{staticClass:"Public-Layout"},[_c('Notification'),_vm._v(" "),_c('v-main',[_c('Chatroom'),_vm._v(" "),_c('Nuxt')],1)],1),_vm._v(" "),_c('Footer')],1)}
-var publicvue_type_template_id_4456a31d_scoped_true_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./layouts/public.vue?vue&type=template&id=71c1e045&scoped=true&
+var publicvue_type_template_id_71c1e045_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('v-app',[_c('Navbar'),_vm._v(" "),_c('div',{staticClass:"Public-Layout"},[_c('Notification'),_vm._v(" "),_c('v-main',[_c('OpenImage'),_vm._v(" "),_c('Chatroom'),_vm._v(" "),_c('Nuxt')],1)],1),_vm._v(" "),_c('Footer')],1)}
+var publicvue_type_template_id_71c1e045_scoped_true_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./layouts/public.vue?vue&type=template&id=4456a31d&scoped=true&
+// CONCATENATED MODULE: ./layouts/public.vue?vue&type=template&id=71c1e045&scoped=true&
 
 // EXTERNAL MODULE: ./components/Navbar.vue + 11 modules
-var Navbar = __webpack_require__(120);
+var Navbar = __webpack_require__(121);
 
 // EXTERNAL MODULE: ./components/Footer.vue + 4 modules
-var Footer = __webpack_require__(122);
+var Footer = __webpack_require__(123);
 
 // EXTERNAL MODULE: ./components/Chat/Chatroom.vue + 3 modules
 var Chatroom = __webpack_require__(201);
+
+// EXTERNAL MODULE: ./components/Popup/Open-Image.vue + 4 modules
+var Open_Image = __webpack_require__(88);
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./layouts/public.vue?vue&type=script&lang=js&
 //
@@ -50995,6 +51050,8 @@ var Chatroom = __webpack_require__(201);
 //
 //
 //
+//
+
 
 
 
@@ -51005,7 +51062,8 @@ var Chatroom = __webpack_require__(201);
     Navbar: Navbar["default"],
     Footer: Footer["default"],
     Notification: Modal["default"],
-    Chatroom: Chatroom["default"]
+    Chatroom: Chatroom["default"],
+    OpenImage: Open_Image["default"]
   },
 
   data() {
@@ -51031,11 +51089,11 @@ function public_injectStyles (context) {
 
 var public_component = Object(componentNormalizer["a" /* default */])(
   layouts_publicvue_type_script_lang_js_,
-  publicvue_type_template_id_4456a31d_scoped_true_render,
-  publicvue_type_template_id_4456a31d_scoped_true_staticRenderFns,
+  publicvue_type_template_id_71c1e045_scoped_true_render,
+  publicvue_type_template_id_71c1e045_scoped_true_staticRenderFns,
   false,
   public_injectStyles,
-  "4456a31d",
+  "71c1e045",
   "49485e77"
   
 )
@@ -51043,7 +51101,7 @@ var public_component = Object(componentNormalizer["a" /* default */])(
 /* harmony default export */ var layouts_public = (public_component.exports);
 
 /* nuxt-component-imports */
-installComponents_default()(public_component, {Navbar: __webpack_require__(120).default,Footer: __webpack_require__(122).default})
+installComponents_default()(public_component, {Navbar: __webpack_require__(121).default,Footer: __webpack_require__(123).default})
 
 
 /* vuetify-loader */
@@ -51255,9 +51313,9 @@ let store_store = {};
   // Enforce store modules
 
   store_store.modules = store_store.modules || {};
-  resolveStoreModules(__webpack_require__(395), 'user/index.js');
-  resolveStoreModules(__webpack_require__(396), 'register/index.js');
-  resolveStoreModules(__webpack_require__(397), 'modal/index.js'); // If the environment supports hot reloading...
+  resolveStoreModules(__webpack_require__(397), 'user/index.js');
+  resolveStoreModules(__webpack_require__(398), 'register/index.js');
+  resolveStoreModules(__webpack_require__(399), 'modal/index.js'); // If the environment supports hot reloading...
 })(); // createStore
 
 
@@ -51372,29 +51430,30 @@ function mergeProperty(storeModule, moduleData, property) {
   }
 }
 // CONCATENATED MODULE: ./.nuxt/components/index.js
-const IoSocketStatus = () => __webpack_require__.e(/* import() | components/io-socket-status */ 8).then(__webpack_require__.bind(null, 714)).then(c => wrapFunctional(c.default || c));
-const DataEmpty = () => __webpack_require__.e(/* import() | components/data-empty */ 7).then(__webpack_require__.bind(null, 469)).then(c => wrapFunctional(c.default || c));
-const components_Footer = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 122)).then(c => wrapFunctional(c.default || c));
-const Loading = () => __webpack_require__.e(/* import() | components/loading */ 9).then(__webpack_require__.bind(null, 449)).then(c => wrapFunctional(c.default || c));
+const IoSocketStatus = () => __webpack_require__.e(/* import() | components/io-socket-status */ 8).then(__webpack_require__.bind(null, 717)).then(c => wrapFunctional(c.default || c));
+const DataEmpty = () => __webpack_require__.e(/* import() | components/data-empty */ 7).then(__webpack_require__.bind(null, 471)).then(c => wrapFunctional(c.default || c));
+const components_Footer = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 123)).then(c => wrapFunctional(c.default || c));
+const Loading = () => __webpack_require__.e(/* import() | components/loading */ 9).then(__webpack_require__.bind(null, 451)).then(c => wrapFunctional(c.default || c));
 const MainCarousel = () => __webpack_require__.e(/* import() | components/main-carousel */ 10).then(__webpack_require__.bind(null, 498)).then(c => wrapFunctional(c.default || c));
-const Menubar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 121)).then(c => wrapFunctional(c.default || c));
-const components_Navbar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 120)).then(c => wrapFunctional(c.default || c));
-const Tab = () => __webpack_require__.e(/* import() | components/tab */ 17).then(__webpack_require__.bind(null, 491)).then(c => wrapFunctional(c.default || c));
-const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 521)).then(c => wrapFunctional(c.default || c));
-const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 612)).then(c => wrapFunctional(c.default || c));
-const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 3).then(__webpack_require__.bind(null, 611)).then(c => wrapFunctional(c.default || c));
-const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 4).then(__webpack_require__.bind(null, 538)).then(c => wrapFunctional(c.default || c));
-const CardsPackage = () => __webpack_require__.e(/* import() | components/cards-package */ 5).then(__webpack_require__.bind(null, 497)).then(c => wrapFunctional(c.default || c));
-const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 613)).then(c => wrapFunctional(c.default || c));
+const Menubar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 122)).then(c => wrapFunctional(c.default || c));
+const components_Navbar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 121)).then(c => wrapFunctional(c.default || c));
+const RoamingBanner = () => __webpack_require__.e(/* import() | components/roaming-banner */ 13).then(__webpack_require__.bind(null, 526)).then(c => wrapFunctional(c.default || c));
+const Tab = () => __webpack_require__.e(/* import() | components/tab */ 18).then(__webpack_require__.bind(null, 488)).then(c => wrapFunctional(c.default || c));
+const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 525)).then(c => wrapFunctional(c.default || c));
+const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 617)).then(c => wrapFunctional(c.default || c));
+const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 3).then(__webpack_require__.bind(null, 616)).then(c => wrapFunctional(c.default || c));
+const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 4).then(__webpack_require__.bind(null, 546)).then(c => wrapFunctional(c.default || c));
+const CardsPackage = () => __webpack_require__.e(/* import() | components/cards-package */ 5).then(__webpack_require__.bind(null, 496)).then(c => wrapFunctional(c.default || c));
+const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 618)).then(c => wrapFunctional(c.default || c));
 const ChatChatroom = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 201)).then(c => wrapFunctional(c.default || c));
-const NotificationModal = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 86)).then(c => wrapFunctional(c.default || c));
-const PopupOpenImage = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 200)).then(c => wrapFunctional(c.default || c));
-const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 11).then(__webpack_require__.bind(null, 560)).then(c => wrapFunctional(c.default || c));
-const PopupSocialSharing = () => __webpack_require__.e(/* import() | components/popup-social-sharing */ 12).then(__webpack_require__.bind(null, 561)).then(c => wrapFunctional(c.default || c));
-const SectionsNormalSection = () => __webpack_require__.e(/* import() | components/sections-normal-section */ 14).then(__webpack_require__.bind(null, 615)).then(c => wrapFunctional(c.default || c));
-const SectionsPackageSection = () => __webpack_require__.e(/* import() | components/sections-package-section */ 15).then(__webpack_require__.bind(null, 614)).then(c => wrapFunctional(c.default || c));
-const SectionsSimpleTable = () => __webpack_require__.e(/* import() | components/sections-simple-table */ 16).then(__webpack_require__.bind(null, 532)).then(c => wrapFunctional(c.default || c));
-const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 13).then(__webpack_require__.bind(null, 539)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
+const NotificationModal = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 87)).then(c => wrapFunctional(c.default || c));
+const PopupOpenImage = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 88)).then(c => wrapFunctional(c.default || c));
+const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 11).then(__webpack_require__.bind(null, 563)).then(c => wrapFunctional(c.default || c));
+const PopupSocialSharing = () => __webpack_require__.e(/* import() | components/popup-social-sharing */ 12).then(__webpack_require__.bind(null, 564)).then(c => wrapFunctional(c.default || c));
+const SectionsNormalSection = () => __webpack_require__.e(/* import() | components/sections-normal-section */ 15).then(__webpack_require__.bind(null, 620)).then(c => wrapFunctional(c.default || c));
+const SectionsPackageSection = () => __webpack_require__.e(/* import() | components/sections-package-section */ 16).then(__webpack_require__.bind(null, 619)).then(c => wrapFunctional(c.default || c));
+const SectionsSimpleTable = () => __webpack_require__.e(/* import() | components/sections-simple-table */ 17).then(__webpack_require__.bind(null, 545)).then(c => wrapFunctional(c.default || c));
+const SIMSimcard = () => __webpack_require__.e(/* import() | components/s-i-m-simcard */ 14).then(__webpack_require__.bind(null, 547)).then(c => wrapFunctional(c.default || c)); // nuxt/nuxt.js#8607
 
 function wrapFunctional(options) {
   if (!options || !options.functional) {
@@ -52886,7 +52945,7 @@ function nuxtSocket(ioOpts) {
   inject('nuxtSocket', nuxtSocket);
 });
 // EXTERNAL MODULE: ./node_modules/vue-social-sharing/dist/vue-social-sharing.js
-var vue_social_sharing = __webpack_require__(196);
+var vue_social_sharing = __webpack_require__(197);
 var vue_social_sharing_default = /*#__PURE__*/__webpack_require__.n(vue_social_sharing);
 
 // CONCATENATED MODULE: ./.nuxt/vue-social-sharing-plugin.js
@@ -52895,7 +52954,7 @@ var vue_social_sharing_default = /*#__PURE__*/__webpack_require__.n(vue_social_s
 
 vue_runtime_common_default.a.use(vue_social_sharing_default.a, [{}][0]);
 // EXTERNAL MODULE: ./node_modules/cookie-universal/dist/cookie-universal-common.js
-var cookie_universal_common = __webpack_require__(197);
+var cookie_universal_common = __webpack_require__(198);
 var cookie_universal_common_default = /*#__PURE__*/__webpack_require__.n(cookie_universal_common);
 
 // CONCATENATED MODULE: ./.nuxt/cookie-universal-nuxt.js
@@ -52915,7 +52974,7 @@ var node_modules_axios = __webpack_require__(66);
 var axios_default = /*#__PURE__*/__webpack_require__.n(node_modules_axios);
 
 // EXTERNAL MODULE: ./node_modules/defu/dist/defu.js
-var defu = __webpack_require__(198);
+var defu = __webpack_require__(199);
 var defu_default = /*#__PURE__*/__webpack_require__.n(defu);
 
 // CONCATENATED MODULE: ./.nuxt/axios.js
@@ -53123,7 +53182,7 @@ var moment = __webpack_require__(56);
 var moment_default = /*#__PURE__*/__webpack_require__.n(moment);
 
 // EXTERNAL MODULE: ./node_modules/moment-timezone/index.js
-var moment_timezone = __webpack_require__(420);
+var moment_timezone = __webpack_require__(422);
 
 // CONCATENATED MODULE: ./.nuxt/moment.js
 
@@ -53134,7 +53193,7 @@ moment_default.a.tz.setDefault('Laos');
   inject('moment', moment_default.a);
 });
 // EXTERNAL MODULE: ./node_modules/vue-i18n/dist/vue-i18n.common.js
-var vue_i18n_common = __webpack_require__(125);
+var vue_i18n_common = __webpack_require__(126);
 var vue_i18n_common_default = /*#__PURE__*/__webpack_require__.n(vue_i18n_common);
 
 // CONCATENATED MODULE: ./plugins/vue-i18n.js
@@ -53149,8 +53208,8 @@ vue_runtime_common_default.a.use(vue_i18n_common_default.a);
     locale: app.$cookies.get("lang"),
     fallbackLocale: "en",
     messages: {
-      en: __webpack_require__(423),
-      la: __webpack_require__(424)
+      en: __webpack_require__(425),
+      la: __webpack_require__(426)
     }
   });
 
@@ -53190,7 +53249,7 @@ const maxLength = value => {
   });
 });
 // EXTERNAL MODULE: ./node_modules/@bachdgvn/vue-otp-input/dist/vueOtpInput.common.js
-var vueOtpInput_common = __webpack_require__(199);
+var vueOtpInput_common = __webpack_require__(200);
 var vueOtpInput_common_default = /*#__PURE__*/__webpack_require__.n(vueOtpInput_common);
 
 // CONCATENATED MODULE: ./plugins/vue-otp-input.js
@@ -53230,7 +53289,7 @@ vue_runtime_common_default.a.component("v-otp-input", vueOtpInput_common_default
   });
 });
 // EXTERNAL MODULE: ./.nuxt/empty.js
-var _nuxt_empty = __webpack_require__(425);
+var _nuxt_empty = __webpack_require__(427);
 
 // CONCATENATED MODULE: ./.nuxt/index.js
 
@@ -53337,7 +53396,7 @@ async function createApp(ssrContext, config = {}) {
   const app = {
     head: {
       "titleTemplate": "%s  ",
-      "title": "tplus laos",
+      "title": "TPLUS Laos",
       "htmlAttrs": {
         "lang": "en"
       },
@@ -53941,7 +54000,7 @@ const createNext = ssrContext => opts => {
 });
 
 /***/ }),
-/* 427 */
+/* 429 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -53970,10 +54029,10 @@ const createNext = ssrContext => opts => {
 }));
 
 /***/ }),
-/* 428 */,
-/* 429 */,
 /* 430 */,
-/* 431 */
+/* 431 */,
+/* 432 */,
+/* 433 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -54018,7 +54077,7 @@ const createNext = ssrContext => opts => {
 }));
 
 /***/ }),
-/* 432 */
+/* 434 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -54054,8 +54113,8 @@ const createNext = ssrContext => opts => {
 }));
 
 /***/ }),
-/* 433 */,
-/* 434 */
+/* 435 */,
+/* 436 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -54071,16 +54130,16 @@ var VSheet = __webpack_require__(20);
 
 /* harmony default export */ var components_VSheet = (VSheet["a" /* default */]);
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VProgressCircular/index.js
-var VProgressCircular = __webpack_require__(128);
+var VProgressCircular = __webpack_require__(130);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/groupable/index.js
-var groupable = __webpack_require__(72);
+var groupable = __webpack_require__(73);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/toggleable/index.js
 var toggleable = __webpack_require__(12);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/elevatable/index.js
-var elevatable = __webpack_require__(80);
+var elevatable = __webpack_require__(81);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/positionable/index.js
 var positionable = __webpack_require__(32);
@@ -54089,7 +54148,7 @@ var positionable = __webpack_require__(32);
 var routable = __webpack_require__(36);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/sizeable/index.js
-var sizeable = __webpack_require__(73);
+var sizeable = __webpack_require__(74);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/util/mixins.js
 var mixins = __webpack_require__(2);
@@ -54275,7 +54334,7 @@ const baseMixins = Object(mixins["a" /* default */])(components_VSheet, routable
 }));
 
 /***/ }),
-/* 435 */
+/* 437 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -54284,25 +54343,25 @@ const baseMixins = Object(mixins["a" /* default */])(components_VSheet, routable
 var VMenu = __webpack_require__(342);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VThemeProvider/VThemeProvider.js
-var VThemeProvider = __webpack_require__(427);
+var VThemeProvider = __webpack_require__(429);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/activatable/index.js
 var activatable = __webpack_require__(41);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/delayable/index.js
-var delayable = __webpack_require__(82);
+var delayable = __webpack_require__(83);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/dependent/index.js
 var dependent = __webpack_require__(47);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/stackable/index.js
-var stackable = __webpack_require__(83);
+var stackable = __webpack_require__(84);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/positionable/index.js
 var positionable = __webpack_require__(32);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/detachable/index.js
-var detachable = __webpack_require__(84);
+var detachable = __webpack_require__(85);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/util/mixins.js
 var mixins = __webpack_require__(2);
@@ -54695,7 +54754,7 @@ const baseMixins = Object(mixins["a" /* default */])(stackable["a" /* default */
   }
 }));
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/returnable/index.js
-var returnable = __webpack_require__(85);
+var returnable = __webpack_require__(86);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/roundable/index.js
 var roundable = __webpack_require__(54);
@@ -54716,7 +54775,7 @@ var resize = __webpack_require__(70);
 var console = __webpack_require__(3);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/services/goto/index.js + 2 modules
-var services_goto = __webpack_require__(126);
+var services_goto = __webpack_require__(127);
 
 // CONCATENATED MODULE: ./node_modules/vuetify/lib/components/VMenu/VMenu.js
 // Styles
@@ -55201,44 +55260,44 @@ const VMenu_baseMixins = Object(mixins["a" /* default */])(dependent["a" /* defa
 }));
 
 /***/ }),
-/* 436 */,
-/* 437 */,
 /* 438 */,
 /* 439 */,
 /* 440 */,
 /* 441 */,
 /* 442 */,
-/* 443 */
+/* 443 */,
+/* 444 */,
+/* 445 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var core_js_modules_esnext_map_delete_all_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(131);
+/* harmony import */ var core_js_modules_esnext_map_delete_all_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(132);
 /* harmony import */ var core_js_modules_esnext_map_delete_all_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_delete_all_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var core_js_modules_esnext_map_every_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(134);
+/* harmony import */ var core_js_modules_esnext_map_every_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(135);
 /* harmony import */ var core_js_modules_esnext_map_every_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_every_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var core_js_modules_esnext_map_filter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(135);
+/* harmony import */ var core_js_modules_esnext_map_filter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(136);
 /* harmony import */ var core_js_modules_esnext_map_filter_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_filter_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var core_js_modules_esnext_map_find_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(136);
+/* harmony import */ var core_js_modules_esnext_map_find_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(137);
 /* harmony import */ var core_js_modules_esnext_map_find_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_find_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */ var core_js_modules_esnext_map_find_key_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(137);
+/* harmony import */ var core_js_modules_esnext_map_find_key_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(138);
 /* harmony import */ var core_js_modules_esnext_map_find_key_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_find_key_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */ var core_js_modules_esnext_map_includes_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(138);
+/* harmony import */ var core_js_modules_esnext_map_includes_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(139);
 /* harmony import */ var core_js_modules_esnext_map_includes_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_includes_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var core_js_modules_esnext_map_key_of_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(139);
+/* harmony import */ var core_js_modules_esnext_map_key_of_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(140);
 /* harmony import */ var core_js_modules_esnext_map_key_of_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_key_of_js__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var core_js_modules_esnext_map_map_keys_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(140);
+/* harmony import */ var core_js_modules_esnext_map_map_keys_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(141);
 /* harmony import */ var core_js_modules_esnext_map_map_keys_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_map_keys_js__WEBPACK_IMPORTED_MODULE_7__);
-/* harmony import */ var core_js_modules_esnext_map_map_values_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(141);
+/* harmony import */ var core_js_modules_esnext_map_map_values_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(142);
 /* harmony import */ var core_js_modules_esnext_map_map_values_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_map_values_js__WEBPACK_IMPORTED_MODULE_8__);
-/* harmony import */ var core_js_modules_esnext_map_merge_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(142);
+/* harmony import */ var core_js_modules_esnext_map_merge_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(143);
 /* harmony import */ var core_js_modules_esnext_map_merge_js__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_merge_js__WEBPACK_IMPORTED_MODULE_9__);
-/* harmony import */ var core_js_modules_esnext_map_reduce_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(143);
+/* harmony import */ var core_js_modules_esnext_map_reduce_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(144);
 /* harmony import */ var core_js_modules_esnext_map_reduce_js__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_reduce_js__WEBPACK_IMPORTED_MODULE_10__);
-/* harmony import */ var core_js_modules_esnext_map_some_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(144);
+/* harmony import */ var core_js_modules_esnext_map_some_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(145);
 /* harmony import */ var core_js_modules_esnext_map_some_js__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_some_js__WEBPACK_IMPORTED_MODULE_11__);
-/* harmony import */ var core_js_modules_esnext_map_update_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(145);
+/* harmony import */ var core_js_modules_esnext_map_update_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(146);
 /* harmony import */ var core_js_modules_esnext_map_update_js__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_update_js__WEBPACK_IMPORTED_MODULE_12__);
-/* harmony import */ var _src_components_VGrid_VGrid_sass__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(167);
+/* harmony import */ var _src_components_VGrid_VGrid_sass__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(168);
 /* harmony import */ var _src_components_VGrid_VGrid_sass__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(_src_components_VGrid_VGrid_sass__WEBPACK_IMPORTED_MODULE_13__);
 /* harmony import */ var vue__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(1);
 /* harmony import */ var vue__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(vue__WEBPACK_IMPORTED_MODULE_14__);
@@ -55404,37 +55463,37 @@ const cache = new Map();
 }));
 
 /***/ }),
-/* 444 */
+/* 446 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
-/* harmony import */ var core_js_modules_esnext_map_delete_all_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(131);
+/* harmony import */ var core_js_modules_esnext_map_delete_all_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(132);
 /* harmony import */ var core_js_modules_esnext_map_delete_all_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_delete_all_js__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var core_js_modules_esnext_map_every_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(134);
+/* harmony import */ var core_js_modules_esnext_map_every_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(135);
 /* harmony import */ var core_js_modules_esnext_map_every_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_every_js__WEBPACK_IMPORTED_MODULE_1__);
-/* harmony import */ var core_js_modules_esnext_map_filter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(135);
+/* harmony import */ var core_js_modules_esnext_map_filter_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(136);
 /* harmony import */ var core_js_modules_esnext_map_filter_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_filter_js__WEBPACK_IMPORTED_MODULE_2__);
-/* harmony import */ var core_js_modules_esnext_map_find_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(136);
+/* harmony import */ var core_js_modules_esnext_map_find_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(137);
 /* harmony import */ var core_js_modules_esnext_map_find_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_find_js__WEBPACK_IMPORTED_MODULE_3__);
-/* harmony import */ var core_js_modules_esnext_map_find_key_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(137);
+/* harmony import */ var core_js_modules_esnext_map_find_key_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(138);
 /* harmony import */ var core_js_modules_esnext_map_find_key_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_find_key_js__WEBPACK_IMPORTED_MODULE_4__);
-/* harmony import */ var core_js_modules_esnext_map_includes_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(138);
+/* harmony import */ var core_js_modules_esnext_map_includes_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(139);
 /* harmony import */ var core_js_modules_esnext_map_includes_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_includes_js__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var core_js_modules_esnext_map_key_of_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(139);
+/* harmony import */ var core_js_modules_esnext_map_key_of_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(140);
 /* harmony import */ var core_js_modules_esnext_map_key_of_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_key_of_js__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var core_js_modules_esnext_map_map_keys_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(140);
+/* harmony import */ var core_js_modules_esnext_map_map_keys_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(141);
 /* harmony import */ var core_js_modules_esnext_map_map_keys_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_map_keys_js__WEBPACK_IMPORTED_MODULE_7__);
-/* harmony import */ var core_js_modules_esnext_map_map_values_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(141);
+/* harmony import */ var core_js_modules_esnext_map_map_values_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(142);
 /* harmony import */ var core_js_modules_esnext_map_map_values_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_map_values_js__WEBPACK_IMPORTED_MODULE_8__);
-/* harmony import */ var core_js_modules_esnext_map_merge_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(142);
+/* harmony import */ var core_js_modules_esnext_map_merge_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(143);
 /* harmony import */ var core_js_modules_esnext_map_merge_js__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_merge_js__WEBPACK_IMPORTED_MODULE_9__);
-/* harmony import */ var core_js_modules_esnext_map_reduce_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(143);
+/* harmony import */ var core_js_modules_esnext_map_reduce_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(144);
 /* harmony import */ var core_js_modules_esnext_map_reduce_js__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_reduce_js__WEBPACK_IMPORTED_MODULE_10__);
-/* harmony import */ var core_js_modules_esnext_map_some_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(144);
+/* harmony import */ var core_js_modules_esnext_map_some_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(145);
 /* harmony import */ var core_js_modules_esnext_map_some_js__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_some_js__WEBPACK_IMPORTED_MODULE_11__);
-/* harmony import */ var core_js_modules_esnext_map_update_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(145);
+/* harmony import */ var core_js_modules_esnext_map_update_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(146);
 /* harmony import */ var core_js_modules_esnext_map_update_js__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(core_js_modules_esnext_map_update_js__WEBPACK_IMPORTED_MODULE_12__);
-/* harmony import */ var _src_components_VGrid_VGrid_sass__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(167);
+/* harmony import */ var _src_components_VGrid_VGrid_sass__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(168);
 /* harmony import */ var _src_components_VGrid_VGrid_sass__WEBPACK_IMPORTED_MODULE_13___default = /*#__PURE__*/__webpack_require__.n(_src_components_VGrid_VGrid_sass__WEBPACK_IMPORTED_MODULE_13__);
 /* harmony import */ var vue__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(1);
 /* harmony import */ var vue__WEBPACK_IMPORTED_MODULE_14___default = /*#__PURE__*/__webpack_require__.n(vue__WEBPACK_IMPORTED_MODULE_14__);
@@ -55597,19 +55656,19 @@ const cache = new Map();
 }));
 
 /***/ }),
-/* 445 */
+/* 447 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 /* harmony import */ var _src_components_VDialog_VDialog_sass__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(360);
 /* harmony import */ var _src_components_VDialog_VDialog_sass__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_src_components_VDialog_VDialog_sass__WEBPACK_IMPORTED_MODULE_0__);
-/* harmony import */ var _VThemeProvider__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(427);
+/* harmony import */ var _VThemeProvider__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(429);
 /* harmony import */ var _mixins_activatable__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(41);
 /* harmony import */ var _mixins_dependent__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(47);
-/* harmony import */ var _mixins_detachable__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(84);
+/* harmony import */ var _mixins_detachable__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(85);
 /* harmony import */ var _mixins_overlayable__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(64);
-/* harmony import */ var _mixins_returnable__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(85);
-/* harmony import */ var _mixins_stackable__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(83);
+/* harmony import */ var _mixins_returnable__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(86);
+/* harmony import */ var _mixins_stackable__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(84);
 /* harmony import */ var _mixins_toggleable__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(12);
 /* harmony import */ var _directives_click_outside__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(48);
 /* harmony import */ var _util_mixins__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(2);
@@ -55927,7 +55986,7 @@ const baseMixins = Object(_util_mixins__WEBPACK_IMPORTED_MODULE_10__[/* default 
 }));
 
 /***/ }),
-/* 446 */
+/* 448 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";

@@ -16,24 +16,16 @@
         "header": "Packages",
         "subheader": [
           {
-            "text": "Prepaid Package",
             "mymenu": [
-              { "menu": "Recommended packages", "to": "packages-index" }
+              { "menu": "Prepaid Package", "to": "packages-index" }
             ]
           },
           {
-            "text": "Postpaid Package",
             "mymenu": [
               {
-                "menu": "Recommended packages",
+                "menu": "Postpaid Package",
                 "to": "packages-index-postpaid"
               }
-            ]
-          },
-          {
-            "text": "Sim Net Package",
-            "mymenu": [
-              { "menu": "Sim net packages", "to": "packages-index-simnet" }
             ]
           }
         ]
@@ -42,17 +34,15 @@
         "header": "Products",
         "subheader": [
           {
-            "text": "Hardware",
             "mymenu": [
               { "menu": "Phone Number", "to": "new-number-sim" },
               { "menu": "Nice number", "to": "new-number-sim" }
             ]
           },
           {
-            "text": "TPlus Apps",
             "mymenu": [
               {
-                "menu": "Ez-Load",
+                "menu": "My Ez-Load",
                 "href": "https://play.google.com/store/apps/details?id=la.tplus.ezload&hl=en&gl=US",
                 "target": "_blank"
               },
@@ -124,26 +114,24 @@
     "category": "Package Categories",
     "Tab": [
       { "text": "Prepaid Packages", "to": "index" },
-      { "text": "Postpaid Packages", "to": "index-postpaid" },
-      { "text": "Sim Net Packages", "to": "index-simnet" }
+      { "text": "Postpaid Packages", "to": "index-postpaid" }
     ],
     "all-packages": {
       "tab": [
         { "text": "Prepaid Packages", "to": "packages-index" },
-        { "text": "Postpaid Packages", "to": "packages-index-postpaid" },
-        { "text": "Sim Net Packages", "to": "packages-index-simnet" }
+        { "text": "Postpaid Packages", "to": "packages-index-postpaid" }
       ],
       "table": {
         "search": "Search...",
         "headers": [
           {
-            "text": "No",
-            "value": "No",
+            "text": "Package Name",
+            "value": "title",
             "sortable": false
           },
           {
-            "text": "Package Name",
-            "value": "title",
+            "text": "Capacity",
+            "value": "capacity",
             "sortable": true
           },
           {
@@ -224,7 +212,7 @@
       {
         "title": "About us",
         "menu": [
-          { "text": "History", "to": "tplus-about-us" },
+          { "text": "About us", "to": "tplus-about-us" },
           { "text": "Product", "to": "new-number-sim" }
         ]
       }
@@ -348,12 +336,12 @@
     }
   },
   "Help": {
-    "title": "TPLUS  Welcome to help you",
+    "title": "Welcome to TPLUS Service center",
     "subtitle": "Contacts and Problems",
     "contact": {
       "callcenter": "Contact Center call 123 for 24 hours",
       "button": "Call now",
-      "social": "Can you contact to TPLUS to Social Media",
+      "social": "TPLUS Social Media",
       "chatTitle": "Inquire about TPLUS online",
       "onlineChat": "can ask questions with chat by TPlus team for 24 hours a day",
       "chatbutton": "Chat now",
@@ -395,7 +383,7 @@
       },
       "section2": {
         "title": "Location",
-        "road": "Head office: 23 Singha Rd, Village: Nongbone, District: Saysettha ",
+        "road": "Head office: Sailom Village, Chanthabouly District, Vientiane Capital.",
         "tel": "Tel: +856(0)20 7780 0700 ",
         "post-box": "P.O Box 4693, Vientiane Capital, LAOS PDR "
       },
@@ -450,7 +438,8 @@
     "receive_call": "Receive Call",
     "more":"More",
     "sms":"SMS",
-    "internet":"Internet"
+    "internet":"Internet",
+    "standard_rate":"Standard Rate"
   },
   "Roaming_inLaos":{
     "header": "Roaming in laos Service",
@@ -469,5 +458,8 @@
     "sms":"SMS",
     "internet":"Internet",
     "call_back_home":"Call Back Home"
+  },
+  "Empty":{
+    "message": "Data is empty"
   }
 }

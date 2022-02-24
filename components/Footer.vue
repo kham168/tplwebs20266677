@@ -53,14 +53,14 @@
                 <v-col
                   v-for="(item, i) in $t('Footer.footerMenu')"
                   :key="i"
-                  cols="12"
-                  sm="12"
+                  cols="4"
+                  sm="4"
                   md="4"
                   xl="4"
                   lg="4"
                 >
                   <div class="service menu-container">
-                    <h3>{{ item.title }}</h3>
+                    <!-- <h3>{{ item.title }}</h3> -->
                     <div class="menu-item">
                       <router-link
                         :to="{ name: list.to }"
@@ -72,9 +72,9 @@
                     </div>
                   </div>
                 </v-col>
-                <v-col cols="12" sm="12" md="4" xl="4" lg="4">
+                <v-col cols="4" sm="4" md="4" xl="4" lg="4">
                   <div class="menu-container">
-                    <h3>{{ $t('Footer.contact') }}</h3>
+                    <!-- <h3>{{ $t('Footer.contact') }}</h3> -->
                     <div class="menu-item">
                       <router-link :to="{ name: 'help' }">
                         <span class="link">{{ $t('Footer.contact') }}</span>
@@ -82,44 +82,26 @@
                     </div>
                     <div class="menu-item">
                       <a :href="`tel://+${dataInfo.phone}`">
-                        <span class="link"
-                          ><i
-                            class="fas fa-phone-alt mr-3"
-                            style="font-size: 14px"
-                          ></i
-                          >{{ dataInfo.phone }}</span
-                        >
+                        <span class="link">Tel: {{ dataInfo.phone }}</span>
                       </a>
                     </div>
                     <div class="menu-item">
-                      <span class="item"
-                        ><i
-                          class="fad fa-envelope-square mr-3"
-                          style="font-size: 18px"
-                        ></i
-                        >{{ dataInfo.email }}</span
+                      <span class="item">
+                        <!-- <iclass="fad fa-envelope-square mr-3" style="font-size: 18px"></i> -->
+                        Email: {{ dataInfo.email }}</span
                       >
                     </div>
                     <!-- <div class="menu-item">
                       <span class="item"><i class="fab fa-facebook-f"></i>{{ dataInfo.facebook }}</span>
                     </div> -->
                     <div class="menu-item" v-if="$store.state.locale == 'la'">
-                      <span class="item"
-                        ><i
-                          class="fad fa-map-marker-alt mr-3"
-                          style="font-size: 18px"
-                        ></i
-                        >{{ dataInfo.address }}</span
+                      <span class="item">
+                        <!-- <i class="fad fa-map-marker-alt mr-3" style="font-size: 18px"></i> -->
+                        {{ dataInfo.address }}</span
                       >
                     </div>
                     <div class="menu-item" v-else>
-                      <span class="item"
-                        ><i
-                          class="fad fa-map-marker-alt mr-3"
-                          style="font-size: 18px"
-                        ></i
-                        >{{ tranInfo.address }}</span
-                      >
+                      <span class="item">{{ tranInfo.address }}</span>
                     </div>
                   </div>
                 </v-col>
@@ -127,22 +109,26 @@
             </v-col>
             <v-col cols="12" lg="3" xl="3" md="3" sm="12">
               <div class="download-app">
-                <h3>{{ $t('Footer.download') }}</h3>
                 <div class="content">
+                  <h3>{{ $t('Footer.download') }}</h3>
                   <div class="image-qrcode">
-                    <v-img :src="require('@/assets/images/my-tplus.jpeg')"></v-img>
+                    <v-img
+                      :src="require('@/assets/images/my-tplus.jpeg')"
+                    ></v-img>
                   </div>
                 </div>
-                <h3>{{$t('Footer.tpus-queue')}}</h3>
+
                 <div class="content">
+                  <h3>{{ $t('Footer.tpus-queue') }}</h3>
                   <div class="image-qrcode">
                     <a href="https://queue.tplus.la:7888/?" target="_blank">
-                       <v-img :src="require('@/assets/images/tplus-queue.jpeg')"></v-img>
+                      <v-img
+                        :src="require('@/assets/images/tplus-queue.jpeg')"
+                      ></v-img>
                     </a>
                   </div>
                 </div>
               </div>
-              
             </v-col>
           </v-row>
           <div class="bottom-content">
@@ -236,20 +222,20 @@ export default {
           color: $black;
         }
       }
-
-       h3 {
-        font-size: 18px;
-        color: $black;
-        font-weight: 500;
-      }
-
+    
+        h3 {
+          font-size: 18px;
+          color: $black;
+          font-weight: 500;
+        }
       .content {
         padding: 10px 0;
         width: 100%;
         display: flex;
         justify-content: center;
         align-items: center;
-        .image-qrcode{
+
+        .image-qrcode {
           width: 80px;
           height: 80px;
           border-radius: 2px;
@@ -260,17 +246,17 @@ export default {
         width: 100%;
         margin-bottom: 20px;
 
-        .follow.facebook{
-          background-color: #1B9CFC;
+        .follow.facebook {
+          background-color: #1b9cfc;
           margin-right: 0.5rem;
           color: $white;
         }
-        .follow.youtube{
+        .follow.youtube {
           background-color: #ff3838;
           margin-right: 0.5rem;
           color: $white;
         }
-        .follow.instargram{
+        .follow.instargram {
           background-color: #262626;
           margin-right: 0.5rem;
           color: $white;
@@ -294,7 +280,7 @@ export default {
         gap: 1rem;
         margin: 0.5rem 0;
         span.link {
-          font-size: 16px;
+          font-size: 14px;
           font-weight: 500;
           transition: 0.3s ease;
           color: $black;
@@ -304,10 +290,13 @@ export default {
           }
         }
         .item {
+          width: 100%;
           font-size: 14px;
           font-weight: 500;
           transition: 0.3s ease;
           color: $black;
+          display: inline-flex;
+          flex-wrap: wrap;
         }
       }
     }
@@ -320,11 +309,7 @@ export default {
       align-items: center;
       flex-direction: column;
 
-      h3 {
-        font-size: 18px;
-        color: $black;
-        font-weight: 500;
-      }
+      
 
       .content {
         padding: 10px 0;
@@ -332,14 +317,19 @@ export default {
         display: flex;
         justify-content: center;
         align-items: center;
-        .image-qrcode{
+         flex-direction: column;
+         h3 {
+        font-size: 18px;
+        color: $black;
+        font-weight: 500;
+      }
+        .image-qrcode {
           width: 70px;
           height: 70px;
           border-radius: 2px;
         }
       }
     }
-
 
     .bottom-content {
       width: 100%;
@@ -397,11 +387,11 @@ export default {
   .footer-container {
     .footer-content {
       width: 100%;
-      padding: 2rem 20px;
+      padding: 2rem 10px;
       .info-content {
-        text-align: left;
+        text-align: center;
 
-        .content{
+        .content {
           display: flex;
           justify-content: flex-start;
           align-items: center;
@@ -410,6 +400,7 @@ export default {
 
       .download-app {
         display: flex;
+        flex-direction: row;
         justify-content: flex-start;
         align-items: flex-start;
         margin: 0;
@@ -417,8 +408,15 @@ export default {
 
         .content {
           display: flex;
-          justify-content: flex-start;
-          align-items: flex-start;
+          justify-content: center;
+          align-items: center;
+
+          h3{
+            font-size: 14px;
+            font-weight: 500;
+            color: $black;
+            margin: 10px 0;
+          }
         }
       }
 
@@ -429,6 +427,10 @@ export default {
             justify-content: center;
           }
         }
+      }
+
+      .menu-container {
+        margin-top: 0;
       }
     }
   }
