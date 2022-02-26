@@ -52,7 +52,6 @@ export default {
 .package-card {
   width: 100%;
   height: 100%;
-  background-color: $white;
   border-radius: 0.3rem;
   box-shadow: rgba(0, 0, 0, 0.04) 0px 3px 5px;
   overflow: hidden;
@@ -72,7 +71,9 @@ export default {
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
+    background-color: $white;
     h4 {
+      width: 90%;
       font-size: 14px;
       font-weight: 500;
       line-height: 28px;

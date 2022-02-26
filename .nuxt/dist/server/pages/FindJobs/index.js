@@ -382,7 +382,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(631);
+var content = __webpack_require__(632);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -394,7 +394,7 @@ module.exports.__inject__ = function (context) {
 
 /***/ }),
 
-/***/ 616:
+/***/ 617:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -497,14 +497,14 @@ installComponents_default()(component, {VBtn: VBtn["a" /* default */]})
 
 /***/ }),
 
-/***/ 629:
+/***/ 630:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/jobs.bd69aa7.svg";
 
 /***/ }),
 
-/***/ 630:
+/***/ 631:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -516,7 +516,7 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ 631:
+/***/ 632:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -530,7 +530,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 722:
+/***/ 725:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -538,14 +538,14 @@ module.exports = ___CSS_LOADER_EXPORT___;
 __webpack_require__.r(__webpack_exports__);
 
 // CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/FindJobs/index.vue?vue&type=template&id=150095c9&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Find-Job"}},[_vm._ssrNode("<div class=\"banner\" data-v-150095c9>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"6","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"header"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v("\"Opportunities don’t happen. You create them\"")]),_vm._v(" "),_c('p',[_vm._v("ຮ່ວມງາມກັບ TPLUS")])])])]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"6","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"container"},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"alt":"Jobs","src":__webpack_require__(629)}})],1)])])],1)],1),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"jobs\" data-v-150095c9>","</section>",[_c('v-row',_vm._l((_vm.historyList),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('Job',{attrs:{"Jobs":item}})],1)}),1),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"pagination\" data-v-150095c9>","</div>",[_c('v-pagination',{attrs:{"length":_vm.pages,"circle":""},on:{"input":_vm.Updatepage},model:{value:(_vm.page),callback:function ($$v) {_vm.page=$$v},expression:"page"}})],1)],2)],2)}
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Find-Job"}},[_vm._ssrNode("<div class=\"banner\" data-v-150095c9>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"6","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"header"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v("\"Opportunities don’t happen. You create them\"")]),_vm._v(" "),_c('p',[_vm._v("ຮ່ວມງາມກັບ TPLUS")])])])]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"6","md":"6","xl":"6","lg":"6"}},[_c('div',{staticClass:"container"},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"alt":"Jobs","src":__webpack_require__(630)}})],1)])])],1)],1),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"jobs\" data-v-150095c9>","</section>",[_c('v-row',_vm._l((_vm.historyList),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('Job',{attrs:{"Jobs":item}})],1)}),1),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"pagination\" data-v-150095c9>","</div>",[_c('v-pagination',{attrs:{"length":_vm.pages,"circle":""},on:{"input":_vm.Updatepage},model:{value:(_vm.page),callback:function ($$v) {_vm.page=$$v},expression:"page"}})],1)],2)],2)}
 var staticRenderFns = []
 
 
 // CONCATENATED MODULE: ./pages/FindJobs/index.vue?vue&type=template&id=150095c9&scoped=true&
 
 // EXTERNAL MODULE: ./components/Cards/job.vue + 4 modules
-var job = __webpack_require__(616);
+var job = __webpack_require__(617);
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/FindJobs/index.vue?vue&type=script&lang=js&
 //
@@ -687,7 +687,7 @@ var VRow = __webpack_require__(446);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(630)
+  var style0 = __webpack_require__(631)
 if (style0.__inject__) style0.__inject__(context)
 
 }

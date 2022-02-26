@@ -2,10 +2,10 @@
     <div id="Tab-menu">
        <v-tabs
            centered
-           v-model="tab"
-           class="elevation-0"
+           v-model="activeTab"
+           class="elevation-0 tabs"
        >
-        <v-tab v-for="(tab , i) in tabs" :key="i" @click.prevent="isNextRoute(tab.to)">
+        <v-tab exact v-for="(tab , i) in tabs" :key="i" @click.prevent="isNextRoute(tab.to)">
                {{tab.text}}
         </v-tab>
        </v-tabs> 
@@ -21,12 +21,11 @@ export default {
     props:['tabs'],
     data() {
         return {
-            tab:null,
+            activeTab:'',
         };
     },
 
     mounted() {
-       
     },
 
     methods: {

@@ -90,9 +90,9 @@ export default {
   methods: {
    async fethchDataPackages(){
        this.isLoading = true;
-       await this.$axios.get('packages-list').then((res)=>{
+       await this.$axios.get('packages-list-home').then((res)=>{
          if(res.status == 200){
-           const data = res.data.data.newPackages
+           const data = res.data.data
            this.bg_image = data[0].typePackage.image
            this.getPackages(data)
          }

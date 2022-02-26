@@ -54,18 +54,25 @@
         "_name": "_292df4a9"
       },
       {
+        "name": "packages-index-category-package-cateIdLoggined",
+        "path": "category-package/:cateIdLoggined?",
+        "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\category-package\\\\_cateIdLoggined.vue",
+        "chunkName": "pages/packages/index/category-package/_cateIdLoggined",
+        "_name": "_4e3d05ac"
+      },
+      {
+        "name": "packages-index-category-post-postId",
+        "path": "category-post/:postId?",
+        "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\category-post\\\\_postId.vue",
+        "chunkName": "pages/packages/index/category-post/_postId",
+        "_name": "_2e10ed48"
+      },
+      {
         "name": "packages-index-category-cateId",
         "path": "category/:cateId?",
         "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\category\\\\_cateId.vue",
         "chunkName": "pages/packages/index/category/_cateId",
         "_name": "_4865513e"
-      },
-      {
-        "name": "packages-index-category-postId",
-        "path": "category/:postId?",
-        "component": "C:\\\\Users\\\\Doe\\\\Desktop\\\\Hal-all-projects\\\\TPlus-projects\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\category\\\\_postId.vue",
-        "chunkName": "pages/packages/index/category/_postId",
-        "_name": "_7d7a6dcf"
       }
     ],
     "_name": "_a5436406"

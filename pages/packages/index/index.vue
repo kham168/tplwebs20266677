@@ -43,7 +43,11 @@ export default {
 
   methods: {
     ShowPackage(id) {
-      this.$router.push({name:'packages-index-category-cateId',params:{cateId:id}})
+      if(this.$store.getters['user/isAuth'] == null){
+        this.$router.push({name:'packages-index-category-cateId',params:{cateId:id}})
+      }else{
+       this.$router.push({name:'packages-index-category-package-cateIdLoggined',params:{cateIdLoggined:id}})
+      }
     },
   },
 

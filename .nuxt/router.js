@@ -12,8 +12,9 @@ const _05ccc752 = () => interopDefault(import('..\\pages\\news\\index.vue' /* we
 const _a5436406 = () => interopDefault(import('..\\pages\\packages\\index.vue' /* webpackChunkName: "pages/packages/index" */))
 const _d9868036 = () => interopDefault(import('..\\pages\\packages\\index\\index.vue' /* webpackChunkName: "pages/packages/index/index" */))
 const _292df4a9 = () => interopDefault(import('..\\pages\\packages\\index\\postpaid.vue' /* webpackChunkName: "pages/packages/index/postpaid" */))
+const _4e3d05ac = () => interopDefault(import('..\\pages\\packages\\index\\category-package\\_cateIdLoggined.vue' /* webpackChunkName: "pages/packages/index/category-package/_cateIdLoggined" */))
+const _2e10ed48 = () => interopDefault(import('..\\pages\\packages\\index\\category-post\\_postId.vue' /* webpackChunkName: "pages/packages/index/category-post/_postId" */))
 const _4865513e = () => interopDefault(import('..\\pages\\packages\\index\\category\\_cateId.vue' /* webpackChunkName: "pages/packages/index/category/_cateId" */))
-const _7d7a6dcf = () => interopDefault(import('..\\pages\\packages\\index\\category\\_postId.vue' /* webpackChunkName: "pages/packages/index/category/_postId" */))
 const _038d18a4 = () => interopDefault(import('..\\pages\\refill.vue' /* webpackChunkName: "pages/refill" */))
 const _042e0114 = () => interopDefault(import('..\\pages\\refill\\index.vue' /* webpackChunkName: "pages/refill/index" */))
 const _ff389c46 = () => interopDefault(import('..\\pages\\refill\\refill-by-card.vue' /* webpackChunkName: "pages/refill/refill-by-card" */))
@@ -82,13 +83,17 @@ export const routerOptions = {
       component: _292df4a9,
       name: "packages-index-postpaid"
     }, {
+      path: "category-package/:cateIdLoggined?",
+      component: _4e3d05ac,
+      name: "packages-index-category-package-cateIdLoggined"
+    }, {
+      path: "category-post/:postId?",
+      component: _2e10ed48,
+      name: "packages-index-category-post-postId"
+    }, {
       path: "category/:cateId?",
       component: _4865513e,
       name: "packages-index-category-cateId"
-    }, {
-      path: "category/:postId?",
-      component: _7d7a6dcf,
-      name: "packages-index-category-postId"
     }]
   }, {
     path: "/refill",

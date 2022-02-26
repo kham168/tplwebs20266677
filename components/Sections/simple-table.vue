@@ -20,7 +20,7 @@
       </div>
     </div>
     <Loading v-if="isLoading" />
-    <v-simple-table v-else>
+    <v-simple-table v-else v-show="historyList.length > 0">
       <template v-slot:default>
         <thead class="mx-10">
           <tr class="table-header">
@@ -79,7 +79,7 @@ export default {
   },
   data() {
     return {
-      message: null,
+      message: '',
       isLoading: false,
       isEmpty: false,
       historyList: [],
@@ -89,23 +89,21 @@ export default {
     }
   },
 
-  mounted() {
-  },
+  mounted() {},
   watch: {
     DataPackages: {
-      immediate:true,
-      handler(newval,old){
-       this.initPage();
-       this.Updatepage(this.page);
-      }
-    }
+      immediate: true,
+      handler(newval, old) {
+        this.initPage()
+        this.Updatepage(this.page)
+      },
+    },
   },
   computed: {
     pages() {
       if (this.pageSize == null || this.listCount == null) return 0
       return Math.ceil(this.listCount / this.pageSize)
     },
-  
   },
   methods: {
     RegisterPackage(slug) {
@@ -113,49 +111,47 @@ export default {
     },
     isMessageEmpty() {
       if (!this.message) {
-        setTimeout(() => {
-          window.location.reload()
-        }, 300)
+        // setTimeout(() => {
+        //   window.location.reload()
+        // }, 300)
+         this.initPage()
+        this.Updatepage(this.page)
       }
     },
     isSearchDataPackages() {
       if (!this.message) {
-        setTimeout(() => {
-          window.location.reload()
-        }, 300)
+        // setTimeout(() => {
+        //   window.location.reload()
+        // }, 300)
+         this.initPage()
+        this.Updatepage(this.page)
       } else {
         if (this.$store.getters['user/isAuth'] != null) {
-          this.isSearch(`search-packages-in-login?search=${this.message}`)
+          this.isSearch(
+            `search-packages-in-login?search=${this.message.toString()}`
+          )
         } else {
-          this.isSearch(`search-packages-public?search=${this.message}`)
+          this.isSearch(
+            `search-packages-public?search=${this.message.toString()}`
+          )
         }
       }
     },
     async isSearch(api) {
       this.isLoading = true
       await this.$axios
-        .get(api)
+        .get(`${api}`)
         .then((res) => {
-          if (res.status == 200) {
+          if (res) {
             const data = res.data.data
-            if (data != null) {
-              const obj = {}
+             const obj = []
+            if (data != null && data.length > 0) {
               if (this.$store.getters.locale == 'en') {
                 for (const i in data) {
                   obj[i] = {
-                    title: data[i].NewPackageTrans.find((item) => item.name)
-                      .name,
-                    slug: data[i].NewPackageTrans.find((item) => item.slug)
-                      .slug,
-                    day: data[i].NewPackageTrans.find(
-                      (item) => item.name
-                    ).name.split('/')[2],
-                    price: data[i].NewPackageTrans.find(
-                      (item) => item.name
-                    ).name.split('/')[0],
-                    capacity: data[i].NewPackageTrans.find(
-                      (item) => item.name
-                    ).name.split('/')[1],
+                    name: data[i].NewPackageTrans[0].name,
+                    detail: data[i].NewPackageTrans[0].detail.split('/'),
+                    slug: data[i].NewPackageTrans[0].slug,
                   }
                 }
               } else {
@@ -163,9 +159,7 @@ export default {
                   obj[i] = {
                     title: data[i].name,
                     slug: data[i].slug,
-                    day: data[i].name.split('/')[2],
-                    price: data[i].name.split('/')[0],
-                    capacity: data[i].name.split('/')[1],
+                    detail: data[i].detail.split('/'),
                   }
                 }
               }
@@ -175,13 +169,13 @@ export default {
             } else {
               this.isEmpty = true
               this.isLoading = false
+              this.historyList = obj
             }
           }
         })
         .catch((error) => {
           this.isLoading = false
           this.isEmpty = true
-          console.log(error)
           if (error.response.status == 500) {
             this.$store.dispatch({
               type: 'modal/setError',
@@ -273,8 +267,8 @@ export default {
 }
 
 .col-2 {
-    flex: 0 0 16.6666666667%;
-    max-width: 32.666667% !important;
+  flex: 0 0 16.6666666667%;
+  max-width: 32.666667% !important;
 }
 
 .theme--light.v-data-table

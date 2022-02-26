@@ -1,4 +1,4 @@
-exports.ids = [43];
+exports.ids = [44];
 exports.modules = {
 
 /***/ 569:
@@ -53,19 +53,19 @@ module.exports = __webpack_require__.p + "img/Weekly.c130616.jpg";
 
 /***/ }),
 
-/***/ 725:
+/***/ 728:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/index/index.vue?vue&type=template&id=0c009497&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"prepaid-page"}},[_vm._ssrNode("<div class=\"section-type-package\" data-v-0c009497>","</div>",[_vm._ssrNode("<div class=\"package-type-container\" data-v-0c009497>","</div>",[_c('v-row',_vm._l((_vm.Categories),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"4","sm":"4","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"card-package-type transition",on:{"click":function($event){return _vm.ShowPackage(item.id)}}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(569)("./" + (item.img))}})],1)])])}),1)],1)])])}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/index/index.vue?vue&type=template&id=24bfec6a&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"prepaid-page"}},[_vm._ssrNode("<div class=\"section-type-package\" data-v-24bfec6a>","</div>",[_vm._ssrNode("<div class=\"package-type-container\" data-v-24bfec6a>","</div>",[_c('v-row',_vm._l((_vm.Categories),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"4","sm":"4","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"card-package-type transition",on:{"click":function($event){return _vm.ShowPackage(item.id)}}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(569)("./" + (item.img))}})],1)])])}),1)],1)])])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/packages/index/index.vue?vue&type=template&id=0c009497&scoped=true&
+// CONCATENATED MODULE: ./pages/packages/index/index.vue?vue&type=template&id=24bfec6a&scoped=true&
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/index/index.vue?vue&type=script&lang=js&
 //
@@ -108,12 +108,21 @@ var staticRenderFns = []
 
   methods: {
     ShowPackage(id) {
-      this.$router.push({
-        name: 'packages-index-category-cateId',
-        params: {
-          cateId: id
-        }
-      });
+      if (this.$store.getters['user/isAuth'] == null) {
+        this.$router.push({
+          name: 'packages-index-category-cateId',
+          params: {
+            cateId: id
+          }
+        });
+      } else {
+        this.$router.push({
+          name: 'packages-index-category-package-cateIdLoggined',
+          params: {
+            cateIdLoggined: id
+          }
+        });
+      }
     }
 
   },
@@ -156,7 +165,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "0c009497",
+  "24bfec6a",
   "ea8ebb68"
   
 )

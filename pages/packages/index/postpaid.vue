@@ -34,7 +34,7 @@ export default {
 
   methods: {
     ShowPackage(id) {
-     this.$router.push({name:'packages-index-category-postId',params:{postId:id}})
+     this.$router.push({name:'packages-index-category-post-postId',params:{postId:id}})
     },
   },
 
