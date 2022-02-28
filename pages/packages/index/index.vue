@@ -6,7 +6,7 @@
           <v-col cols="4" sm="4" md="4" xl="4" lg="4" v-for="(item ,i) in Categories" :key="i">
             <div class="card-package-type transition" @click="ShowPackage(item.id)">
               <div class="image">
-                <v-img :src="require(`@/assets/images/packages/${item.img}`)"></v-img>
+                <v-img :src="require(`@/assets/images/packages/prepaid/${item.img}`)"></v-img>
               </div>
             </div>
           </v-col>

@@ -11455,7 +11455,7 @@ installComponents_default()(component, {VImg: VImg["a" /* default */]})
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(575);
+var content = __webpack_require__(571);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -11473,7 +11473,7 @@ module.exports.__inject__ = function (context) {
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(578);
+var content = __webpack_require__(574);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -11491,7 +11491,7 @@ module.exports.__inject__ = function (context) {
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(580);
+var content = __webpack_require__(576);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -11503,7 +11503,7 @@ module.exports.__inject__ = function (context) {
 
 /***/ }),
 
-/***/ 574:
+/***/ 570:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -11515,13 +11515,13 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ 575:
+/***/ 571:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_GET_URL_IMPORT___ = __webpack_require__(94);
-var ___CSS_LOADER_URL_IMPORT_0___ = __webpack_require__(576);
+var ___CSS_LOADER_URL_IMPORT_0___ = __webpack_require__(572);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 var ___CSS_LOADER_URL_REPLACEMENT_0___ = ___CSS_LOADER_GET_URL_IMPORT___(___CSS_LOADER_URL_IMPORT_0___);
 // Module
@@ -11532,14 +11532,14 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 576:
+/***/ 572:
 /***/ (function(module, exports) {
 
 module.exports = "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODkiIGhlaWdodD0iODciIHZpZXdCb3g9IjAgMCA4OSA4NyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyLjY0MDMgNS45NDAxM0MzLjMyNzY3IDYuNzY1NjggLTIuMDk1IDE2Ljg1NzEgMi4zNTYxNSAyNS4wNzg3TDMyLjA2MjkgNzkuOTQ4OEMzNi45ODgxIDg5LjA0NTkgNTAuMDQ5OCA4OS4wMjU1IDU0Ljk0NjQgNzkuOTEzTDg3LjM5MTYgMTkuNTMzMUM5Mi4yODgzIDEwLjQyMDYgODUuMDk2NyAtMC40ODI5OSA3NC43OTIzIDAuNDMwNDczTDEyLjY0MDMgNS45NDAxM1oiIGZpbGw9IiNGREREMUMiLz4KPC9zdmc+Cg=="
 
 /***/ }),
 
-/***/ 577:
+/***/ 573:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -11551,7 +11551,7 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ 578:
+/***/ 574:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -11565,7 +11565,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 579:
+/***/ 575:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -11577,7 +11577,7 @@ __webpack_require__.r(__webpack_exports__);
 
 /***/ }),
 
-/***/ 580:
+/***/ 576:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -11591,13 +11591,13 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 613:
+/***/ 609:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
 
 // load the styles
-var content = __webpack_require__(708);
+var content = __webpack_require__(712);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
@@ -11609,7 +11609,7 @@ module.exports.__inject__ = function (context) {
 
 /***/ }),
 
-/***/ 618:
+/***/ 614:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -11675,7 +11675,7 @@ var componentNormalizer = __webpack_require__(8);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(574)
+  var style0 = __webpack_require__(570)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -11697,7 +11697,7 @@ var component = Object(componentNormalizer["a" /* default */])(
 
 /***/ }),
 
-/***/ 619:
+/***/ 615:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -11772,7 +11772,7 @@ var VIcon = __webpack_require__(115);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(577)
+  var style0 = __webpack_require__(573)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -11802,7 +11802,7 @@ installComponents_default()(component, {VBtn: VBtn["a" /* default */],VFabTransi
 
 /***/ }),
 
-/***/ 620:
+/***/ 616:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -11878,7 +11878,7 @@ installComponents(component, {Tab: __webpack_require__(488).default})
 
 /***/ }),
 
-/***/ 621:
+/***/ 617:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -12066,7 +12066,7 @@ var VRow = __webpack_require__(446);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(579)
+  var style0 = __webpack_require__(575)
 if (style0.__inject__) style0.__inject__(context)
 
 }
@@ -12100,25 +12100,25 @@ installComponents_default()(component, {VCol: VCol["a" /* default */],VImg: VImg
 
 /***/ }),
 
-/***/ 707:
+/***/ 711:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_795ee609_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(613);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_795ee609_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(609);
 /* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_795ee609_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_795ee609_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
 /* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_795ee609_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_795ee609_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
 
-/***/ 708:
+/***/ 712:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_GET_URL_IMPORT___ = __webpack_require__(94);
-var ___CSS_LOADER_URL_IMPORT_0___ = __webpack_require__(709);
+var ___CSS_LOADER_URL_IMPORT_0___ = __webpack_require__(713);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 var ___CSS_LOADER_URL_REPLACEMENT_0___ = ___CSS_LOADER_GET_URL_IMPORT___(___CSS_LOADER_URL_IMPORT_0___);
 // Module
@@ -12129,14 +12129,14 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 709:
+/***/ 713:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/bg-menu-title.4f0a821.svg";
 
 /***/ }),
 
-/***/ 752:
+/***/ 756:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -12154,22 +12154,22 @@ var staticRenderFns = []
 var mainCarousel = __webpack_require__(498);
 
 // EXTERNAL MODULE: ./components/Cards/CardMenu.vue + 4 modules
-var CardMenu = __webpack_require__(618);
+var CardMenu = __webpack_require__(614);
 
 // EXTERNAL MODULE: ./components/Cards/Package.vue + 4 modules
 var Package = __webpack_require__(496);
 
 // EXTERNAL MODULE: ./components/Chat/buttonChat.vue + 4 modules
-var buttonChat = __webpack_require__(619);
+var buttonChat = __webpack_require__(615);
 
 // EXTERNAL MODULE: ./components/Cards/Activity.vue + 4 modules
 var Activity = __webpack_require__(525);
 
 // EXTERNAL MODULE: ./components/Sections/packageSection.vue + 4 modules
-var packageSection = __webpack_require__(620);
+var packageSection = __webpack_require__(616);
 
 // EXTERNAL MODULE: ./components/Sections/NormalSection.vue + 4 modules
-var NormalSection = __webpack_require__(621);
+var NormalSection = __webpack_require__(617);
 
 // EXTERNAL MODULE: ./node_modules/vuex/dist/vuex.common.js
 var vuex_common = __webpack_require__(22);
@@ -12420,7 +12420,7 @@ var VRow = __webpack_require__(446);
 
 function injectStyles (context) {
   
-  var style0 = __webpack_require__(707)
+  var style0 = __webpack_require__(711)
 if (style0.__inject__) style0.__inject__(context)
 
 }
