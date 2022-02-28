@@ -2882,7 +2882,7 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("647d6e8a", content, true, context)
+  add("38bf2db9", content, true, context)
 };
 
 /***/ }),
@@ -2892,9 +2892,9 @@ module.exports.__inject__ = function (context) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_postId_vue_vue_type_style_index_0_id_22e1aba2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(591);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_postId_vue_vue_type_style_index_0_id_22e1aba2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_postId_vue_vue_type_style_index_0_id_22e1aba2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_postId_vue_vue_type_style_index_0_id_22e1aba2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_postId_vue_vue_type_style_index_0_id_22e1aba2_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_postId_vue_vue_type_style_index_0_id_ae0c07ca_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(591);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_postId_vue_vue_type_style_index_0_id_ae0c07ca_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_postId_vue_vue_type_style_index_0_id_ae0c07ca_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_postId_vue_vue_type_style_index_0_id_ae0c07ca_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_postId_vue_vue_type_style_index_0_id_ae0c07ca_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -2906,7 +2906,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".prepaid-container h3[data-v-22e1aba2]{margin:10px 0}.prepaid-container .content[data-v-22e1aba2]{width:100%;margin:0;display:flex;justify-content:center;align-items:center}.prepaid-container .content .table[data-v-22e1aba2]{width:80%;padding:0}.v-toolbar__content[data-v-22e1aba2],.v-toolbar__extension[data-v-22e1aba2]{padding:0!important}@media(max-width:912px){.prepaid-container .content .table[data-v-22e1aba2]{width:100%}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".prepaid-container h3[data-v-ae0c07ca]{margin:10px 0}.prepaid-container .content[data-v-ae0c07ca]{width:100%;margin:0;display:flex;justify-content:center;align-items:center}.prepaid-container .content .table[data-v-ae0c07ca]{width:80%;padding:0}.v-toolbar__content[data-v-ae0c07ca],.v-toolbar__extension[data-v-ae0c07ca]{padding:0!important}@media(max-width:912px){.prepaid-container .content .table[data-v-ae0c07ca]{width:100%}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -2920,12 +2920,12 @@ module.exports = ___CSS_LOADER_EXPORT___;
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/index/category-post/_postId.vue?vue&type=template&id=22e1aba2&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',[_vm._ssrNode("<div class=\"prepaid-container\" data-v-22e1aba2>","</div>",[_vm._ssrNode("<div class=\"content\" data-v-22e1aba2>","</div>",[(_vm.isLoading)?_c('Loading'):_c('div',{directives:[{name:"show",rawName:"v-show",value:(_vm.DataPackages.length > 0),expression:"DataPackages.length > 0"}],staticClass:"table"},[_c('SimpleTable',{attrs:{"active":_vm.active,"DataPackages":_vm.DataPackages}})],1),_vm._ssrNode(" "),_c('Empty',{directives:[{name:"show",rawName:"v-show",value:(_vm.DataPackages.length == 0 && _vm.isLoading == false),expression:"DataPackages.length == 0 && isLoading == false"}]})],2)])])}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/index/category-post/_postId.vue?vue&type=template&id=ae0c07ca&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',[_vm._ssrNode("<div class=\"prepaid-container\" data-v-ae0c07ca>","</div>",[_vm._ssrNode("<div class=\"content\" data-v-ae0c07ca>","</div>",[(_vm.isLoading)?_c('Loading'):_c('div',{directives:[{name:"show",rawName:"v-show",value:(_vm.DataPackages.length > 0),expression:"DataPackages.length > 0"}],staticClass:"table"},[_c('SimpleTable',{attrs:{"active":_vm.active,"DataPackages":_vm.DataPackages}})],1),_vm._ssrNode(" "),_c('Empty',{directives:[{name:"show",rawName:"v-show",value:(_vm.DataPackages.length == 0 && _vm.isLoading == false),expression:"DataPackages.length == 0 && isLoading == false"}]})],2)])])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/packages/index/category-post/_postId.vue?vue&type=template&id=22e1aba2&scoped=true&
+// CONCATENATED MODULE: ./pages/packages/index/category-post/_postId.vue?vue&type=template&id=ae0c07ca&scoped=true&
 
 // EXTERNAL MODULE: ./components/Loading.vue + 4 modules
 var Loading = __webpack_require__(451);
@@ -2982,6 +2982,8 @@ var simple_table = __webpack_require__(545);
           this.active = data.cateName;
 
           if (this.$store.getters.locale == 'en') {
+            this.active = data.CatePackageTrans[0].cateName;
+
             for (const i in data.NewPackages) {
               obj[i] = {
                 name: data.NewPackages[i].NewPackageTrans[0].name,
@@ -2990,6 +2992,8 @@ var simple_table = __webpack_require__(545);
               };
             }
           } else {
+            this.active = data.cateName;
+
             for (const i in data.NewPackages) {
               obj[i] = {
                 name: data.NewPackages[i].name,
@@ -3036,7 +3040,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "22e1aba2",
+  "ae0c07ca",
   "05f357b2"
   
 )

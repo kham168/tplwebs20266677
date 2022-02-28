@@ -44,6 +44,7 @@ export default {
             const obj = []
             this.active = data.cateName
             if (this.$store.getters.locale == 'en') {
+               this.active = data.CatePackageTrans[0].cateName
               for (const i in data.NewPackages) {
                 obj[i] = {
                   name: data.NewPackages[i].NewPackageTrans[0].name,
@@ -53,6 +54,7 @@ export default {
                 }
               }
             } else {
+               this.active = data.cateName
               for (const i in data.NewPackages) {
                 obj[i] = {
                   name: data.NewPackages[i].name,
