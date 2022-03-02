@@ -19,9 +19,9 @@
       class="sectionItem package-section"
       :style="{ order: topping.package }"
     >
-    <PackagesSection v-if="$store.getters['user/isAuth'] == null"/>
+      <PackagesSection v-if="$store.getters['user/isAuth'] == null" />
       <div class="package-content" v-else>
-        <NormalSectionPackage/>
+        <NormalSectionPackage />
       </div>
     </section>
     <!-- end -->
@@ -83,7 +83,7 @@
             xl="3"
             lg="3"
           >
-            <Activity :listItem="item"/>
+            <Activity :listItem="item" />
           </v-col>
         </v-row>
       </div>
@@ -113,7 +113,7 @@ export default {
     Chatbutton,
     Activity,
     PackagesSection,
-    NormalSectionPackage
+    NormalSectionPackage,
   },
   layout: 'public',
   data() {
@@ -131,10 +131,10 @@ export default {
     }
   },
   created() {
-   this.fatchHomeData()
+    this.fatchHomeData()
   },
   mounted() {
-     
+   
   },
   computed: {},
   methods: {
@@ -150,12 +150,12 @@ export default {
           if (res) {
             var data = res.data.data
             this.DataHome = data
-            this.getPromotion();
-            this.getActivity();
-            this.topping={
-              package:data.map(item =>item.priority)[0],
-              activity:data.map(item =>item.priority)[1],
-              promotion:data.map(item =>item.priority)[2]
+            this.getPromotion()
+            this.getActivity()
+            this.topping = {
+              package: data.map((item) => item.priority)[0],
+              activity: data.map((item) => item.priority)[1],
+              promotion: data.map((item) => item.priority)[2],
             }
           }
         })
@@ -176,7 +176,7 @@ export default {
           }
         }
       } else {
-        const arr = acivity.activities.find(item => item.Posts).Posts
+        const arr = acivity.activities.find((item) => item.Posts).Posts
         for (const i in arr) {
           obj[i] = {
             title: arr[i].title,
@@ -189,30 +189,28 @@ export default {
     },
     getPromotion() {
       const promotion = this.DataHome.find((item) => item.promotions)
-            var obj = []
-            if (this.$store.getters.locale == 'en') {
-              const arr = promotion.promotions.find(
-                (item, i) => item.Posts
-              ).Posts
-              for (const i in arr) {
-                obj[i] = {
-                  title: arr[i].PostTrans.find((item) => item.title).title,
-                  slug: arr[i].PostTrans.find((item) => item.slug).slug,
-                  image: arr[i].PostImageTrans.find((item) => item.image).image,
-                }
-              }
-            } else {
-              const arr = promotion.promotions.find(item => item.Posts).Posts
-              for (const i in arr) {
-                obj[i] = {
-                  title: arr[i].title,
-                  image: arr[i].PostImages.find((item) => item.image).image,
-                  slug: arr[i].slug,
-                }
-              }
-            }
+      var obj = []
+      if (this.$store.getters.locale == 'en') {
+        const arr = promotion.promotions.find((item, i) => item.Posts).Posts
+        for (const i in arr) {
+          obj[i] = {
+            title: arr[i].PostTrans.find((item) => item.title).title,
+            slug: arr[i].PostTrans.find((item) => item.slug).slug,
+            image: arr[i].PostImageTrans.find((item) => item.image).image,
+          }
+        }
+      } else {
+        const arr = promotion.promotions.find((item) => item.Posts).Posts
+        for (const i in arr) {
+          obj[i] = {
+            title: arr[i].title,
+            image: arr[i].PostImages.find((item) => item.image).image,
+            slug: arr[i].slug,
+          }
+        }
+      }
 
-            this.DataPromotions = obj
+      this.DataPromotions = obj
     },
   },
 }
@@ -275,7 +273,7 @@ export default {
     justify-content: space-between;
     align-items: center;
     padding: 0;
-    .text-title{
+    .text-title {
       font-size: 24px;
       color: $black;
       font-weight: 500;
@@ -297,12 +295,11 @@ export default {
     align-items: center;
     padding: 0;
 
-    .text-title{
+    .text-title {
       font-size: 24px;
       color: $black;
       font-weight: 500;
     }
-   
   }
   .activity-content {
     width: 100%;

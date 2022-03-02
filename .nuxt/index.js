@@ -19,6 +19,7 @@ import nuxt_plugin_nuxtsocketio_724a3f18 from 'nuxt_plugin_nuxtsocketio_724a3f18
 import nuxt_plugin_vuesocialsharingplugin_599442a7 from 'nuxt_plugin_vuesocialsharingplugin_599442a7' // Source: .\\vue-social-sharing-plugin.js (mode: 'all')
 import nuxt_plugin_cookieuniversalnuxt_c1a8a354 from 'nuxt_plugin_cookieuniversalnuxt_c1a8a354' // Source: .\\cookie-universal-nuxt.js (mode: 'all')
 import nuxt_plugin_axios_3a512aae from 'nuxt_plugin_axios_3a512aae' // Source: .\\axios.js (mode: 'all')
+import nuxt_plugin_googleanalytics_e6935690 from 'nuxt_plugin_googleanalytics_e6935690' // Source: .\\google-analytics.js (mode: 'client')
 import nuxt_plugin_moment_1e7fbcaa from 'nuxt_plugin_moment_1e7fbcaa' // Source: .\\moment.js (mode: 'all')
 import nuxt_plugin_vuei18n_9dc1c90a from 'nuxt_plugin_vuei18n_9dc1c90a' // Source: ..\\plugins\\vue-i18n (mode: 'all')
 import nuxt_plugin_validate_c33f42e8 from 'nuxt_plugin_validate_c33f42e8' // Source: ..\\plugins\\validate (mode: 'all')
@@ -243,6 +244,10 @@ async function createApp(ssrContext, config = {}) {
 
   if (typeof nuxt_plugin_axios_3a512aae === 'function') {
     await nuxt_plugin_axios_3a512aae(app.context, inject)
+  }
+
+  if (process.client && typeof nuxt_plugin_googleanalytics_e6935690 === 'function') {
+    await nuxt_plugin_googleanalytics_e6935690(app.context, inject)
   }
 
   if (typeof nuxt_plugin_moment_1e7fbcaa === 'function') {
