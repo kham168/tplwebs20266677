@@ -58,11 +58,7 @@ export default {
   ],
 
   googleAnalytics: {
-    id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
-    checkDuplicatedScript: true,
-    autoTracking: {
-      screenview: true
-    }
+    id: 'G-H3XED6530C',
   },
 
   moment: {
@@ -121,13 +117,5 @@ export default {
   server: {
     host: '0.0.0.0',
   },
-  publicRuntimeConfig: {
-    googleAnalytics: {
-      id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
-      checkDuplicatedScript: true,
-      autoTracking: {
-        screenview: true
-      }
-    },
-  }
+ 
 }
