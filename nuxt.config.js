@@ -1,13 +1,13 @@
 import colors from 'vuetify/es5/util/colors'
 
 export default {
-  target:"server",
+  target: 'server',
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
     titleTemplate: '%s  ',
     title: 'TPLUS Laos',
     htmlAttrs: {
-      lang: 'en'
+      lang: 'en',
     },
     meta: [
       { charset: 'utf-8' },
@@ -18,30 +18,30 @@ export default {
       },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       { hid: 'description', name: 'description', content: '' },
-      { name: 'format-detection', content: 'telephone=no' }
+      { name: 'format-detection', content: 'telephone=no' },
     ],
     link: [
-      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' }
-    ]
+      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+    ],
   },
   // Global CSS: https://go.nuxtjs.dev/config-css
   css: [
-    "~layouts/css/app.css",
-    "~layouts/fontawesome-pro-5.12.0/css/all.min.css",
-    "~assets/scss/main.scss"
+    '~layouts/css/app.css',
+    '~layouts/fontawesome-pro-5.12.0/css/all.min.css',
+    '~assets/scss/main.scss',
   ],
 
   router: {
-    middleware: ["i18n"]
+    middleware: ['i18n'],
   },
 
   // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
   plugins: [
-    "~/plugins/vue-i18n",
-    "~/plugins/validate",
-    "~/plugins/vue-otp-input",
-    "~/plugins/axios",
-    {src:"~/plugins/swiper",ssr: false }
+    '~/plugins/vue-i18n',
+    '~/plugins/validate',
+    '~/plugins/vue-otp-input',
+    '~/plugins/axios',
+    { src: '~/plugins/swiper', ssr: false },
   ],
 
   // Auto import components: https://go.nuxtjs.dev/config-components
@@ -54,16 +54,20 @@ export default {
     // https://go.nuxtjs.dev/vuetify
     '@nuxtjs/vuetify',
     '@nuxtjs/moment',
-    '@nuxtjs/google-analytics'
+    '@nuxtjs/google-analytics',
   ],
 
   googleAnalytics: {
-    id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID
+    id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
+    checkDuplicatedScript: true,
+    autoTracking: {
+      screenview: true
+    }
   },
 
   moment: {
     timezone: true,
-    defaultTimezone: 'Laos'
+    defaultTimezone: 'Laos',
   },
 
   // Modules: https://go.nuxtjs.dev/config-modules
@@ -72,7 +76,7 @@ export default {
     '@nuxtjs/axios',
     'cookie-universal-nuxt',
     'vue-social-sharing/nuxt',
-    'nuxt-socket-io'
+    'nuxt-socket-io',
   ],
 
   // io: {
@@ -83,16 +87,17 @@ export default {
   //   }]
   // },
 
-
   // Axios module configuration: https://go.nuxtjs.dev/config-axios
   axios: {
     baseURL: process.env.VUE_APP_BASE_API_URL,
   },
 
-
   // Vuetify module configuration: https://go.nuxtjs.dev/config-vuetify
   vuetify: {
-    customVariables: ['~/assets/variables.scss','~/assets/scss/global/variables.scss'],
+    customVariables: [
+      '~/assets/variables.scss',
+      '~/assets/scss/global/variables.scss',
+    ],
     theme: {
       dark: false,
       themes: {
@@ -103,17 +108,26 @@ export default {
           info: colors.teal.lighten1,
           warning: colors.amber.base,
           error: colors.deepOrange.accent4,
-          success: colors.green.accent3
-        }
-      }
-    }
+          success: colors.green.accent3,
+        },
+      },
+    },
   },
 
   // Build Configuration: https://go.nuxtjs.dev/config-build
   build: {
-    standalone: true
+    standalone: true,
   },
   server: {
-    host: "0.0.0.0"
-}
+    host: '0.0.0.0',
+  },
+  publicRuntimeConfig: {
+    googleAnalytics: {
+      id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
+      checkDuplicatedScript: true,
+      autoTracking: {
+        screenview: true
+      }
+    },
+  }
 }
