@@ -1,13 +1,13 @@
 exports.ids = [44];
 exports.modules = {
 
-/***/ 640:
+/***/ 641:
 /***/ (function(module, exports, __webpack_require__) {
 
 var map = {
-	"./Daily.jpg": 641,
-	"./Monthly.jpg": 642,
-	"./Weekly.jpg": 643
+	"./Daily.jpg": 642,
+	"./Monthly.jpg": 643,
+	"./Weekly.jpg": 644
 };
 
 
@@ -28,32 +28,32 @@ webpackContext.keys = function webpackContextKeys() {
 };
 webpackContext.resolve = webpackContextResolve;
 module.exports = webpackContext;
-webpackContext.id = 640;
-
-/***/ }),
-
-/***/ 641:
-/***/ (function(module, exports, __webpack_require__) {
-
-module.exports = __webpack_require__.p + "img/Daily.564f2cb.jpg";
+webpackContext.id = 641;
 
 /***/ }),
 
 /***/ 642:
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/Monthly.fc805fe.jpg";
+module.exports = __webpack_require__.p + "img/Daily.564f2cb.jpg";
 
 /***/ }),
 
 /***/ 643:
 /***/ (function(module, exports, __webpack_require__) {
 
+module.exports = __webpack_require__.p + "img/Monthly.fc805fe.jpg";
+
+/***/ }),
+
+/***/ 644:
+/***/ (function(module, exports, __webpack_require__) {
+
 module.exports = __webpack_require__.p + "img/Weekly.c130616.jpg";
 
 /***/ }),
 
-/***/ 732:
+/***/ 733:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -61,7 +61,7 @@ module.exports = __webpack_require__.p + "img/Weekly.c130616.jpg";
 __webpack_require__.r(__webpack_exports__);
 
 // CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/index/index.vue?vue&type=template&id=7a406ceb&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"prepaid-page"}},[_vm._ssrNode("<div class=\"section-type-package\" data-v-7a406ceb>","</div>",[_vm._ssrNode("<div class=\"package-type-container\" data-v-7a406ceb>","</div>",[_c('v-row',_vm._l((_vm.Categories),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"4","sm":"4","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"card-package-type transition",on:{"click":function($event){return _vm.ShowPackage(item.id)}}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(640)("./" + (item.img))}})],1)])])}),1)],1)])])}
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"prepaid-page"}},[_vm._ssrNode("<div class=\"section-type-package\" data-v-7a406ceb>","</div>",[_vm._ssrNode("<div class=\"package-type-container\" data-v-7a406ceb>","</div>",[_c('v-row',_vm._l((_vm.Categories),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"4","sm":"4","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"card-package-type transition",on:{"click":function($event){return _vm.ShowPackage(item.id)}}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(641)("./" + (item.img))}})],1)])])}),1)],1)])])}
 var staticRenderFns = []
 
 
@@ -140,13 +140,13 @@ var installComponents = __webpack_require__(9);
 var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VCol.js
-var VCol = __webpack_require__(445);
+var VCol = __webpack_require__(446);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VImg/VImg.js + 2 modules
 var VImg = __webpack_require__(89);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VRow.js
-var VRow = __webpack_require__(446);
+var VRow = __webpack_require__(447);
 
 // CONCATENATED MODULE: ./pages/packages/index/index.vue
 

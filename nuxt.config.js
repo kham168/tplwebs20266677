@@ -42,6 +42,7 @@ export default {
     '~/plugins/vue-otp-input',
     '~/plugins/axios',
     { src: '~/plugins/swiper', ssr: false },
+    '@/plugins/gtag'
   ],
 
   // Auto import components: https://go.nuxtjs.dev/config-components
@@ -58,7 +59,15 @@ export default {
   ],
 
   googleAnalytics: {
-    id: 'G-H3XED6530C',
+    id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
+    layer: 'dataLayer',
+    pageTracking:true,
+  },
+
+  publicRuntimeConfig: {
+    googleAnalytics: {
+      id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
+    }
   },
 
   moment: {
@@ -73,7 +82,21 @@ export default {
     'cookie-universal-nuxt',
     'vue-social-sharing/nuxt',
     'nuxt-socket-io',
+    '@nuxtjs/gtm',
   ],
+
+  gtm: {
+    id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
+    enabled: true
+  },
+
+  publicRuntimeConfig: {
+    gtm: {
+      id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
+      enabled: true
+    }
+  },
+
 
   // io: {
   //   // module options

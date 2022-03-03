@@ -15,6 +15,7 @@ import { createStore } from './store.js'
 
 import nuxt_plugin_plugin_785d3e0b from 'nuxt_plugin_plugin_785d3e0b' // Source: .\\components\\plugin.js (mode: 'all')
 import nuxt_plugin_plugin_ca499c6e from 'nuxt_plugin_plugin_ca499c6e' // Source: .\\vuetify\\plugin.js (mode: 'all')
+import nuxt_plugin_gtm_e74e75f8 from 'nuxt_plugin_gtm_e74e75f8' // Source: .\\gtm.js (mode: 'all')
 import nuxt_plugin_nuxtsocketio_724a3f18 from 'nuxt_plugin_nuxtsocketio_724a3f18' // Source: .\\nuxt-socket-io.js (mode: 'all')
 import nuxt_plugin_vuesocialsharingplugin_599442a7 from 'nuxt_plugin_vuesocialsharingplugin_599442a7' // Source: .\\vue-social-sharing-plugin.js (mode: 'all')
 import nuxt_plugin_cookieuniversalnuxt_c1a8a354 from 'nuxt_plugin_cookieuniversalnuxt_c1a8a354' // Source: .\\cookie-universal-nuxt.js (mode: 'all')
@@ -26,6 +27,7 @@ import nuxt_plugin_validate_c33f42e8 from 'nuxt_plugin_validate_c33f42e8' // Sou
 import nuxt_plugin_vueotpinput_3c17012a from 'nuxt_plugin_vueotpinput_3c17012a' // Source: ..\\plugins\\vue-otp-input (mode: 'all')
 import nuxt_plugin_axios_3566aa80 from 'nuxt_plugin_axios_3566aa80' // Source: ..\\plugins\\axios (mode: 'all')
 import nuxt_plugin_swiper_3a1c5924 from 'nuxt_plugin_swiper_3a1c5924' // Source: ..\\plugins\\swiper (mode: 'client')
+import nuxt_plugin_gtag_926ba472 from 'nuxt_plugin_gtag_926ba472' // Source: ..\\plugins\\gtag (mode: 'all')
 
 // Component: <ClientOnly>
 Vue.component(ClientOnly.name, ClientOnly)
@@ -93,7 +95,7 @@ async function createApp(ssrContext, config = {}) {
   // here we inject the router and store to all child components,
   // making them available everywhere as `this.$router` and `this.$store`.
   const app = {
-    head: {"titleTemplate":"%s  ","title":"TPLUS Laos","htmlAttrs":{"lang":"en"},"meta":[{"charset":"utf-8"},{"hid":"og:image","property":"og:image","content":"\u002FWhite-tplus-logo.png"},{"name":"viewport","content":"width=device-width, initial-scale=1"},{"hid":"description","name":"description","content":""},{"name":"format-detection","content":"telephone=no"}],"link":[{"rel":"icon","type":"image\u002Fx-icon","href":"\u002FWhite-tplus-logo.png"},{"rel":"stylesheet","type":"text\u002Fcss","href":"https:\u002F\u002Ffonts.googleapis.com\u002Fcss?family=Roboto:100,300,400,500,700,900&display=swap"},{"rel":"stylesheet","type":"text\u002Fcss","href":"https:\u002F\u002Fcdn.jsdelivr.net\u002Fnpm\u002F@mdi\u002Ffont@latest\u002Fcss\u002Fmaterialdesignicons.min.css"}],"style":[],"script":[]},
+    head: {"titleTemplate":"%s  ","title":"TPLUS Laos","htmlAttrs":{"lang":"en"},"meta":[{"charset":"utf-8"},{"hid":"og:image","property":"og:image","content":"\u002FWhite-tplus-logo.png"},{"name":"viewport","content":"width=device-width, initial-scale=1"},{"hid":"description","name":"description","content":""},{"name":"format-detection","content":"telephone=no"}],"link":[{"rel":"icon","type":"image\u002Fx-icon","href":"\u002FWhite-tplus-logo.png"},{"rel":"stylesheet","type":"text\u002Fcss","href":"https:\u002F\u002Ffonts.googleapis.com\u002Fcss?family=Roboto:100,300,400,500,700,900&display=swap"},{"rel":"stylesheet","type":"text\u002Fcss","href":"https:\u002F\u002Fcdn.jsdelivr.net\u002Fnpm\u002F@mdi\u002Ffont@latest\u002Fcss\u002Fmaterialdesignicons.min.css"}],"style":[],"script":[{"hid":"gtm-script","innerHTML":"if(!window._gtm_init){window._gtm_init=1;(function(w,n,d,m,e,p){w[d]=(w[d]==1||n[d]=='yes'||n[d]==1||n[m]==1||(w[e]&&w[e][p]&&w[e][p]()))?1:0})(window,navigator,'doNotTrack','msDoNotTrack','external','msTrackingProtectionEnabled');(function(w,d,s,l,x,y){w[x]={};w._gtm_inject=function(i){if(w.doNotTrack||w[x][i])return;w[x][i]=1;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https:\u002F\u002Fwww.googletagmanager.com\u002Fgtm.js?id='+i;f.parentNode.insertBefore(j,f);};w[y]('G-H3XED6530C')})(window,document,'script','dataLayer','_gtm_ids','_gtm_inject')}"}],"noscript":[{"hid":"gtm-noscript","pbody":true,"innerHTML":"\u003Ciframe src=\"https:\u002F\u002Fwww.googletagmanager.com\u002Fns.html?id=G-H3XED6530C&\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\" title=\"gtm\"\u003E\u003C\u002Fiframe\u003E"}],"__dangerouslyDisableSanitizersByTagID":{"gtm-script":["innerHTML"],"gtm-noscript":["innerHTML"]}},
 
     store,
     router,
@@ -230,6 +232,10 @@ async function createApp(ssrContext, config = {}) {
     await nuxt_plugin_plugin_ca499c6e(app.context, inject)
   }
 
+  if (typeof nuxt_plugin_gtm_e74e75f8 === 'function') {
+    await nuxt_plugin_gtm_e74e75f8(app.context, inject)
+  }
+
   if (typeof nuxt_plugin_nuxtsocketio_724a3f18 === 'function') {
     await nuxt_plugin_nuxtsocketio_724a3f18(app.context, inject)
   }
@@ -272,6 +278,10 @@ async function createApp(ssrContext, config = {}) {
 
   if (process.client && typeof nuxt_plugin_swiper_3a1c5924 === 'function') {
     await nuxt_plugin_swiper_3a1c5924(app.context, inject)
+  }
+
+  if (typeof nuxt_plugin_gtag_926ba472 === 'function') {
+    await nuxt_plugin_gtag_926ba472(app.context, inject)
   }
 
   // Lock enablePreview in context
