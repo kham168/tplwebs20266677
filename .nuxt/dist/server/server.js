@@ -49779,13 +49779,13 @@ __webpack_require__.d(components_namespaceObject, "Menubar", function() { return
 __webpack_require__.d(components_namespaceObject, "Navbar", function() { return components_Navbar; });
 __webpack_require__.d(components_namespaceObject, "RoamingBanner", function() { return RoamingBanner; });
 __webpack_require__.d(components_namespaceObject, "Tab", function() { return Tab; });
-__webpack_require__.d(components_namespaceObject, "ChatButtonChat", function() { return ChatButtonChat; });
-__webpack_require__.d(components_namespaceObject, "ChatChatroom", function() { return ChatChatroom; });
 __webpack_require__.d(components_namespaceObject, "CardsActivity", function() { return CardsActivity; });
 __webpack_require__.d(components_namespaceObject, "CardsCardMenu", function() { return CardsCardMenu; });
 __webpack_require__.d(components_namespaceObject, "CardsJob", function() { return CardsJob; });
 __webpack_require__.d(components_namespaceObject, "CardsNewsCard", function() { return CardsNewsCard; });
 __webpack_require__.d(components_namespaceObject, "CardsPackage", function() { return CardsPackage; });
+__webpack_require__.d(components_namespaceObject, "ChatButtonChat", function() { return ChatButtonChat; });
+__webpack_require__.d(components_namespaceObject, "ChatChatroom", function() { return ChatChatroom; });
 __webpack_require__.d(components_namespaceObject, "NotificationModal", function() { return NotificationModal; });
 __webpack_require__.d(components_namespaceObject, "PopupOpenImage", function() { return PopupOpenImage; });
 __webpack_require__.d(components_namespaceObject, "PopupOTP", function() { return PopupOTP; });
@@ -52009,13 +52009,13 @@ const Menubar = () => Promise.resolve(/* import() */).then(__webpack_require__.b
 const components_Navbar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 121)).then(c => wrapFunctional(c.default || c));
 const RoamingBanner = () => __webpack_require__.e(/* import() | components/roaming-banner */ 13).then(__webpack_require__.bind(null, 527)).then(c => wrapFunctional(c.default || c));
 const Tab = () => __webpack_require__.e(/* import() | components/tab */ 18).then(__webpack_require__.bind(null, 489)).then(c => wrapFunctional(c.default || c));
-const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 616)).then(c => wrapFunctional(c.default || c));
-const ChatChatroom = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 203)).then(c => wrapFunctional(c.default || c));
 const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 526)).then(c => wrapFunctional(c.default || c));
 const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 615)).then(c => wrapFunctional(c.default || c));
 const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 3).then(__webpack_require__.bind(null, 614)).then(c => wrapFunctional(c.default || c));
 const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 4).then(__webpack_require__.bind(null, 547)).then(c => wrapFunctional(c.default || c));
 const CardsPackage = () => __webpack_require__.e(/* import() | components/cards-package */ 5).then(__webpack_require__.bind(null, 497)).then(c => wrapFunctional(c.default || c));
+const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 616)).then(c => wrapFunctional(c.default || c));
+const ChatChatroom = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 203)).then(c => wrapFunctional(c.default || c));
 const NotificationModal = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 87)).then(c => wrapFunctional(c.default || c));
 const PopupOpenImage = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 88)).then(c => wrapFunctional(c.default || c));
 const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 11).then(__webpack_require__.bind(null, 564)).then(c => wrapFunctional(c.default || c));
@@ -54096,6 +54096,13 @@ async function createApp(ssrContext, config = {}) {
       "htmlAttrs": {
         "lang": "en"
       },
+      "script": [{
+        "src": "https:\u002F\u002Fwww.googletagmanager.com\u002Fgtag\u002Fjs?id=G-X72QMPKBNB",
+        "async": true
+      }, {
+        "hid": "gtm-script",
+        "innerHTML": "if(!window._gtm_init){window._gtm_init=1;(function(w,n,d,m,e,p){w[d]=(w[d]==1||n[d]=='yes'||n[d]==1||n[m]==1||(w[e]&&w[e][p]&&w[e][p]()))?1:0})(window,navigator,'doNotTrack','msDoNotTrack','external','msTrackingProtectionEnabled');(function(w,d,s,l,x,y){w[x]={};w._gtm_inject=function(i){if(w.doNotTrack||w[x][i])return;w[x][i]=1;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https:\u002F\u002Fwww.googletagmanager.com\u002Fgtm.js?id='+i;f.parentNode.insertBefore(j,f);};w[y]('G-H3XED6530C')})(window,document,'script','dataLayer','_gtm_ids','_gtm_inject')}"
+      }],
       "meta": [{
         "charset": "utf-8"
       }, {
@@ -54127,10 +54134,6 @@ async function createApp(ssrContext, config = {}) {
         "href": "https:\u002F\u002Fcdn.jsdelivr.net\u002Fnpm\u002F@mdi\u002Ffont@latest\u002Fcss\u002Fmaterialdesignicons.min.css"
       }],
       "style": [],
-      "script": [{
-        "hid": "gtm-script",
-        "innerHTML": "if(!window._gtm_init){window._gtm_init=1;(function(w,n,d,m,e,p){w[d]=(w[d]==1||n[d]=='yes'||n[d]==1||n[m]==1||(w[e]&&w[e][p]&&w[e][p]()))?1:0})(window,navigator,'doNotTrack','msDoNotTrack','external','msTrackingProtectionEnabled');(function(w,d,s,l,x,y){w[x]={};w._gtm_inject=function(i){if(w.doNotTrack||w[x][i])return;w[x][i]=1;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https:\u002F\u002Fwww.googletagmanager.com\u002Fgtm.js?id='+i;f.parentNode.insertBefore(j,f);};w[y]('G-H3XED6530C')})(window,document,'script','dataLayer','_gtm_ids','_gtm_inject')}"
-      }],
       "noscript": [{
         "hid": "gtm-noscript",
         "pbody": true,

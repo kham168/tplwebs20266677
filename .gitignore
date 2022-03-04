@@ -93,4 +93,4 @@ sw.*
 *.swp
 
 # Node module
-# /node_modules
+/node_modules

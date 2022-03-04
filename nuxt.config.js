@@ -9,6 +9,12 @@ export default {
     htmlAttrs: {
       lang: 'en',
     },
+    script: [
+      {
+        src:"https://www.googletagmanager.com/gtag/js?id=G-X72QMPKBNB",
+        async: true,
+      },
+    ],
     meta: [
       { charset: 'utf-8' },
       {
@@ -42,7 +48,7 @@ export default {
     '~/plugins/vue-otp-input',
     '~/plugins/axios',
     { src: '~/plugins/swiper', ssr: false },
-    '@/plugins/gtag'
+    '@/plugins/gtag',
   ],
 
   // Auto import components: https://go.nuxtjs.dev/config-components
@@ -61,14 +67,23 @@ export default {
   googleAnalytics: {
     id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
     layer: 'dataLayer',
-    pageTracking:true,
+    pageTracking: true,
+    checkDuplicatedScript: true
+    // autoTracking: {
+    //   screenview: true,
+    // },
   },
 
-  publicRuntimeConfig: {
-    googleAnalytics: {
-      id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
-    }
-  },
+  // publicRuntimeConfig: {
+  //   googleAnalytics: {
+  //     id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
+  //     layer: 'dataLayer',
+  //     pageTracking: true,
+  //     // autoTracking: {
+  //     //   screenview: true,
+  //     // }
+  //   },
+  // },
 
   moment: {
     timezone: true,
@@ -87,16 +102,15 @@ export default {
 
   gtm: {
     id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
-    enabled: true
+    enabled: true,
   },
 
   publicRuntimeConfig: {
     gtm: {
       id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
-      enabled: true
-    }
+      enabled: true,
+    },
   },
-
 
   // io: {
   //   // module options
@@ -140,5 +154,4 @@ export default {
   server: {
     host: '0.0.0.0',
   },
- 
 }
