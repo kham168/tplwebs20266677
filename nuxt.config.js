@@ -20,7 +20,7 @@ export default {
       {
         hid: 'og:image',
         property: 'og:image',
-        content: '/White-tplus-logo.png',
+        content: '/Black-tplus-logo.png',
       },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       { hid: 'description', name: 'description', content: '' },
@@ -74,16 +74,17 @@ export default {
     // },
   },
 
-  // publicRuntimeConfig: {
-  //   googleAnalytics: {
-  //     id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
-  //     layer: 'dataLayer',
-  //     pageTracking: true,
-  //     // autoTracking: {
-  //     //   screenview: true,
-  //     // }
-  //   },
-  // },
+  publicRuntimeConfig: {
+    googleAnalytics: {
+      id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
+      layer: 'dataLayer',
+      pageTracking: true,
+      checkDuplicatedScript: true
+      // autoTracking: {
+      //   screenview: true,
+      // }
+    },
+  },
 
   moment: {
     timezone: true,

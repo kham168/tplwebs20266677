@@ -50001,7 +50001,7 @@ async function setContext(app, context) {
   // If context not defined, create it
   if (!app.context) {
     app.context = {
-      isStatic: true,
+      isStatic: false,
       isDev: false,
       isHMR: false,
       app,
@@ -51768,10 +51768,6 @@ const layouts = {
 
     isFetching() {
       return this.nbFetching > 0;
-    },
-
-    isPreview() {
-      return Boolean(this.$options.previewData);
     }
 
   },
@@ -54108,7 +54104,7 @@ async function createApp(ssrContext, config = {}) {
       }, {
         "hid": "og:image",
         "property": "og:image",
-        "content": "\u002FWhite-tplus-logo.png"
+        "content": "\u002FBlack-tplus-logo.png"
       }, {
         "name": "viewport",
         "content": "width=device-width, initial-scale=1"

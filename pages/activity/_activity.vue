@@ -67,6 +67,16 @@ export default {
     SocialShare,
   },
   layout: 'public',
+   head () {
+    return {
+      title: this.Data.title,
+      meta: [
+        {property: 'fb:app_id', content: '821724042558208'},
+        {property: 'og:title', content: this.Data.title},
+        {property: 'og:image', content: this.image},
+      ],
+    }
+  },
   data() {
     return {
       Data: {},
