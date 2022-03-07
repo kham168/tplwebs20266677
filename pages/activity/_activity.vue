@@ -72,8 +72,8 @@ export default {
       title: this.Data.title,
       meta: [
         {property: 'fb:app_id', content: '821724042558208'},
-        {property: 'og:title', content: this.Data.title},
-        {property: 'og:image', content: this.image},
+        {hid: 'og:title',property: 'og:title', content: this.Data.title},
+        {hid: 'og:image',property: 'og:image', content: this.image},
       ],
     }
   },

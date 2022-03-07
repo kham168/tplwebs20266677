@@ -20,7 +20,7 @@ export default {
       {
         hid: 'og:image',
         property: 'og:image',
-        content: '/Black-tplus-logo.png',
+        content: '/Black-Tplus-logo.png',
       },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       { hid: 'description', name: 'description', content: '' },

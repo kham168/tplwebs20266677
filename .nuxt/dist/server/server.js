@@ -49779,13 +49779,13 @@ __webpack_require__.d(components_namespaceObject, "Menubar", function() { return
 __webpack_require__.d(components_namespaceObject, "Navbar", function() { return components_Navbar; });
 __webpack_require__.d(components_namespaceObject, "RoamingBanner", function() { return RoamingBanner; });
 __webpack_require__.d(components_namespaceObject, "Tab", function() { return Tab; });
+__webpack_require__.d(components_namespaceObject, "ChatButtonChat", function() { return ChatButtonChat; });
+__webpack_require__.d(components_namespaceObject, "ChatChatroom", function() { return ChatChatroom; });
 __webpack_require__.d(components_namespaceObject, "CardsActivity", function() { return CardsActivity; });
 __webpack_require__.d(components_namespaceObject, "CardsCardMenu", function() { return CardsCardMenu; });
 __webpack_require__.d(components_namespaceObject, "CardsJob", function() { return CardsJob; });
 __webpack_require__.d(components_namespaceObject, "CardsNewsCard", function() { return CardsNewsCard; });
 __webpack_require__.d(components_namespaceObject, "CardsPackage", function() { return CardsPackage; });
-__webpack_require__.d(components_namespaceObject, "ChatButtonChat", function() { return ChatButtonChat; });
-__webpack_require__.d(components_namespaceObject, "ChatChatroom", function() { return ChatChatroom; });
 __webpack_require__.d(components_namespaceObject, "NotificationModal", function() { return NotificationModal; });
 __webpack_require__.d(components_namespaceObject, "PopupOpenImage", function() { return PopupOpenImage; });
 __webpack_require__.d(components_namespaceObject, "PopupOTP", function() { return PopupOTP; });
@@ -50001,7 +50001,7 @@ async function setContext(app, context) {
   // If context not defined, create it
   if (!app.context) {
     app.context = {
-      isStatic: false,
+      isStatic: true,
       isDev: false,
       isHMR: false,
       app,
@@ -51768,6 +51768,10 @@ const layouts = {
 
     isFetching() {
       return this.nbFetching > 0;
+    },
+
+    isPreview() {
+      return Boolean(this.$options.previewData);
     }
 
   },
@@ -52005,13 +52009,13 @@ const Menubar = () => Promise.resolve(/* import() */).then(__webpack_require__.b
 const components_Navbar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 121)).then(c => wrapFunctional(c.default || c));
 const RoamingBanner = () => __webpack_require__.e(/* import() | components/roaming-banner */ 13).then(__webpack_require__.bind(null, 527)).then(c => wrapFunctional(c.default || c));
 const Tab = () => __webpack_require__.e(/* import() | components/tab */ 18).then(__webpack_require__.bind(null, 489)).then(c => wrapFunctional(c.default || c));
+const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 616)).then(c => wrapFunctional(c.default || c));
+const ChatChatroom = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 203)).then(c => wrapFunctional(c.default || c));
 const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 526)).then(c => wrapFunctional(c.default || c));
 const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 615)).then(c => wrapFunctional(c.default || c));
 const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 3).then(__webpack_require__.bind(null, 614)).then(c => wrapFunctional(c.default || c));
 const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 4).then(__webpack_require__.bind(null, 547)).then(c => wrapFunctional(c.default || c));
 const CardsPackage = () => __webpack_require__.e(/* import() | components/cards-package */ 5).then(__webpack_require__.bind(null, 497)).then(c => wrapFunctional(c.default || c));
-const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 616)).then(c => wrapFunctional(c.default || c));
-const ChatChatroom = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 203)).then(c => wrapFunctional(c.default || c));
 const NotificationModal = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 87)).then(c => wrapFunctional(c.default || c));
 const PopupOpenImage = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 88)).then(c => wrapFunctional(c.default || c));
 const PopupOTP = () => __webpack_require__.e(/* import() | components/popup-o-t-p */ 11).then(__webpack_require__.bind(null, 564)).then(c => wrapFunctional(c.default || c));
@@ -54104,7 +54108,7 @@ async function createApp(ssrContext, config = {}) {
       }, {
         "hid": "og:image",
         "property": "og:image",
-        "content": "\u002FBlack-tplus-logo.png"
+        "content": "\u002FBlack-Tplus-logo.png"
       }, {
         "name": "viewport",
         "content": "width=device-width, initial-scale=1"
