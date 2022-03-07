@@ -51586,12 +51586,12 @@ var home_component = Object(componentNormalizer["a" /* default */])(
 
 installComponents_default()(home_component, {VApp: VApp_VApp,VMain: VMain_VMain})
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./layouts/public.vue?vue&type=template&id=71c1e045&scoped=true&
-var publicvue_type_template_id_71c1e045_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('v-app',[_c('Navbar'),_vm._v(" "),_c('div',{staticClass:"Public-Layout"},[_c('Notification'),_vm._v(" "),_c('v-main',[_c('OpenImage'),_vm._v(" "),_c('Chatroom'),_vm._v(" "),_c('Nuxt')],1)],1),_vm._v(" "),_c('Footer')],1)}
-var publicvue_type_template_id_71c1e045_scoped_true_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./layouts/public.vue?vue&type=template&id=6d4a43b3&scoped=true&
+var publicvue_type_template_id_6d4a43b3_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('v-app',[_c('Navbar'),_vm._v(" "),_c('div',{staticClass:"Public-Layout"},[_c('Notification'),_vm._v(" "),_c('v-main',[_c('OpenImage'),_vm._v(" "),_c('Chatroom'),_vm._v(" "),_c('Nuxt')],1)],1),_vm._v(" "),_c('Footer')],1)}
+var publicvue_type_template_id_6d4a43b3_scoped_true_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./layouts/public.vue?vue&type=template&id=71c1e045&scoped=true&
+// CONCATENATED MODULE: ./layouts/public.vue?vue&type=template&id=6d4a43b3&scoped=true&
 
 // EXTERNAL MODULE: ./components/Navbar.vue + 11 modules
 var Navbar = __webpack_require__(121);
@@ -51635,6 +51635,29 @@ var Open_Image = __webpack_require__(88);
     Chatroom: Chatroom["default"],
     OpenImage: Open_Image["default"]
   },
+  head: {
+    titleTemplate: '%s | TPLUS Teen People Like Us',
+    title: 'TPLUS Laos',
+    htmlAttrs: {
+      lang: 'en',
+      amp: true
+    },
+    meta: [{
+      charset: 'utf-8'
+    }, {
+      name: 'viewport',
+      content: 'width=device-width, initial-scale=1'
+    }, {
+      hid: 'description',
+      name: 'description',
+      content: 'my website description'
+    }],
+    link: [{
+      rel: 'icon',
+      type: 'image/x-icon',
+      href: '/White-tplus-logo.png'
+    }]
+  },
 
   data() {
     return {};
@@ -51659,11 +51682,11 @@ function public_injectStyles (context) {
 
 var public_component = Object(componentNormalizer["a" /* default */])(
   layouts_publicvue_type_script_lang_js_,
-  publicvue_type_template_id_71c1e045_scoped_true_render,
-  publicvue_type_template_id_71c1e045_scoped_true_staticRenderFns,
+  publicvue_type_template_id_6d4a43b3_scoped_true_render,
+  publicvue_type_template_id_6d4a43b3_scoped_true_staticRenderFns,
   false,
   public_injectStyles,
-  "71c1e045",
+  "6d4a43b3",
   "49485e77"
   
 )
@@ -52007,11 +52030,11 @@ const Loading = () => __webpack_require__.e(/* import() | components/loading */ 
 const MainCarousel = () => __webpack_require__.e(/* import() | components/main-carousel */ 10).then(__webpack_require__.bind(null, 499)).then(c => wrapFunctional(c.default || c));
 const Menubar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 122)).then(c => wrapFunctional(c.default || c));
 const components_Navbar = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 121)).then(c => wrapFunctional(c.default || c));
-const RoamingBanner = () => __webpack_require__.e(/* import() | components/roaming-banner */ 13).then(__webpack_require__.bind(null, 527)).then(c => wrapFunctional(c.default || c));
+const RoamingBanner = () => __webpack_require__.e(/* import() | components/roaming-banner */ 13).then(__webpack_require__.bind(null, 526)).then(c => wrapFunctional(c.default || c));
 const Tab = () => __webpack_require__.e(/* import() | components/tab */ 18).then(__webpack_require__.bind(null, 489)).then(c => wrapFunctional(c.default || c));
 const ChatButtonChat = () => __webpack_require__.e(/* import() | components/chat-button-chat */ 6).then(__webpack_require__.bind(null, 616)).then(c => wrapFunctional(c.default || c));
 const ChatChatroom = () => Promise.resolve(/* import() */).then(__webpack_require__.bind(null, 203)).then(c => wrapFunctional(c.default || c));
-const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 526)).then(c => wrapFunctional(c.default || c));
+const CardsActivity = () => __webpack_require__.e(/* import() | components/cards-activity */ 1).then(__webpack_require__.bind(null, 533)).then(c => wrapFunctional(c.default || c));
 const CardsCardMenu = () => __webpack_require__.e(/* import() | components/cards-card-menu */ 2).then(__webpack_require__.bind(null, 615)).then(c => wrapFunctional(c.default || c));
 const CardsJob = () => __webpack_require__.e(/* import() | components/cards-job */ 3).then(__webpack_require__.bind(null, 614)).then(c => wrapFunctional(c.default || c));
 const CardsNewsCard = () => __webpack_require__.e(/* import() | components/cards-news-card */ 4).then(__webpack_require__.bind(null, 547)).then(c => wrapFunctional(c.default || c));
@@ -54123,7 +54146,7 @@ async function createApp(ssrContext, config = {}) {
       "link": [{
         "rel": "icon",
         "type": "image\u002Fx-icon",
-        "href": "\u002FWhite-tplus-logo.png"
+        "href": "\u002FBlack-Tplus-logo.png"
       }, {
         "rel": "stylesheet",
         "type": "text\u002Fcss",

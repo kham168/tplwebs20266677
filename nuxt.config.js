@@ -27,7 +27,7 @@ export default {
       { name: 'format-detection', content: 'telephone=no' },
     ],
     link: [
-      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+      { rel: 'icon', type: 'image/x-icon', href: '/Black-Tplus-logo.png' },
     ],
   },
   // Global CSS: https://go.nuxtjs.dev/config-css

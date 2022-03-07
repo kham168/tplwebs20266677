@@ -45,33 +45,11 @@
         </v-col>
       </v-row>
     </section>
-    <!-- <section class="Activity">
-      <div class="title">
-        <h3 class="text-title">{{ $t('Main.activity.title') }}</h3>
-      </div>
-      <div class="activity-content">
-        <v-row>
-          <v-col
-            v-for="(item, i) in Activity"
-            :key="i"
-            cols="12"
-            xs="6"
-            sm="6"
-            md="3"
-            xl="3"
-            lg="3"
-          >
-            <Activity :listItem="item" />
-          </v-col>
-        </v-row>
-      </div>
-    </section> -->
     <SocialSharing :title="aNews.title" />
   </div>
 </template>
 
 <script>
-import Activity from '@/components/Cards/Activity.vue'
 import NewsCard from '@/components/Cards/NewsCard.vue'
 import Loading from '../../components/Loading.vue'
 import SocialSharing from '../../components/Popup/Social-sharing'
@@ -79,60 +57,30 @@ import { mapActions } from 'vuex'
 export default {
   name: 'Newsid',
   components: {
-    Activity,
     NewsCard,
     Loading,
     SocialSharing,
   },
   layout: 'public',
+  head() {
+    return {
+      title: this.aNews.title,
+      meta: [
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        {
+          hid: 'description',
+          name: 'description',
+          content: 'my website description',
+        },
+      ],
+      link: [
+        { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+      ],
+    }
+  },
   data() {
     return {
-      Activity: [
-        {
-          src: 'News3',
-          title: '🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�',
-        },
-        {
-          src: 'News3',
-          title:
-            '🔥🔥🔥 ພ້ອມກັນແລ້ວຫຼືຍັງ 🔥🔥🔥ໃຜຈະເປັນອັນດັບ1 ຂອງປະເທດແລະກາຍເປນນັກກິລາທີມຊາດ',
-        },
-        {
-          src: 'News3',
-          title:
-            '⚡ TPLUS Tiktok Challenge ⚡ແຈກບັດຕື່ມເງິນ50,000ກີບ 10ລາງວັນ✨',
-        },
-        {
-          src: 'News3',
-          title: '🎉🎉 ດ່ວນນນ 10/10 ມື້ດຽວເທົ່ານັ້ນ #ຈັດໂປຣ1ແຖມ1 🎉�',
-        },
-      ],
-      Packages: [
-        {
-          src: 'package1',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-        {
-          src: 'package2',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-        {
-          src: 'package3',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-        {
-          src: 'package1',
-          title: 'ແພັກເກດສຳລັບຊິມ E-Sport ຄວາມໄວເຕັມສະປີດທີ່ສຸດຂອງສາຍເກມມິ້ງ',
-          description:
-            'ຊິມລຸ້ນພິເສດຮອງຮັບຄວາມໄວໄດ້ຫລາຍກ່ອນຊິມທົ່ວໄປ ເຫມາະສຳ ລັບກຸ່ມຄົນທີຫີຼ້ນເກມຕ້ອງການເນດຄວາມໄວສູງໃຫ້ທ່ານຫີຼ້ນ ເກມແບບ ບໍ່ມີສະດຸດ',
-        },
-      ],
       News: [],
       aNews: {},
       images: null,
@@ -177,7 +125,7 @@ export default {
         .then((res) => {
           if (res.status == 200) {
             if (res.data.data) {
-              const data = res.data.data.map(item => item.Posts)
+              const data = res.data.data.map((item) => item.Posts)
               this.News = data
             } else {
               this.empty = true

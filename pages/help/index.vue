@@ -17,7 +17,9 @@
                   {{ $t('Help.contact.callcenter') }}
                 </p>
 
-                <v-btn href="tel://+123" color="success">{{ $t('Help.contact.button') }}</v-btn>
+                <v-btn href="tel://+123" color="success">{{
+                  $t('Help.contact.button')
+                }}</v-btn>
               </v-col>
               <v-col cols="6">
                 <div class="image">
@@ -53,7 +55,7 @@
                 <v-btn fab small class="mx-1">
                   <v-icon>fab fa-instagram</v-icon>
                 </v-btn>
-                 <v-btn fab small class="mx-1">
+                <v-btn fab small class="mx-1">
                   <v-icon>fab fa-whatsapp</v-icon>
                 </v-btn>
               </v-col>
@@ -69,7 +71,9 @@
           </div>
         </v-col>
         <v-col cols="12" xs="12" sm="12" md="8" xl="8" lg="8">
-          <h2 class="text-center my-5" style="font-weight:500">{{ $t('Help.contact.chatTitle') }}</h2>
+          <h2 class="text-center my-5" style="font-weight: 500">
+            {{ $t('Help.contact.chatTitle') }}
+          </h2>
           <div class="contact-form">
             <v-row>
               <v-col cols="6">
@@ -143,7 +147,7 @@
           ></v-text-field>
           <v-select
             :items="titles"
-             item-text="title"
+            item-text="title"
             :label="$t('Help.contactForm.topping')"
             outlined
             required
@@ -200,12 +204,27 @@ import { mapActions } from 'vuex'
 export default {
   name: 'Index',
   layout: 'public',
+  head: {
+    title: 'Help',
+    meta: [
+      { charset: 'utf-8' },
+      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+      {
+        hid: 'description',
+        name: 'description',
+        content: 'my website description',
+      },
+    ],
+    link: [
+      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+    ],
+  },
   data() {
     return {
       active: false,
       valid: true,
       btnSending: false,
-      titles:[],
+      titles: [],
       DataContact: {
         name: '',
         email: '',
@@ -224,12 +243,12 @@ export default {
       error: 'modal/setError',
     }),
 
-    SubmitContact(){
-     if(this.$store.getters['user/isAuth']){
-       this.SendQuestion();
-     }else{
-        this.$router.push({name:'login-form-login'})
-     }
+    SubmitContact() {
+      if (this.$store.getters['user/isAuth']) {
+        this.SendQuestion()
+      } else {
+        this.$router.push({ name: 'login-form-login' })
+      }
     },
 
     // post contact
@@ -263,33 +282,35 @@ export default {
     },
 
     // get title contacts
-    async getTitleContacts(){
-      await this.$axios.get('titleContacts').then((res)=>{
-        if(res.status == 200){
-          const data = res.data.data
-          if(this.$store.getters.locale == 'en'){
-            this.titles = data.map(item => item.TitleContactTrans[0])
-          }else{
-            this.titles = data 
+    async getTitleContacts() {
+      await this.$axios
+        .get('titleContacts')
+        .then((res) => {
+          if (res.status == 200) {
+            const data = res.data.data
+            if (this.$store.getters.locale == 'en') {
+              this.titles = data.map((item) => item.TitleContactTrans[0])
+            } else {
+              this.titles = data
+            }
           }
-        }
-      }).catch((error)=>{
-        console.log(error);
-      })
+        })
+        .catch((error) => {
+          console.log(error)
+        })
     },
-     OpenChat(){
-      if(this.$store.getters['user/isAuth']){
-         this.$store.commit('SET_CHATAPP');
-      }else{
-        this.$router.push({name:'login-form-login'})
+    OpenChat() {
+      if (this.$store.getters['user/isAuth']) {
+        this.$store.commit('SET_CHATAPP')
+      } else {
+        this.$router.push({ name: 'login-form-login' })
       }
-    }
+    },
   },
 
   created() {
-    this.getTitleContacts();
+    this.getTitleContacts()
   },
-  
 }
 </script>
 
@@ -408,10 +429,10 @@ export default {
 }
 
 .v-select__selection--comma {
-    margin: 4px 4px 7px 0;
-    overflow: auto !important;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+  margin: 4px 4px 7px 0;
+  overflow: auto !important;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 @media (max-width: 768px) {

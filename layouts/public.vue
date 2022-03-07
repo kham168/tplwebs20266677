@@ -1,23 +1,23 @@
 <template>
-    <v-app>
-        <Navbar/>
-      <div class="Public-Layout">
-         <Notification/>
-         <v-main>
-           <OpenImage/>
-            <Chatroom/>
-           <Nuxt />
-         </v-main>
-      </div>
-     <Footer/>
-    </v-app>
+  <v-app>
+    <Navbar />
+    <div class="Public-Layout">
+      <Notification />
+      <v-main>
+        <OpenImage />
+        <Chatroom />
+        <Nuxt />
+      </v-main>
+    </div>
+    <Footer />
+  </v-app>
 </template>
 
 <script>
 import Navbar from '@/components/Navbar.vue'
-import Notification from "../components/Notification/Modal.vue"
+import Notification from '../components/Notification/Modal.vue'
 import Footer from '@/components/Footer.vue'
-import Chatroom from "../components/Chat/Chatroom.vue"
+import Chatroom from '../components/Chat/Chatroom.vue'
 import OpenImage from '../components/Popup/Open-Image.vue'
 export default {
   name: 'Public',
@@ -26,7 +26,27 @@ export default {
     Footer,
     Notification,
     Chatroom,
-    OpenImage
+    OpenImage,
+  },
+  head: {
+    titleTemplate: '%s | TPLUS Teen People Like Us',
+    title: 'TPLUS Laos',
+    htmlAttrs: {
+      lang: 'en',
+      amp:true,
+    },
+    meta: [
+      { charset: 'utf-8' },
+      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+      {
+        hid: 'description',
+        name: 'description',
+        content: 'my website description',
+      },
+    ],
+    link: [
+      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+    ],
   },
   data() {
     return {}
@@ -38,5 +58,4 @@ export default {
 }
 </script>
 
-<style lang="scss" scoped>
-</style>
+<style lang="scss" scoped></style>

@@ -2127,7 +2127,7 @@ const dirtyTypes = ['color', 'file', 'time', 'date', 'datetime-local', 'week', '
 
 /***/ }),
 
-/***/ 488:
+/***/ 487:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2187,7 +2187,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 503:
+/***/ 501:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -2205,13 +2205,13 @@ module.exports.__inject__ = function (context) {
 
 /***/ }),
 
-/***/ 504:
+/***/ 502:
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
 
 var DESCRIPTORS = __webpack_require__(57);
-var addToUnscopables = __webpack_require__(505);
+var addToUnscopables = __webpack_require__(503);
 var toObject = __webpack_require__(205);
 var lengthOfArrayLike = __webpack_require__(134);
 var defineProperty = __webpack_require__(129).f;
@@ -2239,11 +2239,11 @@ if (DESCRIPTORS && !('lastItem' in [])) {
 
 /***/ }),
 
-/***/ 505:
+/***/ 503:
 /***/ (function(module, exports, __webpack_require__) {
 
 var wellKnownSymbol = __webpack_require__(45);
-var create = __webpack_require__(506);
+var create = __webpack_require__(504);
 var definePropertyModule = __webpack_require__(129);
 
 var UNSCOPABLES = wellKnownSymbol('unscopables');
@@ -2266,15 +2266,15 @@ module.exports = function (key) {
 
 /***/ }),
 
-/***/ 506:
+/***/ 504:
 /***/ (function(module, exports, __webpack_require__) {
 
 /* global ActiveXObject -- old IE, WSH */
 var anObject = __webpack_require__(11);
-var defineProperties = __webpack_require__(507);
+var defineProperties = __webpack_require__(505);
 var enumBugKeys = __webpack_require__(204);
 var hiddenKeys = __webpack_require__(133);
-var html = __webpack_require__(509);
+var html = __webpack_require__(507);
 var documentCreateElement = __webpack_require__(206);
 var sharedKey = __webpack_require__(207);
 
@@ -2355,14 +2355,14 @@ module.exports = Object.create || function create(O, Properties) {
 
 /***/ }),
 
-/***/ 507:
+/***/ 505:
 /***/ (function(module, exports, __webpack_require__) {
 
 var DESCRIPTORS = __webpack_require__(57);
 var definePropertyModule = __webpack_require__(129);
 var anObject = __webpack_require__(11);
 var toIndexedObject = __webpack_require__(93);
-var objectKeys = __webpack_require__(508);
+var objectKeys = __webpack_require__(506);
 
 // `Object.defineProperties` method
 // https://tc39.es/ecma262/#sec-object.defineproperties
@@ -2381,7 +2381,7 @@ module.exports = DESCRIPTORS ? Object.defineProperties : function defineProperti
 
 /***/ }),
 
-/***/ 508:
+/***/ 506:
 /***/ (function(module, exports, __webpack_require__) {
 
 var internalObjectKeys = __webpack_require__(208);
@@ -2397,12 +2397,40 @@ module.exports = Object.keys || function keys(O) {
 
 /***/ }),
 
-/***/ 509:
+/***/ 507:
 /***/ (function(module, exports, __webpack_require__) {
 
 var getBuiltIn = __webpack_require__(37);
 
 module.exports = getBuiltIn('document', 'documentElement');
+
+
+/***/ }),
+
+/***/ 508:
+/***/ (function(module, exports, __webpack_require__) {
+
+// style-loader: Adds some css to the DOM by adding a <style> tag
+
+// load the styles
+var content = __webpack_require__(509);
+if(content.__esModule) content = content.default;
+if(typeof content === 'string') content = [[module.i, content, '']];
+if(content.locals) module.exports = content.locals;
+__webpack_require__(5).default("3f1da7f4", content, true)
+
+/***/ }),
+
+/***/ 509:
+/***/ (function(module, exports, __webpack_require__) {
+
+// Imports
+var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
+var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
+// Module
+___CSS_LOADER_EXPORT___.push([module.i, ".theme--light.v-select .v-select__selections{color:rgba(0,0,0,.87);min-height:10px}.theme--light.v-select.v-input--is-disabled .v-select__selections,.theme--light.v-select .v-select__selection--disabled{color:rgba(0,0,0,.38)}.theme--light.v-select.v-text-field--solo-inverted.v-input--is-focused .v-select__selections{color:#fff}.theme--dark.v-select .v-select__selections{color:#fff;min-height:10px}.theme--dark.v-select.v-input--is-disabled .v-select__selections,.theme--dark.v-select .v-select__selection--disabled{color:hsla(0,0%,100%,.5)}.theme--dark.v-select.v-text-field--solo-inverted.v-input--is-focused .v-select__selections{color:rgba(0,0,0,.87)}.v-select{position:relative}.v-select:not(.v-select--is-multi).v-text-field--single-line .v-select__selections{flex-wrap:nowrap}.v-select>.v-input__control>.v-input__slot{cursor:pointer}.v-select .v-chip{flex:0 1 auto;margin:4px}.v-select .v-chip--selected:after{opacity:.22}.v-select .fade-transition-leave-active{position:absolute;left:0}.v-select.v-input--is-dirty ::-moz-placeholder{color:transparent!important}.v-select.v-input--is-dirty :-ms-input-placeholder{color:transparent!important}.v-select.v-input--is-dirty ::placeholder{color:transparent!important}.v-select:not(.v-input--is-dirty):not(.v-input--is-focused) .v-text-field__prefix{line-height:20px;top:7px;transition:.3s cubic-bezier(.25,.8,.5,1)}.v-select.v-text-field--enclosed:not(.v-text-field--single-line):not(.v-text-field--outlined) .v-select__selections{padding-top:20px}.v-select.v-text-field--outlined:not(.v-text-field--single-line) .v-select__selections{padding:8px 0}.v-select.v-text-field--outlined:not(.v-text-field--single-line).v-input--dense .v-select__selections{padding:4px 0}.v-select.v-text-field input{flex:1 1;min-width:0;pointer-events:none;position:relative}.v-select.v-text-field:not(.v-text-field--single-line) input{margin-top:0}.v-select.v-select--is-menu-active .v-input__icon--append .v-icon{transform:rotate(180deg)}.v-select.v-select--chips input{margin:0}.v-select.v-select--chips .v-select__selections{min-height:42px}.v-select.v-select--chips.v-input--dense .v-select__selections{min-height:40px}.v-select.v-select--chips .v-chip--select.v-chip--active:before{opacity:.2}.v-select.v-select--chips.v-select--chips--small .v-select__selections{min-height:26px}.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--box .v-select__selections,.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--enclosed .v-select__selections{min-height:68px}.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--box.v-input--dense .v-select__selections,.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--enclosed.v-input--dense .v-select__selections{min-height:40px}.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--box.v-select--chips--small .v-select__selections,.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--enclosed.v-select--chips--small .v-select__selections{min-height:26px}.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--box.v-select--chips--small.v-input--dense .v-select__selections,.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--enclosed.v-select--chips--small.v-input--dense .v-select__selections{min-height:38px}.v-select.v-text-field--reverse .v-select__selections,.v-select.v-text-field--reverse .v-select__slot{flex-direction:row-reverse}.v-select__selections{align-items:center;display:flex;flex:1 1;flex-wrap:wrap;line-height:18px;max-width:100%;min-width:0}.v-select__selection{max-width:90%}.v-select__selection--comma{margin:7px 4px 7px 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.v-select.v-input--dense .v-select__selection--comma{margin:5px 4px 3px 0}.v-select.v-input--dense .v-chip{margin:0 4px}.v-select__slot{position:relative;align-items:center;display:flex;max-width:100%;min-width:0;width:100%}.v-select:not(.v-text-field--single-line):not(.v-text-field--outlined) .v-select__slot>input{align-self:flex-end}", ""]);
+// Exports
+module.exports = ___CSS_LOADER_EXPORT___;
 
 
 /***/ }),
@@ -2417,39 +2445,11 @@ var content = __webpack_require__(511);
 if(content.__esModule) content = content.default;
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
-__webpack_require__(5).default("3f1da7f4", content, true)
-
-/***/ }),
-
-/***/ 511:
-/***/ (function(module, exports, __webpack_require__) {
-
-// Imports
-var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
-var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
-// Module
-___CSS_LOADER_EXPORT___.push([module.i, ".theme--light.v-select .v-select__selections{color:rgba(0,0,0,.87);min-height:10px}.theme--light.v-select.v-input--is-disabled .v-select__selections,.theme--light.v-select .v-select__selection--disabled{color:rgba(0,0,0,.38)}.theme--light.v-select.v-text-field--solo-inverted.v-input--is-focused .v-select__selections{color:#fff}.theme--dark.v-select .v-select__selections{color:#fff;min-height:10px}.theme--dark.v-select.v-input--is-disabled .v-select__selections,.theme--dark.v-select .v-select__selection--disabled{color:hsla(0,0%,100%,.5)}.theme--dark.v-select.v-text-field--solo-inverted.v-input--is-focused .v-select__selections{color:rgba(0,0,0,.87)}.v-select{position:relative}.v-select:not(.v-select--is-multi).v-text-field--single-line .v-select__selections{flex-wrap:nowrap}.v-select>.v-input__control>.v-input__slot{cursor:pointer}.v-select .v-chip{flex:0 1 auto;margin:4px}.v-select .v-chip--selected:after{opacity:.22}.v-select .fade-transition-leave-active{position:absolute;left:0}.v-select.v-input--is-dirty ::-moz-placeholder{color:transparent!important}.v-select.v-input--is-dirty :-ms-input-placeholder{color:transparent!important}.v-select.v-input--is-dirty ::placeholder{color:transparent!important}.v-select:not(.v-input--is-dirty):not(.v-input--is-focused) .v-text-field__prefix{line-height:20px;top:7px;transition:.3s cubic-bezier(.25,.8,.5,1)}.v-select.v-text-field--enclosed:not(.v-text-field--single-line):not(.v-text-field--outlined) .v-select__selections{padding-top:20px}.v-select.v-text-field--outlined:not(.v-text-field--single-line) .v-select__selections{padding:8px 0}.v-select.v-text-field--outlined:not(.v-text-field--single-line).v-input--dense .v-select__selections{padding:4px 0}.v-select.v-text-field input{flex:1 1;min-width:0;pointer-events:none;position:relative}.v-select.v-text-field:not(.v-text-field--single-line) input{margin-top:0}.v-select.v-select--is-menu-active .v-input__icon--append .v-icon{transform:rotate(180deg)}.v-select.v-select--chips input{margin:0}.v-select.v-select--chips .v-select__selections{min-height:42px}.v-select.v-select--chips.v-input--dense .v-select__selections{min-height:40px}.v-select.v-select--chips .v-chip--select.v-chip--active:before{opacity:.2}.v-select.v-select--chips.v-select--chips--small .v-select__selections{min-height:26px}.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--box .v-select__selections,.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--enclosed .v-select__selections{min-height:68px}.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--box.v-input--dense .v-select__selections,.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--enclosed.v-input--dense .v-select__selections{min-height:40px}.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--box.v-select--chips--small .v-select__selections,.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--enclosed.v-select--chips--small .v-select__selections{min-height:26px}.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--box.v-select--chips--small.v-input--dense .v-select__selections,.v-select.v-select--chips:not(.v-text-field--single-line).v-text-field--enclosed.v-select--chips--small.v-input--dense .v-select__selections{min-height:38px}.v-select.v-text-field--reverse .v-select__selections,.v-select.v-text-field--reverse .v-select__slot{flex-direction:row-reverse}.v-select__selections{align-items:center;display:flex;flex:1 1;flex-wrap:wrap;line-height:18px;max-width:100%;min-width:0}.v-select__selection{max-width:90%}.v-select__selection--comma{margin:7px 4px 7px 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.v-select.v-input--dense .v-select__selection--comma{margin:5px 4px 3px 0}.v-select.v-input--dense .v-chip{margin:0 4px}.v-select__slot{position:relative;align-items:center;display:flex;max-width:100%;min-width:0;width:100%}.v-select:not(.v-text-field--single-line):not(.v-text-field--outlined) .v-select__slot>input{align-self:flex-end}", ""]);
-// Exports
-module.exports = ___CSS_LOADER_EXPORT___;
-
-
-/***/ }),
-
-/***/ 512:
-/***/ (function(module, exports, __webpack_require__) {
-
-// style-loader: Adds some css to the DOM by adding a <style> tag
-
-// load the styles
-var content = __webpack_require__(513);
-if(content.__esModule) content = content.default;
-if(typeof content === 'string') content = [[module.i, content, '']];
-if(content.locals) module.exports = content.locals;
 __webpack_require__(5).default("5c37caa6", content, true)
 
 /***/ }),
 
-/***/ 513:
+/***/ 511:
 /***/ (function(module, exports, __webpack_require__) {
 
 // Imports
@@ -2463,7 +2463,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 
 /***/ }),
 
-/***/ 525:
+/***/ 523:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2472,7 +2472,7 @@ module.exports = ___CSS_LOADER_EXPORT___;
 __webpack_require__.d(__webpack_exports__, "b", function() { return /* binding */ defaultMenuProps; });
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/esnext.array.last-item.js
-var esnext_array_last_item = __webpack_require__(504);
+var esnext_array_last_item = __webpack_require__(502);
 
 // EXTERNAL MODULE: ./node_modules/core-js/modules/esnext.map.delete-all.js
 var esnext_map_delete_all = __webpack_require__(132);
@@ -2517,7 +2517,7 @@ var esnext_map_update = __webpack_require__(146);
 var VTextField = __webpack_require__(456);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/src/components/VSelect/VSelect.sass
-var VSelect = __webpack_require__(510);
+var VSelect = __webpack_require__(508);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VChip/index.js
 var VChip = __webpack_require__(498);
@@ -2526,7 +2526,7 @@ var VChip = __webpack_require__(498);
 var VMenu = __webpack_require__(432);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/src/components/VCheckbox/VSimpleCheckbox.sass
-var VSimpleCheckbox = __webpack_require__(512);
+var VSimpleCheckbox = __webpack_require__(510);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/directives/ripple/index.js
 var directives_ripple = __webpack_require__(43);
@@ -2914,7 +2914,7 @@ var VInput = __webpack_require__(454);
 var VTextField_VTextField = __webpack_require__(471);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/comparable/index.js
-var comparable = __webpack_require__(488);
+var comparable = __webpack_require__(487);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/mixins/dependent/index.js
 var dependent = __webpack_require__(47);
@@ -3762,7 +3762,7 @@ const baseMixins = Object(mixins["a" /* default */])(VTextField_VTextField["a" /
 
 /***/ }),
 
-/***/ 527:
+/***/ 526:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3819,7 +3819,7 @@ installComponents_default()(component, {VImg: VImg["a" /* default */]})
 
 /***/ }),
 
-/***/ 529:
+/***/ 528:
 /***/ (function(module, exports, __webpack_require__) {
 
 // style-loader: Adds some css to the DOM by adding a <style> tag
@@ -3845,7 +3845,7 @@ module.exports = __webpack_require__.p + "img/Roaming-Banner.c92dcb3.jpg";
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_roaming_banner_vue_vue_type_style_index_0_id_19d654e7_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(503);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_roaming_banner_vue_vue_type_style_index_0_id_19d654e7_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(501);
 /* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_roaming_banner_vue_vue_type_style_index_0_id_19d654e7_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_roaming_banner_vue_vue_type_style_index_0_id_19d654e7_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
 /* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_roaming_banner_vue_vue_type_style_index_0_id_19d654e7_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_roaming_banner_vue_vue_type_style_index_0_id_19d654e7_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
@@ -3900,7 +3900,7 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("04cf2e45", content, true, context)
+  add("04852e3a", content, true, context)
 };
 
 /***/ }),
@@ -3911,10 +3911,10 @@ module.exports.__inject__ = function (context) {
 "use strict";
 
 // EXTERNAL MODULE: ./node_modules/vuetify/src/components/VAutocomplete/VAutocomplete.sass
-var VAutocomplete = __webpack_require__(529);
+var VAutocomplete = __webpack_require__(528);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSelect/VSelect.js + 3 modules
-var VSelect = __webpack_require__(525);
+var VSelect = __webpack_require__(523);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VTextField/VTextField.js + 5 modules
 var VTextField = __webpack_require__(471);
@@ -4567,9 +4567,9 @@ const defaultMenuProps = { ...VSelect["b" /* defaultMenuProps */],
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_5104e47e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(594);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_5104e47e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_5104e47e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_5104e47e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_5104e47e_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_5f94ab61_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(594);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_5f94ab61_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_5f94ab61_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_5f94ab61_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_index_vue_vue_type_style_index_0_id_5f94ab61_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -4581,7 +4581,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".section-layout[data-v-5104e47e]{width:100%}.section-layout .section-header[data-v-5104e47e]{width:100%;display:flex;justify-content:center;align-items:center;background-color:#fbfbfb;border-radius:5px}.section-layout .section-header .search-country[data-v-5104e47e]{width:80%}.section-layout .section-header .search-country h1[data-v-5104e47e]{text-align:center;padding:20px 0;font-size:30px;font-weight:500;text-transform:uppercase}.section-layout .section-body[data-v-5104e47e]{width:100%;margin:20px 0}.section-layout .section-body .section-header .header[data-v-5104e47e]{width:100%;padding:10px 20px;display:flex;justify-content:space-between;align-items:center}.section-layout .section-body .content[data-v-5104e47e]{padding:20px 0;width:100%}.section-layout .section-body .content .display-card[data-v-5104e47e]{width:100%;background-color:#fbfbfb;border-radius:3px 3px 0 0;overflow:hidden;box-shadow:0 8px 24px rgba(228,229,231,.2)}.section-layout .section-body .content .display-card .header[data-v-5104e47e]{text-align:center;background-color:#fddd1c;padding:10px}.section-layout .section-body .content .display-card .header h2[data-v-5104e47e]{font-size:24px;color:#000;font-weight:500}.section-layout .section-body .content .display-card .content-card[data-v-5104e47e]{background-color:#fbfbfb;width:100%;display:flex;flex-direction:row;justify-content:center}.section-layout .section-body .content .display-card .content-card .section-01[data-v-5104e47e],.section-layout .section-body .content .display-card .content-card .section-02[data-v-5104e47e]{width:100%}.section-layout .section-body .content .display-card .content-card .section-01 .title[data-v-5104e47e],.section-layout .section-body .content .display-card .content-card .section-02 .title[data-v-5104e47e]{text-align:center;background-color:#4f4f4f;padding:10px}.section-layout .section-body .content .display-card .content-card .section-01 .title h3[data-v-5104e47e],.section-layout .section-body .content .display-card .content-card .section-02 .title h3[data-v-5104e47e]{font-size:18px;font-weight:500;color:#fff}.section-layout .section-body .content .display-card .content-card .section-01 .detail[data-v-5104e47e],.section-layout .section-body .content .display-card .content-card .section-02 .detail[data-v-5104e47e]{width:100%;text-align:center;padding:20px 0}.section-layout .section-body .content .display-card .content-card .section-01 .detail h1[data-v-5104e47e],.section-layout .section-body .content .display-card .content-card .section-02 .detail h1[data-v-5104e47e]{font-size:30px;font-weight:500;color:#fddd1c}.section-layout .section-body .content .display-card .content-card .section-01 .detail p[data-v-5104e47e],.section-layout .section-body .content .display-card .content-card .section-02 .detail p[data-v-5104e47e]{font-size:12px;color:#4f4f4f;font-weight:300}.section-layout .section-body .content .display-card .content-card .section-01 .detail span[data-v-5104e47e],.section-layout .section-body .content .display-card .content-card .section-02 .detail span[data-v-5104e47e]{font-size:12px;color:#4f4f4f}.section-layout .section-body .content .display-card .content-card .bar[data-v-5104e47e]{display:inline-block;background-color:#fddd1c;border:1px solid #fddd1c;height:160px}.section-layout .default[data-v-5104e47e]{width:100%;display:flex;justify-content:center;align-items:center;flex-direction:column}.section-layout .default .image[data-v-5104e47e]{width:350px;overflow:hidden;-o-object-fit:contain;object-fit:contain}.section-layout .default h3[data-v-5104e47e]{font-weight:300}@media(max-width:912px){.hero .content h1[data-v-5104e47e]{font-size:30px;font-weight:500}.section-layout .section-header .search-country[data-v-5104e47e]{width:100%}.section-layout .section-header .search-country h1[data-v-5104e47e]{font-size:25px;text-align:left}.section-layout .section-body .section-header .header[data-v-5104e47e]{padding:10px 0;flex-direction:column;grid-gap:20px;gap:20px}.section-layout .section-body .content .display-card .content-card[data-v-5104e47e]{flex-direction:column}.section-layout .section-body .content .display-card .content-card .bar[data-v-5104e47e]{display:none}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".section-layout[data-v-5f94ab61]{width:100%}.section-layout .section-header[data-v-5f94ab61]{width:100%;display:flex;justify-content:center;align-items:center;background-color:#fbfbfb;border-radius:5px}.section-layout .section-header .search-country[data-v-5f94ab61]{width:80%}.section-layout .section-header .search-country h1[data-v-5f94ab61]{text-align:center;padding:20px 0;font-size:30px;font-weight:500;text-transform:uppercase}.section-layout .section-body[data-v-5f94ab61]{width:100%;margin:20px 0}.section-layout .section-body .section-header .header[data-v-5f94ab61]{width:100%;padding:10px 20px;display:flex;justify-content:space-between;align-items:center}.section-layout .section-body .content[data-v-5f94ab61]{padding:20px 0;width:100%}.section-layout .section-body .content .display-card[data-v-5f94ab61]{width:100%;background-color:#fbfbfb;border-radius:3px 3px 0 0;overflow:hidden;box-shadow:0 8px 24px rgba(228,229,231,.2)}.section-layout .section-body .content .display-card .header[data-v-5f94ab61]{text-align:center;background-color:#fddd1c;padding:10px}.section-layout .section-body .content .display-card .header h2[data-v-5f94ab61]{font-size:24px;color:#000;font-weight:500}.section-layout .section-body .content .display-card .content-card[data-v-5f94ab61]{background-color:#fbfbfb;width:100%;display:flex;flex-direction:row;justify-content:center}.section-layout .section-body .content .display-card .content-card .section-01[data-v-5f94ab61],.section-layout .section-body .content .display-card .content-card .section-02[data-v-5f94ab61]{width:100%}.section-layout .section-body .content .display-card .content-card .section-01 .title[data-v-5f94ab61],.section-layout .section-body .content .display-card .content-card .section-02 .title[data-v-5f94ab61]{text-align:center;background-color:#4f4f4f;padding:10px}.section-layout .section-body .content .display-card .content-card .section-01 .title h3[data-v-5f94ab61],.section-layout .section-body .content .display-card .content-card .section-02 .title h3[data-v-5f94ab61]{font-size:18px;font-weight:500;color:#fff}.section-layout .section-body .content .display-card .content-card .section-01 .detail[data-v-5f94ab61],.section-layout .section-body .content .display-card .content-card .section-02 .detail[data-v-5f94ab61]{width:100%;text-align:center;padding:20px 0}.section-layout .section-body .content .display-card .content-card .section-01 .detail h1[data-v-5f94ab61],.section-layout .section-body .content .display-card .content-card .section-02 .detail h1[data-v-5f94ab61]{font-size:30px;font-weight:500;color:#fddd1c}.section-layout .section-body .content .display-card .content-card .section-01 .detail p[data-v-5f94ab61],.section-layout .section-body .content .display-card .content-card .section-02 .detail p[data-v-5f94ab61]{font-size:12px;color:#4f4f4f;font-weight:300}.section-layout .section-body .content .display-card .content-card .section-01 .detail span[data-v-5f94ab61],.section-layout .section-body .content .display-card .content-card .section-02 .detail span[data-v-5f94ab61]{font-size:12px;color:#4f4f4f}.section-layout .section-body .content .display-card .content-card .bar[data-v-5f94ab61]{display:inline-block;background-color:#fddd1c;border:1px solid #fddd1c;height:160px}.section-layout .default[data-v-5f94ab61]{width:100%;display:flex;justify-content:center;align-items:center;flex-direction:column}.section-layout .default .image[data-v-5f94ab61]{width:350px;overflow:hidden;-o-object-fit:contain;object-fit:contain}.section-layout .default h3[data-v-5f94ab61]{font-weight:300}@media(max-width:912px){.hero .content h1[data-v-5f94ab61]{font-size:30px;font-weight:500}.section-layout .section-header .search-country[data-v-5f94ab61]{width:100%}.section-layout .section-header .search-country h1[data-v-5f94ab61]{font-size:25px;text-align:left}.section-layout .section-body .section-header .header[data-v-5f94ab61]{padding:10px 0;flex-direction:column;grid-gap:20px;gap:20px}.section-layout .section-body .content .display-card .content-card[data-v-5f94ab61]{flex-direction:column}.section-layout .section-body .content .display-card .content-card .bar[data-v-5f94ab61]{display:none}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -4595,15 +4595,15 @@ module.exports = ___CSS_LOADER_EXPORT___;
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/roaming/index.vue?vue&type=template&id=5104e47e&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Roaming"}},[_vm._ssrNode("<div class=\"banner\" data-v-5104e47e>","</div>",[_c('RoamingBanner')],1),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"section-layout\" data-v-5104e47e>","</section>",[_vm._ssrNode("<div class=\"section-header\" data-v-5104e47e>","</div>",[_vm._ssrNode("<div class=\"search-country\" data-v-5104e47e>","</div>",[_vm._ssrNode("<h1 data-v-5104e47e>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.header')))+"</h1> "),_c('v-form',{ref:"form",attrs:{"lazy-validation":""},model:{value:(_vm.validate),callback:function ($$v) {_vm.validate=$$v},expression:"validate"}},[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"5","xl":"5","lg":"5"}},[_c('label',{attrs:{"for":"Country"}},[_vm._v(_vm._s(_vm.$t('Roaming.country')))]),_vm._v(" "),_c('v-combobox',{attrs:{"items":_vm.Country,"outlined":"","small-chips":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))]},model:{value:(_vm.CountrySelected),callback:function ($$v) {_vm.CountrySelected=$$v},expression:"CountrySelected"}})],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"5","xl":"5","lg":"5"}},[_c('label',{attrs:{"for":"Country"}},[_vm._v(_vm._s(_vm.$t('Roaming.type')))]),_vm._v(" "),_c('v-select',{attrs:{"items":_vm.$t('Roaming.typeOfsim'),"outlined":"","required":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))]},model:{value:(_vm.typeOfsim),callback:function ($$v) {_vm.typeOfsim=$$v},expression:"typeOfsim"}})],1),_vm._v(" "),_c('v-col',{staticClass:"d-flex align-center",attrs:{"cols":"12","sm":"12","md":"2","xl":"2","lg":"2"}},[_c('v-btn',{staticClass:"search",attrs:{"disabled":!_vm.validate,"large":"","color":"success"},on:{"click":_vm.onCheckService}},[_vm._v("Search")])],1)],1)],1)],2)]),_vm._ssrNode(" "),(Object.keys(_vm.DataRoaming).length === 0)?_vm._ssrNode("<div class=\"default\" data-v-5104e47e>","</div>",[_vm._ssrNode("<div class=\"image\" data-v-5104e47e>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(570),"alt":"travel"}})],1),_vm._ssrNode(" <h3 data-v-5104e47e>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.service')))+"</h3>")],2):_vm._ssrNode("<div class=\"section-body\" data-v-5104e47e>","</div>",[_vm._ssrNode("<div class=\"section-header\" data-v-5104e47e>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-5104e47e>","</div>",[_vm._ssrNode("<h2 data-v-5104e47e>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.title')))+"</h2> "),_vm._ssrNode("<div class=\"network d-flex\" data-v-5104e47e>","</div>",[_vm._ssrNode("<div class=\"mx-3\" data-v-5104e47e>","</div>",[_vm._ssrNode("<label for=\"Country\" data-v-5104e47e>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.select_network')))+"</label> "),_c('v-combobox',{attrs:{"items":_vm.NetWorks,"outlined":"","small-chips":""},on:{"change":_vm.OnChangeNework},model:{value:(_vm.NetworkSelected),callback:function ($$v) {_vm.NetworkSelected=$$v},expression:"NetworkSelected"}})],2),_vm._ssrNode(" "),_vm._ssrNode("<div data-v-5104e47e>","</div>",[_vm._ssrNode("<label for=\"Country\" data-v-5104e47e>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.select_net_code')))+"</label> "),_c('v-combobox',{attrs:{"items":_vm.NetWorkCode,"outlined":"","small-chips":""},on:{"change":_vm.onSubmit},model:{value:(_vm.NetworkSelectedCode),callback:function ($$v) {_vm.NetworkSelectedCode=$$v},expression:"NetworkSelectedCode"}})],2)],2)],2)]),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"content\" data-v-5104e47e>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"8","xl":"8","lg":"8"}},[_c('div',{staticClass:"display-card"},[_c('div',{staticClass:"header"},[_c('h2',[_vm._v(_vm._s(_vm.$t('Roaming.call')))])]),_vm._v(" "),_c('div',{staticClass:"content-card"},[_c('div',{staticClass:"section-01"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.domestic_call')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Domestic))]),_vm._v(" "),(_vm.DataRoaming.Domestic == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.call_back_laos')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Call_Back_Laos))]),_vm._v(" "),(_vm.DataRoaming.Call_Back_Laos == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.international_call')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.International_Call))]),_vm._v(" "),(_vm.DataRoaming.International_Call == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.receive_call')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Receive_Call))]),_vm._v(" "),(_vm.DataRoaming.Receive_Call == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])])])])]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"display-card"},[_c('div',{staticClass:"header"},[_c('h2',[_vm._v(_vm._s(_vm.$t('Roaming.more')))])]),_vm._v(" "),_c('div',{staticClass:"content-card"},[_c('div',{staticClass:"section-01"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.sms')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Send_SMS))]),_vm._v(" "),(_vm.DataRoaming.Send_SMS == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/SMS")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.internet')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.GPRSperMB))]),_vm._v(" "),(_vm.DataRoaming.GPRSperMB == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/MB")])])])])])])],1)],1)],2)],2)],2)}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/roaming/index.vue?vue&type=template&id=5f94ab61&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"Roaming"}},[_vm._ssrNode("<div class=\"banner\" data-v-5f94ab61>","</div>",[_c('RoamingBanner')],1),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"section-layout\" data-v-5f94ab61>","</section>",[_vm._ssrNode("<div class=\"section-header\" data-v-5f94ab61>","</div>",[_vm._ssrNode("<div class=\"search-country\" data-v-5f94ab61>","</div>",[_vm._ssrNode("<h1 data-v-5f94ab61>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.header')))+"</h1> "),_c('v-form',{ref:"form",attrs:{"lazy-validation":""},model:{value:(_vm.validate),callback:function ($$v) {_vm.validate=$$v},expression:"validate"}},[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"5","xl":"5","lg":"5"}},[_c('label',{attrs:{"for":"Country"}},[_vm._v(_vm._s(_vm.$t('Roaming.country')))]),_vm._v(" "),_c('v-combobox',{attrs:{"items":_vm.Country,"outlined":"","small-chips":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))]},model:{value:(_vm.CountrySelected),callback:function ($$v) {_vm.CountrySelected=$$v},expression:"CountrySelected"}})],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"5","xl":"5","lg":"5"}},[_c('label',{attrs:{"for":"Country"}},[_vm._v(_vm._s(_vm.$t('Roaming.type')))]),_vm._v(" "),_c('v-select',{attrs:{"items":_vm.$t('Roaming.typeOfsim'),"outlined":"","required":"","rules":[_vm.$validator.simpleValid(_vm.$t('Validator.require'))]},model:{value:(_vm.typeOfsim),callback:function ($$v) {_vm.typeOfsim=$$v},expression:"typeOfsim"}})],1),_vm._v(" "),_c('v-col',{staticClass:"d-flex align-center",attrs:{"cols":"12","sm":"12","md":"2","xl":"2","lg":"2"}},[_c('v-btn',{staticClass:"search",attrs:{"disabled":!_vm.validate,"large":"","color":"success"},on:{"click":_vm.onCheckService}},[_vm._v("Search")])],1)],1)],1)],2)]),_vm._ssrNode(" "),(Object.keys(_vm.DataRoaming).length === 0)?_vm._ssrNode("<div class=\"default\" data-v-5f94ab61>","</div>",[_vm._ssrNode("<div class=\"image\" data-v-5f94ab61>","</div>",[_c('v-img',{attrs:{"src":__webpack_require__(570),"alt":"travel"}})],1),_vm._ssrNode(" <h3 data-v-5f94ab61>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.service')))+"</h3>")],2):_vm._ssrNode("<div class=\"section-body\" data-v-5f94ab61>","</div>",[_vm._ssrNode("<div class=\"section-header\" data-v-5f94ab61>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-5f94ab61>","</div>",[_vm._ssrNode("<h2 data-v-5f94ab61>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.title')))+"</h2> "),_vm._ssrNode("<div class=\"network d-flex\" data-v-5f94ab61>","</div>",[_vm._ssrNode("<div class=\"mx-3\" data-v-5f94ab61>","</div>",[_vm._ssrNode("<label for=\"Country\" data-v-5f94ab61>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.select_network')))+"</label> "),_c('v-combobox',{attrs:{"items":_vm.NetWorks,"outlined":"","small-chips":""},on:{"change":_vm.OnChangeNework},model:{value:(_vm.NetworkSelected),callback:function ($$v) {_vm.NetworkSelected=$$v},expression:"NetworkSelected"}})],2),_vm._ssrNode(" "),_vm._ssrNode("<div data-v-5f94ab61>","</div>",[_vm._ssrNode("<label for=\"Country\" data-v-5f94ab61>"+_vm._ssrEscape(_vm._s(_vm.$t('Roaming.select_net_code')))+"</label> "),_c('v-combobox',{attrs:{"items":_vm.NetWorkCode,"outlined":"","small-chips":""},on:{"change":_vm.onSubmit},model:{value:(_vm.NetworkSelectedCode),callback:function ($$v) {_vm.NetworkSelectedCode=$$v},expression:"NetworkSelectedCode"}})],2)],2)],2)]),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"content\" data-v-5f94ab61>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"8","xl":"8","lg":"8"}},[_c('div',{staticClass:"display-card"},[_c('div',{staticClass:"header"},[_c('h2',[_vm._v(_vm._s(_vm.$t('Roaming.call')))])]),_vm._v(" "),_c('div',{staticClass:"content-card"},[_c('div',{staticClass:"section-01"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.domestic_call')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Domestic))]),_vm._v(" "),(_vm.DataRoaming.Domestic == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.call_back_laos')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Call_Back_Laos))]),_vm._v(" "),(_vm.DataRoaming.Call_Back_Laos == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.international_call')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.International_Call))]),_vm._v(" "),(_vm.DataRoaming.International_Call == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.receive_call')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Receive_Call))]),_vm._v(" "),(_vm.DataRoaming.Receive_Call == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/minute")])])])])])]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"display-card"},[_c('div',{staticClass:"header"},[_c('h2',[_vm._v(_vm._s(_vm.$t('Roaming.more')))])]),_vm._v(" "),_c('div',{staticClass:"content-card"},[_c('div',{staticClass:"section-01"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.sms')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.Send_SMS))]),_vm._v(" "),(_vm.DataRoaming.Send_SMS == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/SMS")])])]),_vm._v(" "),_c('div',{staticClass:"bar"}),_vm._v(" "),_c('div',{staticClass:"section-02"},[_c('div',{staticClass:"title"},[_c('h3',[_vm._v(_vm._s(_vm.$t('Roaming.internet')))])]),_vm._v(" "),_c('div',{staticClass:"detail"},[_c('h1',[_vm._v(_vm._s(_vm.DataRoaming.GPRSperMB))]),_vm._v(" "),(_vm.DataRoaming.GPRSperMB == 'AA14')?_c('p',[_vm._v("\n                      "+_vm._s(_vm.$t('Roaming.standard_rate'))+"\n                    ")]):_vm._e(),_vm._v(" "),_c('span',[_vm._v(_vm._s(_vm.DataRoaming.Currency)+"/MB")])])])])])])],1)],1)],2)],2)],2)}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/roaming/index.vue?vue&type=template&id=5104e47e&scoped=true&
+// CONCATENATED MODULE: ./pages/roaming/index.vue?vue&type=template&id=5f94ab61&scoped=true&
 
 // EXTERNAL MODULE: ./components/roaming-banner.vue + 2 modules
-var roaming_banner = __webpack_require__(527);
+var roaming_banner = __webpack_require__(526);
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/roaming/index.vue?vue&type=script&lang=js&
 //
@@ -4842,6 +4842,24 @@ var roaming_banner = __webpack_require__(527);
   layout: 'public',
   components: {
     RoamingBanner: roaming_banner["default"]
+  },
+  head: {
+    title: 'Roaming Abroad',
+    meta: [{
+      charset: 'utf-8'
+    }, {
+      name: 'viewport',
+      content: 'width=device-width, initial-scale=1'
+    }, {
+      hid: 'description',
+      name: 'description',
+      content: 'my website description'
+    }],
+    link: [{
+      rel: 'icon',
+      type: 'image/x-icon',
+      href: '/White-tplus-logo.png'
+    }]
   },
 
   data() {
@@ -7505,7 +7523,7 @@ var VImg = __webpack_require__(89);
 var VRow = __webpack_require__(447);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VSelect/VSelect.js + 3 modules
-var VSelect = __webpack_require__(525);
+var VSelect = __webpack_require__(523);
 
 // CONCATENATED MODULE: ./pages/roaming/index.vue
 
@@ -7526,7 +7544,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "5104e47e",
+  "5f94ab61",
   "22963928"
   
 )
@@ -7534,7 +7552,7 @@ var component = Object(componentNormalizer["a" /* default */])(
 /* harmony default export */ var roaming = __webpack_exports__["default"] = (component.exports);
 
 /* nuxt-component-imports */
-installComponents_default()(component, {RoamingBanner: __webpack_require__(527).default})
+installComponents_default()(component, {RoamingBanner: __webpack_require__(526).default})
 
 
 /* vuetify-loader */

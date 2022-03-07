@@ -5,7 +5,6 @@
     </div>
     <section class="activity" v-if="empty">
       <div class="container">
-
         <!-- image -->
         <div class="image">
           <v-img
@@ -67,13 +66,20 @@ export default {
     SocialShare,
   },
   layout: 'public',
-   head () {
+  head() {
     return {
       title: this.Data.title,
       meta: [
-        {property: 'fb:app_id', content: '821724042558208'},
-        {hid: 'og:title',property: 'og:title', content: this.Data.title},
-        {hid: 'og:image',property: 'og:image', content: this.image},
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        {
+          hid: 'description',
+          name: 'description',
+          content: 'my website description',
+        },
+      ],
+      link: [
+        { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
       ],
     }
   },
@@ -85,9 +91,7 @@ export default {
       endDate: null,
     }
   },
-  created() {
-    
-  },
+  created() {},
 
   mounted() {
     this.fatchData()
@@ -103,15 +107,15 @@ export default {
       await this.$axios
         .get(`posts/slug/${this.$route.params.activity}`)
         .then((res) => {
-            const data = res.data.data
-            this.endDate = data.endDate
-            if (this.$store.getters.locale == 'en') {
-              this.Data = data.PostTrans[0]
-              this.image = data.PostImageTrans
-            } else {
-              this.Data = data
-              this.image = data.PostImages
-            }
+          const data = res.data.data
+          this.endDate = data.endDate
+          if (this.$store.getters.locale == 'en') {
+            this.Data = data.PostTrans[0]
+            this.image = data.PostImageTrans
+          } else {
+            this.Data = data
+            this.image = data.PostImages
+          }
           this.empty = true
         })
         .catch((error) => {
@@ -157,7 +161,7 @@ export default {
         font-size: 16px;
         color: $black;
       }
-      .content{
+      .content {
         font-size: 14px;
         font-weight: 500;
         color: $gray-dark;

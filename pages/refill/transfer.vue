@@ -49,6 +49,21 @@
 import { mapActions } from 'vuex'
 export default {
   name: 'child',
+   head:{
+    title: 'Balance transfer',
+    meta: [
+      { charset: 'utf-8' },
+      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+      {
+        hid: 'description',
+        name: 'description',
+        content: 'my website description',
+      },
+    ],
+    link: [
+      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+    ],
+  },
   data() {
     return {
       policy: false,

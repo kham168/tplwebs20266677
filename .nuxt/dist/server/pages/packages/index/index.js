@@ -60,12 +60,12 @@ module.exports = __webpack_require__.p + "img/Weekly.c130616.jpg";
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/index/index.vue?vue&type=template&id=7a406ceb&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"prepaid-page"}},[_vm._ssrNode("<div class=\"section-type-package\" data-v-7a406ceb>","</div>",[_vm._ssrNode("<div class=\"package-type-container\" data-v-7a406ceb>","</div>",[_c('v-row',_vm._l((_vm.Categories),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"4","sm":"4","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"card-package-type transition",on:{"click":function($event){return _vm.ShowPackage(item.id)}}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(641)("./" + (item.img))}})],1)])])}),1)],1)])])}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/index/index.vue?vue&type=template&id=4cf0f25a&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"prepaid-page"}},[_vm._ssrNode("<div class=\"section-type-package\" data-v-4cf0f25a>","</div>",[_vm._ssrNode("<div class=\"package-type-container\" data-v-4cf0f25a>","</div>",[_c('v-row',_vm._l((_vm.Categories),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"4","sm":"4","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"card-package-type transition",on:{"click":function($event){return _vm.ShowPackage(item.id)}}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(641)("./" + (item.img))}})],1)])])}),1)],1)])])}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/packages/index/index.vue?vue&type=template&id=7a406ceb&scoped=true&
+// CONCATENATED MODULE: ./pages/packages/index/index.vue?vue&type=template&id=4cf0f25a&scoped=true&
 
 // CONCATENATED MODULE: ./node_modules/babel-loader/lib??ref--2-0!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/index/index.vue?vue&type=script&lang=js&
 //
@@ -88,6 +88,24 @@ var staticRenderFns = []
 //
 /* harmony default export */ var indexvue_type_script_lang_js_ = ({
   name: 'TplusNuxtProjectIndex',
+  head: {
+    title: 'Prepaid Package',
+    meta: [{
+      charset: 'utf-8'
+    }, {
+      name: 'viewport',
+      content: 'width=device-width, initial-scale=1'
+    }, {
+      hid: 'description',
+      name: 'description',
+      content: 'my website description'
+    }],
+    link: [{
+      rel: 'icon',
+      type: 'image/x-icon',
+      href: '/White-tplus-logo.png'
+    }]
+  },
 
   data() {
     return {
@@ -165,7 +183,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "7a406ceb",
+  "4cf0f25a",
   "ea8ebb68"
   
 )
