@@ -73,11 +73,6 @@ export default {
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
-          hid: 'title',
-          name: 'title',
-          content: this.Data.title,
-        },
-        {
           hid: 'description',
           name: 'description',
           content: this.Data.description,
