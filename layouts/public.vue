@@ -30,19 +30,19 @@ export default {
   },
   head: {
     titleTemplate: '%s | TPLUS Teen People Like Us',
-     title: 'Home',
+    title: 'Home',
     htmlAttrs: {
       lang: 'en',
-      amp:true,
+      amp: true,
     },
     meta: [
       { charset: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       {
-          hid: 'description',
-          name: 'description',
-          content: 'TPLUS Teen People Like Us',
-        },
+        hid: 'description',
+        name: 'description',
+        content: 'TPLUS Teen People Like Us',
+      },
     ],
     link: [
       { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },

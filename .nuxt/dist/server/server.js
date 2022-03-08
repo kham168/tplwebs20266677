@@ -51586,12 +51586,12 @@ var home_component = Object(componentNormalizer["a" /* default */])(
 
 installComponents_default()(home_component, {VApp: VApp_VApp,VMain: VMain_VMain})
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./layouts/public.vue?vue&type=template&id=1458bb5c&scoped=true&
-var publicvue_type_template_id_1458bb5c_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('v-app',[_c('Navbar'),_vm._v(" "),_c('div',{staticClass:"Public-Layout"},[_c('Notification'),_vm._v(" "),_c('v-main',[_c('OpenImage'),_vm._v(" "),_c('Chatroom'),_vm._v(" "),_c('Nuxt')],1)],1),_vm._v(" "),_c('Footer')],1)}
-var publicvue_type_template_id_1458bb5c_scoped_true_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./layouts/public.vue?vue&type=template&id=75ba4838&scoped=true&
+var publicvue_type_template_id_75ba4838_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('v-app',[_c('Navbar'),_vm._v(" "),_c('div',{staticClass:"Public-Layout"},[_c('Notification'),_vm._v(" "),_c('v-main',[_c('OpenImage'),_vm._v(" "),_c('Chatroom'),_vm._v(" "),_c('Nuxt')],1)],1),_vm._v(" "),_c('Footer')],1)}
+var publicvue_type_template_id_75ba4838_scoped_true_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./layouts/public.vue?vue&type=template&id=1458bb5c&scoped=true&
+// CONCATENATED MODULE: ./layouts/public.vue?vue&type=template&id=75ba4838&scoped=true&
 
 // EXTERNAL MODULE: ./components/Navbar.vue + 11 modules
 var Navbar = __webpack_require__(121);
@@ -51682,11 +51682,11 @@ function public_injectStyles (context) {
 
 var public_component = Object(componentNormalizer["a" /* default */])(
   layouts_publicvue_type_script_lang_js_,
-  publicvue_type_template_id_1458bb5c_scoped_true_render,
-  publicvue_type_template_id_1458bb5c_scoped_true_staticRenderFns,
+  publicvue_type_template_id_75ba4838_scoped_true_render,
+  publicvue_type_template_id_75ba4838_scoped_true_staticRenderFns,
   false,
   public_injectStyles,
-  "1458bb5c",
+  "75ba4838",
   "49485e77"
   
 )
@@ -54115,6 +54115,7 @@ async function createApp(ssrContext, config = {}) {
   const app = {
     head: {
       "titleTemplate": "%s ",
+      "title": "Home",
       "htmlAttrs": {
         "lang": "en"
       },
@@ -54131,6 +54132,10 @@ async function createApp(ssrContext, config = {}) {
         "hid": "og:image",
         "property": "og:image",
         "content": "\u002FBlack-Tplus-logo.png"
+      }, {
+        "hid": "description",
+        "name": "description",
+        "content": "TPLUS Teen People Like Us"
       }, {
         "name": "viewport",
         "content": "width=device-width, initial-scale=1"
