@@ -12,7 +12,7 @@
         <p>{{ $t('About-Us.background.subtitle') }}</p>
       </div>
       <v-row>
-        <v-col cols="12" sm="12" md="6" xl="6" lg="6">
+        <v-col cols="12" sm="12" md="4" xl="4" lg="4">
           <div class="image">
             <v-img
               :src="require('@/assets/images/tplus-profile.jpeg')"
@@ -20,7 +20,7 @@
             ></v-img>
           </div>
         </v-col>
-        <v-col cols="12" sm="12" md="6" xl="6" lg="6">
+        <v-col cols="12" sm="12" md="8" xl="8" lg="8">
           <div class="content">
             <p>
               {{ $t('About-Us.background.paragraph1') }}
@@ -301,6 +301,16 @@ export default {
       font-weight: 600;
       color: $white;
     }
+  }
+}
+
+.company-information{
+  .image{
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    object-fit:contain;
+    object-position: center;
   }
 }
 

@@ -4,8 +4,7 @@ export default {
   target: 'server',
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
-    titleTemplate: '%s  ',
-    title: 'TPLUS Laos',
+    titleTemplate: '%s ',
     htmlAttrs: {
       lang: 'en',
     },

@@ -54109,8 +54109,7 @@ async function createApp(ssrContext, config = {}) {
 
   const app = {
     head: {
-      "titleTemplate": "%s  ",
-      "title": "TPLUS Laos",
+      "titleTemplate": "%s ",
       "htmlAttrs": {
         "lang": "en"
       },
