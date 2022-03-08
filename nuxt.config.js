@@ -11,7 +11,7 @@ export default {
     },
     script: [
       {
-        src:"https://www.googletagmanager.com/gtag/js?id=G-X72QMPKBNB",
+        src:`https://www.googletagmanager.com/gtag/js?id=${process.env.VUE_APP_GOOGLE_ANALYTIS_ID}`,
         async: true,
       },
     ],

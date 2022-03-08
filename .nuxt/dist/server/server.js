@@ -54120,7 +54120,7 @@ async function createApp(ssrContext, config = {}) {
         "lang": "en"
       },
       "script": [{
-        "src": "https:\u002F\u002Fwww.googletagmanager.com\u002Fgtag\u002Fjs?id=G-X72QMPKBNB",
+        "src": "https:\u002F\u002Fwww.googletagmanager.com\u002Fgtag\u002Fjs?id=G-H3XED6530C",
         "async": true
       }, {
         "hid": "gtm-script",
