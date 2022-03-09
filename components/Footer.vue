@@ -31,10 +31,20 @@
                   >
                     <v-icon size="15">fab fa-facebook-f</v-icon>
                   </v-btn>
-                  <v-btn icon class="follow youtube">
+                  <v-btn
+                    icon
+                    class="follow youtube"
+                    href="https://www.youtube.com/channel/UCrP6L5Pnwy6Fvcl3MsvW4Dg"
+                    target="_blank"
+                  >
                     <v-icon size="15">fab fa-youtube</v-icon>
                   </v-btn>
-                  <v-btn icon class="follow instargram" href="https://www.instagram.com/tpluslao/?hl=en" target="_blank">
+                  <v-btn
+                    icon
+                    class="follow instargram"
+                    href="https://www.instagram.com/tpluslao/?hl=en"
+                    target="_blank"
+                  >
                     <v-icon size="15">fab fa-instagram</v-icon>
                   </v-btn>
                 </div>
@@ -222,12 +232,12 @@ export default {
           color: $black;
         }
       }
-    
-        h3 {
-          font-size: 18px;
-          color: $black;
-          font-weight: 500;
-        }
+
+      h3 {
+        font-size: 18px;
+        color: $black;
+        font-weight: 500;
+      }
       .content {
         padding: 10px 0;
         width: 100%;
@@ -309,20 +319,18 @@ export default {
       align-items: center;
       flex-direction: column;
 
-      
-
       .content {
         padding: 10px 0;
         width: 100%;
         display: flex;
         justify-content: center;
         align-items: center;
-         flex-direction: column;
-         h3 {
-        font-size: 18px;
-        color: $black;
-        font-weight: 500;
-      }
+        flex-direction: column;
+        h3 {
+          font-size: 18px;
+          color: $black;
+          font-weight: 500;
+        }
         .image-qrcode {
           width: 70px;
           height: 70px;
@@ -411,7 +419,7 @@ export default {
           justify-content: center;
           align-items: center;
 
-          h3{
+          h3 {
             font-size: 14px;
             font-weight: 500;
             color: $black;

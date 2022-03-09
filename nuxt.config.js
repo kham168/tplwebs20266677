@@ -4,7 +4,7 @@ export default {
   target: 'server',
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
-    titleTemplate: '%s ',
+    titleTemplate: '%s | TPLUS Teen People Like Us',
     title: 'Home',
     htmlAttrs: {
       lang: 'en',
@@ -30,6 +30,14 @@ export default {
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       { hid: 'description', name: 'description', content: '' },
       { name: 'format-detection', content: 'telephone=no' },
+      {
+        name: 'msapplication-TileColor',
+        content: '#ffffff',
+      },
+      {
+        name: 'theme-color',
+        content: '#ffffff',
+      },
     ],
     link: [
       { rel: 'icon', type: 'image/x-icon', href: '/Black-Tplus-logo.png' },
@@ -54,6 +62,7 @@ export default {
     '~/plugins/axios',
     { src: '~/plugins/swiper', ssr: false },
     '@/plugins/gtag',
+    '~/plugins/jsonld',
   ],
 
   // Auto import components: https://go.nuxtjs.dev/config-components
@@ -104,6 +113,7 @@ export default {
     'vue-social-sharing/nuxt',
     'nuxt-socket-io',
     '@nuxtjs/gtm',
+    '@nuxtjs/sitemap',
   ],
 
   gtm: {
@@ -116,6 +126,15 @@ export default {
       id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
       enabled: true,
     },
+  },
+
+
+  sitemap: {
+    hostname: 'https://tplus.la/',
+    gzip: true,
+    exclude: [
+      '/non-indexed-page',
+    ],
   },
 
   // io: {

@@ -49,10 +49,22 @@
                 >
                   <v-icon>fab fa-facebook-f</v-icon>
                 </v-btn>
-                <v-btn fab small class="mx-1">
+                <v-btn
+                  fab
+                  small
+                  class="mx-1"
+                  href="https://www.youtube.com/channel/UCrP6L5Pnwy6Fvcl3MsvW4Dg"
+                  target="_blank"
+                >
                   <v-icon>fab fa-youtube</v-icon>
                 </v-btn>
-                <v-btn fab small class="mx-1">
+                <v-btn
+                  fab
+                  small
+                  class="mx-1"
+                  href="https://www.instagram.com/tpluslao/?hl=en"
+                  target="_blank"
+                >
                   <v-icon>fab fa-instagram</v-icon>
                 </v-btn>
                 <v-btn fab small class="mx-1">

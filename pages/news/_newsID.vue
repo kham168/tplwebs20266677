@@ -9,7 +9,8 @@
                 v-for="(img, i) in images"
                 :key="i"
                 :src="img.image"
-                :alt="$route.params.newsID"
+                :alt="aNews.title"
+                :title="aNews.title"
               ></v-img>
             </div>
             <div class="title">
@@ -62,21 +63,31 @@ export default {
     SocialSharing,
   },
   layout: 'public',
-  head() {
+  jsonld() {
     return {
-      title: this.aNews.title,
-      meta: [
-        { charset: 'utf-8' },
-        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        {
-          hid: 'description',
-          name: 'description',
-          content: 'my website description',
+      '@context': 'https://tplus.la/',
+      '@type': 'NewsArticle',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': `https://tplus.la/news/${this.aNews.slug}`,
+      },
+      headline: this.aNews.title,
+      description: this.aNews.description,
+      image: this.seo_image,
+      author: {
+        '@type': 'Person',
+        name: 'TPLUS Laos',
+      },
+      datePublished: this.aNews.createdAt,
+      dateModified: this.aNews.updatedAt,
+      publisher: {
+        '@type': 'Organization',
+        name: 'TPLUS Laos',
+        logo: {
+          '@type': 'ImageObject',
+          url: '/Og_image.jpeg',
         },
-      ],
-      link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
-      ],
+      },
     }
   },
   data() {
@@ -85,6 +96,7 @@ export default {
       aNews: {},
       images: null,
       empty: false,
+      seo_image:null,
     }
   },
   created() {
@@ -112,6 +124,7 @@ export default {
               this.aNews = data
               this.images = data.PostImages
             }
+            this.seo_image = this.images[0].image
           }
           this.empty = true
         })
