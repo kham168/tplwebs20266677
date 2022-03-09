@@ -2531,7 +2531,7 @@ var VList = __webpack_require__(116);
 var VListItem = __webpack_require__(61);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/index.js + 1 modules
-var components_VList = __webpack_require__(18);
+var components_VList = __webpack_require__(17);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VMenu/VMenu.js + 1 modules
 var VMenu = __webpack_require__(438);

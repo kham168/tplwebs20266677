@@ -62,21 +62,22 @@ export default {
     SocialSharing,
   },
   layout: 'public',
-   head({ $seo }) {
-   return $seo({
+  head() {
+    return {
       title: this.aNews.title,
-      templateTitle: '%title% - %name%',
-      description: this.aNews.description,
-      keywords: 'TPLUS Laos, News, TPLUS News',
-      openGraph: {
-          image: {
-            url: this.images,
-            alt: this.aNews.title,
-            width: '200',
-            height: '150',
-          }
-        }
-    })
+      meta: [
+        { charset: 'utf-8' },
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        {
+          hid: 'description',
+          name: 'description',
+          content: 'my website description',
+        },
+      ],
+      link: [
+        { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+      ],
+    }
   },
   data() {
     return {

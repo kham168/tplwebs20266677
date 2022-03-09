@@ -480,7 +480,7 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("286fc440", content, true, context)
+  add("4b22b5be", content, true, context)
 };
 
 /***/ }),
@@ -490,9 +490,9 @@ module.exports.__inject__ = function (context) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_newsID_vue_vue_type_style_index_0_id_c85e8a1c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(608);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_newsID_vue_vue_type_style_index_0_id_c85e8a1c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_newsID_vue_vue_type_style_index_0_id_c85e8a1c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_newsID_vue_vue_type_style_index_0_id_c85e8a1c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_newsID_vue_vue_type_style_index_0_id_c85e8a1c_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_newsID_vue_vue_type_style_index_0_id_224cbbc5_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(608);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_newsID_vue_vue_type_style_index_0_id_224cbbc5_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_newsID_vue_vue_type_style_index_0_id_224cbbc5_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_newsID_vue_vue_type_style_index_0_id_224cbbc5_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_newsID_vue_vue_type_style_index_0_id_224cbbc5_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -504,7 +504,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".news-container .banner[data-v-c85e8a1c]{width:100%;overflow:hidden;-o-object-fit:cover;object-fit:cover;border-radius:.3rem}.news-container .title[data-v-c85e8a1c]{width:100%;padding:.5rem}.news-container .title h3[data-v-c85e8a1c]{font-size:16px;font-weight:500;color:#000}.news-container .date-post[data-v-c85e8a1c]{width:100%;padding:0 .5rem}.news-container .date-post span[data-v-c85e8a1c]{font-size:12px;font-weight:500;margin-right:1rem;color:#4f4f4f}.news-container .description[data-v-c85e8a1c]{width:100%;padding:2rem .5rem;font-size:14px;font-weight:500;line-height:2;color:#4f4f4f}.news-container .content[data-v-c85e8a1c]{width:100%;background-color:#fbfbfb;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:1rem;grid-gap:2rem;gap:2rem}.news-container .content .card-News[data-v-c85e8a1c]{width:100%}.Activity[data-v-c85e8a1c],.Package[data-v-c85e8a1c]{width:100%;background-color:#fbfbfb}.Activity .title .text-title[data-v-c85e8a1c]{width:100%;padding:1rem 0;font-size:24px;font-weight:500;color:#000}.Package .title[data-v-c85e8a1c]{width:100%;padding:1rem 0;display:flex;justify-content:space-between;align-items:center}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".news-container .banner[data-v-224cbbc5]{width:100%;overflow:hidden;-o-object-fit:cover;object-fit:cover;border-radius:.3rem}.news-container .title[data-v-224cbbc5]{width:100%;padding:.5rem}.news-container .title h3[data-v-224cbbc5]{font-size:16px;font-weight:500;color:#000}.news-container .date-post[data-v-224cbbc5]{width:100%;padding:0 .5rem}.news-container .date-post span[data-v-224cbbc5]{font-size:12px;font-weight:500;margin-right:1rem;color:#4f4f4f}.news-container .description[data-v-224cbbc5]{width:100%;padding:2rem .5rem;font-size:14px;font-weight:500;line-height:2;color:#4f4f4f}.news-container .content[data-v-224cbbc5]{width:100%;background-color:#fbfbfb;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:1rem;grid-gap:2rem;gap:2rem}.news-container .content .card-News[data-v-224cbbc5]{width:100%}.Activity[data-v-224cbbc5],.Package[data-v-224cbbc5]{width:100%;background-color:#fbfbfb}.Activity .title .text-title[data-v-224cbbc5]{width:100%;padding:1rem 0;font-size:24px;font-weight:500;color:#000}.Package .title[data-v-224cbbc5]{width:100%;padding:1rem 0;display:flex;justify-content:space-between;align-items:center}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -518,12 +518,12 @@ module.exports = ___CSS_LOADER_EXPORT___;
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/news/_newsID.vue?vue&type=template&id=c85e8a1c&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',[_vm._ssrNode("<section class=\"news-container\" data-v-c85e8a1c>","</section>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"8","xl":"8","lg":"8"}},[(_vm.empty)?_c('div',{staticClass:"container"},[_c('div',{staticClass:"banner"},_vm._l((_vm.images),function(img,i){return _c('v-img',{key:i,attrs:{"src":img.image,"alt":_vm.$route.params.newsID}})}),1),_vm._v(" "),_c('div',{staticClass:"title"},[_c('h3',[_vm._v("\n              "+_vm._s(_vm.aNews.title)+"\n            ")])]),_vm._v(" "),_c('div',{staticClass:"date-post"},[_c('span',[_vm._v(_vm._s(_vm.$t('News.Postdate'))+":\n              "+_vm._s(_vm.$moment(_vm.aNews.createdAt).format('DD/MM/YYYY')))]),_vm._v(" "),_c('v-btn',{attrs:{"small":"","rounded":"","color":"success"},on:{"click":function($event){return _vm.$store.commit('SET_SHARE')}}},[_vm._v("\n              share\n              "),_c('v-icon',{staticClass:"ml-2",attrs:{"x-small":""}},[_vm._v("fas fa-share")])],1)],1),_vm._v(" "),_c('div',{staticClass:"description",domProps:{"innerHTML":_vm._s(_vm.aNews.description)}})]):_c('Loading')],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"content"},_vm._l((_vm.News[0]),function(item,i){return _c('div',{key:i,staticClass:"card-News"},[_c('NewsCard',{attrs:{"ListItem":item}})],1)}),0)])],1)],1),_vm._ssrNode(" "),_c('SocialSharing',{attrs:{"title":_vm.aNews.title}})],2)}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/news/_newsID.vue?vue&type=template&id=224cbbc5&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',[_vm._ssrNode("<section class=\"news-container\" data-v-224cbbc5>","</section>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"8","xl":"8","lg":"8"}},[(_vm.empty)?_c('div',{staticClass:"container"},[_c('div',{staticClass:"banner"},_vm._l((_vm.images),function(img,i){return _c('v-img',{key:i,attrs:{"src":img.image,"alt":_vm.$route.params.newsID}})}),1),_vm._v(" "),_c('div',{staticClass:"title"},[_c('h3',[_vm._v("\n              "+_vm._s(_vm.aNews.title)+"\n            ")])]),_vm._v(" "),_c('div',{staticClass:"date-post"},[_c('span',[_vm._v(_vm._s(_vm.$t('News.Postdate'))+":\n              "+_vm._s(_vm.$moment(_vm.aNews.createdAt).format('DD/MM/YYYY')))]),_vm._v(" "),_c('v-btn',{attrs:{"small":"","rounded":"","color":"success"},on:{"click":function($event){return _vm.$store.commit('SET_SHARE')}}},[_vm._v("\n              share\n              "),_c('v-icon',{staticClass:"ml-2",attrs:{"x-small":""}},[_vm._v("fas fa-share")])],1)],1),_vm._v(" "),_c('div',{staticClass:"description",domProps:{"innerHTML":_vm._s(_vm.aNews.description)}})]):_c('Loading')],1),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","xs":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"content"},_vm._l((_vm.News[0]),function(item,i){return _c('div',{key:i,staticClass:"card-News"},[_c('NewsCard',{attrs:{"ListItem":item}})],1)}),0)])],1)],1),_vm._ssrNode(" "),_c('SocialSharing',{attrs:{"title":_vm.aNews.title}})],2)}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/news/_newsID.vue?vue&type=template&id=c85e8a1c&scoped=true&
+// CONCATENATED MODULE: ./pages/news/_newsID.vue?vue&type=template&id=224cbbc5&scoped=true&
 
 // EXTERNAL MODULE: ./components/Cards/NewsCard.vue + 4 modules
 var NewsCard = __webpack_require__(547);
@@ -602,23 +602,25 @@ var vuex_common = __webpack_require__(22);
   },
   layout: 'public',
 
-  head({
-    $seo
-  }) {
-    return $seo({
+  head() {
+    return {
       title: this.aNews.title,
-      templateTitle: '%title% - %name%',
-      description: this.aNews.description,
-      keywords: 'TPLUS Laos, News, TPLUS News',
-      openGraph: {
-        image: {
-          url: this.images,
-          alt: this.aNews.title,
-          width: '200',
-          height: '150'
-        }
-      }
-    });
+      meta: [{
+        charset: 'utf-8'
+      }, {
+        name: 'viewport',
+        content: 'width=device-width, initial-scale=1'
+      }, {
+        hid: 'description',
+        name: 'description',
+        content: 'my website description'
+      }],
+      link: [{
+        rel: 'icon',
+        type: 'image/x-icon',
+        href: '/White-tplus-logo.png'
+      }]
+    };
   },
 
   data() {
@@ -726,7 +728,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "c85e8a1c",
+  "224cbbc5",
   "3c404337"
   
 )

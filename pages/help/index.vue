@@ -204,13 +204,20 @@ import { mapActions } from 'vuex'
 export default {
   name: 'Index',
   layout: 'public',
-  head({ $seo }) {
-   return $seo({
-      title: 'Help',
-      templateTitle: '%title% - %name%',
-      description: 'TPLUS Service center',
-      keywords: 'TPLUS Laos, Help, TPLUS Help Center',
-    })
+  head: {
+    title: 'Help',
+    meta: [
+      { charset: 'utf-8' },
+      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+      {
+        hid: 'description',
+        name: 'description',
+        content: 'my website description',
+      },
+    ],
+    link: [
+      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+    ],
   },
   data() {
     return {

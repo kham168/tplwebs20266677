@@ -34,7 +34,7 @@
                   <v-btn icon class="follow youtube">
                     <v-icon size="15">fab fa-youtube</v-icon>
                   </v-btn>
-                  <v-btn icon class="follow instargram">
+                  <v-btn icon class="follow instargram" href="https://www.instagram.com/tpluslao/?hl=en" target="_blank">
                     <v-icon size="15">fab fa-instagram</v-icon>
                   </v-btn>
                 </div>

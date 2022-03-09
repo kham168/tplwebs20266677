@@ -2652,7 +2652,7 @@ var VListItem = __webpack_require__(61);
 var VListItemAction = __webpack_require__(118);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/index.js + 1 modules
-var VList = __webpack_require__(18);
+var VList = __webpack_require__(17);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VList.js
 var VList_VList = __webpack_require__(116);

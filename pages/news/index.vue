@@ -77,13 +77,20 @@ export default {
     Loading,
   },
   layout: 'public',
-   head({ $seo }) {
-   return $seo({
-      title: 'News',
-      templateTitle: '%title% - %name%',
-      description: 'ຂ່າວສານ ຈາກ TPLUS Laos',
-      keywords: 'TPLUS Laos, News, TPLUS News',
-    })
+  head: {
+    title: 'News',
+    meta: [
+      { charset: 'utf-8' },
+      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+      {
+        hid: 'description',
+        name: 'description',
+        content: 'my website description',
+      },
+    ],
+    link: [
+      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+    ],
   },
   data() {
     return {
