@@ -46,7 +46,7 @@ export default {
   },
   head() {
     return {
-      title: 'Prepaid Package',
+      title: 'Home',
       meta: [
       {
         hid: 'og:title',
