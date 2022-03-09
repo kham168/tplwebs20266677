@@ -116,20 +116,13 @@ export default {
     NormalSectionPackage,
   },
   layout: 'public',
-    head: {
-    title: 'Home',
-    meta: [
-      { charset: 'utf-8' },
-      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      {
-        hid: 'description',
-        name: 'description',
-        content: 'my website description'
-      }
-    ],
-    link: [
-      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
-    ],
+  head({ $seo }) {
+   return $seo({
+      title: 'Home',
+      templateTitle: '%title% - %name%',
+      description: 'This is the meta description for the home page only',
+      keywords: 'TPLUS Laos, home, page',
+    })
   },
   data() {
     return {
@@ -148,9 +141,7 @@ export default {
   created() {
     this.fatchHomeData()
   },
-  mounted() {
-   
-  },
+  mounted() {},
   computed: {},
   methods: {
     ...mapActions({

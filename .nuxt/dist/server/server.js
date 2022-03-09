@@ -1745,6 +1745,22 @@ module.exports = {
 
 /***/ }),
 /* 15 */
+/***/ (function(module, exports, __webpack_require__) {
+
+/**
+ * Detect Electron renderer / nwjs process, which is node, but we should
+ * treat as a browser.
+ */
+
+if (typeof process === 'undefined' || process.type === 'renderer' || false === true || process.__nwjs) {
+	module.exports = __webpack_require__(365);
+} else {
+	module.exports = __webpack_require__(367);
+}
+
+
+/***/ }),
+/* 16 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1759,7 +1775,7 @@ class Service {
 }
 
 /***/ }),
-/* 16 */
+/* 17 */
 /***/ (function(module, exports, __webpack_require__) {
 
 "use strict";
@@ -2224,7 +2240,7 @@ exports.withoutTrailingSlash = withoutTrailingSlash;
 /* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(38)["URLSearchParams"]))
 
 /***/ }),
-/* 17 */
+/* 18 */
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2323,7 +2339,7 @@ const VListItemSubtitle = Object(helpers["h" /* createSimpleFunctional */])('v-l
 });
 
 /***/ }),
-/* 18 */
+/* 19 */
 /***/ (function(module, exports, __webpack_require__) {
 
 var global = __webpack_require__(7);
@@ -2381,22 +2397,6 @@ module.exports = function (options, source) {
     redefine(target, key, sourceProperty, options);
   }
 };
-
-
-/***/ }),
-/* 19 */
-/***/ (function(module, exports, __webpack_require__) {
-
-/**
- * Detect Electron renderer / nwjs process, which is node, but we should
- * treat as a browser.
- */
-
-if (typeof process === 'undefined' || process.type === 'renderer' || false === true || process.__nwjs) {
-	module.exports = __webpack_require__(365);
-} else {
-	module.exports = __webpack_require__(367);
-}
 
 
 /***/ }),
@@ -12974,7 +12974,7 @@ const manager_js_1 = __webpack_require__(373);
 Object.defineProperty(exports, "Manager", { enumerable: true, get: function () { return manager_js_1.Manager; } });
 const socket_js_1 = __webpack_require__(183);
 Object.defineProperty(exports, "Socket", { enumerable: true, get: function () { return socket_js_1.Socket; } });
-const debug_1 = __importDefault(__webpack_require__(19)); // debug()
+const debug_1 = __importDefault(__webpack_require__(15)); // debug()
 const debug = debug_1.default("socket.io-client"); // debug()
 /**
  * Managers cache.
@@ -13268,7 +13268,7 @@ const default_preset = {
 var helpers = __webpack_require__(0);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/services/service/index.js
-var service = __webpack_require__(15);
+var service = __webpack_require__(16);
 
 // CONCATENATED MODULE: ./node_modules/vuetify/lib/services/presets/index.js
 // Preset
@@ -17994,7 +17994,7 @@ exports.Transport = void 0;
 const engine_io_parser_1 = __webpack_require__(76);
 const component_emitter_1 = __webpack_require__(52);
 const util_js_1 = __webpack_require__(60);
-const debug_1 = __importDefault(__webpack_require__(19)); // debug()
+const debug_1 = __importDefault(__webpack_require__(15)); // debug()
 const debug = (0, debug_1.default)("engine.io-client:transport"); // debug()
 class Transport extends component_emitter_1.Emitter {
     /**
@@ -18180,7 +18180,7 @@ exports.Decoder = exports.Encoder = exports.PacketType = exports.protocol = void
 const component_emitter_1 = __webpack_require__(52);
 const binary_js_1 = __webpack_require__(392);
 const is_binary_js_1 = __webpack_require__(184);
-const debug_1 = __webpack_require__(19); // debug()
+const debug_1 = __webpack_require__(15); // debug()
 const debug = debug_1.default("socket.io-parser"); // debug()
 /**
  * Protocol version.
@@ -20621,7 +20621,7 @@ var VListGroup = __webpack_require__(117);
 var VListItem = __webpack_require__(61);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/index.js + 1 modules
-var components_VList = __webpack_require__(17);
+var components_VList = __webpack_require__(18);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/VListItemGroup.js
 var VListItemGroup = __webpack_require__(119);
@@ -21241,7 +21241,7 @@ var VList = __webpack_require__(116);
 var VListItem = __webpack_require__(61);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VList/index.js + 1 modules
-var components_VList = __webpack_require__(17);
+var components_VList = __webpack_require__(18);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VRow.js
 var VRow = __webpack_require__(447);
@@ -26882,7 +26882,7 @@ __webpack_require__.d(easing_patterns_namespaceObject, "easeOutQuint", function(
 __webpack_require__.d(easing_patterns_namespaceObject, "easeInOutQuint", function() { return easeInOutQuint; });
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/services/service/index.js
-var service = __webpack_require__(15);
+var service = __webpack_require__(16);
 
 // CONCATENATED MODULE: ./node_modules/vuetify/lib/services/goto/easing-patterns.js
 // linear
@@ -27242,7 +27242,7 @@ const Touch = {
 
 "use strict";
 
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var IS_PURE = __webpack_require__(13);
 var deleteAll = __webpack_require__(309);
 
@@ -27279,7 +27279,7 @@ module.exports = function (obj) {
 
 "use strict";
 
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var IS_PURE = __webpack_require__(13);
 var anObject = __webpack_require__(11);
 var bind = __webpack_require__(33);
@@ -27307,7 +27307,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 "use strict";
 
 var IS_PURE = __webpack_require__(13);
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var getBuiltIn = __webpack_require__(37);
 var bind = __webpack_require__(33);
 var call = __webpack_require__(21);
@@ -27340,7 +27340,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 "use strict";
 
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var IS_PURE = __webpack_require__(13);
 var anObject = __webpack_require__(11);
 var bind = __webpack_require__(33);
@@ -27367,7 +27367,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 "use strict";
 
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var IS_PURE = __webpack_require__(13);
 var anObject = __webpack_require__(11);
 var bind = __webpack_require__(33);
@@ -27395,7 +27395,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 "use strict";
 
 var IS_PURE = __webpack_require__(13);
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var anObject = __webpack_require__(11);
 var getMapIterator = __webpack_require__(28);
 var sameValueZero = __webpack_require__(316);
@@ -27418,7 +27418,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 "use strict";
 
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var IS_PURE = __webpack_require__(13);
 var anObject = __webpack_require__(11);
 var getMapIterator = __webpack_require__(28);
@@ -27442,7 +27442,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 "use strict";
 
 var IS_PURE = __webpack_require__(13);
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var getBuiltIn = __webpack_require__(37);
 var bind = __webpack_require__(33);
 var call = __webpack_require__(21);
@@ -27476,7 +27476,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 "use strict";
 
 var IS_PURE = __webpack_require__(13);
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var getBuiltIn = __webpack_require__(37);
 var bind = __webpack_require__(33);
 var call = __webpack_require__(21);
@@ -27509,7 +27509,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 "use strict";
 
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var IS_PURE = __webpack_require__(13);
 var aCallable = __webpack_require__(27);
 var anObject = __webpack_require__(11);
@@ -27538,7 +27538,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 "use strict";
 
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var global = __webpack_require__(7);
 var IS_PURE = __webpack_require__(13);
 var anObject = __webpack_require__(11);
@@ -27577,7 +27577,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 
 "use strict";
 
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var IS_PURE = __webpack_require__(13);
 var anObject = __webpack_require__(11);
 var bind = __webpack_require__(33);
@@ -27605,7 +27605,7 @@ $({ target: 'Map', proto: true, real: true, forced: IS_PURE }, {
 "use strict";
 
 var IS_PURE = __webpack_require__(13);
-var $ = __webpack_require__(18);
+var $ = __webpack_require__(19);
 var global = __webpack_require__(7);
 var call = __webpack_require__(21);
 var anObject = __webpack_require__(11);
@@ -30959,7 +30959,7 @@ exports.Socket = void 0;
 const socket_io_parser_1 = __webpack_require__(109);
 const on_js_1 = __webpack_require__(185);
 const component_emitter_1 = __webpack_require__(52);
-const debug_1 = __importDefault(__webpack_require__(19)); // debug()
+const debug_1 = __importDefault(__webpack_require__(15)); // debug()
 const debug = debug_1.default("socket.io-client:socket"); // debug()
 /**
  * Internal events.
@@ -42278,7 +42278,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.url = void 0;
 const parseuri_1 = __importDefault(__webpack_require__(172));
-const debug_1 = __importDefault(__webpack_require__(19)); // debug()
+const debug_1 = __importDefault(__webpack_require__(15)); // debug()
 const debug = debug_1.default("socket.io-client:url"); // debug()
 /**
  * URL parser.
@@ -43262,7 +43262,7 @@ const parser = __importStar(__webpack_require__(109));
 const on_js_1 = __webpack_require__(185);
 const backo2_1 = __importDefault(__webpack_require__(393));
 const component_emitter_1 = __webpack_require__(52);
-const debug_1 = __importDefault(__webpack_require__(19)); // debug()
+const debug_1 = __importDefault(__webpack_require__(15)); // debug()
 const debug = debug_1.default("socket.io-client:manager"); // debug()
 class Manager extends component_emitter_1.Emitter {
     constructor(uri, opts) {
@@ -43662,7 +43662,7 @@ const index_js_1 = __webpack_require__(174);
 const util_js_1 = __webpack_require__(60);
 const parseqs_1 = __importDefault(__webpack_require__(105));
 const parseuri_1 = __importDefault(__webpack_require__(172));
-const debug_1 = __importDefault(__webpack_require__(19)); // debug()
+const debug_1 = __importDefault(__webpack_require__(15)); // debug()
 const component_emitter_1 = __webpack_require__(52);
 const engine_io_parser_1 = __webpack_require__(76);
 const debug = (0, debug_1.default)("engine.io-client:socket"); // debug()
@@ -44257,7 +44257,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.Request = exports.XHR = void 0;
 const xmlhttprequest_js_1 = __importDefault(__webpack_require__(377));
-const debug_1 = __importDefault(__webpack_require__(19)); // debug()
+const debug_1 = __importDefault(__webpack_require__(15)); // debug()
 const globalThis_js_1 = __importDefault(__webpack_require__(175));
 const util_js_1 = __webpack_require__(60);
 const component_emitter_1 = __webpack_require__(52);
@@ -45263,7 +45263,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.Polling = void 0;
 const transport_js_1 = __webpack_require__(104);
-const debug_1 = __importDefault(__webpack_require__(19)); // debug()
+const debug_1 = __importDefault(__webpack_require__(15)); // debug()
 const yeast_1 = __importDefault(__webpack_require__(177));
 const parseqs_1 = __importDefault(__webpack_require__(105));
 const engine_io_parser_1 = __webpack_require__(76);
@@ -45548,7 +45548,7 @@ const parseqs_1 = __importDefault(__webpack_require__(105));
 const yeast_1 = __importDefault(__webpack_require__(177));
 const util_js_1 = __webpack_require__(60);
 const websocket_constructor_js_1 = __webpack_require__(385);
-const debug_1 = __importDefault(__webpack_require__(19)); // debug()
+const debug_1 = __importDefault(__webpack_require__(15)); // debug()
 const engine_io_parser_1 = __webpack_require__(76);
 const debug = (0, debug_1.default)("engine.io-client:websocket"); // debug()
 // detect ReactNative environment
@@ -48749,7 +48749,7 @@ module.exports = function () {
   if (!debug) {
     try {
       /* eslint global-require: off */
-      debug = __webpack_require__(19)("follow-redirects");
+      debug = __webpack_require__(15)("follow-redirects");
     }
     catch (error) { /* */ }
     if (typeof debug !== "function") {
@@ -49800,7 +49800,7 @@ var vue_runtime_common = __webpack_require__(1);
 var vue_runtime_common_default = /*#__PURE__*/__webpack_require__.n(vue_runtime_common);
 
 // EXTERNAL MODULE: ./node_modules/ufo/dist/index.cjs
-var dist = __webpack_require__(16);
+var dist = __webpack_require__(17);
 
 // EXTERNAL MODULE: ./node_modules/node-fetch/lib/index.js
 var lib = __webpack_require__(196);
@@ -51586,12 +51586,12 @@ var home_component = Object(componentNormalizer["a" /* default */])(
 
 installComponents_default()(home_component, {VApp: VApp_VApp,VMain: VMain_VMain})
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./layouts/public.vue?vue&type=template&id=75ba4838&scoped=true&
-var publicvue_type_template_id_75ba4838_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('v-app',[_c('Navbar'),_vm._v(" "),_c('div',{staticClass:"Public-Layout"},[_c('Notification'),_vm._v(" "),_c('v-main',[_c('OpenImage'),_vm._v(" "),_c('Chatroom'),_vm._v(" "),_c('Nuxt')],1)],1),_vm._v(" "),_c('Footer')],1)}
-var publicvue_type_template_id_75ba4838_scoped_true_staticRenderFns = []
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./layouts/public.vue?vue&type=template&id=b18549ea&scoped=true&
+var publicvue_type_template_id_b18549ea_scoped_true_render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('v-app',[_c('Navbar'),_vm._v(" "),_c('div',{staticClass:"Public-Layout"},[_c('Notification'),_vm._v(" "),_c('v-main',[_c('OpenImage'),_vm._v(" "),_c('Chatroom'),_vm._v(" "),_c('Nuxt')],1)],1),_vm._v(" "),_c('Footer')],1)}
+var publicvue_type_template_id_b18549ea_scoped_true_staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./layouts/public.vue?vue&type=template&id=75ba4838&scoped=true&
+// CONCATENATED MODULE: ./layouts/public.vue?vue&type=template&id=b18549ea&scoped=true&
 
 // EXTERNAL MODULE: ./components/Navbar.vue + 11 modules
 var Navbar = __webpack_require__(121);
@@ -51635,29 +51635,6 @@ var Open_Image = __webpack_require__(88);
     Chatroom: Chatroom["default"],
     OpenImage: Open_Image["default"]
   },
-  head: {
-    titleTemplate: '%s | TPLUS Teen People Like Us',
-    title: 'Home',
-    htmlAttrs: {
-      lang: 'en',
-      amp: true
-    },
-    meta: [{
-      charset: 'utf-8'
-    }, {
-      name: 'viewport',
-      content: 'width=device-width, initial-scale=1'
-    }, {
-      hid: 'description',
-      name: 'description',
-      content: 'TPLUS Teen People Like Us'
-    }],
-    link: [{
-      rel: 'icon',
-      type: 'image/x-icon',
-      href: '/White-tplus-logo.png'
-    }]
-  },
 
   data() {
     return {};
@@ -51682,11 +51659,11 @@ function public_injectStyles (context) {
 
 var public_component = Object(componentNormalizer["a" /* default */])(
   layouts_publicvue_type_script_lang_js_,
-  publicvue_type_template_id_75ba4838_scoped_true_render,
-  publicvue_type_template_id_75ba4838_scoped_true_staticRenderFns,
+  publicvue_type_template_id_b18549ea_scoped_true_render,
+  publicvue_type_template_id_b18549ea_scoped_true_staticRenderFns,
   false,
   public_injectStyles,
-  "75ba4838",
+  "b18549ea",
   "49485e77"
   
 )
@@ -52085,6 +52062,748 @@ for (const name in components_namespaceObject) {
   vue_runtime_common_default.a.component(name, components_namespaceObject[name]);
   vue_runtime_common_default.a.component('Lazy' + name, components_namespaceObject[name]);
 }
+// CONCATENATED MODULE: ./.nuxt/Nuxt-Seo.js
+const Vue = __webpack_require__(1);
+
+const debug = __webpack_require__(15);
+
+const deb = debug('nuxt:seo:debug');
+const nuxtSeo = {
+  "createMeta": (options = {}, inputMeta = [], template = {}) => {
+    const outputMeta = [];
+
+    const getMetaKey = input => {
+      const keys = Object.keys(input);
+
+      if (input.hid) {
+        return input.hid;
+      } else if (input.key) {
+        return input.key;
+      } else if (input.property) {
+        return input.property;
+      } else if (input.name) {
+        return input.name;
+      }
+
+      return keys[0] || '';
+    };
+
+    const findAndRemove = id => {
+      inputMeta = inputMeta.filter(meta => {
+        return getMetaKey(meta) !== id;
+      });
+    };
+
+    const parserValue = value => {
+      if (Array.isArray(value)) {
+        value = value.join(',');
+      }
+
+      value = value.toString();
+
+      if (!value || value.length <= 0) {
+        return false;
+      }
+
+      return value;
+    };
+
+    const generate = (metas, optionsGenerate, id = '', index = false) => {
+      metas = { ...metas
+      };
+      Object.keys(metas).forEach(k => {
+        const meta = {
+          ids: false,
+          ...metas[k]
+        };
+        let metaIds;
+
+        if (meta.fullId) {
+          meta.id = meta.fullId;
+        } else if (!meta.id) {
+          // eslint-disable-line no-negated-condition
+          meta.id = id + k;
+        } else {
+          meta.id = id + meta.id;
+        }
+
+        if (meta.value) {
+          if (!optionsGenerate[k]) {
+            return;
+          }
+        } else if (typeof optionsGenerate === 'string' && k === 'id') {
+          meta.value = optionsGenerate;
+          meta.id = id;
+          meta.content = id;
+        } else if (optionsGenerate[k]) {
+          meta.value = optionsGenerate[k];
+        } else if (meta.default && options[meta.default]) {
+          meta.value = options[meta.default];
+        } else {
+          return;
+        }
+
+        if (meta.value && meta.multi && Array.isArray(meta.value)) {
+          meta.value.forEach((value, index) => {
+            let id = '';
+
+            if (meta.fullId) {
+              id = meta.fullId;
+            } else if (typeof value === 'string') {
+              id = meta.id;
+            } else {
+              id = `${meta.id}:`;
+            }
+
+            meta.multi = false;
+            return generate(meta, value, id, index);
+          });
+        } else if (typeof meta.value === 'object' && !Array.isArray(meta.value)) {
+          return generate(meta, meta.value, meta.id + ':');
+        } else {
+          findAndRemove(meta.id);
+          meta.value = parserValue(meta.value);
+
+          if (!meta.value) {
+            return;
+          }
+
+          metaIds = meta.ids || [meta.id];
+          metaIds.forEach(id => {
+            meta.id = id;
+
+            if (meta.content) {
+              outputMeta.push({
+                hid: meta.id,
+                key: typeof index === 'number' ? `${meta.id}:0${index}` : meta.id,
+                property: meta.id,
+                name: meta.id,
+                content: meta.value
+              });
+            } else {
+              outputMeta.push({
+                hid: id,
+                [id]: meta.value
+              });
+            }
+          });
+        }
+      });
+    };
+
+    generate(template, options);
+    return [...inputMeta, ...outputMeta];
+  },
+  "createTitle": (options = {}) => {
+    return options.templateTitle.replace(/%title%/g, options.title).replace(/%name%/g, options.name);
+  },
+  "createCanonical": (options, path) => {
+    let canonicalUrl = options.baseUrl.replace(/\/$/, '');
+
+    if (options.canonical === 'auto') {
+      canonicalUrl += path;
+    } else {
+      canonicalUrl = options.canonical.startsWith('http') ? options.canonical : canonicalUrl + options.canonical;
+    }
+
+    if (options.isForcedTrailingSlash) {
+      canonicalUrl = canonicalUrl.replace(/\/$/, '') + '/'; // Force end /
+    }
+
+    return [{
+      hid: 'canonical',
+      rel: 'canonical',
+      href: canonicalUrl
+    }];
+  }
+};
+const moduleOptions = {
+  "baseUrl": "http:\u002F\u002F128.199.104.34",
+  "charset": "utf-8",
+  "lang": "en",
+  "language": "English",
+  "templateTitle": "%title% - %name%",
+  "title": "Home",
+  "name": "TPLUS Laos",
+  "description": "TPLUS Teen People Like Us",
+  "canonical": "auto",
+  "isForcedTrailingSlash": false,
+  "keywords": "TPLUS Laos, TPLUS, Laos Telecome",
+  "author": "TPLUS Laos",
+  "twitter": {
+    "site": "@nickfrosty",
+    "creator": "@nickfrosty",
+    "card": "summary"
+  }
+};
+const template = {
+  "charset": {
+    "content": false
+  },
+  "lang": {
+    "content": false
+  },
+  "language": {
+    "content": false
+  },
+  "copyright": {
+    "content": true
+  },
+  "name": {
+    "content": true
+  },
+  "subtitle": {
+    "content": true
+  },
+  "author": {
+    "content": true
+  },
+  "replyTo": {
+    "id": "reply-to",
+    "content": true
+  },
+  "description": {
+    "content": true
+  },
+  "keywords": {
+    "content": true
+  },
+  "url": {
+    "content": true
+  },
+  "noindex": {
+    "ids": ["robots", "googlebot"],
+    "content": true,
+    "value": ["index", "follow"]
+  },
+  "robots": {
+    "ids": ["robots", "googlebot"],
+    "content": true
+  },
+  "openGraph": {
+    "id": "og",
+    "name": {
+      "id": "site_name",
+      "default": "name",
+      "content": true
+    },
+    "title": {
+      "default": "title",
+      "content": true
+    },
+    "description": {
+      "default": "description",
+      "content": true
+    },
+    "locale": {
+      "default": "lang",
+      "content": true
+    },
+    "url": {
+      "default": "url",
+      "content": true
+    },
+    "type": {
+      "content": true
+    },
+    "profile": {
+      "id": "profile",
+      "firstName": {
+        "fullId": "profile:first_name",
+        "content": true
+      },
+      "lastName": {
+        "fullId": "profile:last_name",
+        "content": true
+      },
+      "username": {
+        "fullId": "profile:username",
+        "content": true
+      },
+      "gender": {
+        "fullId": "profile:gender",
+        "content": true
+      }
+    },
+    "article": {
+      "publishedTime": {
+        "fullId": "article:published_time",
+        "content": true
+      },
+      "modifiedTime": {
+        "fullId": "article:modified_time",
+        "content": true
+      },
+      "expirationTime": {
+        "fullId": "article:expiration_time",
+        "content": true
+      },
+      "author": {
+        "fullId": "article:author",
+        "content": true,
+        "multi": true
+      },
+      "section": {
+        "fullId": "article:section",
+        "content": true
+      },
+      "tag": {
+        "fullId": "article:tag",
+        "content": true,
+        "multi": true
+      },
+      "authors": {
+        "fullId": "article:author",
+        "content": true,
+        "multi": true
+      },
+      "tags": {
+        "fullId": "article:tag",
+        "content": true,
+        "multi": true
+      }
+    },
+    "image": {
+      "id": "image",
+      "content": true,
+      "multi": true,
+      "url": {
+        "fullId": "og:image",
+        "content": true
+      },
+      "width": {
+        "content": true
+      },
+      "height": {
+        "content": true
+      },
+      "alt": {
+        "content": true
+      }
+    },
+    "book": {
+      "id": "book",
+      "author": {
+        "fullId": "book:author",
+        "content": true,
+        "multi": true
+      },
+      "isbn": {
+        "fullId": "book:isbn",
+        "content": true
+      },
+      "releaseDate": {
+        "fullId": "book:release_date",
+        "content": true
+      },
+      "tag": {
+        "fullId": "book:author",
+        "content": true,
+        "multi": true
+      },
+      "authors": {
+        "fullId": "book:author",
+        "content": true,
+        "multi": true
+      },
+      "tags": {
+        "fullId": "book:author",
+        "content": true,
+        "multi": true
+      }
+    },
+    "price": {
+      "id": "price",
+      "currency": {
+        "content": true
+      },
+      "amount": {
+        "content": true
+      }
+    },
+    "images": {
+      "id": "image",
+      "content": true,
+      "multi": true,
+      "url": {
+        "fullId": "og:image",
+        "content": true
+      },
+      "width": {
+        "content": true
+      },
+      "height": {
+        "content": true
+      },
+      "alt": {
+        "content": true
+      }
+    }
+  },
+  "facebook": {
+    "id": "fb",
+    "appId": {
+      "id": "app_id",
+      "content": true
+    },
+    "pageId": {
+      "id": "page_id",
+      "content": true
+    }
+  },
+  "twitter": {
+    "id": "twitter",
+    "title": {
+      "default": "title",
+      "content": true
+    },
+    "description": {
+      "default": "description",
+      "content": true
+    },
+    "card": {
+      "content": true
+    },
+    "type": {
+      "id": "card",
+      "content": true
+    },
+    "site": {
+      "content": true
+    },
+    "creator": {
+      "content": true
+    }
+  },
+  "jsonld": {
+    "content": false
+  },
+  "article": {
+    "publishedTime": {
+      "fullId": "article:published_time",
+      "content": true
+    },
+    "modifiedTime": {
+      "fullId": "article:modified_time",
+      "content": true
+    },
+    "expirationTime": {
+      "fullId": "article:expiration_time",
+      "content": true
+    },
+    "author": {
+      "fullId": "article:author",
+      "content": true,
+      "multi": true
+    },
+    "section": {
+      "fullId": "article:section",
+      "content": true
+    },
+    "tag": {
+      "fullId": "article:tag",
+      "content": true,
+      "multi": true
+    },
+    "authors": {
+      "fullId": "article:author",
+      "content": true,
+      "multi": true
+    },
+    "tags": {
+      "fullId": "article:tag",
+      "content": true,
+      "multi": true
+    }
+  },
+  "book": {
+    "id": "book",
+    "author": {
+      "fullId": "book:author",
+      "content": true,
+      "multi": true
+    },
+    "isbn": {
+      "fullId": "book:isbn",
+      "content": true
+    },
+    "releaseDate": {
+      "fullId": "book:release_date",
+      "content": true
+    },
+    "tag": {
+      "fullId": "book:author",
+      "content": true,
+      "multi": true
+    },
+    "authors": {
+      "fullId": "book:author",
+      "content": true,
+      "multi": true
+    },
+    "tags": {
+      "fullId": "book:author",
+      "content": true,
+      "multi": true
+    }
+  },
+  "image": {
+    "id": "image",
+    "content": true,
+    "multi": true,
+    "url": {
+      "fullId": "og:image",
+      "content": true
+    },
+    "width": {
+      "content": true
+    },
+    "height": {
+      "content": true
+    },
+    "alt": {
+      "content": true
+    }
+  },
+  "images": {
+    "id": "image",
+    "content": true,
+    "multi": true,
+    "url": {
+      "fullId": "og:image",
+      "content": true
+    },
+    "width": {
+      "content": true
+    },
+    "height": {
+      "content": true
+    },
+    "alt": {
+      "content": true
+    }
+  },
+  "og": {
+    "id": "og",
+    "name": {
+      "id": "site_name",
+      "default": "name",
+      "content": true
+    },
+    "title": {
+      "default": "title",
+      "content": true
+    },
+    "description": {
+      "default": "description",
+      "content": true
+    },
+    "locale": {
+      "default": "lang",
+      "content": true
+    },
+    "url": {
+      "default": "url",
+      "content": true
+    },
+    "type": {
+      "content": true
+    },
+    "profile": {
+      "id": "profile",
+      "firstName": {
+        "fullId": "profile:first_name",
+        "content": true
+      },
+      "lastName": {
+        "fullId": "profile:last_name",
+        "content": true
+      },
+      "username": {
+        "fullId": "profile:username",
+        "content": true
+      },
+      "gender": {
+        "fullId": "profile:gender",
+        "content": true
+      }
+    },
+    "article": {
+      "publishedTime": {
+        "fullId": "article:published_time",
+        "content": true
+      },
+      "modifiedTime": {
+        "fullId": "article:modified_time",
+        "content": true
+      },
+      "expirationTime": {
+        "fullId": "article:expiration_time",
+        "content": true
+      },
+      "author": {
+        "fullId": "article:author",
+        "content": true,
+        "multi": true
+      },
+      "section": {
+        "fullId": "article:section",
+        "content": true
+      },
+      "tag": {
+        "fullId": "article:tag",
+        "content": true,
+        "multi": true
+      },
+      "authors": {
+        "fullId": "article:author",
+        "content": true,
+        "multi": true
+      },
+      "tags": {
+        "fullId": "article:tag",
+        "content": true,
+        "multi": true
+      }
+    },
+    "image": {
+      "id": "image",
+      "content": true,
+      "multi": true,
+      "url": {
+        "fullId": "og:image",
+        "content": true
+      },
+      "width": {
+        "content": true
+      },
+      "height": {
+        "content": true
+      },
+      "alt": {
+        "content": true
+      }
+    },
+    "book": {
+      "id": "book",
+      "author": {
+        "fullId": "book:author",
+        "content": true,
+        "multi": true
+      },
+      "isbn": {
+        "fullId": "book:isbn",
+        "content": true
+      },
+      "releaseDate": {
+        "fullId": "book:release_date",
+        "content": true
+      },
+      "tag": {
+        "fullId": "book:author",
+        "content": true,
+        "multi": true
+      },
+      "authors": {
+        "fullId": "book:author",
+        "content": true,
+        "multi": true
+      },
+      "tags": {
+        "fullId": "book:author",
+        "content": true,
+        "multi": true
+      }
+    },
+    "price": {
+      "id": "price",
+      "currency": {
+        "content": true
+      },
+      "amount": {
+        "content": true
+      }
+    },
+    "images": {
+      "id": "image",
+      "content": true,
+      "multi": true,
+      "url": {
+        "fullId": "og:image",
+        "content": true
+      },
+      "width": {
+        "content": true
+      },
+      "height": {
+        "content": true
+      },
+      "alt": {
+        "content": true
+      }
+    }
+  },
+  "fb": {
+    "id": "fb",
+    "appId": {
+      "id": "app_id",
+      "content": true
+    },
+    "pageId": {
+      "id": "page_id",
+      "content": true
+    }
+  }
+};
+/* harmony default export */ var Nuxt_Seo = (function (ctx, inject) {
+  function create(options = {}) {
+    options = { ...moduleOptions,
+      ...options
+    };
+    ctx.app.head.title = nuxtSeo.createTitle(options);
+    ctx.app.head.meta = nuxtSeo.createMeta(options, ctx.app.head.meta, template);
+
+    if (ctx.route && ctx.route.path) {
+      ctx.app.head.link = nuxtSeo.createCanonical(options, ctx.route.path);
+    }
+
+    if (ctx.app.context && ctx.app.context.app) {
+      ctx.app.context.app.head = ctx.app.head;
+    }
+
+    if (options.jsonld) {
+      if (ctx.app.head.script) {
+        ctx.app.head.script = ctx.app.head.script.filter(item => {
+          if (item.vmid && item.vmid != 'ldjson-schema') return item;
+        });
+      }
+
+      ctx.app.head.script.push({
+        vmid: 'ldjson-schema',
+        json: options.jsonld,
+        type: 'application/ld+json'
+      });
+    }
+
+    try {
+      if (Vue.prototype && Vue.prototype.$meta) {
+        // Vue-meta is enabled
+        if (this.$nuxt && this.$nuxt.$options && this.$nuxt.$options.head) {
+          this.$nuxt.$options.head = ctx.app.head;
+        } else if (Vue.prototype.$nuxt && Vue.prototype.$nuxt.$options && Vue.prototype.$nuxt.$options.head) {
+          Vue.prototype.$nuxt.$options.head = ctx.app.head;
+        }
+      }
+    } catch (err) {// unable to parse vue head
+    }
+
+    deb('HEAD:', ctx.app.head);
+    return ctx.app.head;
+  }
+
+  ctx.seo = create;
+  inject('seo', create);
+});
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/framework.js + 18 modules
 var framework = __webpack_require__(63);
 
@@ -52231,7 +52950,7 @@ var cjs = __webpack_require__(62);
 var cjs_default = /*#__PURE__*/__webpack_require__.n(cjs);
 
 // EXTERNAL MODULE: ./node_modules/debug/src/index.js
-var src = __webpack_require__(19);
+var src = __webpack_require__(15);
 var src_default = /*#__PURE__*/__webpack_require__.n(src);
 
 // EXTERNAL MODULE: ./node_modules/tiny-emitter/instance.js
@@ -52253,7 +52972,7 @@ var instance_default = /*#__PURE__*/__webpack_require__.n(instance);
  2) will bump from devDep to dep when stable
 */
 
-const debug = src_default()('nuxt-socket-io');
+const nuxt_socket_io_debug = src_default()('nuxt-socket-io');
 
 const isRefImpl = any => any && any.constructor.name === 'RefImpl';
 
@@ -52350,7 +53069,7 @@ function assignMsg(ctx, prop) {
       warn(`prop or data item "${prop}" not defined`);
     }
 
-    debug(`assigned ${prop} to ${msg}`);
+    nuxt_socket_io_debug(`assigned ${prop} to ${msg}`);
   }
 
   return msg;
@@ -52372,7 +53091,7 @@ function assignResp(ctx, prop, resp) {
           ctx[prop] = resp;
         }
 
-        debug(`assigned ${resp} to ${prop}`);
+        nuxt_socket_io_debug(`assigned ${resp} to ${prop}`);
       }
     } else {
       warn(`${prop} not defined on instance`);
@@ -52430,7 +53149,7 @@ const register = {
           Object.entries(dataT).forEach(([key, val]) => {
             ctx.$set(ctx[emitEvt], key, val);
           });
-          debug('Initialized data for', emitEvt, dataT);
+          nuxt_socket_io_debug('Initialized data for', emitEvt, dataT);
         }
       }
 
@@ -52468,7 +53187,7 @@ const register = {
         }
       };
 
-      debug('Registered clientAPI method', fn);
+      nuxt_socket_io_debug('Registered clientAPI method', fn);
     });
   },
 
@@ -52508,7 +53227,7 @@ const register = {
           });
         }
       });
-      debug(`registered client api method ${evt}`);
+      nuxt_socket_io_debug(`registered client api method ${evt}`);
 
       if (evt !== 'getAPI' && ctx[evt] === undefined) {
         warn(`client api method ${evt} has not been defined. ` + 'Either update the client api or define the method so it can be used by callers');
@@ -52540,7 +53259,7 @@ const register = {
     }
 
     store.commit('$nuxtSocket/SET_CLIENT_API', clientAPI);
-    debug('clientAPI registered', clientAPI);
+    nuxt_socket_io_debug('clientAPI registered', clientAPI);
   },
 
   serverApiEvents({
@@ -52561,7 +53280,7 @@ const register = {
       } = entry;
 
       if (apiIgnoreEvts.includes(evt)) {
-        debug(`Event ${evt} is in ignore list ("apiIgnoreEvts"), not registering.`);
+        nuxt_socket_io_debug(`Event ${evt} is in ignore list ("apiIgnoreEvts"), not registering.`);
         return;
       }
 
@@ -52588,7 +53307,7 @@ const register = {
       }
 
       socket.on(evt, (msg, cb) => {
-        debug(`serverAPI event ${evt} rxd with msg`, msg);
+        nuxt_socket_io_debug(`serverAPI event ${evt} rxd with msg`, msg);
         const {
           method,
           data
@@ -52611,7 +53330,7 @@ const register = {
           });
         }
       });
-      debug(`Registered listener for ${evt} on ${label}`);
+      nuxt_socket_io_debug(`Registered listener for ${evt} on ${label}`);
     });
   },
 
@@ -52647,7 +53366,7 @@ const register = {
         const emitEvt = fn;
         const msg = args !== undefined ? args : { ...ctx[ioDataProp][fn].msg
         };
-        debug(`${ioApiProp}:${label}: Emitting ${emitEvt} with ${msg}`);
+        nuxt_socket_io_debug(`${ioApiProp}:${label}: Emitting ${emitEvt} with ${msg}`);
         const resp = await store.dispatch('$nuxtSocket/emit', {
           label,
           socket,
@@ -52677,7 +53396,7 @@ const register = {
     }
 
     const apiLabel = serverAPI.label || label;
-    debug('register api for', apiLabel);
+    nuxt_socket_io_debug('register api for', apiLabel);
     const api = store.state.$nuxtSocket.ioApis[apiLabel] || {};
     const fetchedApi = await store.dispatch('$nuxtSocket/emit', {
       label: apiLabel,
@@ -52693,14 +53412,14 @@ const register = {
         label: apiLabel,
         api
       });
-      debug(`api for ${apiLabel} registered`, api);
+      nuxt_socket_io_debug(`api for ${apiLabel} registered`, api);
     } else if (parseFloat(api.version) !== parseFloat(fetchedApi.version)) {
       Object.assign(api, fetchedApi);
       store.commit('$nuxtSocket/SET_API', {
         label: apiLabel,
         api
       });
-      debug(`api for ${apiLabel} registered`, api);
+      nuxt_socket_io_debug(`api for ${apiLabel} registered`, api);
     }
 
     ctx.$set(ctx, ioApiProp, api);
@@ -52715,7 +53434,7 @@ const register = {
         ioApiProp,
         ioDataProp
       });
-      debug(`Attached methods for ${label} to ${ioApiProp}`, Object.keys(api.methods));
+      nuxt_socket_io_debug(`Attached methods for ${label} to ${ioApiProp}`, Object.keys(api.methods));
     }
 
     if (api.evts !== undefined) {
@@ -52727,11 +53446,11 @@ const register = {
         ioDataProp,
         apiIgnoreEvts
       });
-      debug(`registered evts for ${label} to ${ioApiProp}`);
+      nuxt_socket_io_debug(`registered evts for ${label} to ${ioApiProp}`);
     }
 
     ctx.$set(ctx[ioApiProp], 'ready', true);
-    debug('ioApi', ctx[ioApiProp]);
+    nuxt_socket_io_debug('ioApi', ctx[ioApiProp]);
   },
 
   emitErrors({
@@ -52775,7 +53494,7 @@ const register = {
       hint: [`1) Is ${emitEvt} supported on the backend?`, `2) Is emitTimeout ${emitTimeout} ms too small?`].join('\r\n'),
       timestamp: Date.now()
     };
-    debug('emitEvt timed out', err);
+    nuxt_socket_io_debug('emitEvt timed out', err);
 
     if (ctx !== undefined && typeof ctx[emitErrorsProp] === 'object') {
       register.emitErrors({
@@ -52803,11 +53522,11 @@ const register = {
       } = parseEntry(entry, 'emitBack');
 
       if (propExists(ctx, mapTo)) {
-        debug('registered local emitBack', {
+        nuxt_socket_io_debug('registered local emitBack', {
           mapTo
         });
         ctx.$watch(mapTo, async function (data, oldData) {
-          debug('local data changed', evt, data);
+          nuxt_socket_io_debug('local data changed', evt, data);
           const preResult = await runHook(ctx, pre, {
             data,
             oldData
@@ -52817,7 +53536,7 @@ const register = {
             return;
           }
 
-          debug('Emitting back:', {
+          nuxt_socket_io_debug('Emitting back:', {
             evt,
             mapTo,
             data
@@ -52867,12 +53586,12 @@ const register = {
         }
 
         useSocket.registeredWatchers.push(mapTo);
-        debug('emitBack registered', {
+        nuxt_socket_io_debug('emitBack registered', {
           mapTo
         });
         return watchProp;
       }, async (data, oldData) => {
-        debug('vuex emitBack data changed', {
+        nuxt_socket_io_debug('vuex emitBack data changed', {
           emitBack: evt,
           data,
           oldData
@@ -52886,7 +53605,7 @@ const register = {
           return;
         }
 
-        debug('Emitting back:', {
+        nuxt_socket_io_debug('Emitting back:', {
           evt,
           mapTo,
           data
@@ -52917,7 +53636,7 @@ const register = {
       } = parseEntry(entry, 'emitter');
 
       ctx[emitEvt] = async function (msg = assignMsg(ctx, msgLabel)) {
-        debug('Emit evt', {
+        nuxt_socket_io_debug('Emit evt', {
           emitEvt,
           msg
         });
@@ -52941,7 +53660,7 @@ const register = {
         }
 
         const resp = await Promise.race(p);
-        debug('Emitter response rxd', {
+        nuxt_socket_io_debug('Emitter response rxd', {
           emitEvt,
           resp
         });
@@ -52962,7 +53681,7 @@ const register = {
             errorDetails,
             timestamp: Date.now()
           };
-          debug('Emit error occurred', err);
+          nuxt_socket_io_debug('Emit error occurred', err);
 
           if (typeof ctx[emitErrorsProp] === 'object') {
             register.emitErrors({
@@ -52981,7 +53700,7 @@ const register = {
         }
       };
 
-      debug('Emitter created', {
+      nuxt_socket_io_debug('Emitter created', {
         emitter: emitEvt
       });
     });
@@ -52999,9 +53718,9 @@ const register = {
         evt,
         mapTo
       } = parseEntry(entry);
-      debug('Registered local listener', evt);
+      nuxt_socket_io_debug('Registered local listener', evt);
       socket.on(evt, async resp => {
-        debug('Local listener received data', {
+        nuxt_socket_io_debug('Local listener received data', {
           evt,
           resp
         });
@@ -53028,7 +53747,7 @@ const register = {
       } = parseEntry(entry);
 
       async function vuexListenerEvt(resp) {
-        debug('Vuex listener received data', {
+        nuxt_socket_io_debug('Vuex listener received data', {
           evt,
           resp
         });
@@ -53042,7 +53761,7 @@ const register = {
       }
 
       socket.on(evt, vuexListenerEvt);
-      debug('Registered vuex listener', evt);
+      nuxt_socket_io_debug('Registered vuex listener', evt);
       useSocket.registeredVuexListeners.push(evt);
     });
   },
@@ -53142,14 +53861,14 @@ const register = {
           emitTimeout = state.emitTimeouts[label],
           noAck
         }) {
-          debug('$nuxtSocket vuex action "emit" dispatched', label, evt);
+          nuxt_socket_io_debug('$nuxtSocket vuex action "emit" dispatched', label, evt);
 
           if (socket === undefined) {
             throw new Error('socket instance required. Please provide a valid socket label or socket instance');
           }
 
           register.emitP(socket);
-          debug(`Emitting ${evt} with msg`, msg);
+          nuxt_socket_io_debug(`Emitting ${evt} with msg`, msg);
           const timerObj = {};
           const p = [socket.emitP(evt, msg)];
 
@@ -53168,7 +53887,7 @@ const register = {
                   emitEvt: evt,
                   err
                 });
-                debug(`[nuxt-socket-io]: ${label} Emit error occurred and logged to vuex `, err);
+                nuxt_socket_io_debug(`[nuxt-socket-io]: ${label} Emit error occurred and logged to vuex `, err);
               } else {
                 throw new Error(JSON.stringify(err, null, '\t'));
               }
@@ -53176,7 +53895,7 @@ const register = {
           }
 
           const resp = await Promise.race(p);
-          debug('Emitter response rxd', {
+          nuxt_socket_io_debug('Emitter response rxd', {
             evt,
             resp
           });
@@ -53197,10 +53916,10 @@ const register = {
               errorDetails,
               timestamp: Date.now()
             };
-            debug('Emit error occurred', err);
+            nuxt_socket_io_debug('Emit error occurred', err);
 
             if (label !== undefined && label !== '') {
-              debug(`[nuxt-socket-io]: ${label} Emit error ${err.message} occurred and logged to vuex `, err);
+              nuxt_socket_io_debug(`[nuxt-socket-io]: ${label} Emit error ${err.message} occurred and logged to vuex `, err);
               commit('SET_EMIT_ERRORS', {
                 label,
                 emitEvt: evt,
@@ -53307,7 +54026,7 @@ const register = {
     // When we teardown, we want to remove the listeners of all
     // the socket.io-client instances
     ctx.$once('closeSockets', function () {
-      debug('closing socket id=' + socket.id);
+      nuxt_socket_io_debug('closing socket id=' + socket.id);
       socket.removeAllListeners();
       socket.close();
     });
@@ -53318,7 +54037,7 @@ const register = {
       // save user's destroy method and honor it after
       // we run nuxt-socket-io's teardown
       ctx.onComponentDestroy = ctx.$destroy || ctx.onUnmounted;
-      debug('teardown enabled for socket', {
+      nuxt_socket_io_debug('teardown enabled for socket', {
         name: useSocket.name
       }); // Our $destroy method
       // Gets called automatically on the destroy lifecycle
@@ -53326,7 +54045,7 @@ const register = {
       // onUnmounted hook
 
       ctx.$destroy = function () {
-        debug('component destroyed, closing socket(s)', {
+        nuxt_socket_io_debug('component destroyed, closing socket(s)', {
           name: useSocket.name,
           url: useSocket.url
         });
@@ -53348,7 +54067,7 @@ const register = {
     }
 
     socket.on('disconnect', () => {
-      debug('server disconnected', {
+      nuxt_socket_io_debug('server disconnected', {
         name: useSocket.name,
         url: useSocket.url
       });
@@ -53529,15 +54248,15 @@ function nuxtSocket(ioOpts) {
 
   if (persist) {
     if (_sockets[label]) {
-      debug(`resuing persisted socket ${label}`);
+      nuxt_socket_io_debug(`resuing persisted socket ${label}`);
       socket = _sockets[label];
 
       if (socket.disconnected) {
-        debug('persisted socket disconnected, reconnecting...');
+        nuxt_socket_io_debug('persisted socket disconnected, reconnecting...');
         connectSocket();
       }
     } else {
-      debug(`socket ${label} does not exist, creating and connecting to it..`);
+      nuxt_socket_io_debug(`socket ${label} does not exist, creating and connecting to it..`);
       connectSocket();
       _sockets[label] = socket;
     }
@@ -53549,7 +54268,7 @@ function nuxtSocket(ioOpts) {
   register.onceP(socket);
 
   if (!store.state.$nuxtSocket) {
-    debug('vuex store $nuxtSocket does not exist....registering it');
+    nuxt_socket_io_debug('vuex store $nuxtSocket does not exist....registering it');
     register.vuexModule(store);
   }
 
@@ -53572,7 +54291,7 @@ function nuxtSocket(ioOpts) {
       emitTimeout,
       emitErrorsProp
     });
-    debug('namespaces configured for socket', {
+    nuxt_socket_io_debug('namespaces configured for socket', {
       name: useSocket.name,
       channel,
       namespaceCfg
@@ -53617,7 +54336,7 @@ function nuxtSocket(ioOpts) {
       socket,
       store
     });
-    debug('vuexOpts configured for socket', {
+    nuxt_socket_io_debug('vuexOpts configured for socket', {
       name: useSocket.name,
       vuexOpts
     });
@@ -53625,7 +54344,7 @@ function nuxtSocket(ioOpts) {
 
   if (this.socketStatus !== undefined && typeof this.socketStatus === 'object') {
     register.socketStatus(this, socket, connectUrl || window.location.origin, statusProp);
-    debug('socketStatus registered for socket', {
+    nuxt_socket_io_debug('socketStatus registered for socket', {
       name: useSocket.name,
       url: connectUrl
     });
@@ -54021,6 +54740,8 @@ vue_runtime_common_default.a.use(vue_gtag_default.a, {
 
  // Source: .\\components\\plugin.js (mode: 'all')
 
+ // Source: .\\Nuxt-Seo.js (mode: 'all')
+
  // Source: .\\vuetify\\plugin.js (mode: 'all')
 
  // Source: .\\gtm.js (mode: 'all')
@@ -54115,10 +54836,7 @@ async function createApp(ssrContext, config = {}) {
   const app = {
     head: {
       "titleTemplate": "%s ",
-      "title": "Home",
-      "htmlAttrs": {
-        "lang": "en"
-      },
+      "title": "Home - TPLUS Laos",
       "script": [{
         "src": "https:\u002F\u002Fwww.googletagmanager.com\u002Fgtag\u002Fjs?id=G-H3XED6530C",
         "async": true
@@ -54127,27 +54845,80 @@ async function createApp(ssrContext, config = {}) {
         "innerHTML": "if(!window._gtm_init){window._gtm_init=1;(function(w,n,d,m,e,p){w[d]=(w[d]==1||n[d]=='yes'||n[d]==1||n[m]==1||(w[e]&&w[e][p]&&w[e][p]()))?1:0})(window,navigator,'doNotTrack','msDoNotTrack','external','msTrackingProtectionEnabled');(function(w,d,s,l,x,y){w[x]={};w._gtm_inject=function(i){if(w.doNotTrack||w[x][i])return;w[x][i]=1;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https:\u002F\u002Fwww.googletagmanager.com\u002Fgtm.js?id='+i;f.parentNode.insertBefore(j,f);};w[y]('G-H3XED6530C')})(window,document,'script','dataLayer','_gtm_ids','_gtm_inject')}"
       }],
       "meta": [{
-        "charset": "utf-8"
-      }, {
-        "hid": "og:image",
-        "property": "og:image",
-        "content": "\u002FBlack-Tplus-logo.png"
-      }, {
-        "hid": "description",
-        "name": "description",
-        "content": "TPLUS Teen People Like Us"
-      }, {
         "name": "viewport",
         "content": "width=device-width, initial-scale=1"
       }, {
-        "hid": "description",
-        "name": "description",
-        "content": ""
-      }, {
         "name": "format-detection",
         "content": "telephone=no"
+      }, {
+        "hid": "charset",
+        "charset": "utf-8"
+      }, {
+        "hid": "lang",
+        "lang": "en"
+      }, {
+        "hid": "language",
+        "language": "English"
+      }, {
+        "hid": "name",
+        "key": "name",
+        "property": "name",
+        "name": "name",
+        "content": "TPLUS Laos"
+      }, {
+        "hid": "author",
+        "key": "author",
+        "property": "author",
+        "name": "author",
+        "content": "TPLUS Laos"
+      }, {
+        "hid": "description",
+        "key": "description",
+        "property": "description",
+        "name": "description",
+        "content": "TPLUS Teen People Like Us"
+      }, {
+        "hid": "keywords",
+        "key": "keywords",
+        "property": "keywords",
+        "name": "keywords",
+        "content": "TPLUS Laos, TPLUS, Laos Telecome"
+      }, {
+        "hid": "twitter:title",
+        "key": "twitter:title",
+        "property": "twitter:title",
+        "name": "twitter:title",
+        "content": "Home"
+      }, {
+        "hid": "twitter:description",
+        "key": "twitter:description",
+        "property": "twitter:description",
+        "name": "twitter:description",
+        "content": "TPLUS Teen People Like Us"
+      }, {
+        "hid": "twitter:card",
+        "key": "twitter:card",
+        "property": "twitter:card",
+        "name": "twitter:card",
+        "content": "summary"
+      }, {
+        "hid": "twitter:site",
+        "key": "twitter:site",
+        "property": "twitter:site",
+        "name": "twitter:site",
+        "content": "@nickfrosty"
+      }, {
+        "hid": "twitter:creator",
+        "key": "twitter:creator",
+        "property": "twitter:creator",
+        "name": "twitter:creator",
+        "content": "@nickfrosty"
       }],
       "link": [{
+        "hid": "canonical",
+        "rel": "canonical",
+        "href": "http:\u002F\u002F128.199.104.34\u002F"
+      }, {
         "rel": "icon",
         "type": "image\u002Fx-icon",
         "href": "\u002FBlack-Tplus-logo.png"
@@ -54302,6 +55073,10 @@ async function createApp(ssrContext, config = {}) {
 
   if (typeof /* Cannot get final name for export "default" in "./.nuxt/components/plugin.js" (known exports: , known reexports: ) */ undefined === 'function') {
     await /* Cannot get final name for export "default" in "./.nuxt/components/plugin.js" (known exports: , known reexports: ) */ undefined(app.context, inject);
+  }
+
+  if (typeof Nuxt_Seo === 'function') {
+    await Nuxt_Seo(app.context, inject);
   }
 
   if (typeof vuetify_plugin === 'function') {

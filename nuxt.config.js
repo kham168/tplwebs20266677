@@ -6,9 +6,6 @@ export default {
   head: {
     titleTemplate: '%s ',
     title: 'Home',
-    htmlAttrs: {
-      lang: 'en',
-    },
     script: [
       {
         src:`https://www.googletagmanager.com/gtag/js?id=${process.env.VUE_APP_GOOGLE_ANALYTIS_ID}`,
@@ -17,18 +14,7 @@ export default {
     ],
     meta: [
       { charset: 'utf-8' },
-      {
-        hid: 'og:image',
-        property: 'og:image',
-        content: '/Black-Tplus-logo.png',
-      },
-      {
-        hid: 'description',
-        name: 'description',
-        content: 'TPLUS Teen People Like Us',
-      },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { hid: 'description', name: 'description', content: '' },
       { name: 'format-detection', content: 'telephone=no' },
     ],
     link: [
@@ -104,6 +90,7 @@ export default {
     'vue-social-sharing/nuxt',
     'nuxt-socket-io',
     '@nuxtjs/gtm',
+    'nuxt-seo'
   ],
 
   gtm: {
@@ -115,6 +102,23 @@ export default {
     gtm: {
       id: process.env.VUE_APP_GOOGLE_ANALYTIS_ID,
       enabled: true,
+    },
+  },
+
+  seo: {
+    baseUrl: 'http://128.199.104.34',
+    name: 'TPLUS Laos',
+    title: 'Home',
+    templateTitle: '%title% - %name%',
+    description: "TPLUS Teen People Like Us",
+    keywords: 'TPLUS Laos, TPLUS, Laos Telecome',
+    canonical: 'auto',
+    isForcedTrailingSlash: false,
+    author: 'TPLUS Laos',
+    twitter: { 
+      site: '@nickfrosty', 
+      creator: '@nickfrosty',
+      card: 'summary',
     },
   },
 
