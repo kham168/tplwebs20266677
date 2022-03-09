@@ -15361,7 +15361,7 @@ if(content.locals) module.exports = content.locals;
 // add CSS to SSR context
 var add = __webpack_require__(5).default
 module.exports.__inject__ = function (context) {
-  add("3a38738c", content, true, context)
+  add("347ddbde", content, true, context)
 };
 
 /***/ }),
@@ -15371,9 +15371,9 @@ module.exports.__inject__ = function (context) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_0c77affe_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(605);
-/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_0c77affe_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_0c77affe_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
-/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_0c77affe_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_0c77affe_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_a6895604_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(605);
+/* harmony import */ var _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_a6895604_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_a6895604_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_a6895604_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _node_modules_vue_style_loader_index_js_ref_7_oneOf_1_0_node_modules_css_loader_dist_cjs_js_ref_7_oneOf_1_1_node_modules_vue_loader_lib_loaders_stylePostLoader_js_node_modules_postcss_loader_src_index_js_ref_7_oneOf_1_2_node_modules_sass_loader_dist_cjs_js_ref_7_oneOf_1_3_node_modules_nuxt_components_dist_loader_js_ref_0_0_node_modules_vue_loader_lib_index_js_vue_loader_options_sim_vue_vue_type_style_index_0_id_a6895604_lang_scss_scoped_true___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
 
 
 /***/ }),
@@ -15385,7 +15385,7 @@ __webpack_require__.r(__webpack_exports__);
 var ___CSS_LOADER_API_IMPORT___ = __webpack_require__(4);
 var ___CSS_LOADER_EXPORT___ = ___CSS_LOADER_API_IMPORT___(false);
 // Module
-___CSS_LOADER_EXPORT___.push([module.i, ".Search[data-v-0c77affe]{width:100%;display:flex;justify-content:center;align-items:center;background-color:#fbfbfb}.Search .container[data-v-0c77affe]{width:80%;background-color:#fff;border-radius:.3rem;box-shadow:10px 10px 20px -9px rgba(0,0,0,.06);padding:0}.Search .container .header[data-v-0c77affe]{width:100%}.Search .container .header .bar[data-v-0c77affe]{background-color:#fddd1c;height:10px;border-radius:.3rem .3rem 0 0}.Search .container .header h2[data-v-0c77affe]{font-size:20px;font-weight:500;color:#000;padding:1rem}.Search .container .header h2 i[data-v-0c77affe]{color:#fddd1c;margin:0 .5rem}.Search .container .content[data-v-0c77affe]{width:100%;padding:0 1rem}.Search .container .content .input[data-v-0c77affe]{margin:1rem 0;display:flex;flex-direction:column}.Search .container .content .input .input-otp[data-v-0c77affe],.Search .container .content .input .select[data-v-0c77affe]{padding:.5rem 0}.Search .container .content .actions[data-v-0c77affe]{width:100%;display:flex;justify-content:flex-end;align-items:center;padding:1rem}.Sim-Card[data-v-0c77affe]{width:100%;background-color:#fbfbfb;display:flex;justify-content:center;align-items:center}.Sim-Card .container[data-v-0c77affe]{width:80%;background-color:#fff;border-radius:.3rem;padding:0}.Sim-Card .container .header[data-v-0c77affe]{width:100%}.Sim-Card .container .header .bar[data-v-0c77affe]{width:100%;height:10px;border-radius:.3rem .3rem 0 0;background-color:#fddd1c}.Sim-Card .container .header .title[data-v-0c77affe]{width:100%;padding:1rem}.Sim-Card .container .header .title h2[data-v-0c77affe]{font-size:20px;font-weight:500;color:#000}.Sim-Card .container .content[data-v-0c77affe]{width:100%;padding:0 20px;text-align:center}.Sim-Card .container .content .pagination[data-v-0c77affe]{padding:1rem 0}@media(max-width:768px){.Search[data-v-0c77affe]{width:100%}.Search .container[data-v-0c77affe]{width:100%;margin:1rem 0}.Sim-Card[data-v-0c77affe]{width:100%}.Sim-Card .container[data-v-0c77affe]{width:100%;margin:1rem 0}}", ""]);
+___CSS_LOADER_EXPORT___.push([module.i, ".Search[data-v-a6895604]{width:100%;display:flex;justify-content:center;align-items:center;background-color:#fbfbfb}.Search .container[data-v-a6895604]{width:80%;background-color:#fff;border-radius:.3rem;box-shadow:10px 10px 20px -9px rgba(0,0,0,.06);padding:0}.Search .container .header[data-v-a6895604]{width:100%}.Search .container .header .bar[data-v-a6895604]{background-color:#fddd1c;height:10px;border-radius:.3rem .3rem 0 0}.Search .container .header h2[data-v-a6895604]{font-size:20px;font-weight:500;color:#000;padding:1rem}.Search .container .header h2 i[data-v-a6895604]{color:#fddd1c;margin:0 .5rem}.Search .container .content[data-v-a6895604]{width:100%;padding:0 1rem}.Search .container .content .input[data-v-a6895604]{margin:1rem 0;display:flex;flex-direction:column}.Search .container .content .input .input-otp[data-v-a6895604],.Search .container .content .input .select[data-v-a6895604]{padding:.5rem 0}.Search .container .content .actions[data-v-a6895604]{width:100%;display:flex;justify-content:flex-end;align-items:center;padding:1rem}.Sim-Card[data-v-a6895604]{width:100%;background-color:#fbfbfb;display:flex;justify-content:center;align-items:center}.Sim-Card .container[data-v-a6895604]{width:80%;background-color:#fff;border-radius:.3rem;padding:0}.Sim-Card .container .header[data-v-a6895604]{width:100%}.Sim-Card .container .header .bar[data-v-a6895604]{width:100%;height:10px;border-radius:.3rem .3rem 0 0;background-color:#fddd1c}.Sim-Card .container .header .title[data-v-a6895604]{width:100%;padding:1rem}.Sim-Card .container .header .title h2[data-v-a6895604]{font-size:20px;font-weight:500;color:#000}.Sim-Card .container .content[data-v-a6895604]{width:100%;padding:0 20px;text-align:center}.Sim-Card .container .content .pagination[data-v-a6895604]{padding:1rem 0}@media(max-width:768px){.Search[data-v-a6895604]{width:100%}.Search .container[data-v-a6895604]{width:100%;margin:1rem 0}.Sim-Card[data-v-a6895604]{width:100%}.Sim-Card .container[data-v-a6895604]{width:100%;margin:1rem 0}}", ""]);
 // Exports
 module.exports = ___CSS_LOADER_EXPORT___;
 
@@ -15399,12 +15399,12 @@ module.exports = ___CSS_LOADER_EXPORT___;
 // ESM COMPAT FLAG
 __webpack_require__.r(__webpack_exports__);
 
-// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/new-number/sim.vue?vue&type=template&id=0c77affe&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"new-number"}},[_vm._ssrNode("<div class=\"carousel\" data-v-0c77affe>","</div>",[_c('Carousel')],1),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"Search\" data-v-0c77affe>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-0c77affe>","</div>",[_vm._ssrNode("<div class=\"search-card\" data-v-0c77affe>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-0c77affe><div class=\"bar\" data-v-0c77affe></div> <h2 data-v-0c77affe><i class=\"fad fa-print-search\" data-v-0c77affe></i>"+_vm._ssrEscape(_vm._s(_vm.$t('SimCard.title'))+"\n          ")+"</h2></div> "),_vm._ssrNode("<div class=\"content\" data-v-0c77affe>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12"}},[_c('div',{staticClass:"input"},[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"8","lg":"8","xl":"8"}},[_c('span',{staticClass:"my-3"},[_vm._v(_vm._s(_vm.$t('SimCard.enterNumber')))]),_vm._v(" "),_c('div',{staticClass:"input-otp"},[_c('v-otp-input',{ref:"otpInput",attrs:{"input-classes":"otp-input","separator":"","num-inputs":8,"should-auto-focus":true,"is-input-num":true,"required":"","type":"number"},on:{"on-change":_vm.handleOnChange,"on-complete":_vm.handleOnComplete}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('span',{staticClass:"my-3"},[_vm._v(_vm._s(_vm.$t('SimCard.type')))]),_vm._v(" "),_c('div',{staticClass:"select"},[_c('v-select',{attrs:{"items":_vm.$t('SimCard.typeNumber'),"label":_vm.$t('SimCard.type'),"outlined":"","dense":""},model:{value:(_vm.selectItem),callback:function ($$v) {_vm.selectItem=$$v},expression:"selectItem"}})],1)])],1)],1),_vm._v(" "),_c('div',{staticClass:"actions"},[_c('div',{staticClass:"buttons"},[_c('v-btn',{staticClass:"mx-2",attrs:{"text":"","color":"success"},on:{"click":_vm.reset}},[_vm._v("\n                    "+_vm._s(_vm.$t('SimCard.reset'))+"\n                  ")]),_vm._v(" "),_c('v-btn',{attrs:{"color":"success"},on:{"click":_vm.SearchNumber}},[_c('v-icon',[_vm._v("fas fa-search")])],1)],1)])])],1)],1)],2)])]),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"Sim-Card\" data-v-0c77affe>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-0c77affe>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-0c77affe>","</div>",[_vm._ssrNode("<div class=\"bar\" data-v-0c77affe></div> "),_vm._ssrNode("<div class=\"title\" data-v-0c77affe>","</div>",[_vm._ssrNode("<h2 data-v-0c77affe>"+_vm._ssrEscape(_vm._s(_vm.$t('SimCard.simAll')))+"</h2> "),_c('Tab',{directives:[{name:"show",rawName:"v-show",value:(_vm.hidden == false),expression:"hidden == false"}],attrs:{"tabs":_vm.$t('SimCard.typeNumber')}})],2)],2),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"content\" data-v-0c77affe>","</div>",[_c('v-row',_vm._l((_vm.historyList),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"12","sm":"6","md":"4","xl":"4","lg":"4"}},[_c('SIM',{attrs:{"TodoList":item,"type":_vm.selectItem}})],1)}),1),_vm._ssrNode(" "),_c('Empty',{directives:[{name:"show",rawName:"v-show",value:(_vm.empty == true),expression:"empty == true"}]}),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"progress\""+(_vm._ssrStyle(null,null, { display: (_vm.progress == true) ? '' : 'none' }))+" data-v-0c77affe>","</div>",[_c('v-progress-circular',{attrs:{"size":50,"value":20,"color":"yellow","indeterminate":""}})],1),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"pagination\""+(_vm._ssrStyle(null,null, { display: (_vm.listCount > 6) ? '' : 'none' }))+" data-v-0c77affe>","</div>",[_c('v-pagination',{attrs:{"length":_vm.pages,"circle":""},on:{"input":_vm.Updatepage},model:{value:(_vm.page),callback:function ($$v) {_vm.page=$$v},expression:"page"}})],1)],2)],2)])],2)}
+// CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/new-number/sim.vue?vue&type=template&id=a6895604&scoped=true&
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"new-number"}},[_vm._ssrNode("<div class=\"carousel\" data-v-a6895604>","</div>",[_c('Carousel')],1),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"Search\" data-v-a6895604>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-a6895604>","</div>",[_vm._ssrNode("<div class=\"search-card\" data-v-a6895604>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-a6895604><div class=\"bar\" data-v-a6895604></div> <h2 data-v-a6895604><i class=\"fad fa-print-search\" data-v-a6895604></i>"+_vm._ssrEscape(_vm._s(_vm.$t('SimCard.title'))+"\n          ")+"</h2></div> "),_vm._ssrNode("<div class=\"content\" data-v-a6895604>","</div>",[_c('v-row',[_c('v-col',{attrs:{"cols":"12"}},[_c('div',{staticClass:"input"},[_c('v-row',[_c('v-col',{attrs:{"cols":"12","sm":"12","md":"8","lg":"8","xl":"8"}},[_c('span',{staticClass:"my-3"},[_vm._v(_vm._s(_vm.$t('SimCard.enterNumber')))]),_vm._v(" "),_c('div',{staticClass:"input-otp"},[_c('v-otp-input',{ref:"otpInput",attrs:{"input-classes":"otp-input","separator":"","num-inputs":8,"should-auto-focus":true,"is-input-num":true,"required":"","type":"number"},on:{"on-change":_vm.handleOnChange,"on-complete":_vm.handleOnComplete}})],1)]),_vm._v(" "),_c('v-col',{attrs:{"cols":"12","sm":"12","md":"4","xl":"4","lg":"4"}},[_c('span',{staticClass:"my-3"},[_vm._v(_vm._s(_vm.$t('SimCard.type')))]),_vm._v(" "),_c('div',{staticClass:"select"},[_c('v-select',{attrs:{"items":_vm.$t('SimCard.typeNumber'),"label":_vm.$t('SimCard.type'),"outlined":"","dense":""},model:{value:(_vm.selectItem),callback:function ($$v) {_vm.selectItem=$$v},expression:"selectItem"}})],1)])],1)],1),_vm._v(" "),_c('div',{staticClass:"actions"},[_c('div',{staticClass:"buttons"},[_c('v-btn',{staticClass:"mx-2",attrs:{"text":"","color":"success"},on:{"click":_vm.reset}},[_vm._v("\n                    "+_vm._s(_vm.$t('SimCard.reset'))+"\n                  ")]),_vm._v(" "),_c('v-btn',{attrs:{"color":"success"},on:{"click":_vm.SearchNumber}},[_c('v-icon',[_vm._v("fas fa-search")])],1)],1)])])],1)],1)],2)])]),_vm._ssrNode(" "),_vm._ssrNode("<section class=\"Sim-Card\" data-v-a6895604>","</section>",[_vm._ssrNode("<div class=\"container\" data-v-a6895604>","</div>",[_vm._ssrNode("<div class=\"header\" data-v-a6895604>","</div>",[_vm._ssrNode("<div class=\"bar\" data-v-a6895604></div> "),_vm._ssrNode("<div class=\"title\" data-v-a6895604>","</div>",[_vm._ssrNode("<h2 data-v-a6895604>"+_vm._ssrEscape(_vm._s(_vm.$t('SimCard.simAll')))+"</h2> "),_c('Tab',{directives:[{name:"show",rawName:"v-show",value:(_vm.hidden == false),expression:"hidden == false"}],attrs:{"tabs":_vm.$t('SimCard.typeNumber')}})],2)],2),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"content\" data-v-a6895604>","</div>",[_c('v-row',_vm._l((_vm.historyList),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"12","sm":"6","md":"4","xl":"4","lg":"4"}},[_c('SIM',{attrs:{"TodoList":item,"type":_vm.selectItem}})],1)}),1),_vm._ssrNode(" "),_c('Empty',{directives:[{name:"show",rawName:"v-show",value:(_vm.empty == true),expression:"empty == true"}]}),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"progress\""+(_vm._ssrStyle(null,null, { display: (_vm.progress == true) ? '' : 'none' }))+" data-v-a6895604>","</div>",[_c('v-progress-circular',{attrs:{"size":50,"value":20,"color":"yellow","indeterminate":""}})],1),_vm._ssrNode(" "),_vm._ssrNode("<div class=\"pagination\""+(_vm._ssrStyle(null,null, { display: (_vm.listCount > 6) ? '' : 'none' }))+" data-v-a6895604>","</div>",[_c('v-pagination',{attrs:{"length":_vm.pages,"circle":""},on:{"input":_vm.Updatepage},model:{value:(_vm.page),callback:function ($$v) {_vm.page=$$v},expression:"page"}})],1)],2)],2)])],2)}
 var staticRenderFns = []
 
 
-// CONCATENATED MODULE: ./pages/new-number/sim.vue?vue&type=template&id=0c77affe&scoped=true&
+// CONCATENATED MODULE: ./pages/new-number/sim.vue?vue&type=template&id=a6895604&scoped=true&
 
 // EXTERNAL MODULE: ./components/mainCarousel.vue + 4 modules
 var mainCarousel = __webpack_require__(503);
@@ -15545,23 +15545,40 @@ var simcard = __webpack_require__(552);
     SIM: simcard["default"]
   },
   layout: 'public',
-  head: {
-    title: 'SIM',
-    meta: [{
-      charset: 'utf-8'
-    }, {
-      name: 'viewport',
-      content: 'width=device-width, initial-scale=1'
-    }, {
-      hid: 'description',
-      name: 'description',
-      content: 'my website description'
-    }],
-    link: [{
-      rel: 'icon',
-      type: 'image/x-icon',
-      href: '/White-tplus-logo.png'
-    }]
+
+  head() {
+    return {
+      title: 'SIM',
+      meta: [{
+        hid: 'og:title',
+        property: 'og:title',
+        content: 'TPLUS SIM'
+      }, {
+        hid: 'og:description',
+        property: 'og:description',
+        content: 'I offer your business digital solutions ...'
+      }, {
+        hid: 'og:type',
+        property: 'og:type',
+        content: 'website'
+      }, {
+        hid: 'og:image',
+        property: 'og:image',
+        content: '/Og_image.jpeg'
+      }, {
+        hid: 'og:url',
+        property: 'og:url',
+        content: 'https://tplus.la/new-number/sim/'
+      }, {
+        property: 'og:locale',
+        content: 'en_EN'
+      }],
+      link: [{
+        hid: 'canonical',
+        rel: 'canonical',
+        href: 'https://tplus.la/'
+      }]
+    };
   },
 
   data() {
@@ -15718,7 +15735,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   staticRenderFns,
   false,
   injectStyles,
-  "0c77affe",
+  "a6895604",
   "445435c4"
   
 )

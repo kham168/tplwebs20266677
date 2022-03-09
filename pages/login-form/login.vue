@@ -119,6 +119,49 @@ import { mapGetters, mapMutations, mapActions } from 'vuex'
 export default {
   name: 'Login',
   layout: 'default',
+  head() {
+    return {
+      title: 'Sign In',
+      meta: [
+        {
+          hid: 'og:title',
+          property: 'og:title',
+          content: 'Sign In to TPLUS',
+        },
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content: 'I offer your business digital solutions ...',
+        },
+        {
+          hid: 'og:type',
+          property: 'og:type',
+          content: 'website',
+        },
+        {
+          hid: 'og:image',
+          property: 'og:image',
+          content: '/Og_image.jpeg',
+        },
+        {
+          hid: 'og:url',
+          property: 'og:url',
+          content: 'https://tplus.la/login-form/login',
+        },
+        {
+          property: 'og:locale',
+          content: 'en_EN',
+        },
+      ],
+      link: [
+        {
+          hid: 'canonical',
+          rel: 'canonical',
+          href: 'https://tplus.la/',
+        },
+      ],
+    }
+  },
   data() {
     return {
       selectedItem: 'LA',

@@ -49,20 +49,48 @@
 import { mapActions } from 'vuex'
 export default {
   name: 'child',
-   head:{
-    title: 'Balance transfer',
-    meta: [
-      { charset: 'utf-8' },
-      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      {
-        hid: 'description',
-        name: 'description',
-        content: 'my website description',
-      },
-    ],
-    link: [
-      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
-    ],
+  head() {
+    return {
+      title: 'Balance transfer',
+      meta: [
+        {
+          hid: 'og:title',
+          property: 'og:title',
+          content: 'Balance transfer',
+        },
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content: 'I offer your business digital solutions ...',
+        },
+        {
+          hid: 'og:type',
+          property: 'og:type',
+          content: 'website',
+        },
+        {
+          hid: 'og:image',
+          property: 'og:image',
+          content: '/Og_image.jpeg',
+        },
+        {
+          hid: 'og:url',
+          property: 'og:url',
+          content: 'https://tplus.la/refill/transfer',
+        },
+        {
+          property: 'og:locale',
+          content: 'en_EN',
+        },
+      ],
+      link: [
+        {
+          hid: 'canonical',
+          rel: 'canonical',
+          href: 'https://tplus.la/',
+        },
+      ],
+    }
   },
   data() {
     return {

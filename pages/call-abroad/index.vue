@@ -136,20 +136,48 @@ export default {
   name: 'Callabroad',
   layout: 'public',
   components: { RoamingBanner },
-  head: {
-    title: 'International Call',
-    meta: [
-      { charset: 'utf-8' },
-      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+  head() {
+    return {
+      title: 'International Call',
+      meta: [
       {
-        hid: 'description',
-        name: 'description',
-        content: 'my website description',
+        hid: 'og:title',
+        property: 'og:title',
+        content: 'International Call',
+      },
+      {
+        hid: 'og:description',
+        property: 'og:description',
+        content: 'I offer your business digital solutions ...',
+      },
+      {
+        hid: 'og:type',
+        property: 'og:type',
+        content: 'website',
+      },
+      {
+        hid: 'og:image',
+        property: 'og:image',
+        content: '/Og_image.jpeg',
+      },
+      {
+        hid: 'og:url',
+        property: 'og:url',
+        content: 'https://tplus.la/call-abroad'
+      },
+      {
+        property: 'og:locale',
+        content: 'en',
       },
     ],
-    link: [
-      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+      link: [
+      {
+        hid: 'canonical',
+        rel: 'canonical',
+        href: 'https://tplus.la/',
+      },
     ],
+    }
   },
   data() {
     return {

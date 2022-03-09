@@ -12,6 +12,7 @@
             :key="i"
             :src="img.image"
             :alt="Data.title"
+            :title="Data.title"
           ></v-img>
         </div>
 
@@ -70,16 +71,42 @@ export default {
     return {
       title: this.Data.title,
       meta: [
-        { charset: 'utf-8' },
-        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
-          hid: 'description',
-          name: 'description',
+          hid: 'og:title',
+          property: 'og:title',
+          content: this.Data.title,
+        },
+        {
+          hid: 'og:description',
+          property: 'og:description',
           content: this.Data.description,
+        },
+        {
+          hid: 'og:type',
+          property: 'og:type',
+          content: 'website',
+        },
+        {
+          hid: 'og:image',
+          property: 'og:image',
+          content: this.seo_image,
+        },
+        {
+          hid: 'og:url',
+          property: 'og:url',
+          content: 'https://tplus.la/',
+        },
+        {
+          property: 'og:locale',
+          content: 'en_EN',
         },
       ],
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
+        {
+          hid: 'canonical',
+          rel: 'canonical',
+          href: 'https://tplus.la/',
+        },
       ],
     }
   },
@@ -89,6 +116,7 @@ export default {
       empty: false,
       image: null,
       endDate: null,
+      seo_image:null,
     }
   },
   created() {},
@@ -117,6 +145,7 @@ export default {
             this.image = data.PostImages
           }
           this.empty = true
+          this.seo_image = this.image[0].image
         })
         .catch((error) => {
           this.warning(this.$t('Notific.warning') + '' + error.response.status)

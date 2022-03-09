@@ -44,6 +44,49 @@ export default {
     Packages,
     Loading
   },
+  head() {
+    return {
+      title: 'Prepaid Package',
+      meta: [
+      {
+        hid: 'og:title',
+        property: 'og:title',
+        content: 'Prepaid Package',
+      },
+      {
+        hid: 'og:description',
+        property: 'og:description',
+        content: 'I offer your business digital solutions ...',
+      },
+      {
+        hid: 'og:type',
+        property: 'og:type',
+        content: 'website',
+      },
+      {
+        hid: 'og:image',
+        property: 'og:image',
+        content: '/Og_image.jpeg',
+      },
+      {
+        hid: 'og:url',
+        property: 'og:url',
+        content: 'https://tplus.la/'
+      },
+      {
+        property: 'og:locale',
+        content: 'en',
+      },
+    ],
+      link: [
+      {
+        hid: 'canonical',
+        rel: 'canonical',
+        href: 'https://tplus.la/',
+      },
+    ],
+    }
+  },
   data() {
     return {
       isLoading:true,

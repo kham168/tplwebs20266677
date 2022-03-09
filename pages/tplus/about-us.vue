@@ -223,7 +223,7 @@
     </section> -->
     <section class="Branch-mission">
       <div class="title text-center">
-         <h3>{{$t('About-Us.mission.title')}}</h3>
+        <h3>{{ $t('About-Us.mission.title') }}</h3>
       </div>
       <v-row>
         <v-col cols="12" sm="12" md="6" xl="6" lg="6">
@@ -237,7 +237,7 @@
         <v-col cols="12" sm="12" md="6" xl="6" lg="6">
           <div class="content">
             <p>
-              {{$t('About-Us.mission.paragraph')}}
+              {{ $t('About-Us.mission.paragraph') }}
             </p>
           </div>
         </v-col>
@@ -250,20 +250,48 @@
 export default {
   name: 'AboutUs',
   layout: 'public',
-     head: {
-    title: 'About Us',
-    meta: [
-      { charset: 'utf-8' },
-      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      {
-        hid: 'description',
-        name: 'description',
-        content: 'my website description'
-      }
-    ],
-    link: [
-      { rel: 'icon', type: 'image/x-icon', href: '/White-tplus-logo.png' },
-    ],
+  head() {
+    return {
+      title: 'About Us',
+      meta: [
+        {
+          hid: 'og:title',
+          property: 'og:title',
+          content: 'TPLUS Laos',
+        },
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content: 'I offer your business digital solutions ...',
+        },
+        {
+          hid: 'og:type',
+          property: 'og:type',
+          content: 'website',
+        },
+        {
+          hid: 'og:image',
+          property: 'og:image',
+          content: '/Og_image.jpeg',
+        },
+        {
+          hid: 'og:url',
+          property: 'og:url',
+          content: 'https://tplus.la/',
+        },
+        {
+          property: 'og:locale',
+          content: 'en_EN',
+        },
+      ],
+      link: [
+        {
+          hid: 'canonical',
+          rel: 'canonical',
+          href: 'https://tplus.la/',
+        },
+      ],
+    }
   },
   data() {
     return {}
@@ -304,12 +332,12 @@ export default {
   }
 }
 
-.company-information{
-  .image{
+.company-information {
+  .image {
     width: 100%;
     height: 450px;
     overflow: hidden;
-    object-fit:contain;
+    object-fit: contain;
     object-position: center;
   }
 }

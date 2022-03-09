@@ -126,6 +126,49 @@ export default {
     OTP,
   },
   layout: 'default',
+  head() {
+    return {
+      title: 'Sign Up',
+      meta: [
+        {
+          hid: 'og:title',
+          property: 'og:title',
+          content: 'Sign Up',
+        },
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content: 'I offer your business digital solutions ...',
+        },
+        {
+          hid: 'og:type',
+          property: 'og:type',
+          content: 'website',
+        },
+        {
+          hid: 'og:image',
+          property: 'og:image',
+          content: '/Og_image.jpeg',
+        },
+        {
+          hid: 'og:url',
+          property: 'og:url',
+          content: 'https://tplus.la/login-form/register',
+        },
+        {
+          property: 'og:locale',
+          content: 'en_EN',
+        },
+      ],
+      link: [
+        {
+          hid: 'canonical',
+          rel: 'canonical',
+          href: 'https://tplus.la/',
+        },
+      ],
+    }
+  },
   data() {
     return {
       selectedItem: 'LA',

@@ -123,7 +123,7 @@ export default {
       {
         hid: 'og:title',
         property: 'og:title',
-        content: 'TPLUS Laos',
+        content: 'About Us',
       },
       {
         hid: 'og:description',
@@ -147,7 +147,7 @@ export default {
       },
       {
         property: 'og:locale',
-        content: 'en',
+        content: 'en_EN',
       },
     ],
       link: [
