@@ -130,11 +130,10 @@ export default {
 
 
   sitemap: {
-    hostname: 'https://tplus.la/',
+    path:'/sitemap.xml',
+    hostname: process.env.VUE_APP_HOSTNAME,
     gzip: true,
-    exclude: [
-      '/non-indexed-page',
-    ],
+    cacheTime: 1000 * 60 * 15,
   },
 
   // io: {
