@@ -76,6 +76,7 @@ export default {
     '@nuxtjs/vuetify',
     '@nuxtjs/moment',
     '@nuxtjs/google-analytics',
+    '@/modules/generate',
   ],
 
   googleAnalytics: {
@@ -130,10 +131,7 @@ export default {
 
 
   sitemap: {
-    path:'/sitemap.xml',
     hostname: process.env.VUE_APP_HOSTNAME,
-    gzip: true,
-    cacheTime: 1000 * 60 * 15,
   },
 
   // io: {

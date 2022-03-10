@@ -52284,7 +52284,7 @@ function log(...args) {// eslint-disable-next-line no-console
 // CONCATENATED MODULE: ./.nuxt/gtm.js
 
 const _layer = 'dataLayer';
-const _id = 'G-1789TZ7VGD';
+const _id = 'G-H3XED6530C';
 
 function gtmClient(ctx, initialized) {
   return {
@@ -52371,7 +52371,7 @@ function startPageTracking(ctx) {
 /* harmony default export */ var gtm = (function (ctx, inject) {
   const runtimeConfig = ctx.$config && ctx.$config.gtm || {};
   const autoInit = true;
-  const id = 'G-1789TZ7VGD';
+  const id = 'G-H3XED6530C';
   const runtimeId = runtimeConfig.id;
   const initialized = autoInit && id ? {
     [id]: true
@@ -53994,7 +53994,7 @@ const setupProgress = axios => {
   // runtimeConfig
   const runtimeConfig = ctx.$config && ctx.$config.axios || {}; // baseURL
 
-  const baseURL =  false ? undefined : runtimeConfig.baseURL || runtimeConfig.baseUrl || process.env._AXIOS_BASE_URL_ || 'https://api.tplus.la/api/v1/'; // Create fresh objects for all default header scopes
+  const baseURL =  false ? undefined : runtimeConfig.baseURL || runtimeConfig.baseUrl || process.env._AXIOS_BASE_URL_ || 'http://128.199.104.34:7000/api/v1/'; // Create fresh objects for all default header scopes
   // Axios creates only one which is shared across SSR requests!
   // https://github.com/mzabriskie/axios/blob/master/lib/defaults.js
 
@@ -54289,11 +54289,11 @@ async function createApp(ssrContext, config = {}) {
         "lang": "en"
       },
       "script": [{
-        "src": "https:\u002F\u002Fwww.googletagmanager.com\u002Fgtag\u002Fjs?id=G-1789TZ7VGD",
+        "src": "https:\u002F\u002Fwww.googletagmanager.com\u002Fgtag\u002Fjs?id=G-H3XED6530C",
         "async": true
       }, {
         "hid": "gtm-script",
-        "innerHTML": "if(!window._gtm_init){window._gtm_init=1;(function(w,n,d,m,e,p){w[d]=(w[d]==1||n[d]=='yes'||n[d]==1||n[m]==1||(w[e]&&w[e][p]&&w[e][p]()))?1:0})(window,navigator,'doNotTrack','msDoNotTrack','external','msTrackingProtectionEnabled');(function(w,d,s,l,x,y){w[x]={};w._gtm_inject=function(i){if(w.doNotTrack||w[x][i])return;w[x][i]=1;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https:\u002F\u002Fwww.googletagmanager.com\u002Fgtm.js?id='+i;f.parentNode.insertBefore(j,f);};w[y]('G-1789TZ7VGD')})(window,document,'script','dataLayer','_gtm_ids','_gtm_inject')}"
+        "innerHTML": "if(!window._gtm_init){window._gtm_init=1;(function(w,n,d,m,e,p){w[d]=(w[d]==1||n[d]=='yes'||n[d]==1||n[m]==1||(w[e]&&w[e][p]&&w[e][p]()))?1:0})(window,navigator,'doNotTrack','msDoNotTrack','external','msTrackingProtectionEnabled');(function(w,d,s,l,x,y){w[x]={};w._gtm_inject=function(i){if(w.doNotTrack||w[x][i])return;w[x][i]=1;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https:\u002F\u002Fwww.googletagmanager.com\u002Fgtm.js?id='+i;f.parentNode.insertBefore(j,f);};w[y]('G-H3XED6530C')})(window,document,'script','dataLayer','_gtm_ids','_gtm_inject')}"
       }],
       "meta": [{
         "charset": "utf-8"
@@ -54339,7 +54339,7 @@ async function createApp(ssrContext, config = {}) {
       "noscript": [{
         "hid": "gtm-noscript",
         "pbody": true,
-        "innerHTML": "\u003Ciframe src=\"https:\u002F\u002Fwww.googletagmanager.com\u002Fns.html?id=G-1789TZ7VGD&\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\" title=\"gtm\"\u003E\u003C\u002Fiframe\u003E"
+        "innerHTML": "\u003Ciframe src=\"https:\u002F\u002Fwww.googletagmanager.com\u002Fns.html?id=G-H3XED6530C&\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\" title=\"gtm\"\u003E\u003C\u002Fiframe\u003E"
       }],
       "__dangerouslyDisableSanitizersByTagID": {
         "gtm-script": ["innerHTML"],
