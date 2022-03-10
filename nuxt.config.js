@@ -132,6 +132,15 @@ export default {
 
   sitemap: {
     hostname: process.env.VUE_APP_HOSTNAME,
+    routes: [
+      '/news',
+      '/activity',
+      '/tplus/about-us',
+      '/help',
+      '/packages/',
+      '/new-number/sim/',
+      '/refill/refill-by-card'
+    ]
   },
 
   // io: {
