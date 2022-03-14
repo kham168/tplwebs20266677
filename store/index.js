@@ -79,7 +79,7 @@ export const actions = {
 
     // set token generate
 
-    Token_gen.access_token != null
+    Token_gen != null
       ? commit('user/setToken_Gen', Token_gen.access_token)
       : commit('user/setToken_Gen', null)
   },
