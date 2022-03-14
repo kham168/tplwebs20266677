@@ -22,6 +22,7 @@ You can directly use them in pages and other components without the need to impo
 - `<CardsPackage>` | `<cards-package>` (components/Cards/Package.vue)
 - `<ChatButtonChat>` | `<chat-button-chat>` (components/Chat/buttonChat.vue)
 - `<ChatChatroom>` | `<chat-chatroom>` (components/Chat/Chatroom.vue)
+- `<ChatSelectChatModal>` | `<chat-select-chat-modal>` (components/Chat/Select_Chat_modal.vue)
 - `<NotificationModal>` | `<notification-modal>` (components/Notification/Modal.vue)
 - `<PopupOpenImage>` | `<popup-open-image>` (components/Popup/Open-Image.vue)
 - `<PopupOTP>` | `<popup-o-t-p>` (components/Popup/OTP.vue)

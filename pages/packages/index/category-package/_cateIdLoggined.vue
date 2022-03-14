@@ -2,9 +2,9 @@
   <div>
     <div class="prepaid-container">
       <div class="content">
-        <Loading v-if="isLoading" />
+        <Loading v-if="DataPackages.length == 0 || isLoading" />
         <div class="table" v-else v-show="DataPackages.length > 0">
-          <SimpleTable :active="active" :DataPackages="DataPackages" />
+          <SimpleTable :active="activeTypeId" :DataPackages="DataPackages" />
         </div>
         <Empty v-if="DataPackages.length == 0 && isLoading == false" />
       </div>
@@ -27,11 +27,17 @@ export default {
     return {
       DataPackages: [],
       isLoading: false,
-      active: '',
+      activeTypeId: null,
     }
   },
 
   mounted() {},
+
+  watch: {
+    '$route.params.cateIdLoggined': function (val) {
+      this.getPackages()
+    },
+  },
 
   methods: {
     async getPackages() {
@@ -41,15 +47,16 @@ export default {
         .then((res) => {
           if (res) {
             const data = res.data.data.newPackages
+            this.activeTypeId = data[0].typePackage_Id
             const obj = []
             //this.active = res.data.data.cateName
             if (this.$store.getters.locale == 'en') {
               for (const i in data) {
-                 obj[i]={
-                   name: data[i].NewPackageTrans[0].name,
-                   detail: data[i].NewPackageTrans[0].detail.split('/'),
-                   slug: data[i].NewPackageTrans[0].slug,
-                 }
+                obj[i] = {
+                  name: data[i].NewPackageTrans[0].name,
+                  detail: data[i].NewPackageTrans[0].detail.split('/'),
+                  slug: data[i].NewPackageTrans[0].slug,
+                }
               }
             } else {
               for (const i in data) {
@@ -60,9 +67,13 @@ export default {
                 }
               }
             }
-            this.DataPackages = obj
+            if(obj){
+              this.DataPackages = obj
+               this.isLoading = false
+            }else{
+              this.isLoading = false
+            }
           }
-           this.isLoading = false
         })
         .catch((error) => {
           this.isLoading = false

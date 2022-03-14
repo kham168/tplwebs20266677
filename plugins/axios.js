@@ -1,6 +1,5 @@
 
 export default function({$axios,store},context){
-
     $axios.interceptors.request.use((config) => {
         config.params = config.params || {};
        config.params['lang'] = store.getters.locale;
@@ -10,6 +9,8 @@ export default function({$axios,store},context){
     $axios.onRequest(request =>{
         if(store.getters['user/isAuth']){
             request.headers.common['Authorization'] = `Bearer ${store.getters['user/getToken']}`
+        }else{
+            request.headers.common['Authorization'] = `Bearer ${store.getters['user/getToken_generated']}` 
         }
         request.headers.common['content_language'] = store.getters.locale;
         return request

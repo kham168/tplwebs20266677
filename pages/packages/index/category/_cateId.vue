@@ -4,7 +4,7 @@
       <div class="content">
         <Loading v-if="isLoading" />
         <div class="table" v-else v-show="DataPackages.length > 0">
-          <SimpleTable :active="active" :DataPackages="DataPackages" />
+          <SimpleTable :active="activeTypeId" :DataPackages="DataPackages" />
         </div>
         <Empty v-if="DataPackages.length == 0 && isLoading == false"/>
       </div>
@@ -27,11 +27,19 @@ export default {
     return {
       DataPackages: [],
       isLoading: false,
-      active: '',
+      activeTypeId: null,
     }
   },
 
-  mounted() {},
+  mounted() {
+   
+  },
+
+  watch: {
+    '$route.params.cateId' :function(val){
+       this.getPackages()
+    }
+  },
 
   methods: {
     async getPackages() {
@@ -41,6 +49,7 @@ export default {
         .then((res) => {
           if (res) {
             const data = res.data.data
+            this.activeTypeId = data.NewPackages[0].typePackage_Id
             const obj = []
             if (this.$store.getters.locale == 'en') {
               this.active = data.CatePackageTrans[0].cateName

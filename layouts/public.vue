@@ -5,6 +5,7 @@
       <Notification />
       <v-main>
         <OpenImage />
+        <SelectChatModal/>
         <Chatroom />
         <Nuxt />
       </v-main>
@@ -19,6 +20,7 @@ import Notification from '../components/Notification/Modal.vue'
 import Footer from '@/components/Footer.vue'
 import Chatroom from '../components/Chat/Chatroom.vue'
 import OpenImage from '../components/Popup/Open-Image.vue'
+import SelectChatModal from "../components/Chat/Select_Chat_modal.vue"
 export default {
   name: 'Public',
   components: {
@@ -27,6 +29,7 @@ export default {
     Notification,
     Chatroom,
     OpenImage,
+    SelectChatModal
   },
   head() {
     return {

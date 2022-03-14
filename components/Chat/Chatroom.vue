@@ -133,7 +133,7 @@ export default {
       imageUrl: 'https://api.tplus.la/images/chat-questions/',
       watchImage: null,
       dialog: false,
-      ChatUrlBase: process.env.VUE_APP_CHAT || 'https://api.tplus.la',
+      ChatUrlBase: 'http://128.199.104.34:7000',
     }
   },
   created() {
@@ -143,10 +143,10 @@ export default {
   mounted() {
     // connect socket
     this.socket.emit('connection')
-    //  console.log(this.socket)
+    //console.log(this.socket)
     // handle method
     this.socket.on('receive_message', (message) => {
-      // console.log('message:', message)
+     // console.log('message:', message)
       this.receiveMessage(message)
     })
     this.getUserID()
@@ -161,7 +161,7 @@ export default {
 
     WatchImage(image) {
       this.watchImage = image
-      this.$store.dispatch('ChatImageAction', image);
+      this.$store.dispatch('ChatImageAction', image)
     },
 
     scrollToBottom() {
@@ -180,6 +180,7 @@ export default {
       this.question_id = id
       this.sendMessage()
       this.scrollToBottom()
+     // console.log(this.clientMessageBox)
     },
     receiveMessage(message) {
       try {
@@ -199,6 +200,7 @@ export default {
           // console.log('Person chat')
           message.image_option = false
           this.clientMessageBox.push(message)
+        //  console.log(this.clientMessageBox)
         } else {
           //when { message.answer } is json data join in this
 
@@ -235,7 +237,7 @@ export default {
           this.clientMessageBox.push({ message: message })
         }
 
-         console.log(e)
+        console.log(e)
       }
     },
     loadMessage(res) {
@@ -260,20 +262,19 @@ export default {
         }
       }
       const { data } = await this.$axios.post('chat', args)
-      // console.log('send msg', data)
       return data
     },
     async LoadingChat() {
-      if((this.$store.getters['user/isAuth'])){
+     // if (this.$store.getters['user/isAuth']) {
         await this.$axios.get('chat?limit=1000?page=1').then((res) => {
-        // console.log('Loading Chat', res)
-        this.socket.emit('join_channel', res.data.channel)
-        if (res.message != 'No Message') {
-          this.loadMessage(res)
-        }
-      })
-      this.scrollToBottom()
-      }
+          // console.log('Loading Chat', res)
+          this.socket.emit('join_channel', res.data.channel)
+          if (res.message != 'No Message') {
+            this.loadMessage(res)
+          }
+        })
+        this.scrollToBottom()
+     // }
     },
 
     async ChatBaseQuestions() {
@@ -282,20 +283,28 @@ export default {
           this.questions = res.data.baseQuestionData
           // console.log(this.questions)
         })
+      } else {
+        await this.$axios.get('baseQuestion').then((res) => {
+          this.questions = res.data.baseQuestionData
+        })
       }
     },
 
     async getUserID() {
-     if(this.$store.getters['user/isAuth']){
+      let user = this.$cookies.get('user_generate');
+      if (this.$store.getters['user/isAuth']) {
         await this.$axios
-        .get('user')
-        .then((res) => {
-          this.User = res.data.data.Customer
-        })
-        .catch((error) => {
-          console.error(error)
-        })
-     }
+          .get('user')
+          .then((res) => {
+            this.User = res.data.data.Customer
+            console.log(this.User);
+          })
+          .catch((error) => {
+            console.error(error)
+          })
+      }else{
+        this.User = user.user
+      }
     },
   },
 }

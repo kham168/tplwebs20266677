@@ -47,6 +47,9 @@
   "ChatChatroom": {
     "description": "Auto imported from components/Chat/Chatroom.vue"
   },
+  "ChatSelectChatModal": {
+    "description": "Auto imported from components/Chat/Select_Chat_modal.vue"
+  },
   "NotificationModal": {
     "description": "Auto imported from components/Notification/Modal.vue"
   },

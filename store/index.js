@@ -20,6 +20,7 @@ export const state = () => ({
   socialShare: false,
   zoomImage: false,
   Chat_Image: null,
+  Select_Chat_Modal: false,
 })
 
 export const getters = {
@@ -53,23 +54,34 @@ export const mutations = {
     if (img) {
       state.zoomImage = !state.zoomImage
       state.Chat_Image = img
-    }else{
+    } else {
       state.zoomImage = !state.zoomImage
     }
   },
   SET_LOGO(state, img) {
     state.websignLogo = img.img
   },
+  SET_SELECT_CHAT_MODAL(state) {
+    state.Select_Chat_Modal = !state.Select_Chat_Modal
+  },
 }
 
 export const actions = {
   async nuxtServerInit({ commit, dispatch }, { req, app }) {
     const token = this.$cookies.get('access_token')
+    const Token_gen = this.$cookies.get('user_generate')
+
     if (token) {
       commit('user/AdminSigIn', token)
     } else {
       commit('user/AdminSigIn', null)
     }
+
+    // set token generate
+
+    Token_gen.access_token != null
+      ? commit('user/setToken_Gen', Token_gen.access_token)
+      : commit('user/setToken_Gen', null)
   },
   set_webLogo({ commit }, img) {
     if (img) {

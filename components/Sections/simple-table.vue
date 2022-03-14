@@ -1,9 +1,18 @@
 <template>
   <div class="simple-table">
     <div class="toolbar">
-      <h3>
-        {{ active }}
-      </h3>
+      <div class="category--tab--section">
+        <v-btn
+          v-for="(item, index) in $t('Packages.categoryTab')"
+          :key="index"
+          :class="
+            myRouteId === item.id ? 'btn--category--active' : 'btn--category'
+          "
+          @click="onGetPackageByCate(item.id)"
+        >
+          {{ item.text }}
+        </v-btn>
+      </div>
       <div class="search-box">
         <v-text-field
           :label="$t('Packages.all-packages.table.search')"
@@ -86,10 +95,13 @@ export default {
       pageSize: 6,
       page: 1,
       listCount: 0,
+      RouteId: this.$route.params.cateId || this.$route.params.cateIdLoggined || this.$route.params.cateIdLoggined,
     }
   },
 
-  mounted() {},
+  mounted() {
+     
+  },
   watch: {
     DataPackages: {
       immediate: true,
@@ -98,12 +110,33 @@ export default {
         this.Updatepage(this.page)
       },
     },
+    active: {
+      immediate: true,
+      handler(val) {
+        if (val == 1) {
+          if (this.$store.getters['user/isAuth'] == null) {
+            this.RouteId = this.$route.params.cateId
+          } else {
+            this.RouteId = this.$route.params.cateIdLoggined
+          }
+        } else if (val == 2) {
+          if (this.$store.getters['user/isAuth'] == null) {
+            this.RouteId = this.$route.params.postId
+          } else {
+            this.RouteId = this.$route.params.cateIdLoggined
+          }
+        }
+      },
+    },
   },
   computed: {
     pages() {
       if (this.pageSize == null || this.listCount == null) return 0
       return Math.ceil(this.listCount / this.pageSize)
     },
+    myRouteId(){
+      return parseInt(this.RouteId)
+    }
   },
   methods: {
     RegisterPackage(slug) {
@@ -114,7 +147,7 @@ export default {
         // setTimeout(() => {
         //   window.location.reload()
         // }, 300)
-         this.initPage()
+        this.initPage()
         this.Updatepage(this.page)
       }
     },
@@ -123,7 +156,7 @@ export default {
         // setTimeout(() => {
         //   window.location.reload()
         // }, 300)
-         this.initPage()
+        this.initPage()
         this.Updatepage(this.page)
       } else {
         if (this.$store.getters['user/isAuth'] != null) {
@@ -144,7 +177,7 @@ export default {
         .then((res) => {
           if (res) {
             const data = res.data.data
-             const obj = []
+            const obj = []
             if (data != null && data.length > 0) {
               if (this.$store.getters.locale == 'en') {
                 for (const i in data) {
@@ -201,6 +234,37 @@ export default {
       this.historyList = this.DataPackages.slice(start, end)
       this.page = pageIndex
     },
+
+    // get data packages by category
+    onGetPackageByCate(id) {
+      if (this.active == 1) {
+        this.RouteId = id
+        if (this.$store.getters['user/isAuth'] == null) {
+          this.$router.push({
+            name: 'packages-index-category-cateId',
+            params: { cateId: id },
+          })
+        } else {
+          this.$router.push({
+            name: 'packages-index-category-package-cateIdLoggined',
+            params: { cateIdLoggined: id },
+          })
+        }
+      } else {
+         this.RouteId = id
+        if (this.$store.getters['user/isAuth'] == null) {
+          this.$router.push({
+            name: 'packages-index-category-post-postId',
+            params: { postId: id },
+          })
+        } else {
+          this.$router.push({
+            name: 'packages-index-category-package-cateIdLoggined',
+            params: { cateIdLoggined: id },
+          })
+        }
+      }
+    },
   },
 }
 </script>
@@ -213,6 +277,28 @@ export default {
     justify-content: space-between;
     align-items: center;
     padding: 20px 0;
+
+    // btn category tabs
+    .category--tab--section {
+      width: 100%;
+      display: flex;
+      flex-wrap: nowrap;
+      flex-direction: row;
+      align-items: center;
+      .btn--category {
+        border-radius: 30px;
+        background-color: $white !important;
+        border: 1.5px solid $black;
+        margin: 0 5px;
+      }
+      .btn--category--active {
+        border-radius: 30px;
+        background-color: $black !important;
+        border: 1.5px solid $black;
+        color: $white !important;
+        margin: 0 5px;
+      }
+    }
   }
   .table-header {
     width: 100%;

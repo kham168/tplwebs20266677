@@ -35,7 +35,7 @@
         "subheader": [
           {
             "mymenu": [
-              { "menu": "Phone Number", "to": "new-number-sim" },
+              { "menu": "General number", "to": "new-number-sim" },
               { "menu": "Nice number", "to": "new-number-sim" }
             ]
           },
@@ -151,7 +151,21 @@
           }
         ]
       }
-    }
+    },
+    "categoryTab":[
+      {
+        "id":1,
+        "text":"Daily"
+      },
+      {
+        "id":2,
+        "text":"Weekly"
+      },
+      {
+        "id":3,
+        "text":"Monthly"
+      }
+    ]
   },
   "Login": {
     "title": "Welcome to TPLUS",

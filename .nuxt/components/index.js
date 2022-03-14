@@ -14,6 +14,7 @@ export const CardsNewsCard = () => import('../..\\components\\Cards\\NewsCard.vu
 export const CardsPackage = () => import('../..\\components\\Cards\\Package.vue' /* webpackChunkName: "components/cards-package" */).then(c => wrapFunctional(c.default || c))
 export const ChatButtonChat = () => import('../..\\components\\Chat\\buttonChat.vue' /* webpackChunkName: "components/chat-button-chat" */).then(c => wrapFunctional(c.default || c))
 export const ChatChatroom = () => import('../..\\components\\Chat\\Chatroom.vue' /* webpackChunkName: "components/chat-chatroom" */).then(c => wrapFunctional(c.default || c))
+export const ChatSelectChatModal = () => import('../..\\components\\Chat\\Select_Chat_modal.vue' /* webpackChunkName: "components/chat-select-chat-modal" */).then(c => wrapFunctional(c.default || c))
 export const NotificationModal = () => import('../..\\components\\Notification\\Modal.vue' /* webpackChunkName: "components/notification-modal" */).then(c => wrapFunctional(c.default || c))
 export const PopupOpenImage = () => import('../..\\components\\Popup\\Open-Image.vue' /* webpackChunkName: "components/popup-open-image" */).then(c => wrapFunctional(c.default || c))
 export const PopupOTP = () => import('../..\\components\\Popup\\OTP.vue' /* webpackChunkName: "components/popup-o-t-p" */).then(c => wrapFunctional(c.default || c))

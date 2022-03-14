@@ -4,6 +4,7 @@ export const state = () => ({
   msgErrors: '',
   url_page: null,
   refreshToken: null,
+  Token_generated:null,
 })
 
 export const getters = {
@@ -30,6 +31,9 @@ export const getters = {
   getToken(state) {
     return state.token
   },
+  getToken_generated(state) {
+    return state.Token_generated
+  },
   isAuth(state) {
     return state.token && state.token !== null
   },
@@ -44,6 +48,9 @@ export const getters = {
 export const mutations = {
   AdminSigIn(state, token) {
     state.token = token
+  },
+  setToken_Gen(state, token) {
+    state.Token_generated = token;
   },
   RefreshToken(state, token) {
     state.refreshToken = token

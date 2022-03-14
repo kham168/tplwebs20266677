@@ -4,7 +4,7 @@
       <div class="button">
         <v-fab-transition>
             <v-btn @click="OpenChat"  elevation="10" fab>
-            <v-icon class="icon">fas fa-sms</v-icon>
+            <v-icon class="icon">fas fa-comment-alt-lines</v-icon>
           </v-btn>
         </v-fab-transition>
       </div>
@@ -25,11 +25,7 @@ export default {
 
   methods: {
     OpenChat(){
-      if(this.$store.getters['user/isAuth']){
-         this.$store.commit('SET_CHATAPP');
-      }else{
-        this.$router.push({name:'login-form-login'})
-      }
+      this.$store.commit('SET_SELECT_CHAT_MODAL');
     }
   },
 }

@@ -22,7 +22,7 @@
             <h3>{{$route.query.type}}</h3>
             </div>
           </div>
-          <div class="container">
+          <div class="booking--container">
             <v-form ref="form" lazy-validation v-model="valid">
               <v-row>
                 <v-col cols="12" sm="12" md="12" xl="12" lg="12">
@@ -172,7 +172,7 @@ export default {
       justify-content: center;
       align-items: center;
       color: $white;
-      padding: 3rem 0;
+      padding: 3rem 20px;
     }
   }
 
@@ -216,6 +216,10 @@ export default {
           }
         }
       }
+    }
+
+    .booking--container{
+      padding: 0 20px;
     }
   }
 }

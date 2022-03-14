@@ -1,13 +1,13 @@
 exports.ids = [44];
 exports.modules = {
 
-/***/ 645:
+/***/ 649:
 /***/ (function(module, exports, __webpack_require__) {
 
 var map = {
-	"./Daily.jpg": 646,
-	"./Monthly.jpg": 647,
-	"./Weekly.jpg": 648
+	"./Daily.jpg": 650,
+	"./Monthly.jpg": 651,
+	"./Weekly.jpg": 652
 };
 
 
@@ -28,32 +28,32 @@ webpackContext.keys = function webpackContextKeys() {
 };
 webpackContext.resolve = webpackContextResolve;
 module.exports = webpackContext;
-webpackContext.id = 645;
+webpackContext.id = 649;
 
 /***/ }),
 
-/***/ 646:
+/***/ 650:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/Daily.564f2cb.jpg";
 
 /***/ }),
 
-/***/ 647:
+/***/ 651:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/Monthly.fc805fe.jpg";
 
 /***/ }),
 
-/***/ 648:
+/***/ 652:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "img/Weekly.c130616.jpg";
 
 /***/ }),
 
-/***/ 737:
+/***/ 741:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -61,7 +61,7 @@ module.exports = __webpack_require__.p + "img/Weekly.c130616.jpg";
 __webpack_require__.r(__webpack_exports__);
 
 // CONCATENATED MODULE: ./node_modules/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@nuxt/components/dist/loader.js??ref--0-0!./node_modules/vue-loader/lib??vue-loader-options!./pages/packages/index/index.vue?vue&type=template&id=4cf0f25a&scoped=true&
-var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"prepaid-page"}},[_vm._ssrNode("<div class=\"section-type-package\" data-v-4cf0f25a>","</div>",[_vm._ssrNode("<div class=\"package-type-container\" data-v-4cf0f25a>","</div>",[_c('v-row',_vm._l((_vm.Categories),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"4","sm":"4","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"card-package-type transition",on:{"click":function($event){return _vm.ShowPackage(item.id)}}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(645)("./" + (item.img))}})],1)])])}),1)],1)])])}
+var render = function () {var _vm=this;var _h=_vm.$createElement;var _c=_vm._self._c||_h;return _c('div',{attrs:{"id":"prepaid-page"}},[_vm._ssrNode("<div class=\"section-type-package\" data-v-4cf0f25a>","</div>",[_vm._ssrNode("<div class=\"package-type-container\" data-v-4cf0f25a>","</div>",[_c('v-row',_vm._l((_vm.Categories),function(item,i){return _c('v-col',{key:i,attrs:{"cols":"4","sm":"4","md":"4","xl":"4","lg":"4"}},[_c('div',{staticClass:"card-package-type transition",on:{"click":function($event){return _vm.ShowPackage(item.id)}}},[_c('div',{staticClass:"image"},[_c('v-img',{attrs:{"src":__webpack_require__(649)("./" + (item.img))}})],1)])])}),1)],1)])])}
 var staticRenderFns = []
 
 
@@ -158,13 +158,13 @@ var installComponents = __webpack_require__(9);
 var installComponents_default = /*#__PURE__*/__webpack_require__.n(installComponents);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VCol.js
-var VCol = __webpack_require__(450);
+var VCol = __webpack_require__(454);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VImg/VImg.js + 2 modules
-var VImg = __webpack_require__(89);
+var VImg = __webpack_require__(90);
 
 // EXTERNAL MODULE: ./node_modules/vuetify/lib/components/VGrid/VRow.js
-var VRow = __webpack_require__(451);
+var VRow = __webpack_require__(455);
 
 // CONCATENATED MODULE: ./pages/packages/index/index.vue
 
