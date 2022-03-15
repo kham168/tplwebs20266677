@@ -146,12 +146,28 @@ export default {
     //console.log(this.socket)
     // handle method
     this.socket.on('receive_message', (message) => {
-     // console.log('message:', message)
+      // console.log('message:', message)
       this.receiveMessage(message)
     })
     this.getUserID()
     this.LoadingChat()
     this.ChatBaseQuestions()
+  },
+
+  watch: {
+    Token_gen(val) {
+      if (val) {
+        this.getUserID()
+        this.LoadingChat()
+        this.ChatBaseQuestions()
+      }
+    },
+  },
+
+  computed: {
+    Token_gen() {
+      return this.$store.getters['user/getToken_generated']
+    },
   },
 
   methods: {
@@ -180,7 +196,7 @@ export default {
       this.question_id = id
       this.sendMessage()
       this.scrollToBottom()
-     // console.log(this.clientMessageBox)
+      // console.log(this.clientMessageBox)
     },
     receiveMessage(message) {
       try {
@@ -200,7 +216,7 @@ export default {
           // console.log('Person chat')
           message.image_option = false
           this.clientMessageBox.push(message)
-        //  console.log(this.clientMessageBox)
+          //  console.log(this.clientMessageBox)
         } else {
           //when { message.answer } is json data join in this
 
@@ -265,16 +281,16 @@ export default {
       return data
     },
     async LoadingChat() {
-     // if (this.$store.getters['user/isAuth']) {
-        await this.$axios.get('chat?limit=1000?page=1').then((res) => {
-          // console.log('Loading Chat', res)
-          this.socket.emit('join_channel', res.data.channel)
-          if (res.message != 'No Message') {
-            this.loadMessage(res)
-          }
-        })
-        this.scrollToBottom()
-     // }
+      // if (this.$store.getters['user/isAuth']) {
+      await this.$axios.get('chat?limit=1000?page=1').then((res) => {
+        // console.log('Loading Chat', res)
+        this.socket.emit('join_channel', res.data.channel)
+        if (res.message != 'No Message') {
+          this.loadMessage(res)
+        }
+      })
+      this.scrollToBottom()
+      // }
     },
 
     async ChatBaseQuestions() {
@@ -291,18 +307,18 @@ export default {
     },
 
     async getUserID() {
-      let user = this.$cookies.get('user_generate');
+      let user = this.$cookies.get('user_generate')
       if (this.$store.getters['user/isAuth']) {
         await this.$axios
           .get('user')
           .then((res) => {
             this.User = res.data.data.Customer
-            console.log(this.User);
+            console.log(this.User)
           })
           .catch((error) => {
             console.error(error)
           })
-      }else{
+      } else {
         this.User = user.user
       }
     },

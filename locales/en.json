@@ -16,9 +16,7 @@
         "header": "Packages",
         "subheader": [
           {
-            "mymenu": [
-              { "menu": "Prepaid Package", "to": "packages-index" }
-            ]
+            "mymenu": [{ "menu": "Prepaid Package", "to": "packages-index" }]
           },
           {
             "mymenu": [
@@ -152,18 +150,18 @@
         ]
       }
     },
-    "categoryTab":[
+    "categoryTab": [
       {
-        "id":1,
-        "text":"Daily"
+        "id": 1,
+        "text": "Daily"
       },
       {
-        "id":2,
-        "text":"Weekly"
+        "id": 2,
+        "text": "Weekly"
       },
       {
-        "id":3,
-        "text":"Monthly"
+        "id": 3,
+        "text": "Monthly"
       }
     ]
   },
@@ -450,12 +448,12 @@
     "call_back_laos": "Call Back Laos",
     "international_call": "International Call",
     "receive_call": "Receive Call",
-    "more":"More",
-    "sms":"SMS",
-    "internet":"Internet",
-    "standard_rate":"Standard Rate"
+    "more": "More",
+    "sms": "SMS",
+    "internet": "Internet",
+    "standard_rate": "Standard Rate"
   },
-  "Roaming_inLaos":{
+  "Roaming_inLaos": {
     "header": "Roaming in laos Service",
     "service": "check service of fee",
     "country": "Select Country",
@@ -468,12 +466,18 @@
     "call_back_laos": "Call Back Laos",
     "international_call": "International Call",
     "receive_call": "Receive Call",
-    "more":"More",
-    "sms":"SMS",
-    "internet":"Internet",
-    "call_back_home":"Call Back Home"
+    "more": "More",
+    "sms": "SMS",
+    "internet": "Internet",
+    "call_back_home": "Call Back Home"
   },
-  "Empty":{
+  "Empty": {
     "message": "Data is empty"
+  },
+  "Chat_Modal": {
+    "title": "Select chat options",
+    "loggin": "with account",
+    "notLoggin": "Guest user",
+    "close": "Close"
   }
 }

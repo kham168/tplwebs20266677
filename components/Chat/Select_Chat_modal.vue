@@ -3,17 +3,17 @@
     <v-dialog persistent v-model="$store.state.Select_Chat_Modal" width="500">
       <div class="modal--card">
         <div class="modal--header">
-          <h3>ເລືອກຮູບແບບການແຊັດ</h3>
+          <h3>{{$t('Chat_Modal.title')}}</h3>
         </div>
         <div class="modal--content">
           <div class="btn-chat-container">
             <v-btn @click="onChatWithLoggined" class="btn-chat">
               <i class="fal fa-comment-alt-lines"></i>
-              ແຊັດແບບມີບັນຊີ
+              {{$t('Chat_Modal.loggin')}}
             </v-btn>
             <v-btn @click="onChatGenerateUser" class="btn-chat">
               <i class="fas fa-comment-alt-lines"></i>
-              ແຊັດແບບທົ່ວໄປ
+              {{$t('Chat_Modal.notLoggin')}}
             </v-btn>
           </div>
         </div>
@@ -22,7 +22,7 @@
             @click="$store.commit('SET_SELECT_CHAT_MODAL')"
             color="primary"
             text
-            >close</v-btn
+            >{{$t('Chat_Modal.close')}}</v-btn
           >
         </div>
       </div>
@@ -67,14 +67,15 @@ export default {
             let data = {
               access_token: res.data.accessToken,
               refress_token: res.data.refreshToken,
-              user:{
-                  username: res.data.data.username,
-                  userId:res.data.data.id
-              }
+              user: {
+                username: res.data.data.username,
+                userId: res.data.data.id,
+              },
             }
             this.$cookies.set('user_generate', JSON.stringify(data))
-             this.$store.commit('SET_CHATAPP')
-             this.$store.commit('SET_SELECT_CHAT_MODAL')
+            this.$store.commit('SET_SELECT_CHAT_MODAL')
+            this.$store.commit('user/setToken_Gen', data.access_token)
+            this.$store.commit('SET_CHATAPP')
           }
         })
         .catch((error) => {
