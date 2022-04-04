@@ -27,6 +27,12 @@ export default {
         name: 'description',
         content: 'TPLUS Teen People Like Us',
       },
+      {
+        hid: `keywords`,
+        name: 'keywords',
+        keywords:
+          'Laos,Teen,lao digital,telecommunication,lao telco,data package in laos, internet package, Laos 3G, 4G, luk 7,ຫລັກ7, ໄວລຸ້ນ, ໂທລະຄົມ, ດິຈິຕອນ',
+      },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
       { hid: 'description', name: 'description', content: '' },
       { name: 'format-detection', content: 'telephone=no' },

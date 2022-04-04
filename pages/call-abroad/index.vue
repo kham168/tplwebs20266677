@@ -169,6 +169,12 @@ export default {
         property: 'og:locale',
         content: 'en',
       },
+      {
+          hid: `keywords`,
+          name: 'keywords',
+          keywords:
+            'Laos,Teen,lao digital,telecommunication,lao telco,data package in laos, internet package, Laos 3G, 4G, luk 7,ຫລັກ7, ໄວລຸ້ນ, ໂທລະຄົມ, ດິຈິຕອນ',
+        },
     ],
       link: [
       {

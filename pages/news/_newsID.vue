@@ -63,31 +63,53 @@ export default {
     SocialSharing,
   },
   layout: 'public',
-  jsonld() {
+   head() {
     return {
-      '@context': 'https://tplus.la/',
-      '@type': 'NewsArticle',
-      mainEntityOfPage: {
-        '@type': 'WebPage',
-        '@id': `https://tplus.la/news/${this.aNews.slug}`,
-      },
-      headline: this.aNews.title,
-      description: this.aNews.description,
-      image: this.seo_image,
-      author: {
-        '@type': 'Person',
-        name: 'TPLUS Laos',
-      },
-      datePublished: this.aNews.createdAt,
-      dateModified: this.aNews.updatedAt,
-      publisher: {
-        '@type': 'Organization',
-        name: 'TPLUS Laos',
-        logo: {
-          '@type': 'ImageObject',
-          url: '/Og_image.jpeg',
+      title: this.Data.title,
+      meta: [
+        {
+          hid: 'og:title',
+          property: 'og:title',
+          content: this.aNews.title,
         },
-      },
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content: this.aNews.description,
+        },
+        {
+          hid: 'og:type',
+          property: 'og:type',
+          content: 'website',
+        },
+        {
+          hid: 'og:image',
+          property: 'og:image',
+          content: this.seo_image,
+        },
+        {
+          hid: 'og:url',
+          property: 'og:url',
+          content: 'https://tplus.la/',
+        },
+        {
+          property: 'og:locale',
+          content: 'en_EN',
+        },
+        {
+          hid: `keywords`,
+          name: 'keywords',
+          keywords:
+            'Laos,Teen,lao digital,telecommunication,lao telco,data package in laos, internet package, Laos 3G, 4G, luk 7,ຫລັກ7, ໄວລຸ້ນ, ໂທລະຄົມ, ດິຈິຕອນ',
+        },
+      ],
+      link: [
+        {
+          hid: 'canonical',
+          rel: 'canonical',
+          href: 'https://tplus.la/',
+        },
+      ],
     }
   },
   data() {

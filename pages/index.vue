@@ -120,43 +120,49 @@ export default {
     return {
       title: 'Home',
       meta: [
-      {
-        hid: 'og:title',
-        property: 'og:title',
-        content: 'About Us',
-      },
-      {
-        hid: 'og:description',
-        property: 'og:description',
-        content: 'I offer your business digital solutions ...',
-      },
-      {
-        hid: 'og:type',
-        property: 'og:type',
-        content: 'website',
-      },
-      {
-        hid: 'og:image',
-        property: 'og:image',
-        content: '/Og_image.jpeg',
-      },
-      {
-        hid: 'og:url',
-        property: 'og:url',
-        content: 'https://tplus.la/'
-      },
-      {
-        property: 'og:locale',
-        content: 'en_EN',
-      },
-    ],
+        {
+          hid: 'og:title',
+          property: 'og:title',
+          content: 'ໜ້າຫຼັກ',
+        },
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content: 'TPLUS Teen People Like Us',
+        },
+        {
+          hid: 'og:type',
+          property: 'og:type',
+          content: 'website',
+        },
+        {
+          hid: 'og:image',
+          property: 'og:image',
+          content: '/Og_image.jpeg',
+        },
+        {
+          hid: 'og:url',
+          property: 'og:url',
+          content: 'https://tplus.la/',
+        },
+        {
+          property: 'og:locale',
+          content: 'en_EN',
+        },
+        {
+          hid: `keywords`,
+          name: 'keywords',
+          keywords:
+            'Laos,Teen,lao digital,telecommunication,lao telco,data package in laos, internet package, Laos 3G, 4G, luk 7,ຫລັກ7, ໄວລຸ້ນ, ໂທລະຄົມ, ດິຈິຕອນ',
+        },
+      ],
       link: [
-      {
-        hid: 'canonical',
-        rel: 'canonical',
-        href: 'https://tplus.la/',
-      },
-    ],
+        {
+          hid: 'canonical',
+          rel: 'canonical',
+          href: 'https://tplus.la/',
+        },
+      ],
     }
   },
   data() {

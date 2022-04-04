@@ -30,12 +30,12 @@ export default {
         {
           hid: 'og:title',
           property: 'og:title',
-          content: 'ຕື່ມເງີນອອນລາຍ',
+          content: 'Laos,Teen,lao digital,telecommunication,lao telco,data package in laos, internet package, Laos 3G, 4G, luk 7,ຫລັກ7, ໄວລຸ້ນ, ໂທລະຄົມ, ດິຈິຕອນ',
         },
         {
           hid: 'og:description',
           property: 'og:description',
-          content: 'I offer your business digital solutions ...',
+          content: 'ຕື່ມເງິນອອນລາຍຜ່ານເວບໄຊ TPLUS',
         },
         {
           hid: 'og:type',
@@ -55,6 +55,12 @@ export default {
         {
           property: 'og:locale',
           content: 'en_EN',
+        },
+        {
+          hid: `keywords`,
+          name: 'keywords',
+          keywords:
+            'Laos,Teen,lao digital,telecommunication,lao telco,data package in laos, internet package, Laos 3G, 4G, luk 7,ຫລັກ7, ໄວລຸ້ນ, ໂທລະຄົມ, ດິຈິຕອນ',
         },
       ],
       link: [

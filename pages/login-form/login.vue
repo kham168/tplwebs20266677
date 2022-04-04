@@ -131,7 +131,7 @@ export default {
         {
           hid: 'og:description',
           property: 'og:description',
-          content: 'I offer your business digital solutions ...',
+          content: 'Sign In to TPLUS',
         },
         {
           hid: 'og:type',
