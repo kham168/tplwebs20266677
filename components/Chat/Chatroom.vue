@@ -133,7 +133,7 @@ export default {
       imageUrl: 'https://api.tplus.la/images/chat-questions/',
       watchImage: null,
       dialog: false,
-      ChatUrlBase: 'http://128.199.104.34:7000',
+      ChatUrlBase: 'https://api.tplus.la',
     }
   },
   created() {
