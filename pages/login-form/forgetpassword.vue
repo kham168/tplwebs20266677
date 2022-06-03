@@ -117,7 +117,7 @@ export default {
      if(this.tel){
       await this.$axios.post('forgot-password',{
         phone:this.tel
-      }).then((res)=>{
+      }).then((res)=>{  
          if(res.status == 200){
             this.$router.push({name:'login-form-resetpassword',query:{tel:this.tel}})
          }

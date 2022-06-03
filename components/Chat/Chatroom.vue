@@ -157,6 +157,7 @@ export default {
   watch: {
     Token_gen(val) {
       if (val) {
+        console.log(val);
         this.getUserID()
         this.LoadingChat()
         this.ChatBaseQuestions()

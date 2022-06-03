@@ -155,10 +155,10 @@ export default {
       var obj =[]
       if(this.$store.getters.locale == 'en'){
         for (const i in data) {
-           obj[i]={
-             title:data[i].NewPackageTrans.find(item => item.name).name,
-             image:data[i].NewPackageTrans.find(item => item.image).image,
-             slug:data[i].NewPackageTrans.find(item => item.slug).slug
+            obj[i]={
+             title:data[i].NewPackageTrans[0].name,
+             image:data[i].NewPackageTrans[0].image,
+             slug:data[i].NewPackageTrans[0].slug
            }
         }
       }else{
