@@ -28,7 +28,7 @@
         "subheader": [
           {
             "mymenu": [
-              { "menu": "ເບີທຳມະດາ", "to": "new-number-sim" },
+              { "menu": "ມີນຽນຊິມ", "to": "new-number-sim" },
               { "menu": "ເບີງາມ", "to": "new-number-sim" }
             ]
           },
@@ -320,7 +320,7 @@
       "cancel": "ຍົກເລີກ"
     },
     "typeNumber": [
-      { "text": "ເບີທຳມະດາ", "to": "new-number-sim" },
+      { "text": "ມີນຽນຊິມ", "to": "new-number-sim" },
       { "text": "ເບີງາມ", "to": "new-number-sim-excusive" }
     ]
   },

@@ -33,7 +33,7 @@
         "subheader": [
           {
             "mymenu": [
-              { "menu": "General number", "to": "new-number-sim" },
+              { "menu": "Minions Sim", "to": "new-number-sim" },
               { "menu": "Nice number", "to": "new-number-sim" }
             ]
           },
@@ -330,7 +330,7 @@
       "cancel": "Cancel"
     },
     "typeNumber": [
-      { "text": "General SIM", "to": "new-number-sim" },
+      { "text": "Minions Sim", "to": "new-number-sim" },
       { "text": "Nice SIM", "to": "new-number-sim-excusive" }
     ]
   },
