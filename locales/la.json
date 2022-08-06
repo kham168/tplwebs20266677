@@ -54,19 +54,20 @@
           {
             "text": "ບໍລິການ",
             "mymenu": [
-              { "menu": "ຕື່ມມູນຄ່າໂທ", "to": "refill-refill-by-card" },
-              { "menu": "ເປີດເບີໃໝ່", "to": "new-number-sim" },
-              { "menu": "ໂອນເງິນ", "to": "refill-transfer" }
+              { "menu": "ຕື່ມມູນຄ່າໂທ","icon":"mdi-wallet-plus", "to": "refill-refill-by-card" },
+              { "menu": "ເປີດເບີໃໝ່","icon":"mdi-sim", "to": "new-number-sim" },
+              { "menu": "ໂອນເງິນ","icon":"mdi-briefcase-arrow-left-right", "to": "refill-transfer" }
             ]
           },
           {
             "text": "ບໍລິການເສີມ",
             "mymenu": [
-              { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ", "to": "call-abroad" },
-              { "menu": "ບໍລິການ Roaming ຕ່າງປະເທດ", "to": "roaming" },
-              { "menu": "ບໍລິການ Roaming ໃນປະເທດລາວ", "to": "roaming-roaming-in-laos" },
+              { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ","icon":"mdi-phone-incoming-outgoing", "to": "call-abroad" },
+              { "menu": "ບໍລິການ Roaming ຕ່າງປະເທດ","icon":"mdi-podium", "to": "roaming" },
+              { "menu": "ບໍລິການ Roaming ໃນປະເທດລາວ","icon":"mdi-podium-gold", "to": "roaming-roaming-in-laos" },
               {
                 "menu": "ຕື່ມເກມ",
+                "icon":"mdi-controller",
                 "href": "https://www.codashop.com/lo-la/",
                 "target": "_blank"
               }

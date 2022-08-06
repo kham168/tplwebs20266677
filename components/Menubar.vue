@@ -26,18 +26,20 @@
                     >
                       <v-list-item>
                         <v-list-item-title class="text-menu">
-                         <span> {{ item.menu }}</span>
+                         <div class="text-menu-item">
+                            <v-icon class="text-menu">{{ item.icon }}</v-icon>
+                            <span> {{ item.menu }}</span>
+                          </div>
                         </v-list-item-title>
                       </v-list-item>
                     </a>
-                    <router-link
-                      v-else
-                      link
-                      :to="{ name: item.to }"
-                    >
+                    <router-link v-else link :to="{ name: item.to }">
                       <v-list-item>
                         <v-list-item-title class="text-menu">
-                         <span> {{ item.menu }}</span>
+                          <div class="text-menu-item">
+                            <v-icon class="text-menu">{{ item.icon }}</v-icon>
+                            <span> {{ item.menu }}</span>
+                          </div>
                         </v-list-item-title>
                       </v-list-item>
                     </router-link>
@@ -98,16 +100,39 @@ export default {
   color: $primary-color;
 }
 
-.text-menu{
+.text-menu {
   font-size: 14px;
   font-weight: 500 !important;
   color: $black;
+
+  &:hover {
+    color: $primary-color;
+  }
+
+  .text-menu-item {
+    font-size: 14px;
+    font-weight: 500 !important;
+    color: $black;
+
+    &:hover {
+      color: $primary-color;
+    }
+  }
+
+  .text-menu-icon {
+    font-size: 14px;
+    font-weight: 500 !important;
+    color: $black;
+  }
 }
 
-.v-list-item--dense .v-list-item__title, .v-list-item--dense .v-list-item__subtitle, .v-list--dense .v-list-item .v-list-item__title, .v-list--dense .v-list-item .v-list-item__subtitle {
-    font-size: 16px !important;
-    font-weight: 500;
-    line-height: 2rem !important;
-    padding: 10px 0 !important;
+.v-list-item--dense .v-list-item__title,
+.v-list-item--dense .v-list-item__subtitle,
+.v-list--dense .v-list-item .v-list-item__title,
+.v-list--dense .v-list-item .v-list-item__subtitle {
+  font-size: 16px !important;
+  font-weight: 500;
+  line-height: 2rem !important;
+  padding: 10px 0 !important;
 }
 </style>

@@ -92,7 +92,7 @@
                     </div>
                     <div class="menu-item">
                       <a :href="`tel://+${dataInfo.phone}`">
-                        <span class="link">Tel: {{ dataInfo.phone }}</span>
+                        <span class="link">Call Center: {{ dataInfo.phone }}</span>
                       </a>
                     </div>
                     <div class="menu-item">

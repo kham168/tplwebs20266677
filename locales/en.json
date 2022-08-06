@@ -59,22 +59,24 @@
           {
             "text": "Services",
             "mymenu": [
-              { "menu": "Refill balance", "to": "refill-refill-by-card" },
-              { "menu": "Prepaid Phone number", "to": "new-number-sim" },
-              { "menu": "Balance Transfer", "to": "refill-transfer" }
+              { "menu": "Refill balance", "icon":"mdi-wallet-plus", "to": "refill-refill-by-card" },
+              { "menu": "Prepaid Phone number","icon":"mdi-sim", "to": "new-number-sim" },
+              { "menu": "Balance Transfer","icon":"mdi-briefcase-arrow-left-right", "to": "refill-transfer" }
             ]
           },
           {
             "text": "Add-On Services",
             "mymenu": [
-              { "menu": "International Call", "to": "call-abroad" },
-              { "menu": "Roaming Abroad", "to": "roaming" },
+              { "menu": "International Call","icon":"mdi-phone-incoming-outgoing", "to": "call-abroad" },
+              { "menu": "Roaming Abroad","icon":"mdi-podium", "to": "roaming" },
               {
                 "menu": "Roaming in Laos",
+                "icon":"mdi-podium-gold",
                 "to": "roaming-roaming-in-laos"
               },
               {
                 "menu": "Play Games",
+                "icon":"mdi-controller",
                 "href": "https://www.codashop.com/lo-la/",
                 "target": "_blank"
               }
