@@ -59,16 +59,16 @@
           {
             "text": "Services",
             "mymenu": [
-              { "menu": "Refill balance", "icon":"mdi-wallet-plus", "to": "refill-refill-by-card" },
-              { "menu": "Prepaid Phone number","icon":"mdi-sim", "to": "new-number-sim" },
-              { "menu": "Balance Transfer","icon":"mdi-briefcase-arrow-left-right", "to": "refill-transfer" }
+              { "menu": "Refill balance", "icon":"mdi-cellphone-arrow-down", "to": "refill-refill-by-card" },
+              { "menu": "Prepaid Phone number","icon":"mdi-book-search-outline", "to": "new-number-sim" },
+              { "menu": "Balance Transfer","icon":"fas fa-exchange", "to": "refill-transfer" }
             ]
           },
           {
             "text": "Add-On Services",
             "mymenu": [
               { "menu": "International Call","icon":"mdi-phone-incoming-outgoing", "to": "call-abroad" },
-              { "menu": "Roaming Abroad","icon":"mdi-podium", "to": "roaming" },
+              { "menu": "Roaming Abroad","icon":"mdi-airplane", "to": "roaming" },
               {
                 "menu": "Roaming in Laos",
                 "icon":"mdi-podium-gold",
