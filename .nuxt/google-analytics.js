@@ -3,7 +3,7 @@ import VueAnalytics from 'vue-analytics'
 
 export default async (ctx, inject) => {
   const runtimeConfig = ctx.$config && ctx.$config.googleAnalytics || {}
-  const moduleOptions = {"dev":true,"debug":{"sendHitTask":true},"id":"G-H3XED6530C","layer":"dataLayer","pageTracking":true,"checkDuplicatedScript":true}
+  const moduleOptions = {"dev":true,"debug":{"sendHitTask":false},"id":"G-H3XED6530C","layer":"dataLayer","pageTracking":true,"checkDuplicatedScript":true}
   const options = {...moduleOptions, ...runtimeConfig}
 
   if (typeof options.asyncID === 'function') {

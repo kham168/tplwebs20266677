@@ -16,10 +16,22 @@
         "header": "ແພັກເກັດ",
         "subheader": [
           {
-            "mymenu": [{ "menu": "ແພັກເກັດເບີຕື່ມເງິນ", "to": "packages-index" }]
+            "mymenu": [
+              {
+                "menu": "ແພັກເກັດເບີຕື່ມເງິນ",
+                "icon": "mdi-credit-card-plus",
+                "to": "packages-index"
+              }
+            ]
           },
           {
-            "mymenu": [{ "menu": "ແພັກເກັດລາຍເດືອນ", "to": "packages-index-postpaid" }]
+            "mymenu": [
+              {
+                "menu": "ແພັກເກັດລາຍເດືອນ",
+                "icon": "mdi-credit-card-clock",
+                "to": "packages-index-postpaid"
+              }
+            ]
           }
         ]
       },
@@ -28,8 +40,12 @@
         "subheader": [
           {
             "mymenu": [
-              { "menu": "ມີນຽນຊິມ", "to": "new-number-sim" },
-              { "menu": "ເບີງາມ", "to": "new-number-sim" }
+              { "menu": "ມີນຽນຊິມ", "icon": "mdi-sim", "to": "new-number-sim" },
+              {
+                "menu": "ເບີງາມ",
+                "icon": "mdi-sim-outline",
+                "to": "new-number-sim"
+              }
             ]
           },
           {
@@ -54,20 +70,44 @@
           {
             "text": "ບໍລິການ",
             "mymenu": [
-              { "menu": "ຕື່ມມູນຄ່າໂທ","icon":"mdi-cellphone-arrow-down", "to": "refill-refill-by-card" },
-              { "menu": "ເປີດເບີໃໝ່","icon":"mdi-book-search-outline", "to": "new-number-sim" },
-              { "menu": "ໂອນເງິນ","icon":"fas fa-exchange", "to": "refill-transfer" }
+              {
+                "menu": "ຕື່ມມູນຄ່າໂທ",
+                "icon": "mdi-cellphone-arrow-down",
+                "to": "refill-refill-by-card"
+              },
+              {
+                "menu": "ເປີດເບີໃໝ່",
+                "icon": "mdi-book-search-outline",
+                "to": "new-number-sim"
+              },
+              {
+                "menu": "ໂອນເງິນ",
+                "icon": "fas fa-exchange",
+                "to": "refill-transfer"
+              }
             ]
           },
           {
             "text": "ບໍລິການເສີມ",
             "mymenu": [
-              { "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ","icon":"mdi-phone-incoming-outgoing", "to": "call-abroad" },
-              { "menu": "ບໍລິການ Roaming ຕ່າງປະເທດ","icon":"mdi-airplane", "to": "roaming" },
-              { "menu": "ບໍລິການ Roaming ໃນປະເທດລາວ","icon":"mdi-podium-gold", "to": "roaming-roaming-in-laos" },
+              {
+                "menu": "ບໍລິການໂທໄປຕ່າງປະເທດ",
+                "icon": "mdi-phone-incoming-outgoing",
+                "to": "call-abroad"
+              },
+              {
+                "menu": "ບໍລິການ Roaming ຕ່າງປະເທດ",
+                "icon": "mdi-airplane",
+                "to": "roaming"
+              },
+              {
+                "menu": "ບໍລິການ Roaming ໃນປະເທດລາວ",
+                "icon": "mdi-podium-gold",
+                "to": "roaming-roaming-in-laos"
+              },
               {
                 "menu": "ຕື່ມເກມ",
-                "icon":"mdi-controller",
+                "icon": "mdi-controller",
                 "href": "https://www.codashop.com/lo-la/",
                 "target": "_blank"
               }
@@ -105,54 +145,54 @@
       { "text": "ແພັກເກັດຕື່ມເງິນ", "to": "index" },
       { "text": "ແພັກເກັດລາຍເດືອນ", "to": "index-postpaid" }
     ],
-    "all-packages":{
-      "tab":[
-        {"text":"ແພັກເກັດຕື່ມເງິນ","to":"packages-index"},
-        {"text":"ແພັກເກັດລາຍເດືອນ","to":"packages-index-postpaid"}
+    "all-packages": {
+      "tab": [
+        { "text": "ແພັກເກັດຕື່ມເງິນ", "to": "packages-index" },
+        { "text": "ແພັກເກັດລາຍເດືອນ", "to": "packages-index-postpaid" }
       ],
-      "table":{
-        "search":"ຄົ້ນຫາ...",
-        "headers":[
-           {
-             "text":"ຊື່ແພັກເກັດ",
-             "value":"title",
-             "sortable":false
-           },
-           {
-            "text":"ຄວາມຈຸ",
-            "value":"capacity",
-            "sortable":true
+      "table": {
+        "search": "ຄົ້ນຫາ...",
+        "headers": [
+          {
+            "text": "ຊື່ແພັກເກັດ",
+            "value": "title",
+            "sortable": false
           },
           {
-            "text":"ອາຍຸໃຊ້ງານ",
-            "value":"day",
-            "sortable":true
+            "text": "ຄວາມຈຸ",
+            "value": "capacity",
+            "sortable": true
           },
           {
-            "text":"ລາຄາ (LAK)",
-            "value":"price",
-            "sortable":true
+            "text": "ອາຍຸໃຊ້ງານ",
+            "value": "day",
+            "sortable": true
           },
           {
-            "text":"ນຳໃຊ້ແພັກເກັດ",
-            "value":"register",
-            "sortable":false
+            "text": "ລາຄາ (LAK)",
+            "value": "price",
+            "sortable": true
+          },
+          {
+            "text": "ນຳໃຊ້ແພັກເກັດ",
+            "value": "register",
+            "sortable": false
           }
         ]
       }
     },
-    "categoryTab":[
+    "categoryTab": [
       {
-        "id":1,
-        "text":"ລາຍວັນ"
+        "id": 1,
+        "text": "ລາຍວັນ"
       },
       {
-        "id":2,
-        "text":"ລາຍອາທິດ"
+        "id": 2,
+        "text": "ລາຍອາທິດ"
       },
       {
-        "id":3,
-        "text":"ລາຍເດືອນ"
+        "id": 3,
+        "text": "ລາຍເດືອນ"
       }
     ]
   },
@@ -199,24 +239,44 @@
   "Footer": {
     "slogan": "TPLUS ທີ 1 ໃນໃຈໄວລຸ້ນ",
     "download": "ດາວໂຫຼດແອບ TPLUS",
-    "tpus-queue":"ດາວໂຫຼດແອບທີພລັດຄິວ",
+    "tpus-queue": "ດາວໂຫຼດແອບທີພລັດຄິວ",
     "policy": "ນະໂຍບາຍຄວາມເປັນສ່ວນໂຕ",
     "contact": "ຕິດຕໍ່ພວກເຮົາ",
     "footerMenu": [
       {
         "title": "ບໍລິການ",
         "menu": [
-          { "text": "ຕື່ມເງິນ", "to": "refill-refill-by-card" },
-          { "text": "ແພັກເກັດ", "to": "packages-index" },
-          { "text": "ເປີດເບີໃໝ່", "to": "new-number-sim" },
-          { "text": "ບໍລິການໂທໄປຕ່າງປະເທດ", "to": "call-abroad" }
+          {
+            "text": "ຕື່ມເງິນ",
+            "icon": "mdi-cellphone-arrow-down",
+            "to": "refill-refill-by-card"
+          },
+          { "text": "ແພັກເກັດ", "icon": "mdi-gift", "to": "packages-index" },
+          {
+            "text": "ເປີດເບີໃໝ່",
+            "icon": "mdi-sim-outline",
+            "to": "new-number-sim"
+          },
+          {
+            "text": "ບໍລິການໂທໄປຕ່າງປະເທດ",
+            "icon": "mdi-phone-dial",
+            "to": "call-abroad"
+          }
         ]
       },
       {
         "title": "ກ່ຽວກັບພວກເຮົາ",
         "menu": [
-          { "text": "ກ່ຽວກັບພວກເຮົາ", "to": "tplus-about-us" },
-          { "text": "ຜະລິດຕະພັນ", "to": "new-number-sim" }
+          {
+            "text": "ກ່ຽວກັບພວກເຮົາ",
+            "icon": "mdi-file-document",
+            "to": "tplus-about-us"
+          },
+          {
+            "text": "ຜະລິດຕະພັນ",
+            "icon": "mdi-format-list-checkbox",
+            "to": "new-number-sim"
+          }
         ]
       }
     ]
@@ -226,7 +286,7 @@
     "email": "ອີເມວຕ້ອງຖືກຕ້ອງ",
     "password": "ລະຫັດຜ່ານຕ້ອງມີຕົວພິມນ້ອຍຢ່າງໜ້ອຍໜຶ່ງຕົວເລກ, ຕົວອັກສອນພິເສດ ແລະ ຕົວອັກສອນຕົວພິມໃຫຍ່ໜຶ່ງຕົວ",
     "allowPolicy": "ທ່ານຕ້ອງຍອມຮັບຂໍ້ຕົກລົງຈື່ງສາມາດດຳເນີນການຕໍ່",
-    "maxLength":"ຕ້ອງປ້ອນລະຫັດຜ່ານ 8 ຕົວອັກສອນຂື້ນໄປ"
+    "maxLength": "ຕ້ອງປ້ອນລະຫັດຜ່ານ 8 ຕົວອັກສອນຂື້ນໄປ"
   },
   "Notific": {
     "success": "ສຳເລັດແລ້ວ",
@@ -237,27 +297,27 @@
     "preorderSucc": "ສັ່ງຈອງສຳແລ້ວ",
     "preorderErr": "ສັ່ງຈອງບໍ່ສຳເລັດ",
     "Otperror": "ເບີຂອງທ່ານໄດ້ຖືກບລ໊ອກແລ້ວ !!",
-    "500":"ມີບາງຢ່າງຜິດພາດ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ",
-    "already":"ຂໍອະໄພ...ເບີຂອງທ່ານໄດ້ຖືກລົງທະບຽນແລ້ວ",
-    "422":"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່",
-    "loggin":{
-      "404":"ບໍ່ພົບຜູ້ໃຊ້ນີ້ ກະລຸນາລົງທະບຽນເພື່ອເຂົ້າສູ່ລະບົບ",
-      "401":"ເບີໂທ ຫຼື ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ",
-      "422":"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່"
+    "500": "ມີບາງຢ່າງຜິດພາດ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ",
+    "already": "ຂໍອະໄພ...ເບີຂອງທ່ານໄດ້ຖືກລົງທະບຽນແລ້ວ",
+    "422": "ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່",
+    "loggin": {
+      "404": "ບໍ່ພົບຜູ້ໃຊ້ນີ້ ກະລຸນາລົງທະບຽນເພື່ອເຂົ້າສູ່ລະບົບ",
+      "401": "ເບີໂທ ຫຼື ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ",
+      "422": "ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່"
     },
-    "packageRegis":{
-      "422":"ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່",
-      "200":"ທ່ານລົງທະບຽນນຳໃຊ້ແພັກເກັດສຳເລັດແລ້ວ",
-      "401":"ບໍ່ມີຂໍ້ມູນແພັກເກັດ",
-      "400":"ຂໍອະໄພ...ຍອດເງິນຂອງທ່ານບໍ່ພຽງພໍ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ",
-      "408":"ຂໍອະໄພ...ມີບາງຢ່າງຜິດພາດກັບການລົງທະບຽນແພັກເກດ"
+    "packageRegis": {
+      "422": "ເບີໂທຂອງທ່ານບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່",
+      "200": "ທ່ານລົງທະບຽນນຳໃຊ້ແພັກເກັດສຳເລັດແລ້ວ",
+      "401": "ບໍ່ມີຂໍ້ມູນແພັກເກັດ",
+      "400": "ຂໍອະໄພ...ຍອດເງິນຂອງທ່ານບໍ່ພຽງພໍ ກະລຸນາລອງໃໝ່ອີກຄັ້ງ",
+      "408": "ຂໍອະໄພ...ມີບາງຢ່າງຜິດພາດກັບການລົງທະບຽນແພັກເກດ"
     },
-    "refill":{
-      "422":"ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່",
-      "200":"ທ່ານຕື່ມມູນຄ່າໂທສຳເລັດແລ້ວ"
+    "refill": {
+      "422": "ຂໍ້ມູນບໍ່ຖືກຕ້ອງ ກະລຸນາກວດສອບຄືນໃໝ່",
+      "200": "ທ່ານຕື່ມມູນຄ່າໂທສຳເລັດແລ້ວ"
     },
-    "transfer":{
-      "200":"ທ່ານໂອນເງິນສຳເລັດແລ້ວ"
+    "transfer": {
+      "200": "ທ່ານໂອນເງິນສຳເລັດແລ້ວ"
     }
   },
   "More": {
@@ -425,52 +485,50 @@
     "title": "ລະຫັດຈະຖືກສົ່ງໄປທາງ SMS ຜ່ານເບີໂທ",
     "confirm": "ຢືນຢັນ"
   },
-  "Roaming":{
-    "typeOfsim":[
-      "ເບີລາຍເດືອນ","ເບີຕື່ມເງິນ"
-    ],
-    "header":"ບໍລິການ Roaming ນອກປະເທດ",
-    "service":"ກວດສອບຄ່າບໍລິການ",
-    "country":"ເລືອກປະເທດ",
-    "type":"ເລືອກປະເພດເບີ",
-    "title":"ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ",
-    "select_network":"ເລືອກເຄືອຂ່າຍ",
-    "select_net_code":"ເລືອກລະຫັດເຄືອຂ່າຍ",
-    "call":"ໂທ",
-    "domestic_call":"ໂທພາຍໃນປະເທດ",
-    "call_back_laos":"ໂທກັບປະເທດລາວ",
+  "Roaming": {
+    "typeOfsim": ["ເບີລາຍເດືອນ", "ເບີຕື່ມເງິນ"],
+    "header": "ບໍລິການ Roaming ນອກປະເທດ",
+    "service": "ກວດສອບຄ່າບໍລິການ",
+    "country": "ເລືອກປະເທດ",
+    "type": "ເລືອກປະເພດເບີ",
+    "title": "ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ",
+    "select_network": "ເລືອກເຄືອຂ່າຍ",
+    "select_net_code": "ເລືອກລະຫັດເຄືອຂ່າຍ",
+    "call": "ໂທ",
+    "domestic_call": "ໂທພາຍໃນປະເທດ",
+    "call_back_laos": "ໂທກັບປະເທດລາວ",
     "international_call": "ໂທໄປຕ່າງປະເທດ",
     "receive_call": "ຮັບສາຍ",
-    "more":"ອຶ່ນໆ",
-    "sms":"ຂໍ້ຄວາມ",
-    "internet":"ອິນເຕີເນັດ",
-    "standard_rate":"ຄ່າບໍລິການມາດຕະຖານ"
+    "more": "ອຶ່ນໆ",
+    "sms": "ຂໍ້ຄວາມ",
+    "internet": "ອິນເຕີເນັດ",
+    "standard_rate": "ຄ່າບໍລິການມາດຕະຖານ"
   },
-  "Roaming_inLaos":{
-    "header":"ບໍລິການ Roaming ໃນປະເທດລາວ",
-    "service":"ກວດສອບຄ່າບໍລິການ",
-    "country":"ເລືອກປະເທດ",
-    "type":"ເລືອກປະເພດເບີ",
-    "title":"ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ",
-    "select_network":"ເລືອກເຄືອຂ່າຍ",
-    "select_net_code":"ເລືອກລະຫັດເຄືອຂ່າຍ",
-    "call":"ໂທ",
-    "domestic_call":"ໂທພາຍໃນປະເທດ",
-    "call_back_laos":"ໂທກັບປະເທດລາວ",
+  "Roaming_inLaos": {
+    "header": "ບໍລິການ Roaming ໃນປະເທດລາວ",
+    "service": "ກວດສອບຄ່າບໍລິການ",
+    "country": "ເລືອກປະເທດ",
+    "type": "ເລືອກປະເພດເບີ",
+    "title": "ແພັກເກັດສຳຫຼັບລູກຄ້າທີພລັດ",
+    "select_network": "ເລືອກເຄືອຂ່າຍ",
+    "select_net_code": "ເລືອກລະຫັດເຄືອຂ່າຍ",
+    "call": "ໂທ",
+    "domestic_call": "ໂທພາຍໃນປະເທດ",
+    "call_back_laos": "ໂທກັບປະເທດລາວ",
     "international_call": "ໂທໄປຕ່າງປະເທດ",
     "receive_call": "ຮັບສາຍ",
-    "more":"ອຶ່ນໆ",
-    "sms":"ຂໍ້ຄວາມ",
-    "internet":"ອິນເຕີເນັດ",
-    "call_back_home":"ໂທກັບປະເທດ"
+    "more": "ອຶ່ນໆ",
+    "sms": "ຂໍ້ຄວາມ",
+    "internet": "ອິນເຕີເນັດ",
+    "call_back_home": "ໂທກັບປະເທດ"
   },
-  "Empty":{
+  "Empty": {
     "message": "ບໍ່ມີຂໍ້ມູນ"
   },
   "Chat_Modal": {
-    "title":"ເລືອກຮູບແບບການແຊັດ",
-    "loggin":"ແຊັດແບບມີບັນຊີ",
-    "notLoggin":"ແຊັດແບບທົ່ວໄປ",
-    "close":"ຍົກເລີກ"
+    "title": "ເລືອກຮູບແບບການແຊັດ",
+    "loggin": "ແຊັດແບບມີບັນຊີ",
+    "notLoggin": "ແຊັດແບບທົ່ວໄປ",
+    "close": "ຍົກເລີກ"
   }
 }

@@ -16,12 +16,19 @@
         "header": "Packages",
         "subheader": [
           {
-            "mymenu": [{ "menu": "Prepaid Package", "to": "packages-index" }]
+            "mymenu": [
+              {
+                "menu": "Prepaid Package",
+                "icon": "mdi-credit-card-plus",
+                "to": "packages-index"
+              }
+            ]
           },
           {
             "mymenu": [
               {
                 "menu": "Postpaid Package",
+                "icon": "mdi-credit-card-clock",
                 "to": "packages-index-postpaid"
               }
             ]
@@ -33,8 +40,16 @@
         "subheader": [
           {
             "mymenu": [
-              { "menu": "Minions Sim", "to": "new-number-sim" },
-              { "menu": "Nice number", "to": "new-number-sim" }
+              {
+                "menu": "Minions Sim",
+                "icon": "mdi-sim",
+                "to": "new-number-sim"
+              },
+              {
+                "menu": "Nice number",
+                "icon": "mdi-sim-outline",
+                "to": "new-number-sim"
+              }
             ]
           },
           {
@@ -59,24 +74,44 @@
           {
             "text": "Services",
             "mymenu": [
-              { "menu": "Refill balance", "icon":"mdi-cellphone-arrow-down", "to": "refill-refill-by-card" },
-              { "menu": "Prepaid Phone number","icon":"mdi-book-search-outline", "to": "new-number-sim" },
-              { "menu": "Balance Transfer","icon":"fas fa-exchange", "to": "refill-transfer" }
+              {
+                "menu": "Refill balance",
+                "icon": "mdi-cellphone-arrow-down",
+                "to": "refill-refill-by-card"
+              },
+              {
+                "menu": "Prepaid Phone number",
+                "icon": "mdi-book-search-outline",
+                "to": "new-number-sim"
+              },
+              {
+                "menu": "Balance Transfer",
+                "icon": "fas fa-exchange",
+                "to": "refill-transfer"
+              }
             ]
           },
           {
             "text": "Add-On Services",
             "mymenu": [
-              { "menu": "International Call","icon":"mdi-phone-incoming-outgoing", "to": "call-abroad" },
-              { "menu": "Roaming Abroad","icon":"mdi-airplane", "to": "roaming" },
+              {
+                "menu": "International Call",
+                "icon": "mdi-phone-incoming-outgoing",
+                "to": "call-abroad"
+              },
+              {
+                "menu": "Roaming Abroad",
+                "icon": "mdi-airplane",
+                "to": "roaming"
+              },
               {
                 "menu": "Roaming in Laos",
-                "icon":"mdi-podium-gold",
+                "icon": "mdi-podium-gold",
                 "to": "roaming-roaming-in-laos"
               },
               {
                 "menu": "Play Games",
-                "icon":"mdi-controller",
+                "icon": "mdi-controller",
                 "href": "https://www.codashop.com/lo-la/",
                 "target": "_blank"
               }
@@ -217,17 +252,37 @@
       {
         "title": "Services",
         "menu": [
-          { "text": "Refill balance", "to": "refill-refill-by-card" },
-          { "text": "Packages", "to": "packages-index" },
-          { "text": "New Number", "to": "new-number-sim" },
-          { "text": "International Service", "to": "call-abroad" }
+          {
+            "text": "Refill balance",
+            "icon": "mdi-cellphone-arrow-down",
+            "to": "refill-refill-by-card"
+          },
+          { "text": "Packages", "icon": "mdi-gift", "to": "packages-index" },
+          {
+            "text": "New Number",
+            "icon": "mdi-sim-outline",
+            "to": "new-number-sim"
+          },
+          {
+            "text": "International Service",
+            "icon": "mdi-phone-dial",
+            "to": "call-abroad"
+          }
         ]
       },
       {
         "title": "About us",
         "menu": [
-          { "text": "About us", "to": "tplus-about-us" },
-          { "text": "Product", "to": "new-number-sim" }
+          {
+            "text": "About us",
+            "icon": "mdi-file-document",
+            "to": "tplus-about-us"
+          },
+          {
+            "text": "Product",
+            "icon": "mdi-format-list-checkbox",
+            "to": "new-number-sim"
+          }
         ]
       }
     ]

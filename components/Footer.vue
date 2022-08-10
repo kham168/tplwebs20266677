@@ -77,6 +77,7 @@
                         v-for="(list, i) in item.menu"
                         :key="i"
                       >
+                        <v-icon class="icon-item">{{ list.icon }}</v-icon>
                         <span class="link">{{ list.text }}</span>
                       </router-link>
                     </div>
@@ -87,18 +88,24 @@
                     <!-- <h3>{{ $t('Footer.contact') }}</h3> -->
                     <div class="menu-item">
                       <router-link :to="{ name: 'help' }">
+                        <v-icon class="icon-item"
+                          >mdi-card-account-phone</v-icon
+                        >
                         <span class="link">{{ $t('Footer.contact') }}</span>
                       </router-link>
                     </div>
                     <div class="menu-item">
                       <a :href="`tel://+${dataInfo.phone}`">
-                        <span class="link">Call Center: {{ dataInfo.phone }}</span>
+                        <v-icon class="icon-item">mdi-phone</v-icon>
+                        <span class="link"
+                          >Call Center: {{ dataInfo.phone }}</span
+                        >
                       </a>
                     </div>
                     <div class="menu-item">
                       <span class="item">
-                        <!-- <iclass="fad fa-envelope-square mr-3" style="font-size: 18px"></i> -->
-                        Email: {{ dataInfo.email }}</span
+                        <v-icon class="icon-item">mdi-email</v-icon>
+                        {{ dataInfo.email }}</span
                       >
                     </div>
                     <!-- <div class="menu-item">
@@ -106,12 +113,17 @@
                     </div> -->
                     <div class="menu-item" v-if="$store.state.locale == 'la'">
                       <span class="item">
+                        <v-icon class="icon-item mr-1"
+                        >mdi-home-map-marker</v-icon
+                      >
                         <!-- <i class="fad fa-map-marker-alt mr-3" style="font-size: 18px"></i> -->
                         {{ dataInfo.address }}</span
                       >
                     </div>
                     <div class="menu-item" v-else>
-                      <span class="item">{{ tranInfo.address }}</span>
+                      <span class="item">
+                          <v-icon class="icon-item">mdi-home-map-marker</v-icon>
+                        {{ tranInfo.address }}</span>
                     </div>
                   </div>
                 </v-col>
@@ -289,19 +301,21 @@ export default {
         flex-direction: column;
         gap: 1rem;
         margin: 0.5rem 0;
-        span.link {
+        span.link,
+        .icon-item {
           font-size: 14px;
           font-weight: 500;
           transition: 0.3s ease;
           color: $black;
 
-          &:hover {
+          &:hover,
+          .icon-item {
             color: $white;
           }
         }
         .item {
           width: 100%;
-          font-size: 14px;
+          font-size: 13px;
           font-weight: 500;
           transition: 0.3s ease;
           color: $black;

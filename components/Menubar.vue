@@ -15,7 +15,7 @@
                     <span class="text-title">
                       {{ header.text }}
                     </span>
-                  </v-list-item> -->
+                  </v-list-item> --> 
                   <div class="" v-for="(item, i) in header.mymenu" :key="i">
                     <a
                       v-if="item.href"
@@ -68,7 +68,9 @@ export default {
   name: 'Menubar',
   props: ['Menubar'],
   data() {
-    return {}
+    return {
+
+    }
   },
 
   mounted() {},

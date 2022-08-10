@@ -181,6 +181,7 @@ export default {
           .get(`search`, { params: { filter: this.searchText } })
           .then((res) => {
             if (res.status == 200) {
+              console.log(res.data.data);
               const packages = res.data.data.find(
                 (item) => item.packages
               ).packages
