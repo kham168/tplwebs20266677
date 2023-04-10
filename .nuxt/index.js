@@ -13,15 +13,15 @@ import { createStore } from './store.js'
 
 /* Plugins */
 
-import nuxt_plugin_plugin_785d3e0b from 'nuxt_plugin_plugin_785d3e0b' // Source: .\\components\\plugin.js (mode: 'all')
-import nuxt_plugin_plugin_ca499c6e from 'nuxt_plugin_plugin_ca499c6e' // Source: .\\vuetify\\plugin.js (mode: 'all')
-import nuxt_plugin_gtm_e74e75f8 from 'nuxt_plugin_gtm_e74e75f8' // Source: .\\gtm.js (mode: 'all')
-import nuxt_plugin_nuxtsocketio_724a3f18 from 'nuxt_plugin_nuxtsocketio_724a3f18' // Source: .\\nuxt-socket-io.js (mode: 'all')
-import nuxt_plugin_vuesocialsharingplugin_599442a7 from 'nuxt_plugin_vuesocialsharingplugin_599442a7' // Source: .\\vue-social-sharing-plugin.js (mode: 'all')
-import nuxt_plugin_cookieuniversalnuxt_c1a8a354 from 'nuxt_plugin_cookieuniversalnuxt_c1a8a354' // Source: .\\cookie-universal-nuxt.js (mode: 'all')
-import nuxt_plugin_axios_3a512aae from 'nuxt_plugin_axios_3a512aae' // Source: .\\axios.js (mode: 'all')
-import nuxt_plugin_googleanalytics_e6935690 from 'nuxt_plugin_googleanalytics_e6935690' // Source: .\\google-analytics.js (mode: 'client')
-import nuxt_plugin_moment_1e7fbcaa from 'nuxt_plugin_moment_1e7fbcaa' // Source: .\\moment.js (mode: 'all')
+import nuxt_plugin_plugin_1befa86e from 'nuxt_plugin_plugin_1befa86e' // Source: .\\components\\plugin.js (mode: 'all')
+import nuxt_plugin_plugin_50aecb74 from 'nuxt_plugin_plugin_50aecb74' // Source: .\\vuetify\\plugin.js (mode: 'all')
+import nuxt_plugin_gtm_4d906eb2 from 'nuxt_plugin_gtm_4d906eb2' // Source: .\\gtm.js (mode: 'all')
+import nuxt_plugin_nuxtsocketio_03a848f1 from 'nuxt_plugin_nuxtsocketio_03a848f1' // Source: .\\nuxt-socket-io.js (mode: 'all')
+import nuxt_plugin_vuesocialsharingplugin_10d8cbec from 'nuxt_plugin_vuesocialsharingplugin_10d8cbec' // Source: .\\vue-social-sharing-plugin.js (mode: 'all')
+import nuxt_plugin_cookieuniversalnuxt_04ec2f39 from 'nuxt_plugin_cookieuniversalnuxt_04ec2f39' // Source: .\\cookie-universal-nuxt.js (mode: 'all')
+import nuxt_plugin_axios_69045cde from 'nuxt_plugin_axios_69045cde' // Source: .\\axios.js (mode: 'all')
+import nuxt_plugin_googleanalytics_6868dc16 from 'nuxt_plugin_googleanalytics_6868dc16' // Source: .\\google-analytics.js (mode: 'client')
+import nuxt_plugin_moment_9a301bb2 from 'nuxt_plugin_moment_9a301bb2' // Source: .\\moment.js (mode: 'all')
 import nuxt_plugin_vuei18n_9dc1c90a from 'nuxt_plugin_vuei18n_9dc1c90a' // Source: ..\\plugins\\vue-i18n (mode: 'all')
 import nuxt_plugin_validate_c33f42e8 from 'nuxt_plugin_validate_c33f42e8' // Source: ..\\plugins\\validate (mode: 'all')
 import nuxt_plugin_vueotpinput_3c17012a from 'nuxt_plugin_vueotpinput_3c17012a' // Source: ..\\plugins\\vue-otp-input (mode: 'all')
@@ -225,40 +225,40 @@ async function createApp(ssrContext, config = {}) {
   }
   // Plugin execution
 
-  if (typeof nuxt_plugin_plugin_785d3e0b === 'function') {
-    await nuxt_plugin_plugin_785d3e0b(app.context, inject)
+  if (typeof nuxt_plugin_plugin_1befa86e === 'function') {
+    await nuxt_plugin_plugin_1befa86e(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_plugin_ca499c6e === 'function') {
-    await nuxt_plugin_plugin_ca499c6e(app.context, inject)
+  if (typeof nuxt_plugin_plugin_50aecb74 === 'function') {
+    await nuxt_plugin_plugin_50aecb74(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_gtm_e74e75f8 === 'function') {
-    await nuxt_plugin_gtm_e74e75f8(app.context, inject)
+  if (typeof nuxt_plugin_gtm_4d906eb2 === 'function') {
+    await nuxt_plugin_gtm_4d906eb2(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_nuxtsocketio_724a3f18 === 'function') {
-    await nuxt_plugin_nuxtsocketio_724a3f18(app.context, inject)
+  if (typeof nuxt_plugin_nuxtsocketio_03a848f1 === 'function') {
+    await nuxt_plugin_nuxtsocketio_03a848f1(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_vuesocialsharingplugin_599442a7 === 'function') {
-    await nuxt_plugin_vuesocialsharingplugin_599442a7(app.context, inject)
+  if (typeof nuxt_plugin_vuesocialsharingplugin_10d8cbec === 'function') {
+    await nuxt_plugin_vuesocialsharingplugin_10d8cbec(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_cookieuniversalnuxt_c1a8a354 === 'function') {
-    await nuxt_plugin_cookieuniversalnuxt_c1a8a354(app.context, inject)
+  if (typeof nuxt_plugin_cookieuniversalnuxt_04ec2f39 === 'function') {
+    await nuxt_plugin_cookieuniversalnuxt_04ec2f39(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_axios_3a512aae === 'function') {
-    await nuxt_plugin_axios_3a512aae(app.context, inject)
+  if (typeof nuxt_plugin_axios_69045cde === 'function') {
+    await nuxt_plugin_axios_69045cde(app.context, inject)
   }
 
-  if (process.client && typeof nuxt_plugin_googleanalytics_e6935690 === 'function') {
-    await nuxt_plugin_googleanalytics_e6935690(app.context, inject)
+  if (process.client && typeof nuxt_plugin_googleanalytics_6868dc16 === 'function') {
+    await nuxt_plugin_googleanalytics_6868dc16(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_moment_1e7fbcaa === 'function') {
-    await nuxt_plugin_moment_1e7fbcaa(app.context, inject)
+  if (typeof nuxt_plugin_moment_9a301bb2 === 'function') {
+    await nuxt_plugin_moment_9a301bb2(app.context, inject)
   }
 
   if (typeof nuxt_plugin_vuei18n_9dc1c90a === 'function') {
