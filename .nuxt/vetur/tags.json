@@ -50,18 +50,6 @@
   "ChatSelectChatModal": {
     "description": "Auto imported from components/Chat/Select_Chat_modal.vue"
   },
-  "PopupOpenImage": {
-    "description": "Auto imported from components/Popup/Open-Image.vue"
-  },
-  "PopupOTP": {
-    "description": "Auto imported from components/Popup/OTP.vue"
-  },
-  "PopupSocialSharing": {
-    "description": "Auto imported from components/Popup/Social-sharing.vue"
-  },
-  "SIMSimcard": {
-    "description": "Auto imported from components/SIM/simcard.vue"
-  },
   "SectionsNormalSection": {
     "description": "Auto imported from components/Sections/NormalSection.vue"
   },
@@ -71,7 +59,19 @@
   "SectionsSimpleTable": {
     "description": "Auto imported from components/Sections/simple-table.vue"
   },
+  "PopupOpenImage": {
+    "description": "Auto imported from components/Popup/Open-Image.vue"
+  },
+  "PopupOTP": {
+    "description": "Auto imported from components/Popup/OTP.vue"
+  },
+  "PopupSocialSharing": {
+    "description": "Auto imported from components/Popup/Social-sharing.vue"
+  },
   "NotificationModal": {
     "description": "Auto imported from components/Notification/Modal.vue"
+  },
+  "SIMSimcard": {
+    "description": "Auto imported from components/SIM/simcard.vue"
   }
 }
