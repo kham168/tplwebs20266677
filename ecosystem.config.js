@@ -4,8 +4,8 @@ module.exports = {
       name: 'NuxtAppName',
       exec_mode: 'cluster',
       instances: '1', // Or a number of instances
-      script: './node_modules/nuxt/dist/nuxt.js',
-      args: 'start',
+      script: 'npm',
+      args: 'run start',
     },
   ],
 }
