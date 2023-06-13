@@ -3498,7 +3498,7 @@ module.exports.__inject__ = function (context) {
 /***/ 652:
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/Customer.7abe323.svg";
+module.exports = __webpack_require__.p + "img/Customer.9766e9b.svg";
 
 /***/ }),
 
@@ -4091,7 +4091,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "6d796f87",
-  "97e4803c"
+  "90483604"
   
 )
 

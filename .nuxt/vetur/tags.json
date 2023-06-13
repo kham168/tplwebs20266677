@@ -11,20 +11,20 @@
   "Loading": {
     "description": "Auto imported from components/Loading.vue"
   },
+  "MainCarousel": {
+    "description": "Auto imported from components/mainCarousel.vue"
+  },
   "Menubar": {
     "description": "Auto imported from components/Menubar.vue"
   },
   "Navbar": {
     "description": "Auto imported from components/Navbar.vue"
   },
-  "Tab": {
-    "description": "Auto imported from components/Tab.vue"
-  },
-  "MainCarousel": {
-    "description": "Auto imported from components/mainCarousel.vue"
-  },
   "RoamingBanner": {
     "description": "Auto imported from components/roaming-banner.vue"
+  },
+  "Tab": {
+    "description": "Auto imported from components/Tab.vue"
   },
   "CardsActivity": {
     "description": "Auto imported from components/Cards/Activity.vue"
@@ -32,14 +32,17 @@
   "CardsCardMenu": {
     "description": "Auto imported from components/Cards/CardMenu.vue"
   },
+  "CardsJob": {
+    "description": "Auto imported from components/Cards/job.vue"
+  },
   "CardsNewsCard": {
     "description": "Auto imported from components/Cards/NewsCard.vue"
   },
   "CardsPackage": {
     "description": "Auto imported from components/Cards/Package.vue"
   },
-  "CardsJob": {
-    "description": "Auto imported from components/Cards/job.vue"
+  "ChatButtonChat": {
+    "description": "Auto imported from components/Chat/buttonChat.vue"
   },
   "ChatChatroom": {
     "description": "Auto imported from components/Chat/Chatroom.vue"
@@ -47,14 +50,23 @@
   "ChatSelectChatModal": {
     "description": "Auto imported from components/Chat/Select_Chat_modal.vue"
   },
-  "ChatButtonChat": {
-    "description": "Auto imported from components/Chat/buttonChat.vue"
+  "NotificationModal": {
+    "description": "Auto imported from components/Notification/Modal.vue"
   },
-  "PopupOTP": {
-    "description": "Auto imported from components/Popup/OTP.vue"
+  "SectionsNormalSection": {
+    "description": "Auto imported from components/Sections/NormalSection.vue"
+  },
+  "SectionsPackageSection": {
+    "description": "Auto imported from components/Sections/packageSection.vue"
+  },
+  "SectionsSimpleTable": {
+    "description": "Auto imported from components/Sections/simple-table.vue"
   },
   "PopupOpenImage": {
     "description": "Auto imported from components/Popup/Open-Image.vue"
+  },
+  "PopupOTP": {
+    "description": "Auto imported from components/Popup/OTP.vue"
   },
   "Popup": {
     "description": "Auto imported from components/Popup/Popup.vue"
@@ -65,19 +77,7 @@
   "PopupSocialSharing": {
     "description": "Auto imported from components/Popup/Social-sharing.vue"
   },
-  "NotificationModal": {
-    "description": "Auto imported from components/Notification/Modal.vue"
-  },
   "SIMSimcard": {
     "description": "Auto imported from components/SIM/simcard.vue"
-  },
-  "SectionsNormalSection": {
-    "description": "Auto imported from components/Sections/NormalSection.vue"
-  },
-  "SectionsPackageSection": {
-    "description": "Auto imported from components/Sections/packageSection.vue"
-  },
-  "SectionsSimpleTable": {
-    "description": "Auto imported from components/Sections/simple-table.vue"
   }
 }

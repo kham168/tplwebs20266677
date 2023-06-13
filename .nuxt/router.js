@@ -4,42 +4,42 @@ import { normalizeURL, decode } from 'ufo'
 import { interopDefault } from './utils'
 import scrollBehavior from './router.scrollBehavior.js'
 
-const _edc3f9d2 = () => interopDefault(import('../pages/activity/index.vue' /* webpackChunkName: "pages/activity/index" */))
-const _6755655e = () => interopDefault(import('../pages/call-abroad/index.vue' /* webpackChunkName: "pages/call-abroad/index" */))
-const _641bc5d7 = () => interopDefault(import('../pages/FindJobs/index.vue' /* webpackChunkName: "pages/FindJobs/index" */))
-const _9db0b16e = () => interopDefault(import('../pages/help/index.vue' /* webpackChunkName: "pages/help/index" */))
-const _0faa945b = () => interopDefault(import('../pages/news/index.vue' /* webpackChunkName: "pages/news/index" */))
-const _5f3db116 = () => interopDefault(import('../pages/packages/index.vue' /* webpackChunkName: "pages/packages/index" */))
-const _d0a4fb90 = () => interopDefault(import('../pages/packages/index/index.vue' /* webpackChunkName: "pages/packages/index/index" */))
-const _31d8a514 = () => interopDefault(import('../pages/packages/index/postpaid.vue' /* webpackChunkName: "pages/packages/index/postpaid" */))
-const _4a021fbc = () => interopDefault(import('../pages/packages/index/category-package/_cateIdLoggined.vue' /* webpackChunkName: "pages/packages/index/category-package/_cateIdLoggined" */))
-const _c6886b40 = () => interopDefault(import('../pages/packages/index/category-post/_postId.vue' /* webpackChunkName: "pages/packages/index/category-post/_postId" */))
-const _47db403c = () => interopDefault(import('../pages/packages/index/category/_cateId.vue' /* webpackChunkName: "pages/packages/index/category/_cateId" */))
-const _4359e83a = () => interopDefault(import('../pages/popup/index.vue' /* webpackChunkName: "pages/popup/index" */))
-const _3351c67b = () => interopDefault(import('../pages/refill.vue' /* webpackChunkName: "pages/refill" */))
-const _42d044be = () => interopDefault(import('../pages/refill/index.vue' /* webpackChunkName: "pages/refill/index" */))
-const _0961ed73 = () => interopDefault(import('../pages/refill/refill-by-card.vue' /* webpackChunkName: "pages/refill/refill-by-card" */))
-const _cc396ba2 = () => interopDefault(import('../pages/refill/transfer.vue' /* webpackChunkName: "pages/refill/transfer" */))
-const _026c1ea7 = () => interopDefault(import('../pages/roaming/index.vue' /* webpackChunkName: "pages/roaming/index" */))
-const _f6525ca0 = () => interopDefault(import('../pages/search/index.vue' /* webpackChunkName: "pages/search/index" */))
-const _f8d5adcc = () => interopDefault(import('../pages/login-form/forgetpassword.vue' /* webpackChunkName: "pages/login-form/forgetpassword" */))
-const _59b78947 = () => interopDefault(import('../pages/login-form/login.vue' /* webpackChunkName: "pages/login-form/login" */))
-const _33a13635 = () => interopDefault(import('../pages/login-form/register.vue' /* webpackChunkName: "pages/login-form/register" */))
-const _75ca3770 = () => interopDefault(import('../pages/login-form/resetpassword.vue' /* webpackChunkName: "pages/login-form/resetpassword" */))
-const _f8f22748 = () => interopDefault(import('../pages/new-number/buy-sim.vue' /* webpackChunkName: "pages/new-number/buy-sim" */))
-const _ddba2aba = () => interopDefault(import('../pages/new-number/sim.vue' /* webpackChunkName: "pages/new-number/sim" */))
-const _37a0aa34 = () => interopDefault(import('../pages/new-number/sim/index.vue' /* webpackChunkName: "pages/new-number/sim/index" */))
-const _71f7a106 = () => interopDefault(import('../pages/new-number/sim/excusive.vue' /* webpackChunkName: "pages/new-number/sim/excusive" */))
-const _00dca422 = () => interopDefault(import('../pages/roaming/roaming-in-laos.vue' /* webpackChunkName: "pages/roaming/roaming-in-laos" */))
-const _1a9e56f8 = () => interopDefault(import('../pages/tplus/about-us.vue' /* webpackChunkName: "pages/tplus/about-us" */))
-const _2b62ec1d = () => interopDefault(import('../pages/index.vue' /* webpackChunkName: "pages/index" */))
-const _2b39ae40 = () => interopDefault(import('../pages/index/index.vue' /* webpackChunkName: "pages/index/index" */))
-const _2ffeb464 = () => interopDefault(import('../pages/index/postpaid.vue' /* webpackChunkName: "pages/index/postpaid" */))
-const _6dda8148 = () => interopDefault(import('../pages/index/simnet.vue' /* webpackChunkName: "pages/index/simnet" */))
-const _59ea9b9a = () => interopDefault(import('../pages/activity/_activity.vue' /* webpackChunkName: "pages/activity/_activity" */))
-const _20fd93ba = () => interopDefault(import('../pages/FindJobs/_apply.vue' /* webpackChunkName: "pages/FindJobs/_apply" */))
-const _0334a616 = () => interopDefault(import('../pages/news/_newsID.vue' /* webpackChunkName: "pages/news/_newsID" */))
-const _62aaf3a6 = () => interopDefault(import('../pages/packages/_slug.vue' /* webpackChunkName: "pages/packages/_slug" */))
+const _7f3f9e9c = () => interopDefault(import('..\\pages\\activity\\index.vue' /* webpackChunkName: "pages/activity/index" */))
+const _7da2f3ce = () => interopDefault(import('..\\pages\\call-abroad\\index.vue' /* webpackChunkName: "pages/call-abroad/index" */))
+const _03fa33dc = () => interopDefault(import('..\\pages\\FindJobs\\index.vue' /* webpackChunkName: "pages/FindJobs/index" */))
+const _0e97c7aa = () => interopDefault(import('..\\pages\\help\\index.vue' /* webpackChunkName: "pages/help/index" */))
+const _ff1b0650 = () => interopDefault(import('..\\pages\\news\\index.vue' /* webpackChunkName: "pages/news/index" */))
+const _206105fe = () => interopDefault(import('..\\pages\\packages\\index.vue' /* webpackChunkName: "pages/packages/index" */))
+const _5a1c34c4 = () => interopDefault(import('..\\pages\\packages\\index\\index.vue' /* webpackChunkName: "pages/packages/index/index" */))
+const _370f5f6a = () => interopDefault(import('..\\pages\\packages\\index\\postpaid.vue' /* webpackChunkName: "pages/packages/index/postpaid" */))
+const _50be860b = () => interopDefault(import('..\\pages\\packages\\index\\category-package\\_cateIdLoggined.vue' /* webpackChunkName: "pages/packages/index/category-package/_cateIdLoggined" */))
+const _769bf249 = () => interopDefault(import('..\\pages\\packages\\index\\category-post\\_postId.vue' /* webpackChunkName: "pages/packages/index/category-post/_postId" */))
+const _484d20c6 = () => interopDefault(import('..\\pages\\packages\\index\\category\\_cateId.vue' /* webpackChunkName: "pages/packages/index/category/_cateId" */))
+const _ccf50658 = () => interopDefault(import('..\\pages\\privacy-policy\\index.vue' /* webpackChunkName: "pages/privacy-policy/index" */))
+const _f4f6f2e6 = () => interopDefault(import('..\\pages\\refill.vue' /* webpackChunkName: "pages/refill" */))
+const _14d0c555 = () => interopDefault(import('..\\pages\\refill\\index.vue' /* webpackChunkName: "pages/refill/index" */))
+const _474326bc = () => interopDefault(import('..\\pages\\refill\\refill-by-card.vue' /* webpackChunkName: "pages/refill/refill-by-card" */))
+const _7b512390 = () => interopDefault(import('..\\pages\\refill\\transfer.vue' /* webpackChunkName: "pages/refill/transfer" */))
+const _b02f6220 = () => interopDefault(import('..\\pages\\roaming\\index.vue' /* webpackChunkName: "pages/roaming/index" */))
+const _139bd6a3 = () => interopDefault(import('..\\pages\\search\\index.vue' /* webpackChunkName: "pages/search/index" */))
+const _29a3b4f2 = () => interopDefault(import('..\\pages\\login-form\\forgetpassword.vue' /* webpackChunkName: "pages/login-form/forgetpassword" */))
+const _59356e3a = () => interopDefault(import('..\\pages\\login-form\\login.vue' /* webpackChunkName: "pages/login-form/login" */))
+const _0f174862 = () => interopDefault(import('..\\pages\\login-form\\register.vue' /* webpackChunkName: "pages/login-form/register" */))
+const _b12bb38a = () => interopDefault(import('..\\pages\\login-form\\resetpassword.vue' /* webpackChunkName: "pages/login-form/resetpassword" */))
+const _0033f973 = () => interopDefault(import('..\\pages\\new-number\\buy-sim.vue' /* webpackChunkName: "pages/new-number/buy-sim" */))
+const _b8cfc98c = () => interopDefault(import('..\\pages\\new-number\\sim.vue' /* webpackChunkName: "pages/new-number/sim" */))
+const _270bf7f0 = () => interopDefault(import('..\\pages\\new-number\\sim\\index.vue' /* webpackChunkName: "pages/new-number/sim/index" */))
+const _35f21ca4 = () => interopDefault(import('..\\pages\\new-number\\sim\\excusive.vue' /* webpackChunkName: "pages/new-number/sim/excusive" */))
+const _5213cd2b = () => interopDefault(import('..\\pages\\roaming\\roaming-in-laos.vue' /* webpackChunkName: "pages/roaming/roaming-in-laos" */))
+const _20292cb6 = () => interopDefault(import('..\\pages\\tplus\\about-us.vue' /* webpackChunkName: "pages/tplus/about-us" */))
+const _7aa23c6a = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages/index" */))
+const _703a2f52 = () => interopDefault(import('..\\pages\\index\\index.vue' /* webpackChunkName: "pages/index/index" */))
+const _05aac212 = () => interopDefault(import('..\\pages\\index\\postpaid.vue' /* webpackChunkName: "pages/index/postpaid" */))
+const _4052b0b1 = () => interopDefault(import('..\\pages\\index\\simnet.vue' /* webpackChunkName: "pages/index/simnet" */))
+const _60390338 = () => interopDefault(import('..\\pages\\activity\\_activity.vue' /* webpackChunkName: "pages/activity/_activity" */))
+const _7cece655 = () => interopDefault(import('..\\pages\\FindJobs\\_apply.vue' /* webpackChunkName: "pages/FindJobs/_apply" */))
+const _61a46353 = () => interopDefault(import('..\\pages\\news\\_newsID.vue' /* webpackChunkName: "pages/news/_newsID" */))
+const _1eaa64b6 = () => interopDefault(import('..\\pages\\packages\\_slug.vue' /* webpackChunkName: "pages/packages/_slug" */))
 
 const emptyFn = () => {}
 
@@ -54,147 +54,147 @@ export const routerOptions = {
 
   routes: [{
     path: "/activity",
-    component: _edc3f9d2,
+    component: _7f3f9e9c,
     name: "activity"
   }, {
     path: "/call-abroad",
-    component: _6755655e,
+    component: _7da2f3ce,
     name: "call-abroad"
   }, {
     path: "/FindJobs",
-    component: _641bc5d7,
+    component: _03fa33dc,
     name: "FindJobs"
   }, {
     path: "/help",
-    component: _9db0b16e,
+    component: _0e97c7aa,
     name: "help"
   }, {
     path: "/news",
-    component: _0faa945b,
+    component: _ff1b0650,
     name: "news"
   }, {
     path: "/packages",
-    component: _5f3db116,
+    component: _206105fe,
     children: [{
       path: "",
-      component: _d0a4fb90,
+      component: _5a1c34c4,
       name: "packages-index"
     }, {
       path: "postpaid",
-      component: _31d8a514,
+      component: _370f5f6a,
       name: "packages-index-postpaid"
     }, {
       path: "category-package/:cateIdLoggined?",
-      component: _4a021fbc,
+      component: _50be860b,
       name: "packages-index-category-package-cateIdLoggined"
     }, {
       path: "category-post/:postId?",
-      component: _c6886b40,
+      component: _769bf249,
       name: "packages-index-category-post-postId"
     }, {
       path: "category/:cateId?",
-      component: _47db403c,
+      component: _484d20c6,
       name: "packages-index-category-cateId"
     }]
   }, {
-    path: "/popup",
-    component: _4359e83a,
-    name: "popup"
+    path: "/privacy-policy",
+    component: _ccf50658,
+    name: "privacy-policy"
   }, {
     path: "/refill",
-    component: _3351c67b,
+    component: _f4f6f2e6,
     children: [{
       path: "",
-      component: _42d044be,
+      component: _14d0c555,
       name: "refill"
     }, {
       path: "refill-by-card",
-      component: _0961ed73,
+      component: _474326bc,
       name: "refill-refill-by-card"
     }, {
       path: "transfer",
-      component: _cc396ba2,
+      component: _7b512390,
       name: "refill-transfer"
     }]
   }, {
     path: "/roaming",
-    component: _026c1ea7,
+    component: _b02f6220,
     name: "roaming"
   }, {
     path: "/search",
-    component: _f6525ca0,
+    component: _139bd6a3,
     name: "search"
   }, {
     path: "/login-form/forgetpassword",
-    component: _f8d5adcc,
+    component: _29a3b4f2,
     name: "login-form-forgetpassword"
   }, {
     path: "/login-form/login",
-    component: _59b78947,
+    component: _59356e3a,
     name: "login-form-login"
   }, {
     path: "/login-form/register",
-    component: _33a13635,
+    component: _0f174862,
     name: "login-form-register"
   }, {
     path: "/login-form/resetpassword",
-    component: _75ca3770,
+    component: _b12bb38a,
     name: "login-form-resetpassword"
   }, {
     path: "/new-number/buy-sim",
-    component: _f8f22748,
+    component: _0033f973,
     name: "new-number-buy-sim"
   }, {
     path: "/new-number/sim",
-    component: _ddba2aba,
+    component: _b8cfc98c,
     children: [{
       path: "",
-      component: _37a0aa34,
+      component: _270bf7f0,
       name: "new-number-sim"
     }, {
       path: "excusive",
-      component: _71f7a106,
+      component: _35f21ca4,
       name: "new-number-sim-excusive"
     }]
   }, {
     path: "/roaming/roaming-in-laos",
-    component: _00dca422,
+    component: _5213cd2b,
     name: "roaming-roaming-in-laos"
   }, {
     path: "/tplus/about-us",
-    component: _1a9e56f8,
+    component: _20292cb6,
     name: "tplus-about-us"
   }, {
     path: "/",
-    component: _2b62ec1d,
+    component: _7aa23c6a,
     children: [{
       path: "",
-      component: _2b39ae40,
+      component: _703a2f52,
       name: "index"
     }, {
       path: "postpaid",
-      component: _2ffeb464,
+      component: _05aac212,
       name: "index-postpaid"
     }, {
       path: "simnet",
-      component: _6dda8148,
+      component: _4052b0b1,
       name: "index-simnet"
     }]
   }, {
     path: "/activity/:activity",
-    component: _59ea9b9a,
+    component: _60390338,
     name: "activity-activity"
   }, {
     path: "/FindJobs/:apply",
-    component: _20fd93ba,
+    component: _7cece655,
     name: "FindJobs-apply"
   }, {
     path: "/news/:newsID",
-    component: _0334a616,
+    component: _61a46353,
     name: "news-newsID"
   }, {
     path: "/packages/:slug",
-    component: _62aaf3a6,
+    component: _1eaa64b6,
     name: "packages-slug"
   }],
 

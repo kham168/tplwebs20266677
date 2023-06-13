@@ -7,7 +7,7 @@
       <v-card-title> ເຮົາໃຊ້ Cookie </v-card-title>
       <v-card-text>ເພື່ອໃຫ້ທຸກຄົນໄດ້ປະສົບການ<br />
         ໃນການໃຊ້ງານທີ່ດີຍີ່ງຂື້ນ <br>
-        <router-link :to="{name: 'popup'}" class="text-decoration-underline">ອ່ານເພີມເຕີມຄຣີກ<br />(Privacy Policy)</router-link>
+        <router-link :to="{name: 'privacy-policy'}" class="text-decoration-underline">ອ່ານເພີມເຕີມຄຣີກ<br />(Privacy Policy)</router-link>
       </v-card-text>
       <v-card-actions>
         <v-spacer></v-spacer>

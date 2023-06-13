@@ -164,7 +164,7 @@
                   </h4>
                 </div>
                 <div class="policy">
-                  <router-link :to="{name:'popup'}">
+                  <router-link :to="{name:'privacy-policy'}">
                     <span>{{ $t('Footer.policy') }}</span>
                   </router-link>
                 </div>

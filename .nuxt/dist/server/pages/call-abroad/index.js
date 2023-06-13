@@ -3547,7 +3547,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "19d654e7",
-  "3f4826d6"
+  "a75437f2"
   
 )
 
@@ -4222,7 +4222,7 @@ module.exports = __webpack_require__.p + "img/Calling.b44bf29.svg";
 /***/ 646:
 /***/ (function(module, exports, __webpack_require__) {
 
-module.exports = __webpack_require__.p + "img/CallAbroad.80b90ae.svg";
+module.exports = __webpack_require__.p + "img/CallAbroad.987eb5e.svg";
 
 /***/ }),
 
@@ -4517,7 +4517,7 @@ var component = Object(componentNormalizer["a" /* default */])(
   false,
   injectStyles,
   "2900ec84",
-  "b10fc2b6"
+  "0b141e4f"
   
 )
 
