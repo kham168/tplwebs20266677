@@ -53,9 +53,6 @@
   "NotificationModal": {
     "description": "Auto imported from components/Notification/Modal.vue"
   },
-  "SIMSimcard": {
-    "description": "Auto imported from components/SIM/simcard.vue"
-  },
   "SectionsNormalSection": {
     "description": "Auto imported from components/Sections/NormalSection.vue"
   },
@@ -79,5 +76,8 @@
   },
   "PopupSocialSharing": {
     "description": "Auto imported from components/Popup/Social-sharing.vue"
+  },
+  "SIMSimcard": {
+    "description": "Auto imported from components/SIM/simcard.vue"
   }
 }

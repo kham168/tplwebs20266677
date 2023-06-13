@@ -16,7 +16,6 @@ export { default as ChatButtonChat } from '../..\\components\\Chat\\buttonChat.v
 export { default as ChatChatroom } from '../..\\components\\Chat\\Chatroom.vue'
 export { default as ChatSelectChatModal } from '../..\\components\\Chat\\Select_Chat_modal.vue'
 export { default as NotificationModal } from '../..\\components\\Notification\\Modal.vue'
-export { default as SIMSimcard } from '../..\\components\\SIM\\simcard.vue'
 export { default as SectionsNormalSection } from '../..\\components\\Sections\\NormalSection.vue'
 export { default as SectionsPackageSection } from '../..\\components\\Sections\\packageSection.vue'
 export { default as SectionsSimpleTable } from '../..\\components\\Sections\\simple-table.vue'
@@ -25,6 +24,7 @@ export { default as PopupOTP } from '../..\\components\\Popup\\OTP.vue'
 export { default as Popup } from '../..\\components\\Popup\\Popup.vue'
 export { default as PopupPrivacyPolicy } from '../..\\components\\Popup\\Privacy_Policy.vue'
 export { default as PopupSocialSharing } from '../..\\components\\Popup\\Social-sharing.vue'
+export { default as SIMSimcard } from '../..\\components\\SIM\\simcard.vue'
 
 // nuxt/nuxt.js#8607
 function wrapFunctional(options) {
