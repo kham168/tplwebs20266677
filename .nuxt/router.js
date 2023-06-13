@@ -15,6 +15,7 @@ const _370f5f6a = () => interopDefault(import('..\\pages\\packages\\index\\postp
 const _50be860b = () => interopDefault(import('..\\pages\\packages\\index\\category-package\\_cateIdLoggined.vue' /* webpackChunkName: "pages/packages/index/category-package/_cateIdLoggined" */))
 const _769bf249 = () => interopDefault(import('..\\pages\\packages\\index\\category-post\\_postId.vue' /* webpackChunkName: "pages/packages/index/category-post/_postId" */))
 const _484d20c6 = () => interopDefault(import('..\\pages\\packages\\index\\category\\_cateId.vue' /* webpackChunkName: "pages/packages/index/category/_cateId" */))
+const _e477d786 = () => interopDefault(import('..\\pages\\popup\\index.vue' /* webpackChunkName: "pages/popup/index" */))
 const _f4f6f2e6 = () => interopDefault(import('..\\pages\\refill.vue' /* webpackChunkName: "pages/refill" */))
 const _14d0c555 = () => interopDefault(import('..\\pages\\refill\\index.vue' /* webpackChunkName: "pages/refill/index" */))
 const _474326bc = () => interopDefault(import('..\\pages\\refill\\refill-by-card.vue' /* webpackChunkName: "pages/refill/refill-by-card" */))
@@ -31,14 +32,14 @@ const _270bf7f0 = () => interopDefault(import('..\\pages\\new-number\\sim\\index
 const _35f21ca4 = () => interopDefault(import('..\\pages\\new-number\\sim\\excusive.vue' /* webpackChunkName: "pages/new-number/sim/excusive" */))
 const _5213cd2b = () => interopDefault(import('..\\pages\\roaming\\roaming-in-laos.vue' /* webpackChunkName: "pages/roaming/roaming-in-laos" */))
 const _20292cb6 = () => interopDefault(import('..\\pages\\tplus\\about-us.vue' /* webpackChunkName: "pages/tplus/about-us" */))
-const _60390338 = () => interopDefault(import('..\\pages\\activity\\_activity.vue' /* webpackChunkName: "pages/activity/_activity" */))
-const _7cece655 = () => interopDefault(import('..\\pages\\FindJobs\\_apply.vue' /* webpackChunkName: "pages/FindJobs/_apply" */))
-const _61a46353 = () => interopDefault(import('..\\pages\\news\\_newsID.vue' /* webpackChunkName: "pages/news/_newsID" */))
-const _1eaa64b6 = () => interopDefault(import('..\\pages\\packages\\_slug.vue' /* webpackChunkName: "pages/packages/_slug" */))
 const _7aa23c6a = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages/index" */))
 const _703a2f52 = () => interopDefault(import('..\\pages\\index\\index.vue' /* webpackChunkName: "pages/index/index" */))
 const _05aac212 = () => interopDefault(import('..\\pages\\index\\postpaid.vue' /* webpackChunkName: "pages/index/postpaid" */))
 const _4052b0b1 = () => interopDefault(import('..\\pages\\index\\simnet.vue' /* webpackChunkName: "pages/index/simnet" */))
+const _60390338 = () => interopDefault(import('..\\pages\\activity\\_activity.vue' /* webpackChunkName: "pages/activity/_activity" */))
+const _7cece655 = () => interopDefault(import('..\\pages\\FindJobs\\_apply.vue' /* webpackChunkName: "pages/FindJobs/_apply" */))
+const _61a46353 = () => interopDefault(import('..\\pages\\news\\_newsID.vue' /* webpackChunkName: "pages/news/_newsID" */))
+const _1eaa64b6 = () => interopDefault(import('..\\pages\\packages\\_slug.vue' /* webpackChunkName: "pages/packages/_slug" */))
 
 const emptyFn = () => {}
 
@@ -95,6 +96,10 @@ export const routerOptions = {
       component: _484d20c6,
       name: "packages-index-category-cateId"
     }]
+  }, {
+    path: "/popup",
+    component: _e477d786,
+    name: "popup"
   }, {
     path: "/refill",
     component: _f4f6f2e6,
@@ -160,22 +165,6 @@ export const routerOptions = {
     component: _20292cb6,
     name: "tplus-about-us"
   }, {
-    path: "/activity/:activity",
-    component: _60390338,
-    name: "activity-activity"
-  }, {
-    path: "/FindJobs/:apply",
-    component: _7cece655,
-    name: "FindJobs-apply"
-  }, {
-    path: "/news/:newsID",
-    component: _61a46353,
-    name: "news-newsID"
-  }, {
-    path: "/packages/:slug",
-    component: _1eaa64b6,
-    name: "packages-slug"
-  }, {
     path: "/",
     component: _7aa23c6a,
     children: [{
@@ -191,6 +180,22 @@ export const routerOptions = {
       component: _4052b0b1,
       name: "index-simnet"
     }]
+  }, {
+    path: "/activity/:activity",
+    component: _60390338,
+    name: "activity-activity"
+  }, {
+    path: "/FindJobs/:apply",
+    component: _7cece655,
+    name: "FindJobs-apply"
+  }, {
+    path: "/news/:newsID",
+    component: _61a46353,
+    name: "news-newsID"
+  }, {
+    path: "/packages/:slug",
+    component: _1eaa64b6,
+    name: "packages-slug"
   }],
 
   fallback: false

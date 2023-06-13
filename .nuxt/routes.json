@@ -85,6 +85,14 @@
     "_name": "_206105fe"
   },
   {
+    "name": "popup",
+    "path": "/popup",
+    "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\popup\\\\index.vue",
+    "chunkName": "pages/popup/index",
+    "url": "/popup",
+    "_name": "_e477d786"
+  },
+  {
     "path": "/refill",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\refill.vue",
     "chunkName": "pages/refill",
@@ -213,34 +221,6 @@
     "_name": "_20292cb6"
   },
   {
-    "name": "activity-activity",
-    "path": "/activity/:activity",
-    "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\activity\\\\_activity.vue",
-    "chunkName": "pages/activity/_activity",
-    "_name": "_60390338"
-  },
-  {
-    "name": "FindJobs-apply",
-    "path": "/FindJobs/:apply",
-    "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\FindJobs\\\\_apply.vue",
-    "chunkName": "pages/FindJobs/_apply",
-    "_name": "_7cece655"
-  },
-  {
-    "name": "news-newsID",
-    "path": "/news/:newsID",
-    "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\news\\\\_newsID.vue",
-    "chunkName": "pages/news/_newsID",
-    "_name": "_61a46353"
-  },
-  {
-    "name": "packages-slug",
-    "path": "/packages/:slug",
-    "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\_slug.vue",
-    "chunkName": "pages/packages/_slug",
-    "_name": "_1eaa64b6"
-  },
-  {
     "path": "/",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\index.vue",
     "chunkName": "pages/index",
@@ -271,5 +251,33 @@
       }
     ],
     "_name": "_7aa23c6a"
+  },
+  {
+    "name": "activity-activity",
+    "path": "/activity/:activity",
+    "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\activity\\\\_activity.vue",
+    "chunkName": "pages/activity/_activity",
+    "_name": "_60390338"
+  },
+  {
+    "name": "FindJobs-apply",
+    "path": "/FindJobs/:apply",
+    "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\FindJobs\\\\_apply.vue",
+    "chunkName": "pages/FindJobs/_apply",
+    "_name": "_7cece655"
+  },
+  {
+    "name": "news-newsID",
+    "path": "/news/:newsID",
+    "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\news\\\\_newsID.vue",
+    "chunkName": "pages/news/_newsID",
+    "_name": "_61a46353"
+  },
+  {
+    "name": "packages-slug",
+    "path": "/packages/:slug",
+    "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\_slug.vue",
+    "chunkName": "pages/packages/_slug",
+    "_name": "_1eaa64b6"
   }
 ]

@@ -5,7 +5,9 @@
       <Banner />
     </div>
     <!-- end -->
-
+        <section class="mb-5">
+            <Policy />
+        </section>
     <!-- Main Menu -->
     <section class="sectionItem menu-card">
       <div class="menu-content">
@@ -13,7 +15,7 @@
       </div>
     </section>
     <!-- end -->
-
+             
     <!-- Package -->
     <section
       class="sectionItem package-section"
@@ -103,10 +105,12 @@ import Chatbutton from '../components/Chat/buttonChat.vue'
 import Activity from '../components/Cards/Activity.vue'
 import PackagesSection from '../components/Sections/packageSection.vue'
 import NormalSectionPackage from '../components/Sections/NormalSection.vue'
+import Policy from '../components/Popup/Privacy_Policy.vue'
 import { mapActions } from 'vuex'
 export default {
   name: 'Home',
   components: {
+    Policy,
     Banner,
     CardMenu,
     Packages,
@@ -114,7 +118,7 @@ export default {
     Activity,
     PackagesSection,
     NormalSectionPackage,
-  },
+},
   layout: 'public',
   head() {
     return {

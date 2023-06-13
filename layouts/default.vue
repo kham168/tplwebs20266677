@@ -18,6 +18,14 @@ export default {
       drawer: false,
       fixed: false,
       // title: 'ສະບາຍດີ',
+      script: [
+          {
+            hid: 'any-label-for-the-script',
+            src: 'SCRIPT_URL'
+            // async: true,
+            // defer: true
+          }
+        ]
     }
   },
 
