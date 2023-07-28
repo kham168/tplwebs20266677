@@ -1,6 +1,5 @@
 <template>
   <v-card>
-    <Navbar class="mb-14" />
     <div class="banner">
         <div class="text-center content">
             <h1 class="mb-3">Privacy Policy</h1>
@@ -130,21 +129,18 @@
         </div>
       </v-sheet>
     </v-card-text>
-    <Footer />
   </v-card>
 </template>
 <script>
-import Navbar from '../../components/Navbar.vue'
-import Footer from '../../components/Footer.vue'
 export default {
-  name: 'popup',
-  components: {
-    Navbar,
-    Footer,
-  },
+  name: 'privacy_policy',
+  layout:'public',
   data() {
     return {}
   },
+  mounted(){},
+  
+  methods(){}
 }
 </script>
 <style lang="scss" scoped>

@@ -6,6 +6,7 @@ module.exports = {
       instances: '1', // Or a number of instances
       script: 'npm',
       args: 'run start',
+      max_memory_restart: "500M"
     },
   ],
 }

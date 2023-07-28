@@ -4,35 +4,40 @@
     "path": "/activity",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\activity\\\\index.vue",
     "chunkName": "pages/activity/index",
-    "url": "/activity"
+    "url": "/activity",
+    "_name": "_7f3f9e9c"
   },
   {
     "name": "call-abroad",
     "path": "/call-abroad",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\call-abroad\\\\index.vue",
     "chunkName": "pages/call-abroad/index",
-    "url": "/call-abroad"
+    "url": "/call-abroad",
+    "_name": "_7da2f3ce"
   },
   {
     "name": "FindJobs",
     "path": "/FindJobs",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\FindJobs\\\\index.vue",
     "chunkName": "pages/FindJobs/index",
-    "url": "/FindJobs"
+    "url": "/FindJobs",
+    "_name": "_03fa33dc"
   },
   {
     "name": "help",
     "path": "/help",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\help\\\\index.vue",
     "chunkName": "pages/help/index",
-    "url": "/help"
+    "url": "/help",
+    "_name": "_0e97c7aa"
   },
   {
     "name": "news",
     "path": "/news",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\news\\\\index.vue",
     "chunkName": "pages/news/index",
-    "url": "/news"
+    "url": "/news",
+    "_name": "_ff1b0650"
   },
   {
     "path": "/packages",
@@ -44,41 +49,48 @@
         "path": "",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\index.vue",
         "chunkName": "pages/packages/index/index",
-        "url": "/packages"
+        "url": "/packages",
+        "_name": "_5a1c34c4"
       },
       {
         "name": "packages-index-postpaid",
         "path": "postpaid",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\postpaid.vue",
         "chunkName": "pages/packages/index/postpaid",
-        "url": "/packages/postpaid"
+        "url": "/packages/postpaid",
+        "_name": "_370f5f6a"
       },
       {
         "name": "packages-index-category-package-cateIdLoggined",
         "path": "category-package/:cateIdLoggined?",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\category-package\\\\_cateIdLoggined.vue",
-        "chunkName": "pages/packages/index/category-package/_cateIdLoggined"
+        "chunkName": "pages/packages/index/category-package/_cateIdLoggined",
+        "_name": "_50be860b"
       },
       {
         "name": "packages-index-category-post-postId",
         "path": "category-post/:postId?",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\category-post\\\\_postId.vue",
-        "chunkName": "pages/packages/index/category-post/_postId"
+        "chunkName": "pages/packages/index/category-post/_postId",
+        "_name": "_769bf249"
       },
       {
         "name": "packages-index-category-cateId",
         "path": "category/:cateId?",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\index\\\\category\\\\_cateId.vue",
-        "chunkName": "pages/packages/index/category/_cateId"
+        "chunkName": "pages/packages/index/category/_cateId",
+        "_name": "_484d20c6"
       }
-    ]
+    ],
+    "_name": "_206105fe"
   },
   {
     "name": "privacy-policy",
     "path": "/privacy-policy",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\privacy-policy\\\\index.vue",
     "chunkName": "pages/privacy-policy/index",
-    "url": "/privacy-policy"
+    "url": "/privacy-policy",
+    "_name": "_ccf50658"
   },
   {
     "path": "/refill",
@@ -90,72 +102,83 @@
         "path": "",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\refill\\\\index.vue",
         "chunkName": "pages/refill/index",
-        "url": "/refill"
+        "url": "/refill",
+        "_name": "_14d0c555"
       },
       {
         "name": "refill-refill-by-card",
         "path": "refill-by-card",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\refill\\\\refill-by-card.vue",
         "chunkName": "pages/refill/refill-by-card",
-        "url": "/refill/refill-by-card"
+        "url": "/refill/refill-by-card",
+        "_name": "_474326bc"
       },
       {
         "name": "refill-transfer",
         "path": "transfer",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\refill\\\\transfer.vue",
         "chunkName": "pages/refill/transfer",
-        "url": "/refill/transfer"
+        "url": "/refill/transfer",
+        "_name": "_7b512390"
       }
-    ]
+    ],
+    "_name": "_f4f6f2e6"
   },
   {
     "name": "roaming",
     "path": "/roaming",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\roaming\\\\index.vue",
     "chunkName": "pages/roaming/index",
-    "url": "/roaming"
+    "url": "/roaming",
+    "_name": "_b02f6220"
   },
   {
     "name": "search",
     "path": "/search",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\search\\\\index.vue",
     "chunkName": "pages/search/index",
-    "url": "/search"
+    "url": "/search",
+    "_name": "_139bd6a3"
   },
   {
     "name": "login-form-forgetpassword",
     "path": "/login-form/forgetpassword",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\login-form\\\\forgetpassword.vue",
     "chunkName": "pages/login-form/forgetpassword",
-    "url": "/login-form/forgetpassword"
+    "url": "/login-form/forgetpassword",
+    "_name": "_29a3b4f2"
   },
   {
     "name": "login-form-login",
     "path": "/login-form/login",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\login-form\\\\login.vue",
     "chunkName": "pages/login-form/login",
-    "url": "/login-form/login"
+    "url": "/login-form/login",
+    "_name": "_59356e3a"
   },
   {
     "name": "login-form-register",
     "path": "/login-form/register",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\login-form\\\\register.vue",
     "chunkName": "pages/login-form/register",
-    "url": "/login-form/register"
+    "url": "/login-form/register",
+    "_name": "_0f174862"
   },
   {
     "name": "login-form-resetpassword",
     "path": "/login-form/resetpassword",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\login-form\\\\resetpassword.vue",
     "chunkName": "pages/login-form/resetpassword",
-    "url": "/login-form/resetpassword"
+    "url": "/login-form/resetpassword",
+    "_name": "_b12bb38a"
   },
   {
     "name": "new-number-buy-sim",
     "path": "/new-number/buy-sim",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\new-number\\\\buy-sim.vue",
     "chunkName": "pages/new-number/buy-sim",
-    "url": "/new-number/buy-sim"
+    "url": "/new-number/buy-sim",
+    "_name": "_0033f973"
   },
   {
     "path": "/new-number/sim",
@@ -167,30 +190,35 @@
         "path": "",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\new-number\\\\sim\\\\index.vue",
         "chunkName": "pages/new-number/sim/index",
-        "url": "/new-number/sim"
+        "url": "/new-number/sim",
+        "_name": "_270bf7f0"
       },
       {
         "name": "new-number-sim-excusive",
         "path": "excusive",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\new-number\\\\sim\\\\excusive.vue",
         "chunkName": "pages/new-number/sim/excusive",
-        "url": "/new-number/sim/excusive"
+        "url": "/new-number/sim/excusive",
+        "_name": "_35f21ca4"
       }
-    ]
+    ],
+    "_name": "_b8cfc98c"
   },
   {
     "name": "roaming-roaming-in-laos",
     "path": "/roaming/roaming-in-laos",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\roaming\\\\roaming-in-laos.vue",
     "chunkName": "pages/roaming/roaming-in-laos",
-    "url": "/roaming/roaming-in-laos"
+    "url": "/roaming/roaming-in-laos",
+    "_name": "_5213cd2b"
   },
   {
     "name": "tplus-about-us",
     "path": "/tplus/about-us",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\tplus\\\\about-us.vue",
     "chunkName": "pages/tplus/about-us",
-    "url": "/tplus/about-us"
+    "url": "/tplus/about-us",
+    "_name": "_20292cb6"
   },
   {
     "path": "/",
@@ -202,46 +230,54 @@
         "path": "",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\index\\\\index.vue",
         "chunkName": "pages/index/index",
-        "url": "/"
+        "url": "/",
+        "_name": "_703a2f52"
       },
       {
         "name": "index-postpaid",
         "path": "postpaid",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\index\\\\postpaid.vue",
         "chunkName": "pages/index/postpaid",
-        "url": "//postpaid"
+        "url": "//postpaid",
+        "_name": "_05aac212"
       },
       {
         "name": "index-simnet",
         "path": "simnet",
         "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\index\\\\simnet.vue",
         "chunkName": "pages/index/simnet",
-        "url": "//simnet"
+        "url": "//simnet",
+        "_name": "_4052b0b1"
       }
-    ]
+    ],
+    "_name": "_7aa23c6a"
   },
   {
     "name": "activity-activity",
     "path": "/activity/:activity",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\activity\\\\_activity.vue",
-    "chunkName": "pages/activity/_activity"
+    "chunkName": "pages/activity/_activity",
+    "_name": "_60390338"
   },
   {
     "name": "FindJobs-apply",
     "path": "/FindJobs/:apply",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\FindJobs\\\\_apply.vue",
-    "chunkName": "pages/FindJobs/_apply"
+    "chunkName": "pages/FindJobs/_apply",
+    "_name": "_7cece655"
   },
   {
     "name": "news-newsID",
     "path": "/news/:newsID",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\news\\\\_newsID.vue",
-    "chunkName": "pages/news/_newsID"
+    "chunkName": "pages/news/_newsID",
+    "_name": "_61a46353"
   },
   {
     "name": "packages-slug",
     "path": "/packages/:slug",
     "component": "D:\\\\Web_Tplus\\\\tplus-nuxt-project\\\\pages\\\\packages\\\\_slug.vue",
-    "chunkName": "pages/packages/_slug"
+    "chunkName": "pages/packages/_slug",
+    "_name": "_1eaa64b6"
   }
 ]

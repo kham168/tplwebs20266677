@@ -4,15 +4,15 @@
       <v-btn icon right @click="closePopup">
         <span class="closeButton">&times;</span>
       </v-btn>
-      <v-card-title> ເຮົາໃຊ້ Cookie </v-card-title>
-      <v-card-text>ເພື່ອໃຫ້ທຸກຄົນໄດ້ປະສົບການ<br />
-        ໃນການໃຊ້ງານທີ່ດີຍີ່ງຂື້ນ <br>
-        <router-link :to="{name: 'privacy-policy'}" class="text-decoration-underline">ອ່ານເພີມເຕີມຄຣີກ<br />(Privacy Policy)</router-link>
+      <v-card-title>{{ $t('Policy_Modal.title') }}</v-card-title>
+      <v-card-text>{{$t('Policy_Modal.point1')}}<br />
+        {{$t('Policy_Modal.point2') }} <br>
+        <router-link :to="{name: 'privacy-policy'}" class="text-decoration-underline">{{$t('Policy_Modal.button')}}<br />{{$t('Policy_Modal.policy_button')}}</router-link>
       </v-card-text>
       <v-card-actions>
         <v-spacer></v-spacer>
         <v-btn color="green darken-1" text @click="closePopup">
-          ຍ່ອມຮັບ
+          {{$t('Policy_Modal.accept')}}
         </v-btn>
       </v-card-actions>
     </div>
@@ -33,7 +33,7 @@ export default {
     closePopup(){
       this.dialog= false;
     }
-  },
+  }
 }
 </script>
 <style lang="scss" scoped>

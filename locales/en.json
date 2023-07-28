@@ -536,5 +536,14 @@
     "loggin": "with account",
     "notLoggin": "Guest user",
     "close": "Close"
+  },
+  "Policy_Modal":{
+    "title":"We use Cookie",
+    "point1":"Let everyone experience",
+    "point2": "In good working",
+    "button": "Read more",
+    "policy_button": "(Privacy Policy)",
+    "accept":"Accept"
+
   }
 }
