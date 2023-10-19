@@ -29,7 +29,7 @@ You can directly use them in pages and other components without the need to impo
 - `<Popup>` | `<popup>` (components/Popup/Popup.vue)
 - `<PopupPrivacyPolicy>` | `<popup-privacy-policy>` (components/Popup/Privacy_Policy.vue)
 - `<PopupSocialSharing>` | `<popup-social-sharing>` (components/Popup/Social-sharing.vue)
+- `<SIMSimcard>` | `<s-i-m-simcard>` (components/SIM/simcard.vue)
 - `<SectionsNormalSection>` | `<sections-normal-section>` (components/Sections/NormalSection.vue)
 - `<SectionsPackageSection>` | `<sections-package-section>` (components/Sections/packageSection.vue)
 - `<SectionsSimpleTable>` | `<sections-simple-table>` (components/Sections/simple-table.vue)
-- `<SIMSimcard>` | `<s-i-m-simcard>` (components/SIM/simcard.vue)

@@ -157,7 +157,7 @@ export default {
   watch: {
     Token_gen(val) {
       if (val) {
-        console.log(val);
+        // console.log(val);
         this.getUserID()
         this.LoadingChat()
         this.ChatBaseQuestions()
@@ -254,7 +254,7 @@ export default {
           this.clientMessageBox.push({ message: message })
         }
 
-        console.log(e)
+        // console.log(e)
       }
     },
     loadMessage(res) {
